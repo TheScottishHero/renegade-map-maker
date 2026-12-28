@@ -3,6 +3,7 @@
 import { ALL, some, NOT, refused } from './structures.mjs';
 export { refused };
 import { GROUNDS } from '../renegade-builder/themes.mjs';
+import { without } from './scene-names.mjs';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -80,7 +81,7 @@ export function waysNamed(wish) {
 
 export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
   // the name of a small scene is no wish for a big place: "tunnel borer" asks for the machine, not for more tunnels
-  const plain = Object.keys(ALL).filter((n) => ALL[n].whole_name).reduce((s, n) => s.replace(new RegExp('\\b' + n.replace(/\s+/g, '\\s+') + 's?\\b', 'gi'), ' '), wish);
+  const plain = Object.keys(ALL).filter((n) => ALL[n].whole_name).reduce((s, n) => s.replace(new RegExp('\\b' + n.replace(/\s+/g, '\\s+') + 's?\\b', 'gi'), ' '), without(wish));
   const words = fromWords(plain), ways = waysNamed(plain), id = theme && THEMES[theme] ? theme : themeOf(wish) ?? 'green-valley', T = THEMES[id], cards = {};
   if (ways.length > 1) words.entrance = ways[0];
   for (const card of ORDER) {

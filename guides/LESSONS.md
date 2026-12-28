@@ -223,3 +223,5 @@ How it is done: `EDIT-A-MAP.md`. What went wrong on the way:
 - **A task marks only what its `must` names.** Two tasks asked for a security gate and nothing looked for it. Every thing in the request needs its own mark.
 - **A "fuel stop" that was only a lamp post.** It stood 3 m from the middle line, in the way of its own mirror image, so both were cleared; the lamp and the name in the report stayed. Scenes keep 9 m from the middle line now, and a last look (`stillThere`) takes away what is left of an empty scene and reports only what stands there.
 - **A bridge was asked for and none of the fifty pictures showed it.** Every big place under the open sky has its own picture now (`pictures.mjs`).
+- **"A water tower" brought a waterfall, and no water tower.** The word "water" answered the card about water, and the tower only stood beside farms. Names of roadside scenes are taken out before the cards read the wish (`scene-names.mjs`), and a scene asked for by name may stand anywhere people pass.
+- **A fuel station is pumps under a roof**, not a crate and a drum. Where the big one has no room, the scene has a `small` one.

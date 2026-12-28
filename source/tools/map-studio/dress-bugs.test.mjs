@@ -106,3 +106,8 @@ test('every older roadside scene can be asked for by name, goes down first, and 
   const d = JSON.parse(fs.readFileSync(new URL('../renegade-builder/designs/boxcanyon.design.json', import.meta.url), 'utf8')); d.models = d.models.filter((m) => !m.scene); d.extra_models = (d.extra_models ?? []).filter((m) => !m.scene);
   const { report } = dressField(d, 1, 'desert', 'scenes', 'a desert with a fuel stop and a wind turbine'); for (const n of ['fuel stop', 'wind turbine']) assert.ok(report.scenes.includes(n) || report.askedNot.includes(n), n); assert.ok(report.scenes.includes('fuel stop'), JSON.stringify(report.askedNot));
 });
+test('a water tower is no wish for a waterfall, and it finds a spot in a desert without a farm', async () => {
+  const { brief } = await import('./expand.mjs'), wish = 'a desert canyon with a water tower'; assert.notEqual(brief(wish).cards.water?.pick ?? brief(wish).cards.water, 'waterfall'); assert.match(JSON.stringify(brief('a desert canyon with a waterfall').cards.water), /waterfall/);
+  const d = JSON.parse(fs.readFileSync(new URL('../renegade-builder/designs/boxcanyon.design.json', import.meta.url), 'utf8')); d.models = d.models.filter((m) => !m.scene); d.extra_models = (d.extra_models ?? []).filter((m) => !m.scene);
+  const { report } = dressField(d, 1, 'desert', 'scenes', wish); assert.ok(report.scenes.includes('water tower'), JSON.stringify(report.askedNot));
+});

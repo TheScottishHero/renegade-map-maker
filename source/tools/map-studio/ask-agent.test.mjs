@@ -87,3 +87,7 @@ test('a roadside scene that was asked for and is not in the finished map is name
 test('what is missing is written under the words of the model by the program', async () => {
   const { missingIn } = await import('./ask-agent.mjs'); assert.deepEqual(missingIn([{ ok: true, name: 'frostpass', notInThisMap: ['fuel stop'] }, { ok: true, name: 'b', notInThisMap: [] }]), ['Checked by the program: not in frostpass: fuel stop.']);
 });
+test('a word inside a longer name that is built is not called missing', () => {
+  const said = 'a desert with a fuel station and a billboard', d = { placed: [], structures: {} };
+  assert.deepEqual(notIn(said, { ...d, beside_the_roads: ['fuel stop'] }), ['billboard']); assert.ok(notIn('a fuel station and a train station', { ...d, beside_the_roads: ['fuel stop'] }).some((w) => /station/.test(w)));
+});

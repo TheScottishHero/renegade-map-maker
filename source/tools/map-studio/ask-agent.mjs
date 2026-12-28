@@ -42,7 +42,10 @@ export const forgotten = (request, wish) => { const has = new Set([...saidIn(wis
 export function notIn(request, d = {}) {
   const built = [...(d.placed ?? []).map((p) => { const n = p.split(' @ ')[0]; return PLACES[n]?.kind ?? n.replace(/-usual$/, '').replace(/-/g, ' '); }), ...(d.beside_the_roads ?? []), ...(d.structures?.caves_and_tunnels ?? []), ...(d.structures?.base ?? [])].map((n) => n.toLowerCase());
   const yard = (w) => REAL.wished.some(([words]) => new RegExp('\\b' + words + 's?\\b', 'i').test(w));
-  return longest([...saidIn(request)].filter(([w, answers]) => !yard(w) && ![...answers].some((a) => built.includes(a.toLowerCase()))).map(([w]) => w));
+  const there = ([w, answers]) => yard(w) || [...answers].some((a) => built.includes(a.toLowerCase())), all = [...saidIn(request)];
+  // 28 Dec: "a fuel station" was built, and "station" was still called missing. A word inside a longer name that is there asks for nothing more
+  const rest = all.filter(there).reduce((t, [w]) => t.replace(new RegExp('\\b' + w.replace(/[^a-z0-9 ]/g, '.') + '\\b', 'gi'), ' , '), String(request));
+  return longest(all.filter((q) => !there(q) && new RegExp('\\b' + q[0].replace(/[^a-z0-9 ]/g, '.') + '\\b', 'i').test(rest)).map(([w]) => w));
 }
 // the part of LOCAL-AI.md about typed commands is not for a model that has tools and no command line
 export const toolGuide = (text) => text.replace(/\n## 2\. With commands[\s\S]*?(?=\n## |$)/, '\n').replace(/\n## 6\. Only when asked[\s\S]*?(?=\n## |$)/, '\n');
