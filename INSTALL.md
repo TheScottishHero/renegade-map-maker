@@ -19,7 +19,7 @@ Copy `output/maps/<name>/with-base-spawns/C&C_<Name>.mix` into the game's `Data`
 ## With an AI
 
 - **Claude or another AI with a terminal**: open this folder in it and say what map you want. It reads `CLAUDE.md` or `AGENTS.md` by itself.
-- **A free AI on your own computer**: install Ollama, then `ollama pull qwen3.5:9b`, then `node map.mjs ask "<what you want>"`. Nothing leaves your computer. Another address or model: `localAi` in `config.json`.
+- **A free AI on your own computer**: install Ollama, then `ollama pull qwen3.5:9b`, then `node map.mjs ask "<what you want>"`. Nothing leaves your computer. LM Studio, llama.cpp, Basalt and others with an OpenAI-style address work too. Another address or model: `localAi` in `config.json`.
 
 ## If setup says no
 

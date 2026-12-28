@@ -67,3 +67,15 @@ test('ground= given beside the wish wins over the ground of the theme', async ()
 test('a model with tools is not shown the typed commands', () => {
   const t = toolGuide(fs.readFileSync(new URL('../../../LOCAL-AI.md', import.meta.url), 'utf8')); assert.match(t, /## 1\. With tools/); assert.match(t, /A good wish/); assert.match(t, /## 5\. Never/); assert.doesNotMatch(t, /node map\.mjs make/); assert.doesNotMatch(t, /seed=20/);
 });
+
+test('a model behind an OpenAI-style address is found, gets the tools, and its calls come back the way the program knows them', async () => {
+  const http = await import('node:http'), { models, pick, talk, toOpenAI } = await import('./local-model.mjs'), got = [];
+  const s = http.createServer((q, r) => { let t = ''; q.on('data', (b) => t += b).on('end', () => { if (q.url === '/v1/models') return r.end('{"data":[{"id":"some-embed"},{"id":"qwen4-35b-a3b"}]}'); if (q.url !== '/v1/chat/completions') { r.statusCode = 404; return r.end('no'); } got.push(JSON.parse(t)); r.end(JSON.stringify({ choices: [{ message: { content: '<think>hm</think>yes', tool_calls: [{ id: 'a1', type: 'function', function: { name: 'finish', arguments: '{"message":"x"}' } }] } }] })); }); });
+  await new Promise((d) => s.listen(0, '127.0.0.1', d)); const host = 'http://127.0.0.1:' + s.address().port;
+  try {
+    assert.equal((await models(host)).kind, 'openai'); assert.equal(await pick('', host), 'qwen4-35b-a3b'); assert.equal(await pick('not-there', host), undefined);
+    const m = await talk({ model: 'qwen4-35b-a3b', messages: [{ role: 'user', content: 'go' }], tools: [{ type: 'function' }] }, host); assert.equal(m.content, 'yes'); assert.equal(m.tool_calls[0].function.name, 'finish'); assert.equal(got[0].tools.length, 1);
+    const o = toOpenAI([{ role: 'user', content: 'go' }, { role: 'assistant', content: '', tool_calls: [{ function: { name: 'p', arguments: { a: 1 } } }, { function: { name: 'q', arguments: {} } }] }, { role: 'tool', content: '1' }, { role: 'tool', content: '2' }]);
+    assert.equal(o[1].tool_calls[0].function.arguments, '{"a":1}'); assert.deepEqual([o[2].tool_call_id, o[3].tool_call_id], o[1].tool_calls.map((c) => c.id));
+  } finally { s.close(); }
+});

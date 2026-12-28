@@ -1,17 +1,13 @@
 // ask-agent.mjs (26 Dec 2026): node map.mjs ask "<what you want>"  -> a model on THIS computer does the job from start to finish.
 // It gets six tools and nothing else: it cannot edit a file, overwrite a map, loosen a check or write into the game. The report at the end is made
 // from what the program measured, not from what the model says, so a small model cannot claim a pass that did not happen.
-import { readConfig } from './config.mjs';
+import { HOST, WANT, pick, talk } from './local-model.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { themeOf, refused, THEMES } from './expand.mjs';
 const REAL = JSON.parse(fs.readFileSync(new URL('../../../presets/real-life.json', import.meta.url), 'utf8'));   // not through realism.mjs: that needs the game data, and setup runs before it is there
-export const HOST = process.env.MAP_AI_HOST_11434 ?? readConfig().localAi.address;
-export async function localModel(want = process.env.MAP_LOCAL_MODEL || readConfig().localAi.model) {
-  const all = (await (await fetch(HOST + '/api/tags', { signal: AbortSignal.timeout(5000) })).json()).models.filter((m) => !m.remote_host && !/cloud/i.test(m.name));
-  const able = all.filter((m) => !m.capabilities || m.capabilities.includes('tools'));
-  return want ? all.find((m) => m.name === want)?.name : (able.find((m) => /qwen/i.test(m.name)) ?? able[0])?.name;
-}
+export { HOST } from './local-model.mjs';
+export const localModel = (want = WANT) => pick(want);
 // 26 Dec: answers were cut at 6000 letters and the newest ideas were never seen. A list the model reads must fit (studio.test.mjs)
 export const ROOM = 9900;
 const T = (name, description, properties = {}, required = []) => ({ type: 'function', function: { name, description, parameters: { type: 'object', properties, required } } });
@@ -123,9 +119,9 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
 export async function ask(request, parts, { root, model, steps = 14, chat, guide } = {}) {
   // an original map we have no change for: a small model gave up here or drew a new map, so the program answers
   const ready = Object.keys(parts.edits ?? {}), original = wantsOriginal(request); if (original && !ready.includes(original)) return { ok: false, maps: [], original, says: 'No map was made. You asked for the original ' + original[0].toUpperCase() + original.slice(1) + ' with a change, and there is no ready change for that map yet' + (ready.length ? ' (there is one for: ' + ready.join(', ') + ')' : '') + '. guides/EDIT-A-MAP.md explains how one is written. If you want a new map instead, say "a new map" and what should be on it.' };
-  model ??= await localModel().catch(() => null); if (!model && !chat) return { ok: false, why: 'no local model answered at ' + HOST + '. Start Ollama and install one, for example: ollama pull qwen3.5:9b' };
+  model ??= await localModel().catch(() => null); if (!model && !chat) return { ok: false, why: 'no local model answered at ' + HOST + '. Start Ollama and install one, for example: ollama pull qwen3.5:9b. Another program or address: localAi in config.json' };
   const kit = toolkit(parts, { most: Math.min(6, Math.max(1, Number(parts.most ?? 4))), say: (t) => process.stderr.write(t + '\n'), request }), text = guide ?? toolGuide(['guides/ROADMAP.md', 'LOCAL-AI.md'].map((f) => fs.readFileSync(path.join(root, f), 'utf8')).join('\n\n'));
-  chat ??= async (messages) => (await (await fetch(HOST + '/api/chat', { method: 'POST', signal: AbortSignal.timeout(240000), body: JSON.stringify({ model, stream: false, think: false, options: { temperature: 0.3, num_ctx: 16384 }, messages, tools: kit.tools }) })).json()).message;
+  chat ??= (messages) => talk({ model, messages, tools: kit.tools });
   const messages = [{ role: 'system', content: 'You make Command & Conquer Renegade maps with the tools you are given. Do the whole job: make every map the person asked for, one at a time, then call finish. Never ask a question back. Give every map its own idea. Keep to what the person asked. The guide below is about the same program; use the tools instead of typing its commands.\n\n' + text }, { role: 'user', content: request }], log = [];
   for (let i = 0, idle = 0; i < steps && kit.finished === null && idle < 2; i++) {
     const m = await chat(messages); if (!m) break; messages.push(m); log.push({ said: m.content, calls: m.tool_calls?.map((c) => c.function) });

@@ -11,6 +11,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 import { THEMES, CARDS, SHAPES, brief, themeOf } from './expand.mjs';
 import { HOST, localModel } from './ask-agent.mjs';
+import { talk } from './local-model.mjs';
 
 const ROOT = fileURLToPath(new URL('../../../', import.meta.url)), at = (f) => path.join(ROOT, f), read = (f, or) => (fs.existsSync(at(f)) ? JSON.parse(fs.readFileSync(at(f), 'utf8')) : or);
 const write = (f, v) => { fs.mkdirSync(path.dirname(at(f)), { recursive: true }); fs.writeFileSync(at(f) + '.new', typeof v === 'string' ? v : JSON.stringify(v, null, 1)); fs.renameSync(at(f) + '.new', at(f)); };
@@ -158,7 +159,7 @@ const HERE_ONLY = / does not belong at /;   // what is odd at one place is right
 export const remembered = (kind, file = read(SHOP + 'lessons.json', {})) => Object.values(file[kind] ?? {}).filter((l) => !HERE_ONLY.test(l.fault)).sort((a, b) => b.times - a.times).slice(0, 6).map((l) => l.fault);
 function remember(kind, faults) { const f = read(SHOP + 'lessons.json', {}), L = (f[kind] ??= {}); for (const q of new Set(faults.filter((x) => !HERE_ONLY.test(x)))) { const k = plain(q); (L[k] ??= { fault: q.slice(0, 260), times: 0 }).times++; } write(SHOP + 'lessons.json', f); }
 
-const askOllama = (model) => async (messages, format, images, warm = 0) => { const m = images ? [{ ...messages[0], images }] : messages, r = await fetch(HOST + '/api/chat', { method: 'POST', signal: AbortSignal.timeout(300000), body: JSON.stringify({ model, stream: false, think: false, options: { temperature: 0.4 + warm, num_ctx: 24576, num_predict: 5000 }, messages: m, ...(format && { format }) }) }); const j = await r.json(); if (j.error) throw new Error(j.error); return j.message.content; };
+const askOllama = (model) => async (messages, format, images, warm = 0) => (await talk({ model, messages: images ? [{ ...messages[0], images }] : messages, format, temperature: 0.4 + warm, room: 24576, most: 5000, wait: 300000 })).content;
 const plainName = (m) => TEACH().names[m] ?? m.replace(/^(dsp|vdx)_/, '').replaceAll('_', ' ');
 // the list to choose from is cleaned before the first draft: a moon car came up for "fishing": the search only compares words
 export async function sifted(request, found, json, tells) {

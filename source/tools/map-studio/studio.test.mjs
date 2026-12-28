@@ -89,7 +89,7 @@ test('a night map with daylight objects is refused; lamps may shine', () => {
   assert.equal(tooBright(d, [{ model: 'DSP_ROCK1', drawn: 'PWT123456750', at }]).length, 0); assert.equal(tooBright({ ...d, hour_light: undefined }, [{ model: 'DSP_ROCK1', at }]).length, 0);
 });
 test('every check has a cause and a next step for the local AI', () => {
-  const fixes = read('fixes.json').checks, names = checkNames(); assert.ok(names.length >= 28, 'found ' + names.length);
+  const fixes = read('../rules/fixes.json').checks, names = checkNames(); assert.ok(names.length >= 28, 'found ' + names.length);
   assert.deepEqual(names.filter((n) => !fixes[n]), []); for (const [, , act] of Object.values(fixes)) assert.ok(['again', 'person'].includes(act));
 });
 test('the local AI cannot claim a pass, overwrite a map or use a tool it was not given', async () => {

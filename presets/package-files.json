@@ -496,6 +496,12 @@
   "source/tools/renegade-tools/ldd-move-buildings.mjs",
   "source/tools/renegade-tools/ldd-spawners.mjs",
   "source/tools/renegade-tools/w3d-write.mjs",
-  "source/tools/texture-lookup.mjs"
+  "source/tools/texture-lookup.mjs",
+  "source/tools/map-studio/config.mjs",
+  "source/tools/map-studio/import-game.mjs",
+  "source/tools/map-studio/ready.mjs",
+  "config.example.json",
+  "tables/blank-level.json",
+  "source/tools/map-studio/local-model.mjs"
  ]
 }
