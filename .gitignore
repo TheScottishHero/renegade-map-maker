@@ -33,3 +33,7 @@ _*.py
 
 # layouts of your own maps. The ones that belong to the package are in git already; add another one with: git add -f <file>
 source/tools/renegade-builder/designs/*.design.json
+
+# plans read from your own pictures. The examples belong to the package
+/drawings/*
+!/drawings/examples/

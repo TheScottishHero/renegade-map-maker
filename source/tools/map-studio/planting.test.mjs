@@ -14,3 +14,12 @@ for (const n of ['twinfalls18', 'pawfactory2']) test(n + ': plants lean on somet
   const yard = (s) => P.filter((m) => m.at[0] * s > 138 && Math.abs(m.at[1]) < 135).length; assert.equal(yard(1), yard(-1));
   assert.deepEqual(growRound(d, d.look.theme).design, design, 'the same map gives the same plants');
 });
+test('a plant that hangs over a slope goes, one that stands on its ground stays', async () => {
+  const { onItsGround } = await import('./planting.mjs'), { looseAt } = await import('./fit-out.mjs'), { heightAt } = await import('../renegade-builder/terrain-field.mjs'), { loadDesignFile } = await import('../renegade-builder/check-object-placement.mjs');
+  const d = loadDesignFile('shipinn'), spot = (want) => { for (let x = -200; x < -10; x += 3) for (let y = -150; y < 150; y += 3) { const z = [-3, 0, 3].flatMap((a) => [-3, 0, 3].map((b) => heightAt(d, x + a, y + b))); if (want(Math.max(...z) - Math.min(...z))) return [x, y, Math.min(...z)]; } };
+  const level = spot((v) => v < 0.05), steep = spot((v) => v > 3 && v < 5), plant = ([x, y, z], up = 0) => { const m = looseAt('dsp_large_bush', x, y, 0, 0); return { ...m, z: m.z + z + up }; };
+  d.models = [plant(level), plant(level, 1.4), plant(steep)]; const { design, gone } = onItsGround(d); assert.equal(design.models.length, 1); assert.equal(gone.length, 2); assert.deepEqual(design.models[0], d.models[0]);
+});
+test('no fir tree in a desert or a burnt city', async () => {
+  const { noFirs } = await import('./planting.mjs'), d = { models: [{ model: 'dsp_rock2' }], extra_models: [{ model: 'pine_grn' }, { model: 'rl-lamp' }] }; assert.deepEqual(noFirs(d, 'desert').extra_models, [{ model: 'rl-lamp' }]); assert.equal(noFirs(d, 'grass'), d);
+});

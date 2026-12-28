@@ -33,7 +33,7 @@ for (const model of OWN_ORIGIN) test(model + ': loads solid, stands on its foot,
 });
 
 // a bridge is measured from its deck: the deck lies on the bank at height 0, its legs go down through the water into the bed (at least 4 m), so it can neither float nor stick up
-const DECKED = { 'lake-bridge': -4.6, 'lake-walk': -4.8, 'stream-bridge': -3.4, 'lake-hall': -0.05, 'lake-house': -0.6, 'lake-barn': 0 };
+const DECKED = { 'lake-bridge': -4.6, 'lake-walk': -4.8, 'stream-bridge': -3.4, 'lake-hall': -0.05, 'lake-house': -0.6, 'lake-barn': -0.35 };
 for (const [model, foot] of Object.entries(DECKED)) test(model + ': loads solid, its foot where the lake place reckons with it, always placed by its own origin', () => {
   const { tris } = load(model), v = tris.flat(); assert.ok(tris.length >= 8); assert.ok(Math.abs(Math.min(...v.map((p) => p[2])) - foot) < 0.02);
   for (const a of [0, 1]) assert.ok(Math.abs(Math.min(...v.map((p) => p[a])) + Math.max(...v.map((p) => p[a]))) < 1.2, 'not centred');

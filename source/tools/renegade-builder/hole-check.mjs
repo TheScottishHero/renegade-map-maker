@@ -66,7 +66,7 @@ export function landing(eye, look, x, y, level = 0) {
 // triangles -> holes seen when looking down at each middle from eight sides
 // lift: (x, y) -> [x, y, ground there], where the camera may stand. 27 Dec: under a 44 m mountain the camera stood inside the rock, or behind
 // the map's edge, and saw only sky. It is lifted out and pulled in; no view is left out for it
-export function holes(tris, middles, height = () => 0, lift = (x, y) => [x, y, -Infinity]) {
+export function holes(tris, middles, height = () => 0, lift = (x, y) => [x, y, -Infinity], real = null) {
   const file = os.tmpdir() + '/hole-check-' + process.pid + '.png', out = [], inMap = covered(tris);
   for (const [mx, my] of middles) {
     // by the triangle's box, not one corner: a large flat triangle's corners can be far off while it is under the camera
@@ -78,7 +78,10 @@ export function holes(tris, middles, height = () => 0, lift = (x, y) => [x, y, -
       if (height(...at) > floor + 22 || height(mx, my) > 14) continue;
       const [ex, ey, ground] = lift(...at), eye = [ex, ey, Math.max(floor + 34, ground + 8)], look = [mx, my, floor + 2];
       renderSheet([{ meshes: [mesh], eye, look }], () => null, file, W, H, [0], 1, 0);
-      for (const p of patches(pixels(file))) { const g = p.size < W * H / 4 ? landing(eye, look, p.x, p.y, floor) : null; if (g && inMap(g)) out.push({ middle: [mx, my], eye: eye.map((v) => Math.round(v)), look, ground: g.map((v) => Math.round(v)), ...p }); }
+      for (const p of patches(pixels(file))) { let g = p.size < W * H / 4 ? landing(eye, look, p.x, p.y, floor) : null;
+        // 28 Dec: by a lake the ground lies 6 m lower than the level used here, and the place under a barn was given 12 m beside it. So: to the real ground, step by step
+        for (let i = 0; g && real && i < 5; i++) g = landing(eye, look, p.x, p.y, real(...g)) ?? g;
+        if (g && inMap(g)) out.push({ middle: [mx, my], eye: eye.map((v) => Math.round(v)), look, ground: g.map((v) => Math.round(v)), ...p }); }
     }
   }
   fs.rmSync(file, { force: true });
@@ -92,7 +95,9 @@ export function spots(d) {
     ...(N.tunnels?.caves?.halls ?? []).flatMap((c) => { const mx = (c.min[0] + c.max[0]) / 2, my = (c.min[1] + c.max[1]) / 2; return [[c.min[0], my], [c.max[0], my], [mx, c.min[1]], [mx, c.max[1]]]; }),
     ...(N.tunnels?.caves?.mouths ?? []).map((c) => [(c.min[0] + c.max[0]) / 2, (c.min[1] + c.max[1]) / 2]),
   ];
-  return all.filter((p) => p[0] < 0).reduce((out, p) => (out.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 18) ? out : [...out, p]), []);
+  // the halves are no longer mirror images: the hills of the east half have their own places
+  const own = (N.east?.cliffs ?? []).flatMap((c) => c.outline).filter((p) => p[0] < 0 && !all.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 18)).map(([x, y]) => [-x, y]);
+  return [...all.filter((p) => p[0] < 0), ...own].reduce((out, p) => (out.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 18) ? out : [...out, p]), []);
 }
 
 // the ground is cut away under a building whose own floor fills the gap (ground-cut.mjs); that floor is not drawn here
@@ -110,7 +115,7 @@ export function solid(meshes) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const d = loadDesignFile(process.argv[2]), made = networkMeshes(d), tris = solid(made.meshes ?? made);
-  const found = holes(tris, spots(d), undefined, (x, y) => { const X = Math.max(-d.extent.x + 6, Math.min(d.extent.x - 6, x)), Y = Math.max(-d.extent.y + 6, Math.min(d.extent.y - 6, y)); return [X, Y, heightAt(d, X, Y)]; }).filter((h) => !underBuilding(d, h.ground));
+  const found = holes(tris, spots(d), undefined, (x, y) => { const X = Math.max(-d.extent.x + 6, Math.min(d.extent.x - 6, x)), Y = Math.max(-d.extent.y + 6, Math.min(d.extent.y - 6, y)); return [X, Y, heightAt(d, X, Y)]; }, (x, y) => heightAt(d, x, y)).filter((h) => !underBuilding(d, h.ground));
   console.log(found.length ? `HOLES FAIL: sky seen through the map ${found.length} times` : 'HOLES PASS');
   for (const h of found.sort((a, b) => b.size - a.size).slice(0, 15)) console.log(`  ${h.size} pixels near ${h.middle.join(', ')}: eye ${h.eye.join(',')} look ${h.look.join(',')} (ground ${h.ground.join(',')})`);
   process.exit(found.length ? 1 : 0);

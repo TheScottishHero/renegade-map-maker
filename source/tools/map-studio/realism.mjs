@@ -45,6 +45,13 @@ export function choose(brief, o = {}) {
 export const catalogue = () => ({ entrances: Object.fromEntries(Object.entries(REAL.entrances).map(([k, v]) => [k, v.says])), gates: Object.fromEntries(Object.entries(REAL.gates).map(([k, v]) => [k, v.says])), bases: Object.fromEntries(Object.entries(REAL.bases).map(([k, v]) => [k, v.says])), grounds: Object.fromEntries(Object.entries(GROUNDS).map(([k, v]) => [k, Object.keys(v)])), pieces: Object.fromEntries(Object.entries(REAL_PIECES).filter(([k]) => !/-(12|8|4)$/.test(k)).map(([k, v]) => [k, v.title + (v.use ? ': ' + v.use : '')])) });
 
 // what a base gets: its kind's own things, and first of all anything the wish names ("an oil well"), once
+// 28 Dec (the owner: "I don't want the base clunky with objects we put in"): a base has its buildings, its defences, its gate and lights. The yard of a style
+// (cranes, racks, tanks, huts) comes only when the person asked for that kind of base; a thing the wish names comes always
+export const styled = (brief) => { const c = brief.cards?.base; return !!c && c.pick !== 'any' && !/default|theme/.test(c.from ?? ''); };
+export function yardOf(kind, brief) {
+  const all = baseItems(kind, brief.wish); if (styled(brief)) return all;
+  const named = REAL.wished.filter(([words]) => new RegExp('\\b' + words + 's?\\b', 'i').test(brief.wish ?? '')).map(([, m]) => m); return all.filter(([m]) => /lamp|flood/.test(m) || named.includes(m));
+}
 export function baseItems(kind, wish = '') {
   const said = REAL.wished.filter(([words]) => new RegExp('\\b' + words + 's?\\b', 'i').test(wish)).map(([, model, where]) => [model, where]), own = REAL.bases[kind].items.filter(([m]) => inBase(m)), extra = said.filter(([m], i) => !own.some(([q]) => q === m) && said.findIndex(([q]) => q === m) === i);
   return [...extra, ...own];
@@ -59,7 +66,7 @@ export function under(d, m) {
 }
 
 export function realism(design, brief, seed) {
-  const d = structuredClone(design), kinds = kindsFor(brief, seed), N = d.terrain.network, C = N.tunnels?.caves, out = { ...kinds, fronts: 0, gatePieces: [], basePieces: [], leftOut: [] };
+  const d = structuredClone(design), kinds = kindsFor(brief, seed), N = d.terrain.network, C = N.tunnels?.caves, out = { ...kinds, base: styled(brief) ? kinds.base : 'plain', fronts: 0, gatePieces: [], basePieces: [], leftOut: [] };
   d.extra_models ??= []; if (kinds.ground && GROUNDS[brief.look]?.[kinds.ground]) d.look = { ...d.look, ground: kinds.ground };
   const both = (model, x, y, yaw, z = 0) => d.extra_models.push(putReal(model, x, y, yaw, z), twin(model, x, y, yaw, z));
   // ---- the ways in: the tank tunnel under the front wall (a front at each end), the passage behind the base, the infantry tunnel
@@ -101,7 +108,7 @@ export function realism(design, brief, seed) {
     const low = Math.min(u.low, v.low); if (Math.max(u.tilt, v.tilt) > (slab(model) ? 0.12 : /perim/.test(model) ? 1.5 : 0.35) || low < -0.3 || (slab(model) ? before : filled).some((q) => hit(q, b, -0.2)) || !lanes.add([], [m, e])) { out.leftOut.push(model + ' at the gate'); continue; }
     d.extra_models.push(putReal(model, gx + x, gy + y, yaw, low), twin(model, gx + x, gy + y, yaw, low)); if (!slab(model)) filled.push(b); out.gatePieces.push(model);
   }
-  for (const [model, where] of baseItems(kinds.base, brief.wish)) {
+  for (const [model, where] of yardOf(kinds.base, brief)) {
     const pad = pads.find((p) => p.key.endsWith(where)), c = Array.isArray(where) ? where : pad ? [(pad.b[0] + pad.b[1]) / 2, (pad.b[2] + pad.b[3]) / 2] : spots[where], spotsHere = []; let best = null;
     for (let dx = -58; dx <= 58; dx += 2) for (let dy = -58; dy <= 58; dy += 2) spotsHere.push([Math.hypot(dx, dy), dx, dy]);
     // 28 Dec (the owner: not "single objects just placed about"): the second thing for a building stands by the first, so they are one yard and not five things round it
@@ -113,7 +120,7 @@ export function realism(design, brief, seed) {
     both(model, best.x, best.y, best.yaw); for (const m of d.extra_models.slice(-2)) { m.serves = String(where); if (!inBase(model)) m.asked = true; } filled.push(best.b); out.basePieces.push(model.slice(3) + ' by the ' + String(where).replaceAll('_', ' ') + ' (' + Math.round(best.far) + ' m)');
   }
   // whole structures that belong in a base (structures.json, at: base): each stands or falls as one
-  const asked = wished(brief.wish, brief.look).filter((n) => ALL[n].at.includes('base')), own = new Set(baseItems(kinds.base, brief.wish).map(([m]) => m)), pool = fitting('base', brief.look, brief.wish).filter((n) => !asked.includes(n) && ALL[n].by !== 'back' && !layout(n).items.some((q) => own.has(q.model) && !/hazard|lamp|genset/.test(q.model))), from = seed % (pool.length || 1);
+  const asked = wished(brief.wish, brief.look).filter((n) => ALL[n].at.includes('base')), own = new Set(yardOf(kinds.base, brief).map(([m]) => m)), pool = fitting('base', brief.look, brief.wish).filter((n) => !asked.includes(n) && ALL[n].by !== 'back' && !layout(n).items.some((q) => own.has(q.model) && !/hazard|lamp|genset/.test(q.model))), from = seed % (pool.length || 1);
   out.groups = []; for (const name of [...asked, ...pool.slice(from), ...pool.slice(0, from)]) {
     if (out.groups.length >= asked.length) break;   // only what the wish names: a scene picked by chance is random stuff in a base
     const L = layout(name), where = ALL[name].by, pad = pads.find((p) => p.key.endsWith(where)), c = pad ? [(pad.b[0] + pad.b[1]) / 2, (pad.b[2] + pad.b[3]) / 2] : spots[where] ?? spots.back;

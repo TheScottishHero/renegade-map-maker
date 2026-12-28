@@ -111,3 +111,10 @@ test('a water tower is no wish for a waterfall, and it finds a spot in a desert 
   const d = JSON.parse(fs.readFileSync(new URL('../renegade-builder/designs/boxcanyon.design.json', import.meta.url), 'utf8')); d.models = d.models.filter((m) => !m.scene); d.extra_models = (d.extra_models ?? []).filter((m) => !m.scene);
   const { report } = dressField(d, 1, 'desert', 'scenes', wish); assert.ok(report.scenes.includes('water tower'), JSON.stringify(report.askedNot));
 });
+
+test('nothing is put down in the water, and what belongs at a quay stands at the edge of real water', async () => {
+  const { atShore } = await import('./structures.mjs'), { channel } = await import('../renegade-builder/valley.mjs'), { LAKE_KIND } = await import('../renegade-builder/lake-kind.mjs'), { loadDesignFile } = await import('../renegade-builder/check-object-placement.mjs');
+  assert.ok(atShore('lake jetty') && atShore('mooring dolphins')); assert.ok(!atShore('village smithy') && !atShore('hidden bunker'));
+  const d = loadDesignFile('shipinn'), V = d.terrain.network.valley; assert.ok(V && LAKE_KIND); for (const l of ['models', 'extra_models']) d[l] = (d[l] ?? []).filter((m) => !m.scene && !m.plant); const old = new Set([...d.models, ...d.extra_models].map((m) => m.model + m.at));
+  for (const seed of [1, 2]) { const { design, report } = dressField(d, seed, 'grass', 'scenes', 'boats by the lake'), made = [...design.models, ...design.extra_models].filter((m) => m.scene && !old.has(m.model + m.at)); assert.ok(report.scenes.length); for (const m of made) assert.ok(channel(V, ...m.at) < 0.3, m.scene + ' stands in the water'); }
+});

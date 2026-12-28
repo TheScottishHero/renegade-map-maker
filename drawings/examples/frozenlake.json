@@ -1,0 +1,146 @@
+{
+ "says": "x: metres from the middle line, GDI at -225, Nod at 225. y: metres, north is up. Correct anything here and run make again with drawing=<this file>",
+ "layout": "mirror",
+ "things": [
+  {
+   "what": "tiberium field",
+   "label": "BLUE TIB",
+   "at": [
+    96.8,
+    -99
+   ],
+   "side": "east",
+   "end": "south",
+   "colour": "blue"
+  },
+  {
+   "what": "tiberium field",
+   "label": "BLUE TIB",
+   "at": [
+    -96.8,
+    -99
+   ],
+   "side": "west",
+   "end": "south",
+   "colour": "blue"
+  },
+  {
+   "what": "tiberium field",
+   "label": "GREEN TIB",
+   "at": [
+    101.3,
+    104.5
+   ],
+   "side": "east",
+   "end": "north",
+   "colour": "green"
+  },
+  {
+   "what": "tiberium field",
+   "label": "GREEN TIB",
+   "at": [
+    -101.3,
+    104.5
+   ],
+   "side": "west",
+   "end": "north",
+   "colour": "green"
+  },
+  {
+   "what": "lake",
+   "label": "FROZEN LAKE",
+   "at": [
+    0,
+    0
+   ],
+   "side": "middle",
+   "end": "north"
+  },
+  {
+   "what": "river",
+   "label": "river",
+   "at": [
+    0,
+    0
+   ],
+   "side": "middle",
+   "end": "north"
+  },
+  {
+   "what": "bridge",
+   "label": "BRIDGE",
+   "at": [
+    0,
+    -79.8
+   ],
+   "side": "middle",
+   "end": "south"
+  },
+  {
+   "what": "bridge",
+   "label": "BRIDGE",
+   "at": [
+    0,
+    79.8
+   ],
+   "side": "middle",
+   "end": "north"
+  },
+  {
+   "what": "barn",
+   "label": "BARN",
+   "at": [
+    76.5,
+    -49.5
+   ],
+   "side": "east",
+   "end": "south"
+  },
+  {
+   "what": "barn",
+   "label": "BARN",
+   "at": [
+    -76.5,
+    -49.5
+   ],
+   "side": "west",
+   "end": "south"
+  }
+ ],
+ "roads": [
+  {
+   "kind": "road",
+   "label": "road_1",
+   "path": [
+    [
+     -225,
+     0
+    ],
+    [
+     -140.6,
+     0
+    ],
+    [
+     -56.3,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     56.3,
+     0
+    ],
+    [
+     140.6,
+     0
+    ],
+    [
+     225,
+     0
+    ]
+   ]
+  }
+ ]
+}

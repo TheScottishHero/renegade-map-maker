@@ -76,8 +76,8 @@
    "a new object with a wrong script",
    "person"
   ],
-  "both teams can spawn": [
-   "a team has no place to appear",
+  "both teams can spawn in every building": [
+   "a building has no good place to appear, or something stands on one",
    "the spawn step did not run",
    "person"
   ],

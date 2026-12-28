@@ -26,7 +26,7 @@ test('scenes may come plain, with their words, or as a list; gates are no scenes
 const DIR = path.join(os.tmpdir(), 'hook-pieces-test-' + path.basename(ROOT)), B = path.join(DIR, 'source/tools/renegade-builder');
 const good = `import { X, piece as P } from './cool-draw.mjs';\nexport const ZED = { 'rl-zzbox': P('Test box', 'a test', ({ b }) => b(-1, 1, -1, 1, -0.3, 1, X.conc)), 'rl-zzpost': P('Test post', 'a test', ({ b }) => b(-0.2, 0.2, -0.2, 0.2, -0.3, 2, X.wood)) };\n`;
 const scene = (more) => ({ kind: 'town', at: ['road'], looks: ['city'], says: 'a box', found: 'a street', rows: ['rl-zzbox rl-zzpost'], next_to: [], needs: ['street'], ...more });
-const link = (from, to) => { if (!fs.existsSync(to)) fs.symlinkSync(from, to); };   // the copy is used again by the next run
+const link = (from, to) => { if (fs.existsSync(from) && !fs.lstatSync(to, { throwIfNoEntry: false })) fs.symlinkSync(from, to); };   // the copy is used again by the next run
 const put = (code, scenes) => { fs.writeFileSync(path.join(B, 'cool-zed.mjs'), code); fs.writeFileSync(path.join(DIR, 'logs/_zed-scenes.json'), JSON.stringify(scenes)); };
 const run = (...more) => { const r = spawnSync(process.execPath, ['hook-pieces.mjs', 'cool-zed.mjs', '_zed-scenes.json', ...more], { cwd: B, encoding: 'utf8' }); return { code: r.status, out: r.stdout + r.stderr }; };
 const FOUR = ['source/tools/renegade-builder/real-pieces.mjs', 'source/tools/renegade-builder/effects.mjs', 'presets/structures.json', 'presets/package-files.json'], state = () => FOUR.map((f) => fs.readFileSync(path.join(DIR, f), 'utf8'));

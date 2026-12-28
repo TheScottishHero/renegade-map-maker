@@ -3,7 +3,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { layout, networkMeshes } from './network-map.mjs';
 import { loadDesignFile } from './check-object-placement.mjs';
-import { finishWays } from './way-down.mjs';
+import { finishWays, wallOf } from './way-down.mjs';
+import { wayFaults } from './way-check.mjs';
 
 const near = (L, x, y) => L.cell(x - 0.2, y - 0.2, x + 0.2, y + 0.2);
 test('a buried level tunnel never lifts the field above it: that was a step 0.8 m high right across the map', () => {
@@ -35,5 +36,20 @@ test('the road runs level out of a tunnel: the shoulder of the hill lay across i
     const L = layout(loadDesignFile(name)); let was = 0;
     for (let t = 1; t <= 14; t++) { const z = L.height(x + s * t, y); assert.ok(Math.abs(z - was) < 0.55, `${name}: a step of ${(z - was).toFixed(1)} m, ${t} m in front of the opening at ${x},${y}`); was = z; }
     assert.ok(L.height(x - s * 6, y + 12) > 1 || L.height(x - s * 14, y - 12) > 1, name + ' still has its hill beside the opening');
+  }
+});
+
+test('ground that lies across the foot of a ramp is a fault, and the lake valley has level ground there', async () => {
+  const { LAKE_KIND } = await import('./lake-kind.mjs'), made = LAKE_KIND.make(), d = structuredClone(loadDesignFile('shipinn')), N = d.terrain.network, says = () => wayFaults(structuredClone(d)).filter((f) => /ground lies/.test(f));
+  assert.ok(says().length, 'an old lake map has the bump'); const way = made.halls.find((h) => h.open), pad = made.drives.find((q) => q.path.every((p) => p[0] === (way.min[0] + way.max[0]) / 2)); assert.ok(pad, 'level ground before the ramp');
+  const shift = N.tunnels.caves.halls.find((h) => h.open).min[1] - way.min[1]; N.drives.push({ ...pad, path: pad.path.map(([x, y]) => [x, y + shift]) }); if (N.east?.drives) N.east.drives.push({ ...pad, path: pad.path.map(([x, y]) => [x, y + shift]) }); assert.deepEqual(says(), []);
+});
+
+test('the wall of a finished way is one stone from the rim to the bottom, and covers the rock over the doorway', () => {
+  // 8 m wide: an open ramp for tanks; 5 m wide: a house over the way
+  for (const [x1, h] of [[-12, 0.8], [-15, 0]]) {
+    const caves = [{ kind: 'cave', min: [-20, 0], max: [x1, 16], axis: 'y', z: [-6.7, 0], h: 4, open: true, dress: 'service', joined: true }, { kind: 'cave', min: [-20, -10], max: [x1, 0], axis: 'y', z: [-6.7, -6.7], h: 4, dress: 'service', sunk: true }], tris = [];
+    finishWays(caves, { ground: (x, y) => (y < 4 ? h : 0), add: (g, passes, t) => { if (passes[0].tex === wallOf(caves[0])) tris.push(t); } });
+    const over = tris.filter((t) => t.every((p) => Math.abs(p[1]) < 0.5 && p[0] > -20.1 && p[0] < x1 + 0.1)).flat(), low = Math.min(...tris.filter((t) => t.every((p) => Math.abs(p[1]) < 0.5)).flat().map((p) => p[2])); assert.ok(low < -2.4 && low > -2.75, 'comes down to the tunnel roof, not into the doorway: ' + low + ' ' + over.length);
   }
 });

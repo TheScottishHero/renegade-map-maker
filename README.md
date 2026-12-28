@@ -23,6 +23,8 @@ A chat window alone cannot build maps: it cannot run the tools. Let the package 
 2. Start your AI program (Ollama, LM Studio, llama.cpp, Basalt). In `config.json`, put its address under `localAi`: Ollama `http://localhost:11434`, LM Studio `http://localhost:1234`, llama.cpp and Basalt `http://localhost:8080`.
 3. Type what you want: `node map.mjs ask "make a snowy valley at night with a lab, a fuel station and a bridge"`
 
+**You have a drawing?** `node map.mjs ask "green valley at dusk" picture="plan.jpg" name=myvalley`. Your AI must be able to see pictures.
+
 It takes about ten minutes. The map is then in `output/maps/<name>/with-base-spawns/`: copy the `.mix` into the `Data` folder of your game. More: `INSTALL.md`.
 
 No AI at hand? Type the commands below yourself.
@@ -56,14 +58,14 @@ Before you change anything in the program, read `AGENTS.md`. A small AI without 
 | `source/` | every tool: designing, building, checking, pictures, reviewing, tests |
 | `data/`, `output/`, `logs/` | made on your computer and never shared |
 
-Guides: `guides/ROADMAP.md` (what a good map is), `guides/ADDING-THINGS.md`, `guides/UPDATING.md` (adding to this package and uploading it), `guides/EDIT-A-MAP.md`, `guides/MAP-FROM-A-DRAWING.md`, `guides/STRUCTURES.md`, `guides/OBJECTS.md`, `guides/TUNNELS.md`, `guides/DESIGN-IDEAS.md`, `guides/LESSONS.md`.
+Guides: `guides/ROADMAP.md` (what a good map is), `guides/ADDING-THINGS.md`, `guides/UPDATING.md` (adding to this package and uploading it), `guides/EDIT-A-MAP.md`, `guides/THINK-LIKE-THIS.md` (how Claude turns a drawing into a map, for any AI to follow), `guides/MAP-FROM-A-DRAWING.md`, `guides/STRUCTURES.md`, `guides/OBJECTS.md`, `guides/TUNNELS.md`, `guides/DESIGN-IDEAS.md`, `guides/LESSONS.md`.
 
 ## What every map has
 
 - One of 28 or more ground shapes made of narrow bent roads, arenas and tunnels (a snake, a claw, a maze, a ring...), never one open field, and a different one from your last few maps.
 - Three ways into each base: the gate, a tunnel under the rampart, and a back road.
 - The same base for both teams. Nod: Obelisk and 2 turrets. GDI: Advanced Guard Tower and 2 guard towers. All run by the computer.
-- Built tunnels (4 styles), a gate (8 kinds) and a base yard (15 kinds), the same for both teams, and a ground that differs between maps of one theme.
+- Built tunnels (4 styles) and a gate (8 kinds), the same for both teams. The base yard is kept plain; name a style (15 kinds, such as "a repair yard base") to fill it. The ground differs between maps of one theme.
 - Harvesters that reach their Tiberium, with the road kept clear.
 - At least one cavern with a lab, plus furnished tunnels, scenes beside the roads and four or more big places.
 - Mountains, rocks and plants that suit the theme.

@@ -2,6 +2,7 @@
 // fire, smoke, spark and steam effects. readEffect() reads one of its files; particlesOf() works out where its puffs are at one moment, so a picture
 // can show them (look.mjs); FIRES says which of them light the ground round them (network-map.mjs).
 // A picture is one still moment and near the game's look, not exactly it. No collision: nobody is ever stopped by an effect.
+import { crystalLights } from './crystal-glow.mjs';
 import { WORK_GLOW } from './cool-works-2.mjs';
 import { TOWN_GLOW } from './cool-town-2.mjs';
 import { WONDER_GLOW } from './cool-wonders-2.mjs';
@@ -124,8 +125,9 @@ export const LAMPS = { ...HOME_GLOW_2.lamps, ...WATER_GLOW.lamps, ...RUIN_GLOW.l
 export function lightsOf(d) {
   const [lamp, fire] = HOUR[d.look?.time ?? 'day'] ?? HOUR.day, out = [];
   for (const m of d.models ?? []) { const f = FIRES[m.model?.toLowerCase()]; if (f && m.at) out.push({ at: [m.at[0], m.at[1], m.z ?? null], colour: f.colour, reach: f.reach, power: f.power * fire }); }
+  out.push(...crystalLights(d));
   // a place's own lights: always (Tiberium, a lit room) or only when the lamps burn
-  for (const l of d.terrain?.network?.lights ?? []) if (l.always || lamp) for (const s of l.at[0] === 0 ? [1] : [1, -1]) out.push({ at: [s * l.at[0], l.at[1], l.at[2] ?? null], colour: l.colour, reach: l.reach, power: (l.power ?? 1) * (l.always ? Math.max(0.5, lamp) : lamp) });
+  for (const l of d.terrain?.network?.lights ?? []) if (l.always || lamp) for (const s of l.only ? [l.only === 'west' ? -Math.sign(l.at[0]) : Math.sign(l.at[0])] : l.at[0] === 0 ? [1] : [1, -1]) out.push({ at: [s * l.at[0], l.at[1], l.at[2] ?? null], colour: l.colour, reach: l.reach, power: (l.power ?? 1) * (l.always ? Math.max(0.5, lamp) : lamp) });
   if (lamp) for (const m of d.extra_models ?? []) { const l = LAMPS[baseName(m.model)]; if (l && m.at && Number.isFinite(m.z)) { const o = zero(m), [x, y] = spin((m.yaw ?? 0) * Math.PI / 2, l.x, l.y); out.push({ at: [o.at[0] + x, o.at[1] + y, o.z + l.z], colour: l.colour, reach: l.reach, power: lamp }); } }
   return out;
 }

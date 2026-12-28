@@ -45,7 +45,7 @@ const POCKETS = [
   [[-292, 18], 'pallets', 'crates'],                                                    // stores
   [[-232, -22], 'sandbags', 'sandbags'], [[-232, 22], 'ammo', 'ammo'],                  // behind the front rock, by the defence
 ];
-const CRYSTALS = [['dsp_blu_tib', -350, 112], ['dsp_blu_tib', -331, 113], ['dsp_mtibtriple', -352, 101], ['dsp_mtibtriple', -329, 100], ['dsp_blu_tib', -340, 114], ['dsp_ltibquad', -351, 107], ['dsp_ltibquad', -329, 108]];
+const CRYSTALS = [['dsp_ltibquad', -350, 112], ['dsp_mtibtriple', -331, 113], ['dsp_mtibtriple', -352, 101], ['dsp_mtibtriple', -329, 100], ['dsp_ltibquad', -340, 114], ['dsp_ltibquad', -351, 107], ['dsp_ltibquad', -329, 108]];
 
 const lift = (model) => +(-Math.min(...drawnMeshes(fs.readFileSync(here('../game-data/Archive/always/' + model + '.w3d'))).map((m) => m.min[2]))).toFixed(3);
 const mirrorPart = (p, side) => ({ ...p, at: [side * Math.abs(p.at[0]), p.at[1]], yaw: side < 0 ? p.yaw : ((/tower/.test(p.model) ? 6 : 4) - p.yaw) % 4 });

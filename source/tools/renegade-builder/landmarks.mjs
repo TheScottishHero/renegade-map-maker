@@ -41,7 +41,7 @@ function ledge(path, z, { width, lip, height }) {
 }
 
 const crystals = (n, inner, outer, trees) => [
-  ...Array.from({ length: n }, (_, i) => { const [x, y] = at(i * 360 / n + 17, i % 2 ? outer : inner); return [['dsp_ltibquad', 'dsp_mtibtriple', 'dsp_blu_tib'][i % 3], x, y, (i * 67) % 360]; }),
+  ...Array.from({ length: n }, (_, i) => { const [x, y] = at(i * 360 / n + 17, i % 2 ? outer : inner); return [['dsp_ltibquad', 'dsp_mtibtriple'][i % 2], x, y, (i * 67) % 360]; }),
   ...Array.from({ length: trees }, (_, i) => { const [x, y] = at(i * 360 / Math.max(trees, 1) + 80, inner * 0.55); return ['dsp_tibtree2', x, y, (i * 131) % 360]; }),
 ];
 

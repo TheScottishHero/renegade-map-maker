@@ -20,7 +20,7 @@ export function toOpenAI(messages) {
   return messages.map((m) => {
     if (m.tool_calls?.length) return { role: 'assistant', content: m.content || '', tool_calls: m.tool_calls.map((c) => { const id = c.id ?? 'call_' + n++; open.push(id); const a = c.function.arguments; return { id, type: 'function', function: { name: c.function.name, arguments: typeof a === 'string' ? a : JSON.stringify(a ?? {}) } }; }) };
     if (m.role === 'tool') return { role: 'tool', tool_call_id: open.shift() ?? 'call_0', content: m.content };
-    if (m.images?.length) return { role: m.role, content: [{ type: 'text', text: m.content }, ...m.images.map((i) => ({ type: 'image_url', image_url: { url: 'data:image/png;base64,' + i } }))] };
+    if (m.images?.length) return { role: m.role, content: [{ type: 'text', text: m.content }, ...m.images.map((i) => ({ type: 'image_url', image_url: { url: 'data:image/' + (i.startsWith('/9j/') ? 'jpeg' : i.startsWith('UklG') ? 'webp' : i.startsWith('R0lG') ? 'gif' : 'png') + ';base64,' + i } }))] };
     return { role: m.role, content: m.content ?? '' };
   });
 }

@@ -28,7 +28,7 @@ Versions have the same size: `rs-` snow lies on it, `rd-` desert sand, `rm-` mos
 | rl-threshbarn | Threshing barn, stone and thatch | an old farm: the corn is beaten out between the two big doors | threshing barn, old farm steading | s d m b |
 | rl-cartshed | Open cart shed with three bays | a farmyard: carts and tools stand dry | cart shed, old farm steading | s d m b |
 | rl-innsign | Inn sign: The Ship, with a bench | before an inn where two roads meet | inn at the crossing, ship inn | s d m b |
-| rl-staddle | Granary on mushroom stones | a farmyard: the stones keep rats out of the corn | granary on stones, old farm steading | s d m b |
+| rl-staddle | Granary on a stone base | a farmyard: the high floor keeps the corn dry | granary on stones, old farm steading | s d m b |
 | rl-lavoir | Village washing place under a roof | by a spring or a stream: people wash their clothes here | village washing place | s d m b |
 | rl-harbcrane | Old harbour crane with treadwheels, 9 m | on a quay: men walk in the wheels and the load goes up | old harbour crane | s d m b |
 | rl-pierlight | Harbour light on the pier head | the end of a harbour wall: ships find the way in at night | harbour light | s d m |

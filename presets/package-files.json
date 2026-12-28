@@ -503,6 +503,21 @@
   "config.example.json",
   "tables/blank-level.json",
   "source/tools/map-studio/local-model.mjs",
-  "source/tools/map-studio/scene-names.mjs"
+  "source/tools/map-studio/scene-names.mjs",
+  "drawings/examples/frozenlake.json",
+  "drawings/examples/frozenlake.png",
+  "drawings/examples/sketch.json",
+  "drawings/examples/sketch.png",
+  "drawings/examples/threeroads.json",
+  "drawings/examples/threeroads.png",
+  "drawings/examples/twin-valley.json",
+  "drawings/examples/upright.json",
+  "drawings/examples/upright.png",
+  "guides/THINK-LIKE-THIS.md",
+  "source/tools/map-studio/drawing.mjs",
+  "source/tools/map-studio/drawing.test.mjs",
+  "source/tools/renegade-builder/check-spawns.test.mjs",
+  "source/tools/renegade-builder/crystal-glow.mjs",
+  "source/tools/renegade-builder/crystal-glow.test.mjs"
  ]
 }

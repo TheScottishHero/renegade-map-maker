@@ -479,6 +479,7 @@
    ],
    "status": "fits (checked by code, not yet seen in game)"
   },
+  "tiberium-grove-corner-small": {"title": "tiberium grove (corner)", "kind": "tiberium grove", "use": "Tiberium trees and crystals on stained ground: a landmark in an empty stretch", "numbers": {"radius": 16, "crystals": 7, "trees": 1}, "site": "north", "sites": ["north", "north middle", "south", "south middle"], "status": "fits (checked by code, not yet seen in game)"},
   "tiberium-grove-small": {
    "title": "tiberium grove (small)",
    "kind": "tiberium grove",

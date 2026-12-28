@@ -47,7 +47,7 @@ wish → `expand.mjs` (theme, shape, choices) → `compose.mjs` (bases, tunnels 
 
 ## When a check fails
 
-First `node map.mjs explain <name>` (from `rules/fixes.json`). Past faults and their real causes: `guides/LESSONS.md`. From a drawing to a finished map: `guides/MAP-FROM-A-DRAWING.md`.
+First `node map.mjs explain <name>` (from `rules/fixes.json`). Past faults and their real causes: `guides/LESSONS.md`. From a drawing to a finished map: `guides/THINK-LIKE-THIS.md` (how to think, step by step), then `guides/MAP-FROM-A-DRAWING.md`.
 
 | Check | Look first at |
 |---|---|

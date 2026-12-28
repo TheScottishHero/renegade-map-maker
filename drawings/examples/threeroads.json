@@ -1,0 +1,162 @@
+{
+ "says": "x: metres from the middle line, GDI at -225, Nod at 225. y: metres, north is up. Correct anything here and run make again with drawing=<this file>",
+ "layout": "mirror",
+ "things": [
+  {
+   "what": "tiberium field",
+   "label": "TIB",
+   "at": [
+    -93.3,
+    -133.6
+   ],
+   "side": "west",
+   "end": "south",
+   "colour": "green"
+  },
+  {
+   "what": "tiberium field",
+   "label": "TIB",
+   "at": [
+    93.3,
+    -133.6
+   ],
+   "side": "east",
+   "end": "south",
+   "colour": "green"
+  },
+  {
+   "what": "bridge",
+   "label": "BRIDGE",
+   "at": [
+    0,
+    27.2
+   ],
+   "side": "middle",
+   "end": "north"
+  },
+  {
+   "what": "cave",
+   "label": "CAVE",
+   "at": [
+    -54.9,
+    -27.7
+   ],
+   "side": "west",
+   "end": "south"
+  },
+  {
+   "what": "cave",
+   "label": "CAVE",
+   "at": [
+    54.9,
+    -27.7
+   ],
+   "side": "east",
+   "end": "south"
+  }
+ ],
+ "roads": [
+  {
+   "kind": "road",
+   "label": "Top Route",
+   "path": [
+    [
+     -188.7,
+     44.2
+    ],
+    [
+     -124.4,
+     57.9
+    ],
+    [
+     -102.9,
+     139.6
+    ],
+    [
+     0,
+     153.2
+    ],
+    [
+     102.9,
+     139.6
+    ],
+    [
+     124.4,
+     57.9
+    ],
+    [
+     188.7,
+     44.2
+    ]
+   ]
+  },
+  {
+   "kind": "road",
+   "label": "Middle Route",
+   "path": [
+    [
+     -188.7,
+     44.2
+    ],
+    [
+     -124.4,
+     57.9
+    ],
+    [
+     -55.8,
+     14.3
+    ],
+    [
+     0,
+     14.3
+    ],
+    [
+     55.8,
+     14.3
+    ],
+    [
+     124.4,
+     57.9
+    ],
+    [
+     188.7,
+     44.2
+    ]
+   ]
+  },
+  {
+   "kind": "road",
+   "label": "Bottom Route",
+   "path": [
+    [
+     -188.7,
+     -72.9
+    ],
+    [
+     -124.4,
+     -102.9
+    ],
+    [
+     -64.3,
+     -62
+    ],
+    [
+     0,
+     -75.6
+    ],
+    [
+     64.3,
+     -62
+    ],
+    [
+     124.4,
+     -102.9
+    ],
+    [
+     188.7,
+     -72.9
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "says": "x: metres from the middle line, GDI at -225, Nod at 225. y: metres, north is up. Correct anything here and run make again with drawing=<this file>",
+ "layout": "free",
+ "things": [
+  {
+   "what": "tiberium field",
+   "label": "tiberium",
+   "at": [
+    -87.7,
+    51.4
+   ],
+   "side": "west",
+   "end": "north",
+   "colour": "green"
+  },
+  {
+   "what": "tiberium field",
+   "label": "tiberium",
+   "at": [
+    111,
+    -123.5
+   ],
+   "side": "east",
+   "end": "south",
+   "colour": "green"
+  },
+  {
+   "what": "waterfall",
+   "label": "waterfall",
+   "at": [
+    0,
+    116.9
+   ],
+   "side": "middle",
+   "end": "north"
+  },
+  {
+   "what": "house",
+   "label": "house",
+   "at": [
+    49.7,
+    -132.2
+   ],
+   "side": "east",
+   "end": "south"
+  }
+ ],
+ "roads": [
+  {
+   "kind": "road",
+   "label": "road",
+   "path": [
+    [
+     -180,
+     -52.7
+    ],
+    [
+     -146.1,
+     -79.8
+    ],
+    [
+     -105.2,
+     -92.9
+    ],
+    [
+     -58.4,
+     -79.8
+    ],
+    [
+     0,
+     -36.1
+    ],
+    [
+     58.4,
+     7.6
+    ],
+    [
+     116.9,
+     20.8
+    ],
+    [
+     181.2,
+     7.6
+    ]
+   ]
+  }
+ ]
+}

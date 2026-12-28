@@ -225,3 +225,20 @@ How it is done: `EDIT-A-MAP.md`. What went wrong on the way:
 - **A bridge was asked for and none of the fifty pictures showed it.** Every big place under the open sky has its own picture now (`pictures.mjs`).
 - **"A water tower" brought a waterfall, and no water tower.** The word "water" answered the card about water, and the tower only stood beside farms. Names of roadside scenes are taken out before the cards read the wish (`scene-names.mjs`), and a scene asked for by name may stand anywhere people pass.
 - **A fuel station is pumps under a roof**, not a crate and a drum. Where the big one has no room, the scene has a `small` one.
+
+## Maps from a drawing (28 December)
+
+- **A check that cannot fail is worse than none.** `check-spawns.mjs` looked for open ground under people who are indoors, found 0 of 99 and passed. Break a good map on purpose and see the check say no before you trust it.
+- **The hand-made map was less like the drawing than the program's.** Claude drew the west half and mirrored it, so blue Tiberium, the barn and both bunkers stood on the wrong side for Nod. Look for the twin of a thing before you design (`THINK-LIKE-THIS.md`, step 3).
+- **"Missing" was a wrong search.** The mirrored bunker is called `rm-pillbox`. Look by place, not by name.
+- **A model sees more with one question at a time.** The lake with a bridge across was missed until water had a question of its own.
+- **The frame of the map is read too small**, as if it were only the bases. It is widened to hold everything that was seen.
+- **"As drawn" was said of a field on the other end of the map.** The report compares the spot now, and every size of a drawn thing is tried on its own spot before another spot is.
+- **Give each kind of answer its own scale.** `qwen3.5:9b` counts things to 100 and water to 1000 in the same reading. Each answer is scaled by itself.
+- **Twins mark the middle best**: a field here and one there. A small model puts a lake 6 % beside the middle and still has every pair of fields right.
+- **Test a model with drawings, not with one lucky picture**: `node map.mjs drawing exam`.
+- **Stand in every way in.** From above, the tunnel by the lake looked odd; from inside it had three wall stones, bare rock over the door, a top edge in steps and 4 m of hill across the ramp. All checks had passed. Natural bumps are laid on every piece of ground that nobody levels, so level the ground (`drives`) in front of anything people walk out of.
+- **A false alarm costs as much as a miss.** The hole check called the floor of a barn a hole, and a good map was built all over again.
+- **"In the same valley" is not "at the water".** Mooring posts stood on dry grass 40 m from the lake and a hatch lay in the pool of a waterfall: all checks passed, the pictures showed it. A reason to stand somewhere needs a distance that a person would accept.
+- **Do not credit yourself with what nobody asked for.** The lake valley always brings waterfalls and a hall. When they are not in the drawing the report calls them extras.
+- **A base is a place to fight in, not a shelf.** Each thing in the yard had a reason and stood by the right building, and together they were clutter. Without a request the yard stays empty.

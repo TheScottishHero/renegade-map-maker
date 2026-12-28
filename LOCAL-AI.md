@@ -5,7 +5,7 @@ Two ways to work. Look at what you have:
 - **You have tools** (`make_map`, `finish`...): use only the tools. Do not type commands. Read part 1.
 - **You have a command line**: use the commands. Read part 2.
 
-What belongs where: `guides/ROADMAP.md`. You need no other file.
+What belongs where: `guides/ROADMAP.md`. The person has a drawing or picture: `guides/THINK-LIKE-THIS.md`. You need no other file.
 
 ## 1. With tools
 
@@ -91,7 +91,7 @@ What each of these looks like: `node map.mjs pieces`. If you leave them out, one
 
 - **Another model**: set `MAP_LOCAL_MODEL`, for example `qwen3.5:9b`. If none answers, built-in rules choose and the map is still made. `design.answeredBy` says which it was.
 - **A new ground shape**: copy one in `presets/shapes.json`, give it a new name, new `words` and new points. x runs from -146 (base gate) to 0 (middle line), y from -176 to 176, or -268 to 268 with `"tall": 300`. The first road starts at `[-146,-84]`, another at `[-82,30]`. A road has `r` 7 to 13. An arena is one point written twice with `r` 16 to 30. Keep 45 m between two roads. One road must reach x 0. `back` starts on a road and ends at `[-240,96]`. Run `node map.mjs routes <name>` until `ok` is true (`.` open, `#` rock). Then make a map with `shape=<name>`.
-- **A new scene**: last part of `guides/STRUCTURES.md`. **A new tunnel**: `guides/TUNNELS.md`. **From a drawing**: `guides/MAP-FROM-A-DRAWING.md`.
+- **A new scene**: last part of `guides/STRUCTURES.md`. **A new tunnel**: `guides/TUNNELS.md`. **From a drawing or picture**: `node map.mjs ask "<look and time>" picture=<file> name=<name>`, and `guides/THINK-LIKE-THIS.md` for how to think about it.
 - **Something quite new**: `node map.mjs workshop thing "a hay cart"`, or `scene`, `base`, `land`, `outline`. Work in this order: think what the real one is made of, make a draft, read every fault, change only that, send the whole thing again. Do not send the same answer twice. Then ask of each thing: would I meet this there? A person looks at the picture and says yes (`workshop approve <name>`); you never do. Practice: `node map.mjs workshop drills`.
 - **Plants**: the program grows them beside huts, walls and boulders by itself. Do not ask for single bushes.
 - **"Use the original map and change ..."** ("Hourglass with a repair pad"): `node map.mjs edit hourglass name=<new name>`. Do not use `make`: that draws a new map. The command keeps everything else as it was: the same ground, the same textures, the same shadows, the same trees. Read `ok`; `sameAsBefore.picturesMissing` must be 0. Open `before` and `after` side by side: the floor must look the same in both. Say that only the GDI base changed and that nobody has played it. Another change, or another map: say it has no ready command yet, do not try it by hand. How it works: `guides/EDIT-A-MAP.md`.

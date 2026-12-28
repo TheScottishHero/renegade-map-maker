@@ -1,3 +1,4 @@
+import { glowPatches, BLUE_GROUND } from './crystal-glow.mjs';
 import { slideOf } from './slide.mjs';
 import { openness } from './outline.mjs';
 import { fileURLToPath as toPath } from 'node:url';
@@ -8,7 +9,7 @@ import { floorDrop, channel, water, curtains } from './valley.mjs';
 import { lighter } from './effects.mjs';
 import { cavernParts, glowAt } from './cavern-parts.mjs';
 import { dressParts, dressLight, fitOut, STYLES } from './cave-dress.mjs';
-import { finishWays, wayPlan } from './way-down.mjs';
+import { finishWays, wallOf, wallPer, wayPlan } from './way-down.mjs';
 import { portals, bulkheads } from './cave-portal.mjs';
 import { waterfalls } from './waterfall.mjs';
 import { streets } from './city-street.mjs';
@@ -734,7 +735,8 @@ function allMeshes(d, half = 0) {
   // 27 Dec: a built tunnel has walls and a roof of its own (cave-dress.mjs STYLES lining)
   // 28 Dec: the walls of an open pit are of the same rock or lining as the tunnel they belong to (they were grey stone blocks, also in a red canyon);
   // only a narrow way down for people keeps built stone
-  const pitWall = (x, y) => { const own = liningAt(x, y), c = caves.find((q) => q.open && inRect(q, x, y)); return own ? [{ ...CWALL[0], tex: selected?.wall ?? own.wall }] : c && Math.min(c.max[0] - c.min[0], c.max[1] - c.min[1]) >= 8 ? CWALL : WALL; };
+  const BUILT = new Set(wayPlan(caves, L.height).map((q) => q.c));   // these get a wall round the top (way-down.mjs)
+  const pitWall = (x, y) => { const own = liningAt(x, y), c = caves.find((q) => q.open && inRect(q, x, y)); if (own && c && !selected?.wall && BUILT.has(c)) return [{ tex: wallOf(c), uv: (p, n) => [(Math.abs(n[0]) > Math.abs(n[1]) ? p[1] : p[0]) / wallPer, p[2] / wallPer] }]; return own ? [{ ...CWALL[0], tex: selected?.wall ?? own.wall }] : c && Math.min(c.max[0] - c.min[0], c.max[1] - c.min[1]) >= 8 ? CWALL : WALL; };
   const liningAt = (x, y) => { const h = caves.find((c) => STYLES[c.dress]?.lining && inRect(c, x, y)); return h ? STYLES[h.dress].lining : null; };
   // 8 Dec (the owner: "the top needs to be rock, not rock and grass, at the top of the entrance"): the face over and beside a way in is
   // rock on every map, and so is any steep ground within 4 m of one. Only real snow still settles on the top edge of the rock.
@@ -944,14 +946,15 @@ function allMeshes(d, half = 0) {
   // Tiberium ground: its own patch just over the flat field pad, snow underneath and green on top, the green breaking up and fading
   // out into the snow (3 Dec, the owner: no hard edge). Separate mesh with two layers: a fifth layer in the ground pieces is not drawn.
   const greens = (N.greens ?? []).flatMap((g) => (g.c[0] === 0 ? [[g.c[0], g.c[1], g.r]] : [[g.c[0], g.c[1], g.r], [-g.c[0], g.c[1], g.r]]));
+  greens.push(...glowPatches(d, [...greens, ...fields(d).map(([x, y]) => [x, y, d.tiberium_radius || 22])]));   // [x, y, r, colour]: blue ground under blue crystals
   // 27 Dec: only the harvesters' own field has a level pad. Any other patch may lie on a slope, where a flat disc hung up to 1.75 m over the grass: it is laid on
   // the very triangles of the ground, as a green glow that thins out to nothing
-  const drape = ([cx, cy, R], k) => {
+  const drape = ([cx, cy, R, colour], k) => {
     const verts = [], tris = [], green = [], at = new Map(), out = 1.45 * R, soft = (x, y) => { const f = Math.hypot(x - cx, y - cy) / R; return f >= 1.45 ? 0 : +(0.85 * (1 - ss(0.55, 1.3, f + 0.7 * (noise(x / 5, y / 5) - 0.5)))).toFixed(3); };
     const put3 = (tri) => tris.push(tri.map((p) => { const id = p.map((v) => v.toFixed(3)).join(); if (!at.has(id)) { at.set(id, verts.length); verts.push([p[0], p[1], +(p[2] + 0.07).toFixed(3)]); green.push(soft(p[0], p[1])); } return at.get(id); }));
     const split = (tri, n) => { if (!n) return put3(tri); const m = (a, b) => a.map((v, i) => (v + b[i]) / 2), [a, b, c] = tri, ab = m(a, b), bc = m(b, c), ca = m(c, a); for (const q of [[a, ab, ca], [ab, b, bc], [ca, bc, c], [ab, bc, ca]]) split(q, n - 1); };
     for (const m of groups.values()) if (/^F[GR]/.test(m.group)) for (const t of m.tris) { const q = t.map((i) => m.verts[i]); if (q.some((p) => Math.hypot(p[0] - cx, p[1] - cy) < out)) split(q, 1); }
-    const uv = verts.map(flat(8)); return { name: `PW_TIBGLOW${k + 1}`, verts, tris, uvs: uv, passes: [{ texture: TIB, uvs: uv, alpha: green, add: true }], light: verts.map(() => [1, 1, 1]), surfaces: tris.map(() => 16), solid: false };
+    const uv = verts.map(flat(8)); return { name: `PW_TIBGLOW${k + 1}`, verts, tris, uvs: uv, passes: [{ texture: colour === 'blue' ? BLUE_GROUND : TIB, uvs: uv, alpha: green, add: true }], light: verts.map(() => [1, 1, 1]), surfaces: tris.map(() => 16), solid: false };
   };
   const patches = [...fields(d).map(([x, y]) => [x, y, d.tiberium_radius || 22, true])].map(([cx, cy, R, field], k) => {
     const n = 48, z = L.height(cx, cy) + 0.1, rings = [0.3, 0.55, 0.7, 0.85, 1, 1.15, 1.3, 1.45];

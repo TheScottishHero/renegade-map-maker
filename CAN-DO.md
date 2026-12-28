@@ -4,6 +4,8 @@
 |---|---|
 | Set it up from your own copy of the game | `node map.mjs setup game="<folder>"` |
 | A new map from a sentence | `node map.mjs make "snowy pass with a lab" name=snowlab` |
+| **A map from a drawing or picture** (an AI on your computer that can see) | `node map.mjs ask "green valley at dusk" picture=plan.jpg name=myvalley` |
+| Only see what it reads on the picture | `node map.mjs drawing plan.jpg name=myvalley` |
 | A free AI on your own computer that does the whole job | `node map.mjs ask "make me two desert maps for tanks"` |
 | Only the layout, quickly | `node map.mjs design "<wish>"`, later `node map.mjs build <name>` |
 | Change one of the game's own maps (only Hourglass so far) | `node map.mjs edit hourglass name=<new name>` |
@@ -18,7 +20,7 @@
 | Check that nothing private or of the game goes up | `node map.mjs ready`, then `guides/UPDATING.md` |
 | Test the program itself | `node map.mjs test` (main tests), `node map.mjs test tools` (the single tools) |
 
-In stock: 14 themes, 32 ground plans, 102 big places, 605 ready scenes and rooms, 102 map ideas, 8 kinds of tunnel mouth.
+In stock: 14 themes, 32 ground plans, 103 big places, 605 ready scenes and rooms, 102 map ideas, 8 kinds of tunnel mouth.
 
 ## What the checks look for
 
@@ -26,6 +28,7 @@ Holes and gaps, floating objects, objects in the rock, places a player gets stuc
 
 ## What it cannot do
 
+- **From a drawing it cannot keep everything.** Both bases stay the same and mirrored; tunnels do not run on the drawn lines; without a lake both sides get the roads of the GDI side. The answer lists what is as drawn and what is not.
 - It cannot play the map. **A map is done only after a person has played it.**
 - It does not hold the game. You need your own copy of C&C Renegade. The game's code was made public by EA; its art, sounds and maps were not.
 - It makes base maps for the Command & Conquer mode, not missions with a story.

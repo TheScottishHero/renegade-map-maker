@@ -1,7 +1,7 @@
 // 27 Dec 2026: real tunnel fronts, gates and base yards (map-studio/realism.mjs, presets/real-life.json)
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { REAL, kindsFor, twin, baseItems } from '../map-studio/realism.mjs';
+import { REAL, kindsFor, twin, baseItems, yardOf } from '../map-studio/realism.mjs';
 import { REAL_PIECES, putReal, realBlocks, realBox, realSize, frontName } from './real-pieces.mjs';
 import { STYLES } from './cave-dress.mjs';
 import { GROUNDS, THEMES } from './themes.mjs';
@@ -102,4 +102,11 @@ test('nothing stands in a base without a building it serves, and no loose stuff 
   assert.ok(baseSense(d({ model: 'rl-drumrack', at: [-196, 50], serves: 'Barracks' })).some((f) => /loose stuff/.test(f)));
   assert.ok(baseSense({ terrain: { flat: [pad] }, models: [{ model: 'dsp_mrcrate', at: [-196, 50], serves: 'Barracks' }], extra_models: [] }).some((f) => /loose stuff/.test(f)));
   assert.equal(Object.keys(YARD).length, 0);
+});
+
+test('a base is plain unless a style was asked for: only lights in the yard, and what the wish names', () => {
+  for (const kind of Object.keys(REAL.bases)) for (const [m] of yardOf(kind, { wish: 'a green valley' })) assert.match(m, /lamp|flood/);
+  assert.ok(yardOf('airbase', { wish: 'snow with a helipad' }).some(([m]) => m === 'rl-helipad'));
+  assert.ok(yardOf('salvage', { wish: 'a repair yard', cards: { base: { pick: 'salvage', from: 'wish' } } }).length > 5);
+  assert.ok(yardOf('salvage', { wish: 'x', cards: { base: { pick: 'salvage', from: 'theme' } } }).every(([m]) => /lamp|flood/.test(m)));
 });

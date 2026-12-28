@@ -69,6 +69,9 @@ export function views(d) {
     const far = Math.max(10, Math.min(36, 1.5 * big + 5)), v = gate ? [1, 0] : [-215 - c[0], -c[1]], L = Math.hypot(...v) || 1, e = [c[0] + v[0] / L * far, c[1] + v[1] / L * far];
     add((gate ? 'gate of the base: ' : 'yard of the base: ') + [...new Set(all.map((m) => m.model))].slice(0, 6).join(', '), [...e, Math.max(ground(...c), ground(...e)) + 4.5], [...c, ground(...c) + 2.2], over(c, Math.min(big + 1, far * 0.6)));
   }
+  // what stands on one side only (a lake turned half round: the house here, the barn there) is shown on its own side, and so is every Tiberium field with a light
+  const own = (d.extra_models ?? []).filter((m) => m.only && m.at && !m.scene && (/^lake-/.test(m.model) || sizeAt(m) > 2.4) && !/fence|trailer|trough/.test(m.model)), glow = (d.terrain.network.lights ?? []).filter((l) => l.only && l.reach > 20).map((l) => ({ field: true, at: [(l.only === 'west' ? -1 : 1) * Math.abs(l.at[0]), l.at[1]] }));
+  for (const m of [...own, ...glow]) { const [x, y] = m.at, s = Math.sign(x), r = m.field ? 13 : /^lake-/.test(m.model) ? 9 : sizeAt(m), e = [x + s * (r + 11), y - (r * 0.5 + 6)]; add((s < 0 ? 'GDI side: ' : 'Nod side: ') + (m.field ? 'Tiberium field' : m.model) + ' at ' + [x, y].map(Math.round), [...e, Math.max(ground(x, y), ground(...e)) + 7], [x, y, ground(x, y) + 1.6], over([x, y], r + 1)); }
   const groups = new Map(), roads = (d.terrain.network.tracks ?? []).flatMap((t) => t.path);
   for (const m of [...(d.models ?? []), ...(d.extra_models ?? [])]) if (m.at?.[0] < 0) { const n = m.fit ?? m.group_of ?? (typeof m.scene === 'string' ? m.scene.replace(/ \d+$/, '') : null); if (typeof n === 'string') groups.set(n, [...(groups.get(n) ?? []), m]); }
   for (const [name, all] of groups) {

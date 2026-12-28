@@ -31,7 +31,7 @@ const furnish = (name) => {
   };
 };
 
-const CRYSTALS = ['dsp_ltibquad', 'dsp_mtibtriple', 'dsp_blu_tib'];
+const CRYSTALS = ['dsp_ltibquad', 'dsp_mtibtriple'];   // one colour in one place (crystal-glow.mjs)
 
 // the defended bridge: at each end a tower hard against each side of the ramp, doors to the own side, and a wall run
 // 3.5 m into each tower, so the ramp is the one gateway through the line (the owner: towers at the sides, walls into them)
@@ -352,7 +352,7 @@ export const DEEP_KINDS = {
       // crystals along the two side walls, leaving an 8 m lane down the middle for vehicles
       const set = Array.from({ length: n }, (_, i) => {
         const side = i % 2 ? 1 : -1, k = Math.floor(i / 2), per = Math.ceil(n / 2);
-        return [CRYSTALS[i % 3], +(-a + 3 + k * (L - 6) / Math.max(per - 1, 1)).toFixed(1), side * +(b - 2.5 - (k % 2) * 1.5).toFixed(1), (i * 67) % 360, 0];
+        return [CRYSTALS[k % 2], +(-a + 3 + k * (L - 6) / Math.max(per - 1, 1)).toFixed(1), side * +(b - 2.5 - (k % 2) * 1.5).toFixed(1), (i * 67) % 360, 0];
       });
       return {
         box: [a + 34, b + 14],

@@ -1,0 +1,138 @@
+{
+ "says": "x: metres from the middle line, GDI at -225, Nod at 225. y: metres, north is up. Correct anything here and run make again with drawing=<this file>",
+ "layout": "half-turn",
+ "things": [
+  {
+   "what": "tiberium field",
+   "label": "TIB",
+   "at": [
+    84.3,
+    -130.4
+   ],
+   "side": "east",
+   "end": "south",
+   "colour": "green"
+  },
+  {
+   "what": "tiberium field",
+   "label": "TIB",
+   "at": [
+    -84.3,
+    124.3
+   ],
+   "side": "west",
+   "end": "north",
+   "colour": "green"
+  },
+  {
+   "what": "bunker",
+   "label": "BUNKER",
+   "at": [
+    74.5,
+    151.4
+   ],
+   "side": "east",
+   "end": "north"
+  },
+  {
+   "what": "bunker",
+   "label": "BUNKER",
+   "at": [
+    -74.5,
+    -151.4
+   ],
+   "side": "west",
+   "end": "south"
+  },
+  {
+   "what": "house",
+   "label": "HOUSE",
+   "at": [
+    25.2,
+    54.3
+   ],
+   "side": "east",
+   "end": "north"
+  },
+  {
+   "what": "house",
+   "label": "HOUSE",
+   "at": [
+    -24.6,
+    -54.3
+   ],
+   "side": "west",
+   "end": "south"
+  }
+ ],
+ "roads": [
+  {
+   "kind": "road",
+   "label": "Left Loop",
+   "path": [
+    [
+     -191.6,
+     6.2
+    ],
+    [
+     -120.4,
+     86.4
+    ],
+    [
+     -43.8,
+     111.1
+    ],
+    [
+     54.7,
+     94.6
+    ],
+    [
+     27.4,
+     0
+    ],
+    [
+     125.9,
+     -107
+    ],
+    [
+     191.6,
+     0
+    ]
+   ]
+  },
+  {
+   "kind": "road",
+   "label": "Right Loop",
+   "path": [
+    [
+     -191.6,
+     -35
+    ],
+    [
+     -120.4,
+     -119.3
+    ],
+    [
+     -43.8,
+     -127.6
+    ],
+    [
+     0,
+     -94.6
+    ],
+    [
+     27.4,
+     0
+    ],
+    [
+     125.9,
+     119.3
+    ],
+    [
+     191.6,
+     37
+    ]
+   ]
+  }
+ ]
+}

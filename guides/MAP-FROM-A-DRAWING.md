@@ -1,4 +1,19 @@
-# From a drawing to a map: how Twin Falls was made (27 Dec 2026)
+# From a drawing to a map
+
+**Since 28 Dec 2026 the program does it from the picture.** You need a model that can see pictures (Qwen with pictures switched on).
+
+```
+node map.mjs ask "green valley at dusk" picture=plan.jpg name=myvalley
+```
+
+- Draw it from above. Bases in two colours or with the names GDI and NOD. A word beside each thing: lake, river, bridge, tib, house, barn, bunker, cave, road. A pen sketch is enough.
+- Only look, build nothing: `node map.mjs drawing plan.jpg name=myvalley`. It writes `drawings/myvalley.json` and `.svg`. Open the `.svg` beside your picture. Correct the numbers in the `.json`, then `node map.mjs make "green valley at dusk" drawing=myvalley name=myvalley1`.
+- No model that sees? Write the `.json` yourself. Patterns: `drawings/examples/`.
+- `fromDrawing` in the answer says what is as drawn and what is not. Tell the person both.
+
+**How to think while doing it, step by step, with the worked example: `guides/THINK-LIKE-THIS.md`.** Read that first. The rest of this page is how the lake valley and Twin Falls were made by hand.
+
+# How Twin Falls was made by hand (27 Dec 2026)
 
 Any AI can repeat this. To get the same kind of map, one command is enough:
 

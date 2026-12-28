@@ -18,6 +18,9 @@ const GLASS = 'pwr_emisv_light01.tga', DARK = 'l01-metal-dark.tga', IN = 0.06, T
 export const DOOR = 3.1;   // the clear height of the doorway
 const inside = (c, x, y, g = 0) => x > c.min[0] - g && x < c.max[0] + g && y > c.min[1] - g && y < c.max[1] + g;
 
+// the wall of a finished way, for the lining of the pit under it as well: one stone from top to bottom (28 Dec, the owner: "no idea what's going on with all the walls and textures")
+export const wallOf = (c) => (FINISH[c.dress] ?? CONCRETE).wall;
+export const wallPer = 3;
 // what every open hall gets, worked out without drawing: also used by the checks
 export function wayPlan(caves, ground) {
   return caves.filter((c) => c.open && !c.cliff && c.max[0] - c.min[0] > 1).map((c) => {
@@ -59,7 +62,7 @@ export function finishWays(caves, { add, ground, snow = null, theme = '' }) {
         box(a, b, k * (w - IN), k * (w + THICK), foot(k * w), roof, F.wall);
         if (a > 0.1) box(a - 0.14, a + 0.14, k * (w + THICK - 0.02), k * (w + THICK + 0.16), deep(a, b, k * w), (s) => roof(s) - 0.05, F.rib);
       }
-      const back = Math.min(deep(len, len, w), deep(len, len, -w), land(len + 0.4, 0) - 0.55); box(len - IN, len + THICK, -w - THICK, w + THICK, back, roof(len), F.wall);
+      const back = Math.min(deep(len, len, w), deep(len, len, -w), land(len + 0.4, 0) - 0.55, floor(len) + (low.h ?? 3.6) + 0.05); box(len - IN, len + THICK, -w - THICK, w + THICK, back, roof(len), F.wall);
       // a roof with an eave, in lengths; under it a dark edge
       for (const [a, b] of steps(-0.75, len + 0.75, 3)) { const r = (s) => roof(0) + (roof(len) - roof(0)) * s / len; box(a, b, -w - 0.7, w + 0.7, r, (s) => r(s) + 0.16, F.cap, { upper: F.roof }); }
       // the doorway: two posts, a beam, a stripe, a lamp, a step. 28 Dec: the step rises with the ground in front and is swept: with snow on it only its edge showed, as a dark line
@@ -86,8 +89,12 @@ export function finishWays(caves, { add, ground, snow = null, theme = '' }) {
     // across the ends: where the roof begins there is a portal; a court's other ends get the same wall
     for (const [s, out] of kind === 'ramp' ? [[len, 1]] : [[0, -1], [len, 1]]) {
       const over = steps(-w - THICK, w + THICK, 2), next = caves.find((o) => o !== c && !o.open && inside(o, ...at(s + out * 0.5, 0)));
+      // one straight top from side wall to side wall, high enough for the ground behind it: it went up in steps
+      const full = w + THICK, rail = (t) => { const A = crest(s, -(w + 0.1)), B = crest(s, w + 0.1); return A + (B - A) * (t + full) / (2 * full); }, behind = (t) => Math.max(...[0.1, 0.8, 1.6].map((g) => land(s + out * g, t))) + KNEE;
+      const lift = Math.max(0, ...over.flatMap(([a, b]) => [a, (a + b) / 2, b].map((t) => behind(t) - rail(t)))), Z = (t) => rail(t) + lift, slab = (s0, s1, a, b, lo, hi, tex) => { const o = [[s0, a], [s1, a], [s1, b], [s0, b]]; block(o.map(([q, t]) => [q, t, lo(t)]), o.map(([q, t]) => [q, t, hi(t)]), tex); };
       for (const [a, b] of over) { const m = (a + b) / 2; if (!need(s + out * 0.4, m) && !(next && land(s + out * 0.4, m) - floor(s) > 1.5) || taken(s + out * 0.5, m)) continue;
-        const z = Math.max(...[a, m, b].flatMap((t) => [0.1, 0.8, 1.6].map((g) => land(s + out * g, t)))) + KNEE, lo = Math.min(land(s + out * 0.4, a), land(s + out * 0.4, b)) - 0.55, s0 = Math.min(s - out * IN, s + out * THICK), s1 = Math.max(s - out * IN, s + out * THICK); box(s0, s1, a, b, lo, z, F.wall); box(s0 - 0.08, s1 + 0.08, a, b, z, z + 0.14, F.cap); }
+        // down to the roof of the tunnel: bare rock showed between the wall and the doorway
+        const lo = Math.min(land(s + out * 0.4, a), land(s + out * 0.4, b), next ? floor(s) + (next.h ?? 8) + 0.6 : 1e9) - 0.55, s0 = Math.min(s - out * IN, s + out * THICK), s1 = Math.max(s - out * IN, s + out * THICK); slab(s0, s1, a, b, () => lo, Z, F.wall); slab(s0 - 0.08, s1 + 0.08, a, b, Z, (t) => Z(t) + 0.14, F.cap); }
       if (!next) continue; const half = (next.max[1 - long] - next.min[1 - long]) / 2, off = (at(s, 0), (next.max[1 - long] + next.min[1 - long]) / 2 - at(s, 0)[1 - long]), h = floor(s) + (next.h ?? 8), s0 = Math.min(s - out * 0.32, s), s1 = Math.max(s - out * 0.32, s);
       if (half > w + 0.2) continue; const rim = Math.min(land(s + out * 0.5, 0) - 0.1, h + 0.75); if (rim - h < 0.2) continue;
       box(s0, s1, off - half, off + half, h - 0.02, rim, F.frame); if (F.stripe) box(...(out > 0 ? [s0 - 0.04, s0] : [s1, s1 + 0.04]), off - half, off + half, h + 0.04, Math.min(rim - 0.05, h + 0.36), F.stripe, { per: 1.2 });

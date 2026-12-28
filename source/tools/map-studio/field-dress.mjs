@@ -9,9 +9,10 @@ export { mirrorDeg };
 import { isReal, putReal, realBox, realSize } from '../renegade-builder/real-pieces.mjs';
 import { under } from './realism.mjs';
 import { LAMPS, FIRES } from '../renegade-builder/effects.mjs';
+import { channel } from '../renegade-builder/valley.mjs';
 import { baseName } from '../renegade-builder/finishes.mjs';
 import { namedScenes } from './scene-names.mjs';
-import { ALL, LIB, layout, fitting, leansFor, storiesNamed, wished, firstOf, isSite } from './structures.mjs';
+import { ALL, LIB, layout, fitting, leansFor, storiesNamed, wished, firstOf, atShore, isSite } from './structures.mjs';
 const boxOf = (m) => (m.real ? realBox(m) : looseBox(m));
 
 const rng = (seed) => { let s = (seed * 2654435761) >>> 0 || 1; return () => ((s = (Math.imul(s, 1664525) + 1013904223) >>> 0) / 4294967296); };
@@ -158,12 +159,15 @@ export function dressField(design, seed, look = 'desert', part = 'field', wish =
     if (!set) (out.no ??= {})['no camp at y ' + cy] = 1;
   }
   const most = d.extent.y > 220 ? 17 : 13;   // more road, more to find beside it
+  // 28 Dec: a hatch of a bunker lay in the pool of a waterfall, and mooring posts stood on grass 40 m from the lake: nothing stands in the water, and what belongs at
+  // a quay needs the edge of real water within 12 m
+  const wet = (x, y) => N.valley && channel(N.valley, x, y) > 0.2, inWater = (b) => [b[0], (b[0] + b[1]) / 2, b[1]].some((x) => [b[2], (b[2] + b[3]) / 2, b[3]].some((y) => wet(x, y)));
   // may this group stand here? what it needs: free ground, level under every piece, off the road, room to walk round it
   const judge = (made) => {
     const boxes = made.map((q) => boxOf(at(...q, 0)));
     const wrong = boxes.map((q, k) => {
           const x = (q[0] + q[1]) / 2, y = (q[2] + q[3]) / 2, real = isReal(made[k][0]);
-          if (!free(x, y, 2) || inDown(q)) return 'taken'; if (q[1] > (real ? -38 : -9)) return 'middle';   // the ground by the middle line is shared out later, and a built piece cannot be set down again. 28 Dec: a fuel stop 3 m from the middle line stood in the way of its own mirror image, and both were cleared away
+          if (!free(x, y, 2) || inDown(q)) return 'taken'; if (inWater(q)) return 'water'; if (q[1] > (real ? -38 : -9)) return 'middle';   // the ground by the middle line is shared out later, and a built piece cannot be set down again. 28 Dec: a fuel stop 3 m from the middle line stood in the way of its own mirror image, and both were cleared away
           if (open(x, y) < 4) return 'cliff'; if (road(x, y) < 3.4) return 'road'; if (clash(q, 2.6)) return 'near'; if (!pass(q)) return 'road';
           return (real ? under(d, at(...made[k], 0)).tilt : tilt(q).d) > (/^vdx/.test(made[k][0]) ? 0.34 : 0.25) ? 'slope' : null;
         }).find(Boolean);
@@ -180,13 +184,13 @@ export function dressField(design, seed, look = 'desert', part = 'field', wish =
   const water = [...marks(/waterfall|dam\b|lake|fjord|river/), ...(N.falls ?? []).map((q) => box(q.c, 12))], high = [...marks(/overlook|cliff pass|ledge|ridge|raised|high road/), ...(N.lookouts ?? []).filter((q) => q.c[0] < 0).map((q) => box(q.c, q.r))], mines = [...marks(/mine\b|digging/), ...(N.tunnels.caves?.halls ?? []).filter((q) => q.dress === 'mine' && q.max[0] < 0 && !(q.min[0] < -200)).map((q) => [q.min[0], q.max[0], q.min[1], q.max[1]])];
   const towns = [...marks(/street|village|town/), ...(N.streets ?? []).filter((q) => q.c[0] < 0).map((q) => box(q.c, (q.length ?? 40) / 2))], worth = [...bridges, ...mouths, ...green, ...marks(/pass|roadblock|post|checkpoint/), box([-146, -84], 4), box([-82, 30], 4)];
   const meets = (x, y) => (N.tracks ?? []).filter((t) => t.path.length > 1 && nearest(t.path, x, y) < 17).length > 1;
-  const reasonsAt = (c, here) => new Set([...here.filter((p) => p !== 'road'), ...(close(worth, ...c, 40) || here.includes('ramp') ? ['guard'] : []), ...(close(high, ...c, 24) || h(...c) > 3 ? ['height'] : []), ...(open(...c) >= 9 ? ['open', ...(['grass', 'village'].includes(look) ? ['farm'] : [])] : []), ...(meets(...c) ? ['crossing'] : []), ...(close(towns, ...c, 45) ? ['street'] : []), ...(close(water, ...c, 45) ? ['water'] : []), ...(close(mines, ...c, 55) ? ['mine'] : []), ...(placedAt.some(([n, p]) => isSite(n) && Math.hypot(p[0] - c[0], p[1] - c[1]) < 62) ? ['site'] : [])]);
+  const reasonsAt = (c, here) => new Set([...here.filter((p) => p !== 'road'), ...(close(worth, ...c, 40) || here.includes('ramp') ? ['guard'] : []), ...(close(high, ...c, 24) || h(...c) > 3 ? ['height'] : []), ...(open(...c) >= 9 ? ['open', ...(['grass', 'village'].includes(look) ? ['farm'] : [])] : []), ...(meets(...c) ? ['crossing'] : []), ...(close(towns, ...c, 45) ? ['street'] : []), ...(close(water, ...c, 45) ? ['water'] : []), ...((N.valley ? [4, 8, 12].some((g) => Array.from({ length: 12 }, (_, i) => i * Math.PI / 6).some((a) => wet(c[0] + g * Math.cos(a), c[1] + g * Math.sin(a)))) : close(water, ...c, 16)) ? ['shore'] : []), ...(close(mines, ...c, 55) ? ['mine'] : []), ...(placedAt.some(([n, p]) => isSite(n) && Math.hypot(p[0] - c[0], p[1] - c[1]) < 62) ? ['site'] : [])]);
   const partnersAt = (c) => new Set(placedAt.filter(([, p]) => Math.hypot(p[0] - c[0], p[1] - c[1]) < 80).flatMap(([n]) => every[n]?.next ?? []));
   // no more than a few of one story: three ancient places are a lost city, seven are a museum
   const full = (n) => { const s = ALL[n]?.story; return s && !asked.includes(n) && out.scenes.filter((q) => ALL[q]?.story === s).length >= LIB.stories[s].most; };
   const lean = leansFor(wish), named = storiesNamed(wish), about = (n) => named.has(ALL[n]?.story) || (lean.size && ((ALL[n]?.needs ?? []).some((q) => lean.has(q)) || (ALL[n]?.needs?.includes('partner') && names.some((b) => every[b].next?.includes(n) && every[b].needs.some((q) => lean.has(q))))));
   // a tower looks for a hill first. Elsewhere only when the wish named it and no hill has room (28 Dec)
-  const lower = new Set(), why = (n, has, beside) => (ALL[n] && firstOf(n) && !has.has(firstOf(n)) && !lower.has(n) ? undefined : every[n].needs.find((q) => (q === 'partner' ? beside.has(n) : has.has(q))));
+  const lower = new Set(), why = (n, has, beside) => (ALL[n] && atShore(n) && !has.has('shore') && !asked.includes(n) ? undefined : ALL[n] && firstOf(n) && !has.has(firstOf(n)) && !lower.has(n) ? undefined : every[n].needs.find((q) => (q === 'partner' ? beside.has(n) : has.has(q))));
   const roadside = (names) => { for (const t of N.tracks ?? []) for (let i = 1; i < t.path.length; i++) {
     const [a, b] = [t.path[i - 1], t.path[i]], L = Math.hypot(b[0] - a[0], b[1] - a[1]); if (L < 1) continue;
     const u = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], ang = Math.atan2(u[1], u[0]) * 180 / Math.PI;

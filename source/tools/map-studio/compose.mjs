@@ -3,11 +3,12 @@
 import { wayFaults } from '../renegade-builder/way-check.mjs';
 import fs from 'node:fs';
 import { vary, BASE, problems as layoutProblems } from '../renegade-builder/vary-map.mjs';
+import { turnEast } from '../renegade-builder/lake-kind.mjs';
 import { presets, addLandmark, landmarkProblems, KINDS, SITES } from '../renegade-builder/landmarks.mjs';
 import { dressMap, THEME_DRESS } from '../renegade-builder/dress-map.mjs';
 import { applyPresets } from '../renegade-builder/apply-preset.mjs';
 import { dressField, dressScenes, stillThere } from './field-dress.mjs';
-import { growRound } from './planting.mjs';
+import { growRound, noFirs, onItsGround } from './planting.mjs';
 import { FIT, suit } from '../renegade-builder/theme-check.mjs';
 import { placeDefences } from '../renegade-builder/place-defences.mjs';
 import { slide, slideX } from '../renegade-builder/slide.mjs';
@@ -250,9 +251,12 @@ function addPlaces(design, wanted, seed, out, shape, allowed) {   // allowed: a 
     let why = 'no room beside what is there', ok = false;
     // the usual size first, then the smaller ones
     const list = [...w.list.filter((p) => !/-small$/.test(p.name)).slice(0, 4), ...w.list.filter((p) => /-small$/.test(p.name))];
-    for (const p of list) { for (const site of shuffle(sites(p), seed + w.i).sort((a, b) => own(b) - own(a))) {
+    // a thing out of a drawing: every size of it is tried on its own spot before any other spot is
+    for (const there of w.site ? [true, false] : [false]) { if (ok) break; for (const p of list) { for (const site of shuffle(sites(p), seed + w.i).sort((a, b) => (b === w.site) - (a === w.site) || own(b) - own(a))) {
+      if (there && site !== w.site) continue;
+      if (w.avoid?.includes(site) && (!w.asked || sites(p).length > w.avoid.length)) continue;
       if (!own(site) && !w.asked && out.placed.length >= (SHAPES[shape].today ? 3 : 4)) continue;
-      try { const from = own(site) ? d : spur(d, footprint({ ...p, site })), next = addLandmark(setShape(from, shape, [...boxesOf(d), footprint({ ...p, site })]), { ...p, site }), box = next.landmarks.at(-1).box;
+      try { const from = own(site) ? d : spur(d, footprint({ ...p, site })), next = addLandmark(setShape(from, shape, [...boxesOf(d), footprint({ ...p, site })]), { ...p, site, ...(w.arrange && { arrange: w.arrange }) }), box = next.landmarks.at(-1).box;
         const site0 = (d.terrain.clear_sites ?? []).find((s) => s.c && -Math.abs(s.c[0]) + (s.r ?? 14) > box[0] && -Math.abs(s.c[0]) - (s.r ?? 14) < box[1] && s.c[1] + (s.r ?? 14) > box[2] && s.c[1] - (s.r ?? 14) < box[3]);
         if (site0) throw new Error('an outpost stands there');
         // the hill a place brings must not stand on the back road, or nobody reaches the infantry tunnel (27 Dec: "mountain base" on the lake valley)
@@ -260,7 +264,7 @@ function addPlaces(design, wanted, seed, out, shape, allowed) {   // allowed: a 
         // 28 Dec: the way cut to a city street ran through the hill of a twin tunnel, and the whole layout failed. Another spot is taken instead
         if ((KINDS[p.kind].numbers?.mountain || p.kind === 'cliff gallery') && layoutProblems(setShape(next, shape, boxesOf(next))).some((q) => /no hill over/.test(q))) throw new Error('a road of this shape cuts through its hill');
         if (landmarkProblems(next).length) continue; if (allowed && !allowed(next)) throw new Error('it would reach over the middle line'); d = next; out.placed.push({ card: w.card, place: p.name, kind: p.kind, site, says: p.use }); ok = true; break; } catch (e) { why = e.message; }
-    } if (ok) break; }
+    } if (ok) break; } }
     if (!ok) out.leftOut.push({ card: w.card, kind: w.kind ?? w.names?.[0], asked: !!w.asked, why });
   }
   return d;
@@ -323,6 +327,7 @@ const MID = 30;   // metres either side of the middle line that both halves shar
 
 const inside = (ring, x, y) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) if ((ring[i][1] > y) !== (ring[j][1] > y) && x < (ring[j][0] - ring[i][0]) * (y - ring[i][1]) / (ring[j][1] - ring[i][1]) + ring[i][0]) c = !c; return c; };
 export function compose(brief, seed, shape = brief.shape) {
+  if (brief.drawn?.ground) SHAPES.drawn = structuredClone(brief.drawn.ground);   // the roads of a drawing (drawing.mjs)
   const out = { placed: [], leftOut: [], outposts: [], moved: [], cleared: [] };
   const harvest = brief.places.some((p) => p.kind === 'harvest crater');
   const { design: long } = vary(baseDesign(), seed, { theme: brief.look, time: brief.time, landmarks: 'none', pockets: 'tents', high: harvest && !['mounds', 'north ridge'].includes(brief.high) ? 'north ridge' : brief.high, ...(brief.tunnel && { tunnel: brief.tunnel }), ...(brief.store && { cave: brief.store }) });
@@ -343,7 +348,7 @@ export function compose(brief, seed, shape = brief.shape) {
   const wished = () => { d = addPlaces(d, brief.places.filter((p) => p.asked && p.card !== 'caves' && !(brief.look === 'city' && p.card === 'streets') && !own(p)), seed, out, shape); };
   const ship = brief.places.some((p) => p.asked && /crashed ship|launch pad|waterfall lake|temple|radio dish|forge|castle|reactor|station/.test(p.kind ?? '')); if (ship) wished();
   for (const kind of shuffle(['mountain base', 'open cave', 'tiberium cavern'], seed)) for (let go = 0; go < 2 && !cavern(d); go++) {
-    const log = { placed: [], leftOut: [] }, next = addPlaces(d, [{ card: 'rooms', kind }], seed + 3 + go * 5, log, shape);
+    const log = { placed: [], leftOut: [] }, next = addPlaces(d, [{ card: 'rooms', kind, avoid: brief.drawn?.avoid }], seed + 3 + go * 5, log, shape);
     if (cavern(next)) { d = next; out.placed.push(...log.placed); }
   }
   if (!ship) wished();
@@ -367,16 +372,17 @@ export function compose(brief, seed, shape = brief.shape) {
   // 27 Dec: "green valley with a sunken court, a farmyard and a cave" failed on every shape at 64-68 % open (limit 60): the crossing is wide, and each half
   // still took a big place nobody asked for. Where the shared part is roomy already, each half takes a small one
   const small = (k) => (['ruined post', 'roadblock'].includes(k) ? 1 : 0), slim = SHAPES[shape].today, roomy = slim && routes(setShape(d, shape, boxesOf(d))).open > 0.47;
-  const little = shuffle(['ruined post', 'roadblock'], seed).map((kind) => ({ card: 'own', kind })), all = brief.places.filter(own), wants = roomy ? [...all.filter((p) => p.asked || small(kindOf(p))), ...little] : all, west = half(d, { brief, seed, shape, design, wants, not: [], out, ...(slim && { most: Math.max(1, wants.filter((w) => w.asked).length) }) });
+  const little = shuffle(['ruined post', 'roadblock'], seed).map((kind) => ({ card: 'own', kind })), all = [...(brief.drawn?.west ?? []), ...brief.places.filter(own)], wants = roomy ? [...all.filter((p) => p.asked || small(kindOf(p))), ...little] : all, west = half(d, { brief, seed, shape, design, wants, not: [], out, ...(slim && { most: Math.max(1, wants.filter((w) => w.asked).length) }) });
   const spare = shuffle((SUITS[brief.look] ?? SUITS.snow).filter((k) => !west.kinds.includes(k)), seed + 5).sort((a, b) => (roomy ? small(b) - small(a) : small(a) - small(b))).map((kind) => ({ card: 'own', kind }));
   // the east half: if its own place bends the road so much that one team has a shorter way, another place is tried in its stead
   let east, whole, best = null;
   for (let go = 0; go < Math.min(best && different(best.whole) < SAME ? 5 : 3, Math.max(1, spare.length)); go++) {
-    const list = [...spare.slice(go), ...spare.slice(0, go)], tryEast = half(d, { brief, seed: seed + go * 41, shape, design, wants: list, not: west.out.outposts, join: west.design, out: { ...out, placed: [], leftOut: [], outposts: [] }, most: Math.max(1, west.kinds.length) });
+    const list = [...(brief.drawn?.east ?? []), ...spare.slice(go), ...spare.slice(0, go)], tryEast = half(d, { brief, seed: seed + go * 41, shape, design, wants: list, not: west.out.outposts, join: west.design, out: { ...out, placed: [], leftOut: [], outposts: [] }, most: Math.max(1, west.kinds.length) });
     const tryWhole = joinHalves(west.design, tryEast.design), bad = fairness(tryWhole).problems.length + tryEast.faults.length + (different(tryWhole) < SAME ? 1 : 0);
     if (!best || bad < best.bad) best = { bad, east: tryEast, whole: tryWhole }; if (!bad) break;
   }
   ({ east, whole } = best);
+  { const lake = brief.places.find((p) => p.arrange); if (lake) turnEast(whole.terrain.network.east, lake.arrange); }
   whole.landmarksWanted = brief.places.length;
   { const N = whole.terrain.network; if (N.streets?.length) { const { list, gone } = clearHouses(N.streets, (x, y) => heightAt(whole, x, y)); if (gone) { N.streets = list; if (N.east) N.east.streets = structuredClone(list); west.out.housesLeftOut = gone; whole = structuredClone(whole); } } }
   { const made = clearLanes(whole); whole = made.design; west.out.clearedForTanks = made.gone.length; const neat = tidyBase(whole); whole = neat.design; west.out.tidied = neat.gone; }   // tanks get round every building, harvesters have their road
@@ -386,7 +392,7 @@ export function compose(brief, seed, shape = brief.shape) {
     if (bad) for (const t of tags(whole)) { const next = without(whole, t), n = fairness(next).problems.length; if (n < bad) { whole = next; bad = n; gone.push(t); if (!bad) break; } }
     if (gone.length) west.out.unfairGone = gone; }
   { const left = stillThere(whole, west.out.field?.scenes ?? []); whole = left.design; if (west.out.field) { west.out.field = { ...west.out.field, scenes: left.scenes, askedNot: [...(west.out.field.askedNot ?? []), ...left.lost.filter((n) => [...wishedStructures(brief.wish), ...namedScenes(brief.wish)].includes(n))] }; west.out.scenesLost = left.lost; for (const n of left.lost) delete west.out.field.where?.[n]; } }
-  { const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; }   // bushes and ferns behind huts, walls and boulders
+  { whole = noFirs(onItsGround(whole).design, brief.look); const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; }   // bushes and ferns behind huts, walls and boulders
   if (HOURS[whole.look?.time] < 1) whole.hour_light = HOURS[whole.look.time];   // loose objects are as dark as the ground they stand on
   // each half was looked at as a whole map of its own; the two together once more, and against each other
   const { faults, move } = faultsOf(whole, true); faults.push(...west.faults, ...east.faults.map((f) => 'east half: ' + f), ...seamFaults(west.design, east.design), ...fairness(whole, move).problems);

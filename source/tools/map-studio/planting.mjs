@@ -5,20 +5,37 @@ import { boxOf, looseAt, mirrorDeg } from './fit-out.mjs';
 import { heightAt } from '../renegade-builder/terrain-field.mjs';
 import { isReal, realBox } from '../renegade-builder/real-pieces.mjs';
 import { basePads, doorWays, overlap } from '../renegade-builder/base-doors.mjs';
+import { LAKE_PIECES } from '../renegade-builder/lake-pieces.mjs';
 import { channel } from '../renegade-builder/valley.mjs';
 import { nearest } from '../renegade-builder/outline.mjs';
 // tall first, then what grows at its foot
 export const GROWS = { grass: [['dsp_large_bush'], ['fern_sml', 'dsp_small_bush']], village: [['dsp_large_bush'], ['dsp_small_bush', 'fern_sml']], town: [['dsp_large_bush'], ['dsp_small_bush', 'fern_sml']], desert: [['dsp_dead_bush', 'dsp_tropic40'], ['dsp_small_dead']], snow: [['dsp_small_dead'], ['dsp_small_dead']], city: [['dsp_dead_bush'], ['dsp_small_dead']] };
-export const MOST = 170, YARD = 40, PLANT = /bush|small_dead|fern|tropic40/i;
+export const MOST = 170, YARD = 16, PLANT = /bush|small_dead|fern|tropic40/i;
 // ground, light and what moves or burns: nothing grows against these
 const BARE = /apron|tarmac|paved|-bay|helipad|lamp|flood|pole|line|flag|fire|flame|campfire|barrel|guardrail|crane|digger|dump|mixer|truck|tank$|humvee|e_|tib|bush|dead|pine|fern|cone|steps|bridge|walk|cut-|piece|room|screen|crystal|light|smoke|rocket|crash/i;
 const hash = (...v) => { let h = 2166136261; for (const c of v.join('|')) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; return () => ((h = (Math.imul(h, 1664525) + 1013904223) >>> 0) / 4294967296); };
 const gap = (a, b) => Math.hypot(Math.max(0, a[0] - b[1], b[0] - a[1]), Math.max(0, a[2] - b[3], b[2] - a[3]));
-const box = (m) => { try { return isReal(m.model ?? '') ? realBox(m) : boxOf({ deg: (m.yaw ?? 0) * 90, ...m }); } catch { return [m.at[0] - 3, m.at[0] + 3, m.at[1] - 3, m.at[1] + 3]; } };
+// 28 Dec: bushes grew inside the red barn and in its doors. A house of the lake was taken for a thing of 3 m, because only the real-life pieces are measured there.
+// Now it is measured from its own walls, with 3 m kept free before every door side
+const homes = new Map(), homeBox = (m) => { const P = LAKE_PIECES[m.model]; if (!P || !/house|barn/.test(m.model)) return null; if (!homes.has(m.model)) { const v = []; P.make({ face: (_, pts) => v.push(...pts) }); homes.set(m.model, Math.max(...v.map((q) => Math.hypot(q[0], q[1])))); } const r = homes.get(m.model) + 1; return [m.at[0] - r, m.at[0] + r, m.at[1] - r, m.at[1] + r]; };
+const box = (m) => { const home = homeBox(m); if (home) return home; try { return isReal(m.model ?? '') ? realBox(m) : boxOf({ deg: (m.yaw ?? 0) * 90, ...m }); } catch { return [m.at[0] - 3, m.at[0] + 3, m.at[1] - 3, m.at[1] + 3]; } };
 // people look and shoot out of these on every side, and the door is at the back: nothing grows round them
 export const LOOKS_OUT = /pillbox|bunker|guard(?!rail)|lookout|sentry|watchtower|mgnest|gunpit/i;
 // what is towed or driven away has no bush against it (a wreck or an old boat may)
 export const MOVES = /genset|genny|generator|lighttower|trailer|truck|lorry|digger|dozer|roller|forklift|tractor|crane|humvee|jeep|_apc|tank$|trawler/i;
+// 28 Dec: a bush up a slope was tried on one square metre, and Nod's copy on GDI's ground; on a turned map every second build had to be made again for one shrub.
+// Each plant is held against the finished ground under its whole foot: one that hangs or leans goes
+export function onItsGround(design) {
+  const d = structuredClone(design), gone = [];
+  d.models = (d.models ?? []).filter((m) => {
+    if (!m.at || m.landmark || m.under !== undefined || m.z == null || m.deg == null || !PLANT.test(m.model ?? '')) return true;
+    const b = boxOf(m), z = [0, 0.25, 0.5, 0.75, 1].flatMap((s) => [0, 0.25, 0.5, 0.75, 1].map((t) => heightAt(d, b[0] + (b[1] - b[0]) * s, b[2] + (b[3] - b[2]) * t))), low = Math.min(...z), foot = m.z - looseAt(m.model, ...m.at, m.deg, 0).z;
+    if (Math.max(...z) - low <= 0.9 && foot - low <= 0.3 && !(d.terrain.network?.valley && channel(d.terrain.network.valley, (b[0] + b[1]) / 2, (b[2] + b[3]) / 2) > 0.2)) return true; gone.push([m.model, ...m.at]); return false;
+  });
+  return { design: d, gone };
+}
+// 28 Dec: the waterfall brings its fir wood with it, also into a red desert and a burnt city, where no fir grows
+export const noFirs = (d, look) => (['desert', 'city'].includes(look) ? { ...d, ...Object.fromEntries(['models', 'extra_models'].map((l) => [l, (d[l] ?? []).filter((m) => m.model !== 'pine_grn')])) } : d);
 export function growRound(design, look, { most = MOST } = {}) {
   const d = structuredClone(design), G = GROWS[look], N = d.terrain.network ?? {}, out = { plants: 0, inBases: 0, by: {} }; if (!G) return { design: d, report: out };
   const h = (x, y) => heightAt(d, x, y), all = [...(d.models ?? []), ...(d.extra_models ?? [])].filter((m) => m.at && m.under === undefined && !m.landmark), stand = all.map((m) => ({ m, b: box(m) }));

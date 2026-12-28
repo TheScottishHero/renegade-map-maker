@@ -87,6 +87,8 @@ export const wished = (wish = '', look = null) => {
 // structures.json: what must be near a kind of object, whatever scene it is in; first = the spot it looks for before any other
 const RULES = (LIB.belongs ?? []).map((r) => ({ ...r, is: new RegExp('^' + r.objects.replace(/^rl-/, 'r\\w-') + '$') }));
 export const rulesOf = (S) => { const all = S.rows.flatMap(readRow).map((q) => q.model); return RULES.filter((r) => all.some((m) => r.is.test(m))); };
+// what floats or loads a ship: at the very edge of the water, not only in the same valley
+export const atShore = (n) => { const S = ALL[n]; return !!S && rulesOf(S).some((r) => r.must === 'water'); };
 export const firstOf = (n) => { const S = ALL[n]; return S ? rulesOf(S).find((r) => r.first && S.needs?.includes(r.first))?.first ?? null : null; };
 export const isSite = (n) => !!ALL[n]?.site || ['road works', 'site office', 'wall repairs'].includes(n);
 export const forget = (n) => laid.delete(n);

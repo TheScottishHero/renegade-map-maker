@@ -304,7 +304,7 @@ Checked for every scene, also the ones you write.
 | sheep dip | a long bath, one sheep swims and two wait | a hill farm | road, end | farm or partner | grass, village | 12 x 7 m | sheep pen, stream ford |
 | threshing barn | thatch and stone, the big doors stand open | an old farm between its corn fields | road, end | farm | grass, village | 12 x 9 m | granary on stones, cart shed, round haystacks |
 | cart shed | three open bays, a cart and tools stand dry | one side of a farmyard | road | farm or partner | snow, grass, village | 11 x 6 m | threshing barn, farmyard, horse stable |
-| granary on stones | a small timber house no rat can climb into | the yard of an old farm | road | farm or partner | grass, village | 6 x 7 m | threshing barn, dovecote yard |
+| granary on stones | a small timber corn store on a stone base | the yard of an old farm | road | farm or partner | grass, village | 6 x 7 m | threshing barn, dovecote yard |
 | old farm steading | a barn, the corn store and a cart shed round one yard | the end of a farm road | end | farm or end | grass, village | 18 x 17 m | round haystacks, cider yard |
 | harvest yard | wagons bring the corn to the high store | beside the fields when the corn is cut | road, end | farm | grass, village | 10 x 12 m | combine harvester, threshing barn |
 
@@ -523,7 +523,7 @@ Checked for every scene, also the ones you write.
 | boat cave | boats pulled up out of sight | a cave near water | cavern | water | snow, grass, village, town | 11 x 6 m | smugglers cave |
 | mushroom farm | beds of earth, a trough and crates | a cool cave near a village | cavern | - | grass, village, town | 7 x 7 m | cave store |
 | last stand | a mortar pit and its ammunition | the deepest cave of a base | cavern | - | snow, desert, grass, city | 12 x 5 m | cave ammunition |
-| Tiberium dig | a tripod, a tub and glowing crystals | a cave that broke into a field | cavern | - | all | 11 x 7 m | Tiberium cellar |
+| Tiberium dig | a tripod, a tub and glowing crystals | a cave that broke into a field | cavern | - | all | 10 x 7 m | Tiberium cellar |
 | specimen lab | three specimens in green fluid with a rack behind | a secret laboratory under a mountain | cavern | - | snow, desert, grass, city | 9 x 5 m | - |
 | cave loader | a fork lift between shelves | a store under a hill | cavern | - | all | 5 x 5 m | - |
 | Tiberium vat | a glowing vat, with a walkway to look into it | a hidden works where Tiberium is made ready | cavern | - | all | 10 x 5 m | - |
@@ -924,7 +924,7 @@ Checked for every scene, also the ones you write.
 - `rl-threshbarn` Threshing barn, stone and thatch: an old farm: the corn is beaten out between the two big doors
 - `rl-cartshed` Open cart shed with three bays: a farmyard: carts and tools stand dry
 - `rl-innsign` Inn sign: The Ship, with a bench: before an inn where two roads meet
-- `rl-staddle` Granary on mushroom stones: a farmyard: the stones keep rats out of the corn
+- `rl-staddle` Granary on a stone base: a farmyard: the high floor keeps the corn dry
 - `rl-lavoir` Village washing place under a roof: by a spring or a stream: people wash their clothes here
 - `rl-harbcrane` Old harbour crane with treadwheels, 9 m: on a quay: men walk in the wheels and the load goes up
 - `rl-pierlight` Harbour light on the pier head: the end of a harbour wall: ships find the way in at night
@@ -1503,10 +1503,10 @@ Checked for every scene, also the ones you write.
 - `rd-innsign` Inn sign: The Ship, with a bench, dusty with desert sand: before an inn where two roads meet
 - `rm-innsign` Inn sign: The Ship, with a bench, grown over with moss: before an inn where two roads meet
 - `rb-innsign` Inn sign: The Ship, with a bench, burnt out: before an inn where two roads meet
-- `rs-staddle` Granary on mushroom stones, under snow: a farmyard: the stones keep rats out of the corn
-- `rd-staddle` Granary on mushroom stones, dusty with desert sand: a farmyard: the stones keep rats out of the corn
-- `rm-staddle` Granary on mushroom stones, grown over with moss: a farmyard: the stones keep rats out of the corn
-- `rb-staddle` Granary on mushroom stones, burnt out: a farmyard: the stones keep rats out of the corn
+- `rs-staddle` Granary on a stone base, under snow: a farmyard: the high floor keeps the corn dry
+- `rd-staddle` Granary on a stone base, dusty with desert sand: a farmyard: the high floor keeps the corn dry
+- `rm-staddle` Granary on a stone base, grown over with moss: a farmyard: the high floor keeps the corn dry
+- `rb-staddle` Granary on a stone base, burnt out: a farmyard: the high floor keeps the corn dry
 - `rs-lavoir` Village washing place under a roof, under snow: by a spring or a stream: people wash their clothes here
 - `rd-lavoir` Village washing place under a roof, dusty with desert sand: by a spring or a stream: people wash their clothes here
 - `rm-lavoir` Village washing place under a roof, grown over with moss: by a spring or a stream: people wash their clothes here
