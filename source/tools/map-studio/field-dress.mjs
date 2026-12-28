@@ -10,6 +10,7 @@ import { isReal, putReal, realBox, realSize } from '../renegade-builder/real-pie
 import { under } from './realism.mjs';
 import { LAMPS, FIRES } from '../renegade-builder/effects.mjs';
 import { baseName } from '../renegade-builder/finishes.mjs';
+import { namedScenes } from './scene-names.mjs';
 import { ALL, LIB, layout, fitting, leansFor, storiesNamed, wished, firstOf, isSite } from './structures.mjs';
 const boxOf = (m) => (m.real ? realBox(m) : looseBox(m));
 
@@ -78,7 +79,7 @@ const at = (model, x, y, turned, z) => { const deg = isReal(model) ? turned : Ma
 
 // a structure of the library as a scene: the same list of [model, along, away, turn], and the kinds of place it may stand in
 // the older small scenes: what must be near them
-const SCENE_NEEDS = { 'road works': ['crossing', 'ramp', 'street'], 'oil well': ['open'], 'power line': ['crossing', 'height', 'open'], 'road lamp': ['crossing', 'street', 'mouth', 'bridge'], 'bus stop': ['street', 'crossing'], 'village well': ['street', 'farm'], 'lookout': ['guard', 'height'], 'road post': ['guard', 'crossing'], 'radio post': ['height'], 'freight yard': ['street', 'crossing'], 'site office': ['street'], 'wall repairs': ['street'], 'farm store': ['farm'], 'wind pump': ['farm', 'open'], 'old field': ['farm'], 'water tower': ['farm', 'street'], 'mine loading': ['mine'], 'timber stack': ['farm', 'ramp'], 'listening post': ['height'], 'solar post': ['open', 'height'], 'wind turbine': ['height', 'open'], 'crossroads': ['crossing', 'street'], 'billboard': ['crossing', 'street'], 'market': ['street'], 'pipeline': ['open', 'water'], 'old camp': ['guard', 'end'], 'end of the line': ['end', 'mouth', 'street'], 'garage yard': ['street', 'crossing'], 'saw mill': ['farm'], 'broken-down truck': ['crossing', 'ramp'], 'burnt-out patrol': ['guard'], 'dug-in tank': ['guard'], 'watch camp': ['guard', 'end'], 'cable works': ['crossing', 'mouth', 'street'], 'supply drop': ['guard', 'open'], 'fuel stop': ['crossing', 'guard'], 'building site': ['street'], 'hay stack': ['farm'] };
+const SCENE_NEEDS = { 'fuel stop': ['crossing', 'end', 'guard', 'mouth', 'mine', 'bridge'], 'road works': ['crossing', 'ramp', 'street'], 'oil well': ['open'], 'power line': ['crossing', 'height', 'open'], 'road lamp': ['crossing', 'street', 'mouth', 'bridge'], 'bus stop': ['street', 'crossing'], 'village well': ['street', 'farm'], 'lookout': ['guard', 'height'], 'road post': ['guard', 'crossing'], 'radio post': ['height'], 'freight yard': ['street', 'crossing'], 'site office': ['street'], 'wall repairs': ['street'], 'farm store': ['farm'], 'wind pump': ['farm', 'open'], 'old field': ['farm'], 'water tower': ['farm', 'street'], 'mine loading': ['mine'], 'timber stack': ['farm', 'ramp'], 'listening post': ['height'], 'solar post': ['open', 'height'], 'wind turbine': ['height', 'open'], 'crossroads': ['crossing', 'street'], 'billboard': ['crossing', 'street'], 'market': ['street'], 'pipeline': ['open', 'water'], 'old camp': ['guard', 'end'], 'end of the line': ['end', 'mouth', 'street'], 'garage yard': ['street', 'crossing'], 'saw mill': ['farm'], 'broken-down truck': ['crossing', 'ramp'], 'burnt-out patrol': ['guard'], 'dug-in tank': ['guard'], 'watch camp': ['guard', 'end'], 'cable works': ['crossing', 'mouth', 'street'], 'supply drop': ['guard', 'open'], 'fuel stop': ['crossing', 'guard'], 'building site': ['street'], 'hay stack': ['farm'] };
 const fromLibrary = (n) => ({ needs: ALL[n].needs ?? [], at: ALL[n].at, next: ALL[n].next_to ?? [], items: layout(n).items.map((q) => { if (!isReal(q.model)) return [q.model, q.x, q.y, q.deg]; const { lo, hi } = realSize(q.model), [a, b] = spin([(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2], q.deg); return [q.model, q.x - a, q.y - b, q.deg]; }) });   // 28 Dec: the layout gives the middle of a piece, `at` below wants its own 0,0: a chimney with rubble on one side stood 0.65 m off, into the way past the well
 const OUTSIDE = ['road', 'ramp', 'bridge', 'mouth', 'field', 'end'];
 // is there 9.6 m to drive on, all along the side of a thing that faces the road? b its box, drive the roads, open how far from the rock, things the other boxes
@@ -138,8 +139,8 @@ export function dressField(design, seed, look = 'desert', part = 'field', wish =
   const both = (model, x, y, deg, z, scene) => { const a = at(model, x, y, deg, z), b = eastOf(a, x, y, z); stand.push(boxOf(a)); if (scene) { a.scene = scene; b.scene = scene; } if (a.real) { (d.extra_models ??= []).push(a, b); } else d.models.push(a, b); };
 
   // 1. scenes beside the roads, about 55 m apart
-  const lib = [...new Set(OUTSIDE.flatMap((p) => fitting(p, look, wish)))], asked = wished(wish, look).filter((n) => ALL[n].at.some((p) => OUTSIDE.includes(p)));
-  const every = Object.fromEntries([...(FITS[look] ?? FITS.desert).map((n) => [n, { needs: SCENE_NEEDS[n] ?? ['crossing'], at: ['road'], next: [], items: SCENES[n].items }]), ...[...lib, ...asked].map((n) => [n, fromLibrary(n)])]);
+  const lib = [...new Set(OUTSIDE.flatMap((p) => fitting(p, look, wish)))], own = part === 'scenes' ? namedScenes(wish) : [], known = wished(wish, look).filter((n) => ALL[n].at.some((p) => OUTSIDE.includes(p))), asked = [...known, ...own];
+  const every = Object.fromEntries([...new Set([...(FITS[look] ?? FITS.desert), ...own])].map((n) => [n, { needs: SCENE_NEEDS[n] ?? ['crossing'], at: ['road'], next: [], items: SCENES[n].items }]).concat([...lib, ...known].map((n) => [n, fromLibrary(n)])));
   const names = Object.keys(every).map((n) => [r(), n]).sort((a, b) => a[0] - b[0]).map((q) => q[1]), done = [], placedAt = [];
   // the far ends of a tall map: a camp in each, or nobody has a reason to go there (26 Dec)
   if (part === 'scenes') for (const s of N.outline.strokes.filter((q) => q.r >= 16 && Math.abs(q.path[0][1]) > 200 && q.path[0].join() === q.path.at(-1).join())) {
@@ -149,7 +150,7 @@ export function dressField(design, seed, look = 'desert', part = 'field', wish =
     for (let dx = 9; dx <= s.r && !set; dx += 2) for (let dy = 4; dy <= s.r - 4 && !set; dy += 2) for (const ang of [90 + 90 * away - 90, 90 * away, 180, 0]) { if (set) break;
       const c = [Math.min(cx, 0) - dx, cy + away * dy], a = ang * Math.PI / 180, u = [Math.cos(a), Math.sin(a)], made = items.map(([model, along, off, turn]) => [model, c[0] + u[0] * along - u[1] * (off - 3), c[1] + u[1] * along + u[0] * (off - 3), ang + turn]);
       const boxes = made.map((q) => boxOf(at(...q, 0)));
-      if (boxes.some((q) => { const x = (q[0] + q[1]) / 2, y = (q[2] + q[3]) / 2; return q[1] > (isReal(camp === 'frontier camp' ? '' : made[boxes.indexOf(q)][0]) ? -38 : -1) || !free(x, y, 1) || open(x, y) < 3 || road(x, y) < 3.4 || clash(q, 0.6) || tilt(q).d > (isReal(made[boxes.indexOf(q)][0]) ? 0.25 : 0.35); })) continue;
+      if (boxes.some((q) => { const x = (q[0] + q[1]) / 2, y = (q[2] + q[3]) / 2; return q[1] > (isReal(camp === 'frontier camp' ? '' : made[boxes.indexOf(q)][0]) ? -38 : -9) || !free(x, y, 1) || open(x, y) < 3 || road(x, y) < 3.4 || clash(q, 0.6) || tilt(q).d > (isReal(made[boxes.indexOf(q)][0]) ? 0.25 : 0.35); })) continue;
       made.forEach((q, k) => both(...q, isReal(q[0]) ? under(d, at(...q, 0)).low : tilt(boxes[k]).low, camp + ' ' + done.length)); done.push(c); placedAt.push([camp, c]); out.scenes.push(camp); set = true; break;
     } if (set) break; }
     if (!set) (out.no ??= {})['no camp at y ' + cy] = 1;
@@ -160,7 +161,7 @@ export function dressField(design, seed, look = 'desert', part = 'field', wish =
     const boxes = made.map((q) => boxOf(at(...q, 0)));
     const wrong = boxes.map((q, k) => {
           const x = (q[0] + q[1]) / 2, y = (q[2] + q[3]) / 2, real = isReal(made[k][0]);
-          if (!free(x, y, 2) || inDown(q)) return 'taken'; if (real && q[1] > -38) return 'middle';   // the ground by the middle line is shared out later, and a built piece cannot be set down again
+          if (!free(x, y, 2) || inDown(q)) return 'taken'; if (q[1] > (real ? -38 : -9)) return 'middle';   // the ground by the middle line is shared out later, and a built piece cannot be set down again. 28 Dec: a fuel stop 3 m from the middle line stood in the way of its own mirror image, and both were cleared away
           if (open(x, y) < 4) return 'cliff'; if (road(x, y) < 3.4) return 'road'; if (clash(q, 2.6)) return 'near'; if (!pass(q)) return 'road';
           return (real ? under(d, at(...made[k], 0)).tilt : tilt(q).d) > (/^vdx/.test(made[k][0]) ? 0.34 : 0.25) ? 'slope' : null;
         }).find(Boolean);
@@ -261,4 +262,13 @@ export function dressField(design, seed, look = 'desert', part = 'field', wish =
     both(P.slope, X, Y, Math.floor(r() * 360), q.low - 0.05); out.slopes++;
   }
   return { design: d, report: out };
+}
+
+// 28 Dec: a "fuel stop" was only a lamp post: its tank and drums had been taken away one by one (in a driving gap, on a slope), the lamp stayed and the report
+// still named it. A scene that lost all its things loses its lamp too, and only what stands there is told. names: what the west half says it has
+export function stillThere(design, names) {
+  const d = structuredClone(design), all = [...(d.models ?? []), ...(d.extra_models ?? [])].filter((m) => m.at && typeof m.scene === 'string'), tag = (m) => (m.at[0] > 0 ? 'east|' : 'west|') + m.scene, bare = (m) => m.scene.replace(/ \d+$/, '');
+  const thing = (m) => !/^r[ls]-lamp$/.test(m.model) || bare(m) === 'road lamp', real = new Set(all.filter(thing).map(tag)), keep = (m) => !m.at || typeof m.scene !== 'string' || real.has(tag(m));
+  d.models = (d.models ?? []).filter(keep); if (d.extra_models) d.extra_models = d.extra_models.filter(keep);
+  const west = new Set(all.filter((m) => m.at[0] < 0 && real.has(tag(m))).map(bare)); return { design: d, scenes: names.filter((n) => west.has(n)), lost: names.filter((n) => !west.has(n)) };
 }

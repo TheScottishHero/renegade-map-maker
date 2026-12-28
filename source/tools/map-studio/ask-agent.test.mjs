@@ -79,3 +79,11 @@ test('a model behind an OpenAI-style address is found, gets the tools, and its c
     assert.equal(o[1].tool_calls[0].function.arguments, '{"a":1}'); assert.deepEqual([o[2].tool_call_id, o[3].tool_call_id], o[1].tool_calls.map((c) => c.id));
   } finally { s.close(); }
 });
+
+test('a roadside scene that was asked for and is not in the finished map is named: Qwen4 told a person of a fuel stop that was not there', () => {
+  const said = 'a snowy pass with a fuel stop, a laboratory in a cave and a bridge', d = { placed: ['cave-tiberium-research-lab-entrance-laboratory @ south', 'bridge-usual @ south'], structures: {} };
+  assert.deepEqual(notIn(said, { ...d, beside_the_roads: ['fuel bags', 'dead tank'] }).filter((w) => /fuel/.test(w)), ['fuel stop']); assert.deepEqual(notIn(said, { ...d, beside_the_roads: ['fuel stop'] }).filter((w) => /fuel/.test(w)), []);
+});
+test('what is missing is written under the words of the model by the program', async () => {
+  const { missingIn } = await import('./ask-agent.mjs'); assert.deepEqual(missingIn([{ ok: true, name: 'frostpass', notInThisMap: ['fuel stop'] }, { ok: true, name: 'b', notInThisMap: [] }]), ['Checked by the program: not in frostpass: fuel stop.']);
+});

@@ -502,6 +502,7 @@
   "source/tools/map-studio/ready.mjs",
   "config.example.json",
   "tables/blank-level.json",
-  "source/tools/map-studio/local-model.mjs"
+  "source/tools/map-studio/local-model.mjs",
+  "source/tools/map-studio/scene-names.mjs"
  ]
 }

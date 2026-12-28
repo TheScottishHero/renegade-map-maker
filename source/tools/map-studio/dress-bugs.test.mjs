@@ -89,3 +89,20 @@ test('what the wish names is put down before the scenes nobody asked for, so it 
   const d = JSON.parse(fs.readFileSync(new URL('../renegade-builder/designs/boxcanyon.design.json', import.meta.url), 'utf8')); d.models = d.models.filter((m) => !m.scene); d.extra_models = (d.extra_models ?? []).filter((m) => !m.scene);
   const { report } = dressField(d, 1, 'desert', 'scenes', 'oil wells beside the road'); assert.ok(report.scenes.includes('oil field'), report.scenes.join()); assert.deepEqual(report.askedNot, []); assert.ok(report.scenes.length > 3, 'the others still come');
 });
+test('a scene that lost all its things loses its lamp, and is not reported', async () => {
+  const { stillThere } = await import('./field-dress.mjs'), m = (model, x, scene) => ({ model, at: [x, 5], scene });
+  const d = { models: [m('dsp_l-tank', -30, 'fuel stop 2'), m('dsp_metdrum01', 9, 'cable works 5'), { model: 'dsp_rock1', at: [-3, 3] }], extra_models: [m('rs-lamp', -30, 'fuel stop 2'), m('rs-lamp', -9, 'watch camp 5'), m('rs-lamp', 9, 'cable works 5'), m('rs-lamp', -50, 'road lamp 3')] };
+  const r = stillThere(d, ['fuel stop', 'watch camp', 'road lamp']); assert.deepEqual(r.scenes, ['fuel stop', 'road lamp']); assert.deepEqual(r.lost, ['watch camp']); assert.equal(r.design.extra_models.length, 3); assert.equal(r.design.models.length, 3);
+});
+test('no scene stands so near the middle line that it bars the way of its own mirror image', () => {
+  for (const [name, look] of [['boxcanyon', 'desert'], ['blastpass', 'snow']]) for (const seed of [1, 2]) {
+    const d = JSON.parse(fs.readFileSync(new URL('../renegade-builder/designs/' + name + '.design.json', import.meta.url), 'utf8')); d.models = d.models.filter((m) => !m.scene); d.extra_models = (d.extra_models ?? []).filter((m) => !m.scene);
+    const { design } = dressField(d, seed, look, 'scenes', 'a fuel stop'); for (const m of [...design.models, ...design.extra_models]) if (typeof m.scene === 'string' && m.at && !/lamp/.test(m.model)) assert.ok(Math.abs(m.at[0]) > 9, name + ' ' + m.model + ' at ' + m.at);
+  }
+});
+test('every older roadside scene can be asked for by name, goes down first, and is told when it finds no place', async () => {
+  const { SAID, namedScenes } = await import('./scene-names.mjs'), { SCENES } = await import('./field-dress.mjs'); for (const n of Object.keys(SAID)) assert.ok(SCENES[n] && namedScenes('a map with a ' + n).includes(n), n);
+  assert.deepEqual(namedScenes('a pass with a fuel station, no wind turbines'), ['fuel stop']); assert.deepEqual(namedScenes('a snowy valley with a lab'), []);
+  const d = JSON.parse(fs.readFileSync(new URL('../renegade-builder/designs/boxcanyon.design.json', import.meta.url), 'utf8')); d.models = d.models.filter((m) => !m.scene); d.extra_models = (d.extra_models ?? []).filter((m) => !m.scene);
+  const { report } = dressField(d, 1, 'desert', 'scenes', 'a desert with a fuel stop and a wind turbine'); for (const n of ['fuel stop', 'wind turbine']) assert.ok(report.scenes.includes(n) || report.askedNot.includes(n), n); assert.ok(report.scenes.includes('fuel stop'), JSON.stringify(report.askedNot));
+});

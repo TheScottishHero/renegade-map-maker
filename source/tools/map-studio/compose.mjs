@@ -6,7 +6,7 @@ import { vary, BASE, problems as layoutProblems } from '../renegade-builder/vary
 import { presets, addLandmark, landmarkProblems, KINDS, SITES } from '../renegade-builder/landmarks.mjs';
 import { dressMap, THEME_DRESS } from '../renegade-builder/dress-map.mjs';
 import { applyPresets } from '../renegade-builder/apply-preset.mjs';
-import { dressField, dressScenes } from './field-dress.mjs';
+import { dressField, dressScenes, stillThere } from './field-dress.mjs';
 import { growRound } from './planting.mjs';
 import { FIT, suit } from '../renegade-builder/theme-check.mjs';
 import { placeDefences } from '../renegade-builder/place-defences.mjs';
@@ -27,7 +27,8 @@ import { clearLanes, yardLanes } from '../renegade-builder/yard-lanes.mjs';
 import { tankWays } from '../renegade-builder/tank-ways.mjs';
 import { openness, nearest } from '../renegade-builder/outline.mjs';
 import { fitOut } from './fit-out.mjs';
-import { senseFaults } from './structures.mjs';
+import { namedScenes } from './scene-names.mjs';
+import { senseFaults, wished as wishedStructures } from './structures.mjs';
 import { soundsFor, soundFaults } from '../renegade-builder/sounds.mjs';
 import { realism, lineSystems, baseSense } from './realism.mjs';
 import { tidyBase } from '../renegade-builder/base-doors.mjs';
@@ -384,6 +385,7 @@ export function compose(brief, seed, shape = brief.shape) {
   { let bad = fairness(whole).problems.length; const gone = [], tags = (w) => [...new Set([...w.models, ...(w.extra_models ?? [])].filter((m) => typeof m.scene === 'string').map((m) => (m.at[0] > 0 ? 'east|' : 'west|') + m.scene))], without = (w, t) => { const [side, name] = t.split('|'), keep = (m) => !(m.scene === name && (m.at[0] > 0) === (side === 'east')); return { ...w, models: w.models.filter(keep), extra_models: (w.extra_models ?? []).filter(keep) }; };
     if (bad) for (const t of tags(whole)) { const next = without(whole, t), n = fairness(next).problems.length; if (n < bad) { whole = next; bad = n; gone.push(t); if (!bad) break; } }
     if (gone.length) west.out.unfairGone = gone; }
+  { const left = stillThere(whole, west.out.field?.scenes ?? []); whole = left.design; if (west.out.field) { west.out.field = { ...west.out.field, scenes: left.scenes, askedNot: [...(west.out.field.askedNot ?? []), ...left.lost.filter((n) => [...wishedStructures(brief.wish), ...namedScenes(brief.wish)].includes(n))] }; west.out.scenesLost = left.lost; for (const n of left.lost) delete west.out.field.where?.[n]; } }
   { const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; }   // bushes and ferns behind huts, walls and boulders
   if (HOURS[whole.look?.time] < 1) whole.hour_light = HOURS[whole.look.time];   // loose objects are as dark as the ground they stand on
   // each half was looked at as a whole map of its own; the two together once more, and against each other

@@ -221,3 +221,5 @@ How it is done: `EDIT-A-MAP.md`. What went wrong on the way:
 - **"Passed" is not "looked at".** The road crew with the office safe had full marks. Look at the pictures after every change to the marking.
 - **The oil wells of the wish had no room, because scenes nobody asked for were put down first.** What the wish names is now placed before anything else (`dressField`).
 - **A task marks only what its `must` names.** Two tasks asked for a security gate and nothing looked for it. Every thing in the request needs its own mark.
+- **A "fuel stop" that was only a lamp post.** It stood 3 m from the middle line, in the way of its own mirror image, so both were cleared; the lamp and the name in the report stayed. Scenes keep 9 m from the middle line now, and a last look (`stillThere`) takes away what is left of an empty scene and reports only what stands there.
+- **A bridge was asked for and none of the fifty pictures showed it.** Every big place under the open sky has its own picture now (`pictures.mjs`).

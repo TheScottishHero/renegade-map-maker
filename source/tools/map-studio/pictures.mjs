@@ -42,6 +42,11 @@ export function views(d) {
     const [x0, x1, y0, y1] = l.box, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, s = cy > 0 ? 1 : -1, front = s > 0 ? y0 : y1;
     for (const dx of [-30, 0, 30]) { const e = [cx + dx, front - s * 10], z = Math.max(...[0, 0.2, 0.4, 0.6].map((t) => ground(e[0] + (cx - e[0]) * t, e[1] + (cy - e[1]) * t))) + 9; add(l.title + ' from the field', [...e, z], [cx, cy, Math.min(4, ground(cx, cy))]); }
   }
+  // 28 Dec: a wish named a bridge, and none of the fifty pictures showed it: big places under the open sky had no picture of their own
+  for (const l of (d.landmarks ?? []).filter((q) => q.box && !SYSTEM.test(q.kind) && !/cave|tunnel|mine/.test(q.kind) && q.half !== 'east')) {
+    const [x0, x1, y0, y1] = l.box, c = [(x0 + x1) / 2, (y0 + y1) / 2], r = Math.hypot(x1 - x0, y1 - y0) / 2, far = Math.max(16, Math.min(46, r * 1.15)), e = [c[0] - far * 0.6, c[1] + (c[1] > 0 ? -1 : 1) * far * 0.8];
+    add(l.title, [...e, Math.max(ground(...c), ground(...e)) + 9], [...c, ground(...c) + 2], { r: Math.min(r * 0.5, 12), z: (x, y) => Math.max(ground(...c), ground(x, y)) + 9 });
+  }
   for (const h of H) {
     const [x, y] = mid(h), a = h.max[0] - h.min[0] >= h.max[1] - h.min[1], w = Math.min(h.max[0] - h.min[0], h.max[1] - h.min[1]), z = (p, q) => caveFloor(h, p, q), what = h.link ? 'link' : h.room ? 'room' : 'passage';
     if (h.open) {   // a way up or a court: from outside its high end, off to the side

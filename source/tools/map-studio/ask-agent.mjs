@@ -2,6 +2,7 @@
 // It gets six tools and nothing else: it cannot edit a file, overwrite a map, loosen a check or write into the game. The report at the end is made
 // from what the program measured, not from what the model says, so a small model cannot claim a pass that did not happen.
 import { HOST, WANT, pick, talk } from './local-model.mjs';
+import { SAID } from './scene-names.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { themeOf, refused, THEMES } from './expand.mjs';
@@ -29,7 +30,7 @@ const bigPlaces = Object.entries(CARDS).flatMap(([card, c]) => Object.entries(c.
   if (card === 'bridges' && !['none', 'plain'].includes(id)) return [{ answers: kinds, words: any(new Set([...kinds, ...says])) }];   // a train station is a railway station, a spaceship is a crashed ship
   return kinds.filter((k) => k.includes(' ')).map((k) => ({ answers: [k], words: any([k]) }));
 }));
-const THINGS = [...Object.entries(LIB.called).map(([n, words]) => ({ answers: [n], words: whole(n) + '|' + words })), ...Object.keys(LIB.structures).filter((n) => /[ -]/.test(n) && !LIB.called[n]).map((n) => ({ answers: [n], words: whole(n) })), ...bigPlaces].map((t) => ({ ...t, find: new RegExp('\\b(?:' + t.words + ')\\b', 'gi') }));
+const THINGS = [...Object.entries(LIB.called).map(([n, words]) => ({ answers: [n], words: whole(n) + '|' + words })), ...Object.keys(LIB.structures).filter((n) => /[ -]/.test(n) && !LIB.called[n]).map((n) => ({ answers: [n], words: whole(n) })), ...Object.entries(SAID).map(([n, words]) => ({ answers: [n], words })), ...bigPlaces].map((t) => ({ ...t, find: new RegExp('\\b(?:' + t.words + ')\\b', 'gi') }));
 const stem = (w) => w.toLowerCase().replace(/ies$/, 'y').replace(/(x|ch|sh)es$/, '$1').replace(/s$/, ''), stems = (t) => (String(t).match(/[a-z]+/gi) ?? []).map(stem);
 // "a lake and waterfall" is the waterfall lake: the same words close together, in any order, one or more of them
 const near = (thing, text) => { const want = stems(thing), all = stems(text); return all.some((_, i) => { const part = all.slice(i, i + want.length + 2); return want.every((w) => part.includes(w)); }); };
@@ -116,6 +117,8 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
   };
   return { tools, done, first: (tools[0].function ?? tools[0]).name, get finished() { return finished; }, call: async (name, args) => { if (!act[name]) return { ok: false, why: 'there is no tool called ' + name }; try { return await act[name](args ?? {}); } catch (e) { return { ok: false, why: e.message }; } } };
 }
+// 28 Dec: a model wrote "and a fuel stop" under a map without one. What is missing is written under its words by the program
+export const missingIn = (done) => done.filter((d) => d.ok && d.notInThisMap?.length).map((d) => 'Checked by the program: not in ' + d.name + ': ' + d.notInThisMap.join(', ') + '.');
 export async function ask(request, parts, { root, model, steps = 14, chat, guide } = {}) {
   // an original map we have no change for: a small model gave up here or drew a new map, so the program answers
   const ready = Object.keys(parts.edits ?? {}), original = wantsOriginal(request); if (original && !ready.includes(original)) return { ok: false, maps: [], original, says: 'No map was made. You asked for the original ' + original[0].toUpperCase() + original.slice(1) + ' with a change, and there is no ready change for that map yet' + (ready.length ? ' (there is one for: ' + ready.join(', ') + ')' : '') + '. guides/EDIT-A-MAP.md explains how one is written. If you want a new map instead, say "a new map" and what should be on it.' };
@@ -130,5 +133,5 @@ export async function ask(request, parts, { root, model, steps = 14, chat, guide
     for (const c of m.tool_calls) { let a = c.function.arguments; if (typeof a === 'string') try { a = JSON.parse(a); } catch { a = {}; } const out = await kit.call(c.function.name, a); log.push({ tool: c.function.name, out }); messages.push({ role: 'tool', tool_name: c.function.name, content: JSON.stringify(out).slice(0, ROOM) }); }
   }
   const dir = path.join(root, 'logs'), file = path.join(dir, 'ask-' + new Date().toISOString().replace(/[:.]/g, '-') + '.json'); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(file, JSON.stringify({ request, model, log }, null, 1));
-  return { ok: kit.done.length > 0 && kit.done.every((d) => d.ok), model: model ?? 'test', maps: kit.done, says: kit.finished ?? 'the model stopped without finishing', note: 'Measured by the program. No map is finished before a person has played it.', log: path.relative(root, file) };
+  return { ok: kit.done.length > 0 && kit.done.every((d) => d.ok), model: model ?? 'test', maps: kit.done, says: [kit.finished ?? 'the model stopped without finishing', ...missingIn(kit.done)].join(' '), note: 'Measured by the program. No map is finished before a person has played it.', log: path.relative(root, file) };
 }
