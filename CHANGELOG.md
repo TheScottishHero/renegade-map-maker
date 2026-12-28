@@ -1,6 +1,6 @@
 # Changes
 
-## 1.2.1 (28 December 2026)
+## 1.3.0 (28 December 2026)
 
 - **START.bat**: double-click it on Windows. It asks before it installs Node.js, Ollama and the AI model if they are missing, then opens the map maker.
 - **A chat window**: type what you want and drop a picture in, a plan you drew or a photo of a place. A menu picks the Ollama model, and a button downloads qwen3.5:9b if you do not have it. The first time it finds the game and sets itself up; **Settings** changes the game folder and the address of the AI. It shows the progress, shows the finished map from above and puts it into the game. It runs on your own computer only. Without START.bat: `node map.mjs window`.
