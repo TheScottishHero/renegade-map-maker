@@ -63,6 +63,8 @@ if (process.argv[2] === '--check') {
     const shift = (d) => { TR.forEach((o, i) => buf.writeFloatLE(buf.readFloatLE(d + o) + [dx, dy, dz][i], d + o)); };
     shift(rc.xform);
     for (const sp of rc.spawns) shift(sp);
+    // 28 Dec: a single spawn point far from its spawner is a leftover of the blank level (it stood in the middle of the city): it goes to the spawner
+    if (rc.spawns.length === 1) { const p = readT(buf, rc.spawns[0]); if (Math.hypot(p[0] - m.x, p[1] - m.y) > 20) TR.forEach((o, i) => buf.writeFloatLE([m.x, m.y, m.z][i], rc.spawns[0] + o)); }
     done++;
     console.log(`spawner ${rc.node}: (${old.map((x) => x.toFixed(2)).join(', ')}) -> (${m.x}, ${m.y}, ${m.z}), ${rc.spawns.length} spawn points shifted`);
   }

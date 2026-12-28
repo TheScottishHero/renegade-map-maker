@@ -200,7 +200,7 @@ for (const [name, files] of dirs) {
   const props = jl(rowsFile(name, 'props')), base = jl(rowsFile(name, 'buildings'));
   const names = fs.readdirSync(files);
   const level = names.find(f => /\.lsd$/i.test(f));
-  const w3d = (ownDir ? names.find(f => f.toLowerCase() === level?.toLowerCase().replace(/\.lsd$/, '.w3d')) : names.filter((f) => /\.w3d$/i.test(f)).sort((a, b) => fs.statSync(path.join(files, b)).size - fs.statSync(path.join(files, a)).size)[0]);
+  const w3d = (ownDir ? names.find(f => f.toLowerCase() === level?.toLowerCase().replace(/\.lsd$/, '.w3d') || f.toLowerCase() === level?.toLowerCase().replace(/\.lsd$/, '').slice(0, 15) + '.w3d') : names.filter((f) => /\.w3d$/i.test(f)).sort((a, b) => fs.statSync(path.join(files, b)).size - fs.statSync(path.join(files, a)).size)[0]);
   if (!w3d) { withoutGeometry.push(name); continue; }
   const local = new Map(fs.readdirSync(files).filter(f => /\.(dds|tga)$/i.test(f)).map(f => [textureName(f), f]));
   localTextures[name] = [...local].map(([texture, file]) => ({ texture, file, source: path.relative(SRC, path.join(files, file)) }));

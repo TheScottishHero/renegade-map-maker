@@ -85,7 +85,7 @@ export function heightAt(d, x, y, nocarve = false) {
 export const usesSoftTransitions = terrain => terrain?.soft_transitions === 'experimental';
 
 export function terrainMeshes(d) {
-  if (usesNetwork(d)) return lighten(fewer(networkMeshes(d)), { cell: 64, few: 100 });   // 28 Dec: the same ground in a little over half the drawing work
+  if (usesNetwork(d)) return lighten(fewer(networkMeshes(d)), { cell: d.terrain.network?.grid ? 130 : 64, few: 100 });   // 28 Dec: the same ground in a little over half the drawing work
   // 26 Nov GUIDELINES (bible/core/MAP-TEXTURE-GUIDELINES.md): rock only on steep faces (rock_blend default [30,55]); snow maps use an ice band instead of rock/dirt on gentle slopes and the ground texture at tunnel mouths
   const t = { ...T0(d) }, g = t.cell ?? 4, ex = d.extent, L = { ...(t.layers || {}) }, tile = t.tile ?? 16, GT = expand(d).tunnels || [];
   const soft = usesSoftTransitions(t);

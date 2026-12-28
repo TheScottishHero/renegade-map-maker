@@ -175,6 +175,11 @@
    "the map asks too much of the graphics card and will stutter",
    "too many layers of water, or ground and objects in too many small pieces (draw-work.mjs says which): ask for one lake or one pair of waterfalls and fewer bushes",
    "again"
+  ],
+  "nobody can see through an object we built": [
+   "a side of a built object is missing or faces the wrong way, so the game draws nothing there",
+   "a face drawn the wrong way round, or left out by unseen-faces.mjs although it shows",
+   "person"
   ]
  }
 }

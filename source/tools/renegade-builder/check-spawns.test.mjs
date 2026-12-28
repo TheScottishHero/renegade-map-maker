@@ -15,8 +15,8 @@ test('a building where nobody can come to life fails the map', () => {
   assert.deepEqual(run(good.slice(3)), ['only 0 good spawn points in the GDI Barracks, at least 3 wanted']); assert.match(run(good, wall(2.1, -1, 1, 0, 2)).join(), /only 2 good spawn points in the Hand of Nod/);
   assert.match(spawnFaults([], { homes: [], tris: room }).faults.join(), /GDI has no building.*Nod has no building/); assert.match(spawnFaults(good, { homes, tris: room, level: Buffer.alloc(64) }).faults.join(), /not in the level file/);
 });
-test('all four buildings of both teams are looked at, and a thing on a harvester road is seen and taken away', () => {
-  const d = JSON.parse(fs.readFileSync(new URL('./designs/boxcanyon.design.json', import.meta.url), 'utf8')); assert.equal(homesOf(d).length, 8);
+test('all four buildings of both teams, and the one that shoots, are looked at, and a thing on a harvester road is seen and taken away', () => {
+  const d = JSON.parse(fs.readFileSync(new URL('./designs/boxcanyon.design.json', import.meta.url), 'utf8')); const keys = homesOf(d).map((h) => h.key), guns = keys.filter((k) => /Advanced|Obelisk/.test(k)); assert.equal(keys.length - guns.length, 8, keys.join()); assert.deepEqual(guns.sort(), ['GDI_Advanced_Guard_Tower', 'Nod_Obelisk']);   // the two that shoot may hold start points, but need not
   for (const { label, line } of roadsOf(d).filter((r) => /Tiberium/.test(r.label))) { const a = line[0], b = line[1], at = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], crate = { model: 'dsp_mrcrate', at, yaw: 0 }, w = { ...d, models: [...d.models, crate] };
     assert.ok(onRoads(solids({ models: [crate] }), roadsOf(d)).length, label); assert.ok(!clearLanes(w).design.models.some((m) => m.model === 'dsp_mrcrate' && Math.hypot(m.at[0] - at[0], m.at[1] - at[1]) < 0.1), 'left on ' + label); }
 });

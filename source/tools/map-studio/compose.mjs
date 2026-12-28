@@ -435,7 +435,9 @@ function half(shared, { brief, seed, shape, design, wants, not, join, out, most 
   d.terrain.network.mountains = FIT.looks[brief.look].mountains === 'mesa' && SHAPES[shape].crags ? 'crag' : FIT.looks[brief.look].mountains;
   const scenes = dressScenes(d, mine, brief.look, brief.wish); d = scenes.design;   // before the ground is rolled, so it stays level under them
   if (join) d.terrain.network.join = { ...join.terrain.network, join: undefined };   // the ground by the middle line is the west half's
-  d = rollGround(d, brief.swell, mine, design, brief.look);
+  // 28 Dec: Qwen4 chose "level ground" for a city, and all its layouts came out as two copies of one half. Streets are laid the same on both sides, so there the
+  // ground between them always rolls a little (6 m: 16 % of it differs; 4 m gave 11 %, the limit is 10)
+  d = rollGround(d, brief.swell || (brief.look === 'city' ? 6 : 0), mine, design, brief.look);
   d = blendGround(d, brief.look);
   if (brief.look === 'snow') { d.terrain.network.rock_max = 0.95; d.terrain.network.snow_light = 1; }
   const field = dressField(d, mine, brief.look); d = field.design; out.field = { ...field.report, scenes: scenes.report.scenes, where: scenes.report.where, no: scenes.report.no, askedNot: scenes.report.askedNot };

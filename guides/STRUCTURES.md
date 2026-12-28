@@ -2,7 +2,7 @@
 
 Written by `node map.mjs structures guide` from `presets/structures.json`. Change the data, not this file.
 
-605 ready-made groups. The program picks ones that suit the ground and the spot, and puts what belongs together near each other. Name one in the wish ("with an oil field and a pit head") and it is placed first.
+693 ready-made groups. The program picks ones that suit the ground and the spot, and puts what belongs together near each other. Name one in the wish ("with an oil field and a pit head") and it is placed first.
 
 ## One map, one story
 
@@ -23,12 +23,12 @@ Words that steer the choice (scenes with that need are tried first): **farm**: f
 
 | Place | What that means | How many |
 |---|---|---|
-| `road` | beside a road, facing it | 351 |
+| `road` | beside a road, facing it | 439 |
 | `ramp` | beside a road where it climbs or falls | 50 |
 | `bridge` | near the end of a bridge or on a canyon rim | 39 |
 | `mouth` | outside, beside a tunnel mouth | 48 |
 | `field` | near a Tiberium field | 20 |
-| `end` | the far end of the map, where a road stops | 217 |
+| `end` | the far end of the map, where a road stops | 223 |
 | `tunnel` | inside a tunnel, against the wall. At most 9 m long and 2.4 m deep: vehicles need the rest | 43 |
 | `cavern` | inside a big cave, beside the road through it. At most 13 x 7 m | 65 |
 | `base` | in both base yards, by the building named in `by` | 66 |
@@ -68,7 +68,7 @@ Checked for every scene, also the ones you write.
 
 ### Snow and mountains (`snow`)
 
-- **road:** patrol camp, field kitchen, camp stores, command tent, listening tent, dug-in camp, winter camp, gun position, ammunition point, lookout post, concrete watch, road block, signal station, pipe yard, valve station, container yard, road building site, weigh point, pit head, cooling yard, power crossing, goods siding, timber landing, saw yard, harvester stop, tank traps, old defence line, mortar pit, wire and traps, crossfire post, sniper steps, burnt house, ruined post, boat yard, fishing camp, sledge camp, ice road stores, mountain rescue, field hangar, radar post, repair point, convoy halt, dropped stores, training ground, drill site, plank store, pump station, spoil heaps, rail works, field gun post, searchlight post, lakeside lighthouse, shell stack, flak gun, net radar, supply lorry, first aid post, ground works, dead tank, dud bomb, mine wire, machine gun nest, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, pontoon park, mine smelter, coal loading, stone crusher, digging works, quarry haul, main valve, pit cage, works engine, end of the line, engine water crane, level crossing, cable laying, lake jetty, fish racks, axe and stump, ice spires, igloo camp, stilt cabin, log cabin, round stone tower, covered bridge, fishing boat ashore, sheep pen, frozen waterfall, lifeboat station, harbour anchor, sea buoy, lobster pots, snowman, ski rack, small railway halt, wagon turntable, pipe train, oil train, pile driver, settling tank, lime kiln, truck weighbridge, tipped ore wagon, road drill gang, road rolling, tunnel ring yard, drill jumbo, gold sluice, watch cabin, rail trolley, air cowls, log wall, hot spring, mast trailer, blast wall, sand revetment, washing gate, farm cookhouse, timber bunkhouse, camp wash house, roadside tank dock, tank cleaning basin, shell dump, fuel bags, bridge building store, bridge laying tank, dug in tank, thrown track, recovery tank, mine roller tank, tank transporter, burnt transporter, dummy tank, steel tank gates, border post, border tower, roadside phone, snow plough, salt store, plough depot, switch yard gantry, cooling pipe rack, loading hopper, hook block stand, avalanche fence, ice core drill, ice research camp, old chair lift, door under the snow, pass weather station, telemetry stop, research cable trench, boat slipway, fish smokehouse, net loft, mooring dolphins, harbour light, cart shed, inn at the crossing, ship inn, pub with a cellar, village school, doctor's house, village post office
+- **road:** patrol camp, field kitchen, camp stores, command tent, listening tent, dug-in camp, winter camp, gun position, ammunition point, lookout post, concrete watch, road block, signal station, pipe yard, valve station, container yard, road building site, weigh point, pit head, cooling yard, power crossing, goods siding, timber landing, saw yard, harvester stop, tank traps, old defence line, mortar pit, wire and traps, crossfire post, sniper steps, burnt house, ruined post, boat yard, fishing camp, sledge camp, ice road stores, mountain rescue, field hangar, radar post, repair point, convoy halt, dropped stores, training ground, drill site, plank store, pump station, spoil heaps, rail works, field gun post, searchlight post, lakeside lighthouse, shell stack, flak gun, net radar, supply lorry, first aid post, ground works, dead tank, dud bomb, mine wire, machine gun nest, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, pontoon park, mine smelter, coal loading, stone crusher, digging works, quarry haul, main valve, pit cage, works engine, end of the line, engine water crane, level crossing, cable laying, lake jetty, fish racks, axe and stump, ice spires, igloo camp, stilt cabin, log cabin, round stone tower, covered bridge, fishing boat ashore, sheep pen, frozen waterfall, lifeboat station, harbour anchor, sea buoy, lobster pots, snowman, ski rack, small railway halt, wagon turntable, pipe train, oil train, pile driver, settling tank, lime kiln, truck weighbridge, tipped ore wagon, road drill gang, road rolling, tunnel ring yard, drill jumbo, gold sluice, watch cabin, rail trolley, air cowls, log wall, hot spring, mast trailer, blast wall, sand revetment, washing gate, farm cookhouse, timber bunkhouse, camp wash house, roadside tank dock, tank cleaning basin, shell dump, fuel bags, bridge building store, bridge laying tank, dug in tank, thrown track, recovery tank, mine roller tank, tank transporter, burnt transporter, dummy tank, steel tank gates, border post, border tower, roadside phone, snow plough, salt store, plough depot, switch yard gantry, cooling pipe rack, loading hopper, hook block stand, log sauna, avalanche fence, ice core drill, ice research camp, old chair lift, door under the snow, pass weather station, telemetry stop, research cable trench, boat slipway, fish smokehouse, net loft, mooring dolphins, harbour light, cart shed, inn at the crossing, ship inn, pub with a cellar, village school, doctor's house, village post office
 - **ramp:** listening tent, gun position, lookout post, concrete watch, signal station, road building site, power crossing, timber landing, ramp foot, ramp rail, held-up bank, snow gate, ramp guard, hairpin camp, timber chute, canyon lookout, rockfall works, old defence line, mortar pit, sniper steps, ruined post, sledge camp, mountain rescue, avalanche wall, radar post, ramp works, ramp traps, old wall, hill observatory, ice spires, round stone tower, frozen waterfall, stone columns, mast trailer, recovery tank, roadside phone, snow plough, avalanche fence, old chair lift, pass weather station
 - **bridge:** gun position, lookout post, concrete watch, road block, valve station, bridge guard, bridge rail, demolition point, bridge lights, canyon lookout, tank traps, old defence line, crossfire post, sniper steps, ruined post, boat yard, fishing camp, bridge traps, bridge builders, searchlight post, machine gun nest, pontoon park, round stone tower, pile driver, bridge building store, bridge laying tank, steel tank gates, border post, border tower
 - **mouth:** concrete watch, weigh point, pit head, mouth guard, mouth lamps, mine mouth stores, mouth fans, rail portal yard, sandbag mouth, rockfall works, bunker porch, tank traps, wire and traps, avalanche wall, spoil heaps, rail works, dug earth, trapped mouth, winter mouth, tunnel borer, machine gun nest, mine smelter, coal loading, quarry haul, pit cage, works engine, tunnel signal, engine water crane, ice spires, frozen waterfall, wagon turntable, pipe train, oil train, tipped ore wagon, loading gauge, tunnel ring yard, drill jumbo, battery engine, rail trolley, air cowls, washing gate, tunnel air tower, tunnel control hut, avalanche fence, door under the snow
@@ -80,60 +80,60 @@ Checked for every scene, also the ones you write.
 
 ### Desert and canyon (`desert`)
 
-- **road:** patrol camp, field kitchen, camp stores, command tent, listening tent, dug-in camp, desert bivouac, gun position, ammunition point, lookout post, concrete watch, road block, signal station, solar field, oil field, pipe yard, valve station, container yard, road building site, weigh point, quarry loading, pit head, vehicle garage, filling station, power crossing, wind pump field, water tower yard, water stop, scrap corner, harvester stop, tank traps, old defence line, mortar pit, wire and traps, crossfire post, sniper steps, burnt house, ruined yard, ruined post, well of the lost village, hay trailer, cattle stop, water works, field hangar, radar post, repair point, convoy halt, dropped stores, training ground, drill site, pump station, spoil heaps, rail works, field gun post, searchlight post, standing stone, ruined arch, shell stack, flak gun, net radar, supply lorry, first aid post, ground works, dead tank, dud bomb, mine wire, machine gun nest, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, pontoon park, mine smelter, coal loading, stone crusher, digging works, quarry haul, main valve, pit cage, works engine, end of the line, engine water crane, level crossing, stone yard crane, cable laying, stone circle, broken colonnade, temple fires, old catapult, giant crossbow, camp cauldron, stranded ship, petrol stop, roller door garage, grape vines, palm trees, cactus group, small railway halt, wagon turntable, pipe train, oil train, wooden derrick, pile driver, settling tank, lime kiln, truck weighbridge, tipped ore wagon, road drill gang, road rolling, tunnel ring yard, drill jumbo, gold sluice, watch cabin, rail trolley, air cowls, ruined temple gate, siege tower, winged lion, ram at the gate, horned skull, hanging cage, mast trailer, blast wall, sand revetment, washing gate, camp cookhouse, camp bunkhouse, camp wash house, roadside tank dock, tank cleaning basin, shell dump, fuel bags, bridge building store, bridge laying tank, dug in tank, thrown track, recovery tank, mine roller tank, tank transporter, burnt transporter, dummy tank, steel tank gates, border post, border tower, roadside phone, canopy filling station, switch yard gantry, cooling pipe rack, loading hopper, nomad camp, caravan halt, salt pans, salt loading, dry river gauge, flood warning, lifting pole well, wind tower house, fog net, telemetry stop, research cable trench, broken aqueduct, shot down watch tower, breach in the wall, temple stair, fallen columns, fallen colossus, dry stream bridge, open air theatre, stone thrower, siege shields, grain elevator
+- **road:** patrol camp, field kitchen, camp stores, command tent, listening tent, dug-in camp, desert bivouac, gun position, ammunition point, lookout post, concrete watch, road block, signal station, solar field, oil field, pipe yard, valve station, container yard, road building site, weigh point, quarry loading, pit head, vehicle garage, filling station, power crossing, wind pump field, water tower yard, water stop, scrap corner, harvester stop, tank traps, old defence line, mortar pit, wire and traps, crossfire post, sniper steps, burnt house, ruined yard, ruined post, well of the lost village, hay trailer, cattle stop, water works, field hangar, radar post, repair point, convoy halt, dropped stores, training ground, drill site, pump station, spoil heaps, rail works, field gun post, searchlight post, standing stone, ruined arch, shell stack, flak gun, net radar, supply lorry, first aid post, ground works, dead tank, dud bomb, mine wire, machine gun nest, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, pontoon park, mine smelter, coal loading, stone crusher, digging works, quarry haul, main valve, pit cage, works engine, end of the line, engine water crane, level crossing, stone yard crane, cable laying, stone circle, broken colonnade, temple fires, old catapult, giant crossbow, camp cauldron, stranded ship, petrol stop, roller door garage, grape vines, palm trees, cactus group, small railway halt, wagon turntable, pipe train, oil train, wooden derrick, pile driver, settling tank, lime kiln, truck weighbridge, tipped ore wagon, road drill gang, road rolling, tunnel ring yard, drill jumbo, gold sluice, watch cabin, rail trolley, air cowls, ruined temple gate, siege tower, winged lion, ram at the gate, horned skull, hanging cage, mast trailer, blast wall, sand revetment, washing gate, camp cookhouse, camp bunkhouse, camp wash house, roadside tank dock, tank cleaning basin, shell dump, fuel bags, bridge building store, bridge laying tank, dug in tank, thrown track, recovery tank, mine roller tank, tank transporter, burnt transporter, dummy tank, steel tank gates, border post, border tower, roadside phone, canopy filling station, switch yard gantry, cooling pipe rack, loading hopper, gun shop, golden dome mosque, nomad camp, caravan halt, salt pans, salt loading, dry river gauge, flood warning, lifting pole well, wind tower house, fog net, telemetry stop, research cable trench, broken aqueduct, shot down watch tower, breach in the wall, temple stair, fallen columns, fallen colossus, dry stream bridge, open air theatre, stone thrower, siege shields, grain elevator, hardware shop, metal workshop
 - **ramp:** listening tent, gun position, lookout post, concrete watch, signal station, road building site, power crossing, ramp foot, ramp rail, held-up bank, brake stop, ramp guard, hairpin camp, road menders, canyon lookout, rockfall works, old defence line, mortar pit, sniper steps, ruined post, cattle stop, radar post, ramp works, ramp traps, old wall, giant crossbow, hill observatory, grape vines, cactus group, stone columns, balancing rock, mast trailer, recovery tank, roadside phone, fog net
 - **bridge:** gun position, lookout post, concrete watch, road block, valve station, bridge guard, bridge rail, bridge repairs, demolition point, bridge lights, canyon lookout, tank traps, old defence line, crossfire post, sniper steps, ruined post, water works, bridge traps, bridge builders, searchlight post, machine gun nest, pontoon park, pile driver, bridge building store, bridge laying tank, steel tank gates, border post, border tower, dry river gauge, flood warning
 - **mouth:** concrete watch, weigh point, quarry loading, pit head, mouth guard, mouth lamps, mine mouth stores, mouth fans, sandbag mouth, rockfall works, bunker porch, tank traps, wire and traps, spoil heaps, rail works, dug earth, trapped mouth, tunnel borer, machine gun nest, mine smelter, coal loading, quarry haul, pit cage, works engine, tunnel signal, engine water crane, wagon turntable, pipe train, oil train, tipped ore wagon, loading gauge, tunnel ring yard, drill jumbo, battery engine, rail trolley, air cowls, washing gate, tunnel air tower, tunnel control hut
 - **field:** Tiberium samples, Tiberium lab tent, harvester stop, spill barrier, Tiberium pump, Tiberium fence, Tiberium drill, Tiberium extractor, giant crystals, palm trees, cactus group, changed tree, washing gate, tank cleaning basin, Tiberium column yard, Tiberium core drill, wash arch by the field, field sensor ring
-- **end:** patrol camp, field kitchen, camp stores, command tent, listening tent, dug-in camp, desert bivouac, ammunition point, lookout post, mortar pit, burnt house, well of the lost village, field hangar, radar post, dropped stores, missile site, field gun post, fallen meteor, standing stone, ruined arch, shell stack, flak gun, rocket battery, net radar, supply lorry, first aid post, dead tank, dud bomb, mine wire, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, helicopter wreck, jet wreck, stone circle, stepped pyramid, broken colonnade, opened tomb, old altar, beast bones, old catapult, camp cauldron, stranded ship, hill observatory, fallen satellite, landed pod, lost rover, old lander, strange probe, palm trees, cactus group, ruined temple gate, living dome, natural arch, siege tower, hill tomb, fallen walker, rocket stage, stone columns, winged lion, fallen king, lost throne, balancing rock, fire mountain, horned skull, moon car, clay pots, hanging cage, camp cookhouse, camp bunkhouse, camp wash house, roadside tank dock, shell dump, fuel bags, dug in tank, mine roller tank, tank transporter, dummy tank, border tower, canopy filling station, switch yard gantry, cooling pipe rack, loading hopper, nomad camp, caravan halt, salt pans, lifting pole well, wind tower house, fog net, air bag landing, crashed rocket engine, heat shield piece, telemetry stop, research cable trench, broken aqueduct, shot down watch tower, breach in the wall, temple stair, fallen columns, shaken temple, fallen colossus, dry stream bridge, open air theatre, stone thrower, siege camp, grain elevator
+- **end:** patrol camp, field kitchen, camp stores, command tent, listening tent, dug-in camp, desert bivouac, ammunition point, lookout post, mortar pit, burnt house, well of the lost village, field hangar, radar post, dropped stores, missile site, field gun post, fallen meteor, standing stone, ruined arch, shell stack, flak gun, rocket battery, net radar, supply lorry, first aid post, dead tank, dud bomb, mine wire, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, helicopter wreck, jet wreck, stone circle, stepped pyramid, broken colonnade, opened tomb, old altar, beast bones, old catapult, camp cauldron, stranded ship, hill observatory, fallen satellite, landed pod, lost rover, old lander, strange probe, palm trees, cactus group, ruined temple gate, living dome, natural arch, siege tower, hill tomb, fallen walker, rocket stage, stone columns, winged lion, fallen king, lost throne, balancing rock, fire mountain, horned skull, moon car, clay pots, hanging cage, camp cookhouse, camp bunkhouse, camp wash house, roadside tank dock, shell dump, fuel bags, dug in tank, mine roller tank, tank transporter, dummy tank, border tower, canopy filling station, switch yard gantry, cooling pipe rack, loading hopper, golden dome mosque, nomad camp, caravan halt, salt pans, lifting pole well, wind tower house, fog net, air bag landing, crashed rocket engine, heat shield piece, telemetry stop, research cable trench, broken aqueduct, shot down watch tower, breach in the wall, temple stair, fallen columns, shaken temple, fallen colossus, dry stream bridge, open air theatre, stone thrower, siege camp, grain elevator
 - **tunnel:** tunnel fan, cable run, tunnel rack, drill point, ore tubs, pit props, tunnel barricade, sandbag wall, pipe joint, water in the tunnel, drum rack bay, Tiberium leak, plank bay, night watch, tunnel lockers, tunnel rubble, gas store, battery bay, server row, drill corner, mending bench, welding place, fire point, tunnel switchboard, tunnel pump, covered load, weapon rack, plant rack, sample store, suit room, boot rack wall, drinks machine, fuse cupboard, air filter, stretcher wait, locked rifles, orders board, miners stove, emergency phone, tunnel cold tanks, tunnel glove box, tunnel laser bench
 - **cavern:** ore works, cave store, hidden camp, cave garage, cave pump house, Tiberium cellar, smugglers cave, cave power room, cave ammunition, cave lift, cave hospital, cave workshop, last stand, Tiberium dig, specimen lab, cave loader, Tiberium vat, beam laboratory, server row, planning table, sleeping capsules, giant crystals, hammer forge, turning shop, packing line, cave control room, battery engine, welding place, fire point, safety shower, tunnel switchboard, covered load, ring machine, lost throne, crystal geode, egg nest, plasma core, spin room, clay pots, hidden treasure, old weapon room, gold maker, plant rack, sample store, suit room, microscope room, hospital ward, operating room, command office, briefing room, signals room, guard room, bag check, weapon store, off duty corner, miners stove, containment hall, laser room, glove box room, cold sample store, computer aisle, round door post, case scanner hall
 - **base:** fuel depot, power corner, tank park, barracks square, tent lines, stores yard, guarded store, radio corner, camp washing place, yard rail, trap line, mortar corner, base hangar, water point, lifting bay, parked scout, lorry park, fuel delivery, camp speakers, alarm tower, distillation unit, gas sphere, cooling tower, refinery flare, lone pylon, transformer bay, tesla yard, pipe crossing, press shop, raised scissor lift, hose cart, fusion ring, robot loader, drone pad, solar tree, engine hoist, track rack, spare turret, tyre bay, welding screens, ammunition trolley, ore bench, valve manifold, knock out drum, oil separator, loading arm, heat exchanger, breaker yard, busbar frame, generator container, turbine rotor, assault wall, climbing ropes, parade stand, field showers, kit drying, dog kennels, monkey bars, tank repair dock, fuel bag park, recovery bay, refinery core table
 
 ### Green valley and jungle (`grass`)
 
-- **road:** patrol camp, field kitchen, camp stores, command tent, dug-in camp, forest camp, gun position, ammunition point, lookout post, concrete watch, road block, signal station, road building site, quarry loading, pit head, power crossing, goods siding, timber landing, saw yard, farmyard, wind pump field, hay field, water tower yard, harvester stop, tank traps, old defence line, mortar pit, wire and traps, crossfire post, sniper steps, burnt house, ruined yard, ruined farm, ruined post, well of the lost village, hen yard, bee garden, greenhouse row, hay trailer, cattle stop, orchard store, carpenter yard, boat yard, fishing camp, water works, field hangar, radar post, convoy halt, dropped stores, training ground, drill site, plank store, pump station, spoil heaps, rail works, field gun post, searchlight post, ruined arch, lakeside lighthouse, old windmill, shell stack, flak gun, net radar, supply lorry, first aid post, ground works, dead tank, dud bomb, mine wire, machine gun nest, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, pontoon park, mine smelter, coal loading, stone crusher, digging works, quarry haul, main valve, pit cage, works engine, end of the line, engine water crane, level crossing, cable laying, stone circle, broken colonnade, totem clearing, temple fires, old catapult, giant crossbow, village smithy, camp cauldron, stranded ship, stone chapel, old cannon, bandstand green, big red barn, tractor yard, plough corner, round haystacks, dovecote yard, water mill, lake jetty, boat cradle, fish racks, garden bridge, storm tree, axe and stump, giant mushrooms, thatched cottage, stilt cabin, log cabin, round stone tower, covered bridge, village gate, fishing boat ashore, combine harvester, horse stable, tree house, garden pergola, garden hedge gate, grape vines, hay wagon, sheep pen, pig sty, field sprayer, rope ferry, beaver dam, lobster pots, milk stand, orchard picking, round flower bed, small railway halt, wagon turntable, pipe train, oil train, wooden derrick, pile driver, settling tank, lime kiln, truck weighbridge, tipped ore wagon, road drill gang, road rolling, tunnel ring yard, drill jumbo, gold sluice, watch cabin, rail trolley, air cowls, ruined temple gate, siege tower, log wall, winged lion, sundial square, ram at the gate, hot spring, garden lanterns, hanging cage, mast trailer, blast wall, sand revetment, washing gate, farm cookhouse, timber bunkhouse, town wash house, castle keep, roadside tank dock, tank cleaning basin, shell dump, fuel bags, bridge building store, bridge laying tank, dug in tank, thrown track, recovery tank, mine roller tank, tank transporter, burnt transporter, dummy tank, steel tank gates, border post, border tower, fog net, rope bridge path, ranger tower, ranger camp, rubber tapper, honey stand, charcoal burner, telemetry stop, research cable trench, broken aqueduct, shot down watch tower, ruined church, church and cloister, breach in the wall, temple stair, fallen columns, dry stream bridge, old well house, open air theatre, stone thrower, siege shields, stone in the roots, jungle temple gate, boat slipway, fish smokehouse, net loft, mooring dolphins, old harbour crane, harbour light, canal lock, stream ford, village washing place, cider yard, grain elevator, sheep dip, threshing barn, cart shed, granary on stones, harvest yard, inn at the crossing, ship inn, pub with a cellar, chapel with pews, village school, blacksmith's cottage, castle gatehouse, castle great hall
+- **road:** patrol camp, field kitchen, camp stores, command tent, dug-in camp, forest camp, gun position, ammunition point, lookout post, concrete watch, road block, signal station, road building site, quarry loading, pit head, power crossing, goods siding, timber landing, saw yard, farmyard, wind pump field, hay field, water tower yard, harvester stop, tank traps, old defence line, mortar pit, wire and traps, crossfire post, sniper steps, burnt house, ruined yard, ruined farm, ruined post, well of the lost village, hen yard, bee garden, greenhouse row, hay trailer, cattle stop, orchard store, carpenter yard, boat yard, fishing camp, water works, field hangar, radar post, convoy halt, dropped stores, training ground, drill site, plank store, pump station, spoil heaps, rail works, field gun post, searchlight post, ruined arch, lakeside lighthouse, old windmill, shell stack, flak gun, net radar, supply lorry, first aid post, ground works, dead tank, dud bomb, mine wire, machine gun nest, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, pontoon park, mine smelter, coal loading, stone crusher, digging works, quarry haul, main valve, pit cage, works engine, end of the line, engine water crane, level crossing, cable laying, stone circle, broken colonnade, totem clearing, temple fires, old catapult, giant crossbow, village smithy, camp cauldron, stranded ship, stone chapel, old cannon, bandstand green, big red barn, tractor yard, plough corner, round haystacks, dovecote yard, water mill, lake jetty, boat cradle, fish racks, garden bridge, storm tree, axe and stump, giant mushrooms, thatched cottage, stilt cabin, log cabin, round stone tower, covered bridge, village gate, fishing boat ashore, combine harvester, horse stable, tree house, garden pergola, garden hedge gate, grape vines, hay wagon, sheep pen, pig sty, field sprayer, rope ferry, beaver dam, lobster pots, milk stand, orchard picking, round flower bed, small railway halt, wagon turntable, pipe train, oil train, wooden derrick, pile driver, settling tank, lime kiln, truck weighbridge, tipped ore wagon, road drill gang, road rolling, tunnel ring yard, drill jumbo, gold sluice, watch cabin, rail trolley, air cowls, ruined temple gate, siege tower, log wall, winged lion, sundial square, ram at the gate, hot spring, garden lanterns, hanging cage, mast trailer, blast wall, sand revetment, washing gate, farm cookhouse, timber bunkhouse, town wash house, castle keep, roadside tank dock, tank cleaning basin, shell dump, fuel bags, bridge building store, bridge laying tank, dug in tank, thrown track, recovery tank, mine roller tank, tank transporter, burnt transporter, dummy tank, steel tank gates, border post, border tower, town park, slide and seesaw, duck pond, fog net, rope bridge path, ranger tower, ranger camp, rubber tapper, honey stand, charcoal burner, telemetry stop, research cable trench, broken aqueduct, shot down watch tower, ruined church, church and cloister, breach in the wall, temple stair, fallen columns, dry stream bridge, old well house, open air theatre, stone thrower, siege shields, stone in the roots, jungle temple gate, boat slipway, fish smokehouse, net loft, mooring dolphins, old harbour crane, harbour light, canal lock, stream ford, village washing place, cider yard, grain elevator, sheep dip, threshing barn, cart shed, granary on stones, harvest yard, inn at the crossing, ship inn, pub with a cellar, chapel with pews, village school, blacksmith's cottage, castle gatehouse, castle great hall
 - **ramp:** gun position, lookout post, concrete watch, signal station, road building site, power crossing, timber landing, ramp foot, ramp rail, held-up bank, brake stop, ramp guard, hairpin camp, road menders, timber chute, canyon lookout, rockfall works, old defence line, mortar pit, sniper steps, ruined post, cattle stop, radar post, ramp works, ramp traps, old wall, giant crossbow, hill observatory, storm tree, round stone tower, grape vines, stone columns, balancing rock, mast trailer, recovery tank, fog net, ranger tower
 - **bridge:** gun position, lookout post, concrete watch, road block, bridge guard, bridge rail, bridge repairs, demolition point, canyon lookout, ferry stores, tank traps, old defence line, crossfire post, sniper steps, ruined post, boat yard, fishing camp, water works, toll house, bridge traps, bridge builders, searchlight post, machine gun nest, pontoon park, old cannon, round stone tower, pile driver, garden lanterns, bridge building store, bridge laying tank, steel tank gates, border post, border tower, canal lock, stream ford
 - **mouth:** concrete watch, quarry loading, pit head, mouth guard, mouth lamps, mine mouth stores, rail portal yard, sandbag mouth, rockfall works, smugglers door, tank traps, wire and traps, spoil heaps, rail works, dug earth, trapped mouth, village tunnel, tunnel borer, machine gun nest, mine smelter, coal loading, quarry haul, pit cage, works engine, tunnel signal, engine water crane, wagon turntable, pipe train, oil train, tipped ore wagon, loading gauge, tunnel ring yard, drill jumbo, battery engine, rail trolley, air cowls, washing gate, tunnel air tower, tunnel control hut
 - **field:** Tiberium samples, Tiberium lab tent, harvester stop, Tiberium fence, Tiberium drill, overgrown greenhouse, Tiberium extractor, giant crystals, giant mushrooms, changed tree, washing gate, tank cleaning basin, Tiberium column yard, Tiberium core drill, wash arch by the field, field sensor ring
-- **end:** patrol camp, field kitchen, camp stores, command tent, dug-in camp, forest camp, ammunition point, lookout post, mortar pit, burnt house, ruined farm, well of the lost village, boat yard, fishing camp, field hangar, radar post, dropped stores, missile site, field gun post, fallen meteor, ruined arch, lakeside lighthouse, old windmill, shell stack, flak gun, rocket battery, net radar, supply lorry, first aid post, dead tank, dud bomb, mine wire, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, helicopter wreck, jet wreck, stone circle, stepped pyramid, broken colonnade, totem clearing, opened tomb, old altar, old catapult, camp cauldron, stranded ship, hill observatory, fallen satellite, landed pod, strange probe, stone chapel, old cannon, bandstand green, big red barn, tractor yard, plough corner, round haystacks, dovecote yard, water mill, lake jetty, boat cradle, fish racks, garden bridge, storm tree, axe and stump, giant mushrooms, thatched cottage, stilt cabin, log cabin, round stone tower, covered bridge, fishing boat ashore, combine harvester, horse stable, tree house, garden pergola, hay wagon, sheep pen, pig sty, field sprayer, rope ferry, beaver dam, lobster pots, orchard picking, round flower bed, ruined temple gate, natural arch, siege tower, log wall, hill tomb, fallen walker, rocket stage, stone columns, winged lion, lost throne, balancing rock, fire mountain, hot spring, clay pots, hanging cage, farm cookhouse, timber bunkhouse, town wash house, castle keep, roadside tank dock, shell dump, fuel bags, dug in tank, mine roller tank, tank transporter, dummy tank, border tower, fog net, rope bridge path, ranger tower, ranger camp, rubber tapper, honey stand, charcoal burner, air bag landing, crashed rocket engine, heat shield piece, telemetry stop, research cable trench, broken aqueduct, shot down watch tower, ruined church, lost graveyard, church and cloister, breach in the wall, last wall of the castle, temple stair, fallen columns, shaken temple, dry stream bridge, old well house, open air theatre, stone thrower, siege camp, stone in the roots, jungle temple gate, lost city square, boat slipway, fish smokehouse, net loft, mooring dolphins, old harbour crane, harbour light, fishing hamlet, grain elevator, sheep dip, threshing barn, old farm steading, harvest yard, pub with a cellar, chapel with pews, village school, blacksmith's cottage, castle gatehouse, castle great hall
+- **end:** patrol camp, field kitchen, camp stores, command tent, dug-in camp, forest camp, ammunition point, lookout post, mortar pit, burnt house, ruined farm, well of the lost village, boat yard, fishing camp, field hangar, radar post, dropped stores, missile site, field gun post, fallen meteor, ruined arch, lakeside lighthouse, old windmill, shell stack, flak gun, rocket battery, net radar, supply lorry, first aid post, dead tank, dud bomb, mine wire, hidden bunker, hidden lorry, shooting range, climbing wall, air drop, helicopter wreck, jet wreck, stone circle, stepped pyramid, broken colonnade, totem clearing, opened tomb, old altar, old catapult, camp cauldron, stranded ship, hill observatory, fallen satellite, landed pod, strange probe, stone chapel, old cannon, bandstand green, big red barn, tractor yard, plough corner, round haystacks, dovecote yard, water mill, lake jetty, boat cradle, fish racks, garden bridge, storm tree, axe and stump, giant mushrooms, thatched cottage, stilt cabin, log cabin, round stone tower, covered bridge, fishing boat ashore, combine harvester, horse stable, tree house, garden pergola, hay wagon, sheep pen, pig sty, field sprayer, rope ferry, beaver dam, lobster pots, orchard picking, round flower bed, ruined temple gate, natural arch, siege tower, log wall, hill tomb, fallen walker, rocket stage, stone columns, winged lion, lost throne, balancing rock, fire mountain, hot spring, clay pots, hanging cage, farm cookhouse, timber bunkhouse, town wash house, castle keep, roadside tank dock, shell dump, fuel bags, dug in tank, mine roller tank, tank transporter, dummy tank, border tower, town park, slide and seesaw, duck pond, fog net, rope bridge path, ranger tower, ranger camp, rubber tapper, honey stand, charcoal burner, air bag landing, crashed rocket engine, heat shield piece, telemetry stop, research cable trench, broken aqueduct, shot down watch tower, ruined church, lost graveyard, church and cloister, breach in the wall, last wall of the castle, temple stair, fallen columns, shaken temple, dry stream bridge, old well house, open air theatre, stone thrower, siege camp, stone in the roots, jungle temple gate, lost city square, boat slipway, fish smokehouse, net loft, mooring dolphins, old harbour crane, harbour light, fishing hamlet, grain elevator, sheep dip, threshing barn, old farm steading, harvest yard, pub with a cellar, chapel with pews, village school, blacksmith's cottage, castle gatehouse, castle great hall
 - **tunnel:** tunnel fan, cable run, tunnel rack, drill point, ore tubs, pit props, tunnel barricade, sandbag wall, water in the tunnel, Tiberium leak, plank bay, night watch, tunnel rubble, gas store, battery bay, server row, drill corner, mending bench, welding place, fire point, tunnel switchboard, tunnel pump, covered load, weapon rack, plant rack, sample store, suit room, boot rack wall, drinks machine, fuse cupboard, air filter, stretcher wait, locked rifles, orders board, miners stove, emergency phone, tunnel cold tanks, tunnel glove box, tunnel laser bench
 - **cavern:** ore works, cave store, hidden camp, cave pump house, Tiberium cellar, smugglers cave, cave lift, cave hospital, boat cave, mushroom farm, last stand, Tiberium dig, specimen lab, cave loader, Tiberium vat, beam laboratory, server row, planning table, sleeping capsules, giant crystals, hammer forge, turning shop, packing line, cave control room, battery engine, welding place, fire point, safety shower, tunnel switchboard, covered load, ring machine, lost throne, crystal geode, egg nest, plasma core, spin room, clay pots, hidden treasure, old weapon room, gold maker, plant rack, sample store, suit room, microscope room, hospital ward, operating room, command office, briefing room, signals room, guard room, bag check, weapon store, off duty corner, miners stove, containment hall, laser room, glove box room, cold sample store, computer aisle, round door post, case scanner hall
 - **base:** fuel depot, power corner, barracks square, tent lines, guarded store, radio corner, camp washing place, trap line, mortar corner, memorial yard, timber yard, water point, lifting bay, parked scout, lorry park, fuel delivery, camp speakers, alarm tower, distillation unit, gas sphere, cooling tower, refinery flare, lone pylon, transformer bay, tesla yard, pipe crossing, press shop, raised scissor lift, hose cart, fusion ring, robot loader, drone pad, solar tree, engine hoist, track rack, spare turret, tyre bay, welding screens, ammunition trolley, ore bench, valve manifold, knock out drum, oil separator, loading arm, heat exchanger, breaker yard, busbar frame, generator container, turbine rotor, assault wall, climbing ropes, parade stand, field showers, kit drying, dog kennels, monkey bars, tank repair dock, fuel bag park, recovery bay, refinery core table
 
 ### City and factory (`city`)
 
-- **road:** refugee stop, ruined checkpoint camp, gun position, concrete watch, pipe yard, valve station, container yard, house building site, road building site, crane yard, site cabin yard, weigh point, vehicle garage, filling station, cooling yard, power crossing, goods siding, market row, bus stop square, street corner, scrap corner, harvester stop, tank traps, mortar pit, wire and traps, crossfire post, barricaded street, sniper steps, ruined yard, shelled corner, memorial square, playground, back alley, telephone corner, town water works, news stand, water works, field hangar, radar post, repair point, dropped stores, plank store, pump station, rail works, searchlight post, fountain square, flak gun, net radar, supply lorry, first aid post, ground works, dead tank, dud bomb, machine gun nest, climbing wall, old brickworks, coal loading, digging works, concrete works, boiler yard, main valve, end of the line, level crossing, stone yard crane, cable laying, clock tower square, old cannon, street kiosk, parked bus, parked car, delivery stop, petrol stop, corner shop, roller door garage, old tram, food cart, cafe tables, lifeboat station, harbour anchor, sea buoy, bicycle rack, street scooter, street clock, small railway halt, wagon turntable, pipe train, oil train, bottle kiln, cement silos, pile driver, settling tank, lime kiln, truck weighbridge, road drill gang, road rolling, high work lift, tunnel ring yard, drill jumbo, watch cabin, air cowls, brick delivery, mast trailer, blast wall, sand revetment, washing gate, town cookhouse, camp bunkhouse, town wash house, roadside tank dock, tank cleaning basin, shell dump, fuel bags, bridge building store, bridge laying tank, thrown track, recovery tank, tank transporter, burnt transporter, steel tank gates, border post, border tower, roadside phone, lit tram stop, lit news stand, canopy filling station, phone box row, phone boxes and papers, broken flyover, burnt tram, tram stopped at its stop, lit site hoarding, switch yard gantry, cooling pipe rack, loading hopper, hook block stand, neon bar front, neon corner, bus depot gate, bus depot yard, dug-up water main, street with fallen plant, lit traffic gantry, telemetry stop, research cable trench, mooring dolphins, village post office
+- **road:** refugee stop, ruined checkpoint camp, gun position, concrete watch, pipe yard, valve station, container yard, house building site, road building site, crane yard, site cabin yard, weigh point, vehicle garage, filling station, cooling yard, power crossing, goods siding, market row, bus stop square, street corner, scrap corner, harvester stop, tank traps, mortar pit, wire and traps, crossfire post, barricaded street, sniper steps, ruined yard, shelled corner, memorial square, playground, back alley, telephone corner, town water works, news stand, water works, field hangar, radar post, repair point, dropped stores, plank store, pump station, rail works, searchlight post, fountain square, flak gun, net radar, supply lorry, first aid post, ground works, dead tank, dud bomb, machine gun nest, climbing wall, old brickworks, coal loading, digging works, concrete works, boiler yard, main valve, end of the line, level crossing, stone yard crane, cable laying, clock tower square, old cannon, street kiosk, parked bus, parked car, delivery stop, petrol stop, corner shop, roller door garage, old tram, food cart, cafe tables, lifeboat station, harbour anchor, sea buoy, bicycle rack, street scooter, street clock, small railway halt, wagon turntable, pipe train, oil train, bottle kiln, cement silos, pile driver, settling tank, lime kiln, truck weighbridge, road drill gang, road rolling, high work lift, tunnel ring yard, drill jumbo, watch cabin, air cowls, brick delivery, mast trailer, blast wall, sand revetment, washing gate, town cookhouse, camp bunkhouse, town wash house, roadside tank dock, tank cleaning basin, shell dump, fuel bags, bridge building store, bridge laying tank, thrown track, recovery tank, tank transporter, burnt transporter, steel tank gates, border post, border tower, roadside phone, lit tram stop, lit news stand, canopy filling station, phone box row, phone boxes and papers, broken flyover, burnt tram, tram stopped at its stop, lit site hoarding, switch yard gantry, cooling pipe rack, loading hopper, hook block stand, neon bar front, neon corner, all-night diner, food shop, self-service laundrette, games arcade, bar and arcade, small cinema, street police station, corner bank, street clinic, station hotel, barber shop, gun shop, town swimming pool, log sauna, weights gym, red light nightclub, red light house, town bakery, street butcher, flower shop, town post office, old schoolroom, town chapel, radio studio, street casino, motorbike garage, record shop, town hall, town centre, golden dome mosque, town park, slide and seesaw, duck pond, old bookshop, bus depot gate, bus depot yard, dug-up water main, street with fallen plant, lit traffic gantry, telemetry stop, research cable trench, mooring dolphins, public library, town museum, pet shop, toy shop, tailor shop, shoe shop, town pharmacy, dentist room, pizza kitchen, corner cafe, noodle bar, ice cream parlour, sweet shop, hardware shop, paint shop, television shop, photo studio, art gallery, piano bar, small theatre, jeweller shop, clock shop, pawn shop, newspaper office, print shop, street office, travel agency, taxi office, ticket hall, fire station, undertaker room, animal doctor, day nursery, block of flats, small brewery, fish shop, fighting school, metal workshop, burger bar, sushi bar, fried chicken shop, phone shop, eye doctor, tattoo studio, computer cafe, charity shop, carpet shop, furniture shop, karaoke bar, betting shop, tea room, sports shop, town court, car showroom
 - **ramp:** gun position, concrete watch, road building site, power crossing, ramp foot, ramp rail, brake stop, ramp guard, road menders, mortar pit, sniper steps, radar post, ramp works, ramp traps, mast trailer, recovery tank, roadside phone
 - **bridge:** gun position, concrete watch, valve station, bridge guard, bridge rail, bridge repairs, bridge lights, tank traps, crossfire post, sniper steps, water works, toll house, bridge traps, bridge builders, searchlight post, machine gun nest, old cannon, pile driver, bridge building store, bridge laying tank, steel tank gates, border post, border tower
 - **mouth:** concrete watch, weigh point, mouth guard, mouth lamps, mouth fans, rail portal yard, bunker porch, tank traps, wire and traps, rail works, trapped mouth, tunnel borer, machine gun nest, coal loading, tunnel signal, wagon turntable, pipe train, oil train, loading gauge, tunnel ring yard, drill jumbo, battery engine, air cowls, washing gate, tunnel air tower, tunnel control hut
 - **field:** Tiberium samples, harvester stop, spill barrier, Tiberium pump, Tiberium fence, Tiberium drill, Tiberium extractor, giant crystals, changed tree, washing gate, tank cleaning basin, Tiberium column yard, Tiberium core drill, wash arch by the field, field sensor ring
-- **end:** refugee stop, mortar pit, field hangar, radar post, dropped stores, flak gun, net radar, supply lorry, first aid post, dead tank, dud bomb, climbing wall, helicopter wreck, clock tower square, old cannon, lifeboat station, harbour anchor, sea buoy, fallen walker, town cookhouse, camp bunkhouse, town wash house, roadside tank dock, shell dump, fuel bags, tank transporter, border tower, canopy filling station, broken flyover, burnt tram, tram stopped at its stop, switch yard gantry, cooling pipe rack, loading hopper, hook block stand, bus depot gate, bus depot yard, street with fallen plant, lit traffic gantry, telemetry stop, research cable trench, mooring dolphins, village post office
+- **end:** refugee stop, mortar pit, field hangar, radar post, dropped stores, flak gun, net radar, supply lorry, first aid post, dead tank, dud bomb, climbing wall, helicopter wreck, clock tower square, old cannon, lifeboat station, harbour anchor, sea buoy, fallen walker, town cookhouse, camp bunkhouse, town wash house, roadside tank dock, shell dump, fuel bags, tank transporter, border tower, canopy filling station, broken flyover, burnt tram, tram stopped at its stop, switch yard gantry, cooling pipe rack, loading hopper, hook block stand, town hall, town centre, golden dome mosque, town park, slide and seesaw, duck pond, bus depot gate, bus depot yard, street with fallen plant, lit traffic gantry, telemetry stop, research cable trench, mooring dolphins
 - **tunnel:** tunnel fan, cable run, tunnel rack, tunnel barricade, sandbag wall, pipe joint, water in the tunnel, drum rack bay, Tiberium leak, plank bay, night watch, tunnel lockers, tunnel rubble, gas store, battery bay, server row, drill corner, mending bench, welding place, fire point, tunnel switchboard, tunnel pump, covered load, plant rack, sample store, suit room, boot rack wall, drinks machine, fuse cupboard, air filter, stretcher wait, locked rifles, orders board, miners stove, emergency phone, tunnel cold tanks, tunnel glove box, tunnel laser bench
 - **cavern:** cave store, cave garage, cave pump house, Tiberium cellar, cave power room, cave ammunition, cave lift, cave hospital, cave workshop, last stand, Tiberium dig, specimen lab, cave loader, Tiberium vat, beam laboratory, server row, planning table, sleeping capsules, giant crystals, hammer forge, turning shop, packing line, cave control room, battery engine, welding place, fire point, safety shower, tunnel switchboard, covered load, ring machine, crystal geode, egg nest, plasma core, spin room, plant rack, sample store, suit room, microscope room, hospital ward, operating room, command office, briefing room, signals room, guard room, bag check, weapon store, off duty corner, miners stove, containment hall, laser room, glove box room, cold sample store, computer aisle, round door post, case scanner hall
 - **base:** fuel depot, power corner, tank park, stores yard, guarded store, radio corner, yard rail, trap line, mortar corner, base hangar, water point, lifting bay, bin store, parked scout, lorry park, fuel delivery, camp speakers, alarm tower, distillation unit, gas sphere, cooling tower, refinery flare, lone pylon, transformer bay, tesla yard, pipe crossing, press shop, raised scissor lift, hose cart, fusion ring, robot loader, drone pad, solar tree, engine hoist, track rack, spare turret, tyre bay, welding screens, ammunition trolley, ore bench, valve manifold, knock out drum, oil separator, loading arm, heat exchanger, breaker yard, busbar frame, generator container, turbine rotor, assault wall, climbing ropes, parade stand, field showers, kit drying, dog kennels, monkey bars, tank repair dock, recovery bay, refinery core table
 
 ### Old town (`town`)
 
-- **road:** refugee stop, ruined checkpoint camp, gun position, concrete watch, road block, house building site, road building site, site cabin yard, vehicle garage, filling station, power crossing, goods siding, village green, market row, bus stop square, street corner, water tower yard, scrap corner, harvester stop, tank traps, mortar pit, barricaded street, sniper steps, burnt house, ruined yard, shelled corner, greenhouse row, orchard store, memorial square, playground, back alley, telephone corner, town water works, carpenter yard, news stand, boat yard, water works, dropped stores, plank store, searchlight post, ruined arch, fountain square, supply lorry, first aid post, dud bomb, machine gun nest, old brickworks, digging works, concrete works, boiler yard, end of the line, engine water crane, level crossing, stone yard crane, cable laying, village smithy, clock tower square, stone chapel, old cannon, bandstand green, street kiosk, parked bus, parked car, delivery stop, post box corner, petrol stop, dovecote yard, water mill, lake jetty, boat cradle, garden bridge, corner shop, roller door garage, round stone tower, market hall, village gate, fishing boat ashore, old tram, food cart, cafe tables, garden pergola, garden hedge gate, rope ferry, lifeboat station, harbour anchor, sea buoy, lobster pots, bicycle rack, street scooter, street clock, round flower bed, small railway halt, bottle kiln, cement silos, pile driver, settling tank, truck weighbridge, road drill gang, road rolling, high work lift, tunnel ring yard, drill jumbo, watch cabin, air cowls, brick delivery, winged lion, sundial square, garden lanterns, mast trailer, blast wall, sand revetment, washing gate, town cookhouse, camp bunkhouse, town wash house, castle keep, tank cleaning basin, bridge building store, thrown track, recovery tank, tank transporter, steel tank gates, border post, border tower, roadside phone, lit tram stop, lit news stand, canopy filling station, phone box row, phone boxes and papers, burnt tram, tram stopped at its stop, lit site hoarding, switch yard gantry, hook block stand, bus depot gate, bus depot yard, dug-up water main, lit traffic gantry, telemetry stop, research cable trench, ruined church, church and cloister, breach in the wall, old well house, open air theatre, boat slipway, fish smokehouse, net loft, mooring dolphins, old harbour crane, harbour light, canal lock, village washing place, grain elevator, inn at the crossing, ship inn, pub with a cellar, chapel with pews, village school, doctor's house, village post office, blacksmith's cottage, castle gatehouse, castle great hall
+- **road:** refugee stop, ruined checkpoint camp, gun position, concrete watch, road block, house building site, road building site, site cabin yard, vehicle garage, filling station, power crossing, goods siding, village green, market row, bus stop square, street corner, water tower yard, scrap corner, harvester stop, tank traps, mortar pit, barricaded street, sniper steps, burnt house, ruined yard, shelled corner, greenhouse row, orchard store, memorial square, playground, back alley, telephone corner, town water works, carpenter yard, news stand, boat yard, water works, dropped stores, plank store, searchlight post, ruined arch, fountain square, supply lorry, first aid post, dud bomb, machine gun nest, old brickworks, digging works, concrete works, boiler yard, end of the line, engine water crane, level crossing, stone yard crane, cable laying, village smithy, clock tower square, stone chapel, old cannon, bandstand green, street kiosk, parked bus, parked car, delivery stop, post box corner, petrol stop, dovecote yard, water mill, lake jetty, boat cradle, garden bridge, corner shop, roller door garage, round stone tower, market hall, village gate, fishing boat ashore, old tram, food cart, cafe tables, garden pergola, garden hedge gate, rope ferry, lifeboat station, harbour anchor, sea buoy, lobster pots, bicycle rack, street scooter, street clock, round flower bed, small railway halt, bottle kiln, cement silos, pile driver, settling tank, truck weighbridge, road drill gang, road rolling, high work lift, tunnel ring yard, drill jumbo, watch cabin, air cowls, brick delivery, winged lion, sundial square, garden lanterns, mast trailer, blast wall, sand revetment, washing gate, town cookhouse, camp bunkhouse, town wash house, castle keep, tank cleaning basin, bridge building store, thrown track, recovery tank, tank transporter, steel tank gates, border post, border tower, roadside phone, lit tram stop, lit news stand, canopy filling station, phone box row, phone boxes and papers, burnt tram, tram stopped at its stop, lit site hoarding, switch yard gantry, hook block stand, all-night diner, food shop, self-service laundrette, small cinema, street police station, corner bank, station hotel, barber shop, gun shop, town swimming pool, log sauna, weights gym, town bakery, street butcher, flower shop, radio studio, street casino, motorbike garage, record shop, town hall, town centre, golden dome mosque, town park, slide and seesaw, duck pond, old bookshop, bus depot gate, bus depot yard, dug-up water main, lit traffic gantry, telemetry stop, research cable trench, ruined church, church and cloister, breach in the wall, old well house, open air theatre, boat slipway, fish smokehouse, net loft, mooring dolphins, old harbour crane, harbour light, canal lock, village washing place, grain elevator, inn at the crossing, ship inn, pub with a cellar, chapel with pews, village school, doctor's house, village post office, blacksmith's cottage, castle gatehouse, castle great hall, public library, town museum, pet shop, toy shop, tailor shop, shoe shop, town pharmacy, dentist room, pizza kitchen, corner cafe, noodle bar, ice cream parlour, sweet shop, hardware shop, paint shop, television shop, photo studio, art gallery, piano bar, small theatre, jeweller shop, clock shop, pawn shop, newspaper office, print shop, street office, travel agency, taxi office, ticket hall, fire station, undertaker room, animal doctor, day nursery, small brewery, fish shop, fighting school, metal workshop, burger bar, sushi bar, fried chicken shop, phone shop, eye doctor, tattoo studio, computer cafe, charity shop, carpet shop, furniture shop, karaoke bar, betting shop, tea room, sports shop, town court, car showroom
 - **ramp:** gun position, concrete watch, road building site, power crossing, ramp foot, ramp rail, held-up bank, road menders, mortar pit, sniper steps, ramp works, old wall, round stone tower, mast trailer, recovery tank, roadside phone
 - **bridge:** gun position, concrete watch, road block, bridge guard, bridge rail, bridge repairs, ferry stores, tank traps, sniper steps, boat yard, water works, toll house, bridge builders, searchlight post, machine gun nest, old cannon, round stone tower, pile driver, garden lanterns, bridge building store, steel tank gates, border post, border tower, canal lock
 - **mouth:** concrete watch, mouth guard, mouth lamps, rail portal yard, smugglers door, tank traps, trapped mouth, village tunnel, machine gun nest, tunnel signal, engine water crane, loading gauge, tunnel ring yard, drill jumbo, battery engine, air cowls, washing gate, tunnel air tower, tunnel control hut
 - **field:** Tiberium samples, harvester stop, spill barrier, Tiberium drill, overgrown greenhouse, washing gate, tank cleaning basin, Tiberium core drill, wash arch by the field
-- **end:** refugee stop, mortar pit, burnt house, boat yard, dropped stores, ruined arch, supply lorry, first aid post, dud bomb, clock tower square, stone chapel, old cannon, bandstand green, dovecote yard, water mill, lake jetty, boat cradle, garden bridge, round stone tower, market hall, fishing boat ashore, garden pergola, rope ferry, lifeboat station, harbour anchor, sea buoy, lobster pots, round flower bed, winged lion, town cookhouse, camp bunkhouse, town wash house, castle keep, tank transporter, border tower, canopy filling station, burnt tram, tram stopped at its stop, switch yard gantry, hook block stand, bus depot gate, bus depot yard, lit traffic gantry, telemetry stop, research cable trench, ruined church, church and cloister, breach in the wall, old well house, open air theatre, boat slipway, fish smokehouse, net loft, mooring dolphins, old harbour crane, harbour light, fishing hamlet, grain elevator, pub with a cellar, chapel with pews, village school, doctor's house, village post office, blacksmith's cottage, castle gatehouse, castle great hall
+- **end:** refugee stop, mortar pit, burnt house, boat yard, dropped stores, ruined arch, supply lorry, first aid post, dud bomb, clock tower square, stone chapel, old cannon, bandstand green, dovecote yard, water mill, lake jetty, boat cradle, garden bridge, round stone tower, market hall, fishing boat ashore, garden pergola, rope ferry, lifeboat station, harbour anchor, sea buoy, lobster pots, round flower bed, winged lion, town cookhouse, camp bunkhouse, town wash house, castle keep, tank transporter, border tower, canopy filling station, burnt tram, tram stopped at its stop, switch yard gantry, hook block stand, town hall, town centre, golden dome mosque, town park, slide and seesaw, duck pond, bus depot gate, bus depot yard, lit traffic gantry, telemetry stop, research cable trench, ruined church, church and cloister, breach in the wall, old well house, open air theatre, boat slipway, fish smokehouse, net loft, mooring dolphins, old harbour crane, harbour light, fishing hamlet, grain elevator, pub with a cellar, chapel with pews, village school, doctor's house, village post office, blacksmith's cottage, castle gatehouse, castle great hall
 - **tunnel:** tunnel fan, cable run, tunnel rack, tunnel barricade, sandbag wall, pipe joint, water in the tunnel, Tiberium leak, plank bay, night watch, tunnel rubble, gas store, battery bay, drill corner, mending bench, welding place, fire point, tunnel switchboard, tunnel pump, covered load, boot rack wall, drinks machine, fuse cupboard, air filter, stretcher wait, locked rifles, orders board, miners stove, emergency phone
 - **cavern:** cave store, Tiberium cellar, smugglers cave, cave hospital, boat cave, mushroom farm, Tiberium dig, cave loader, Tiberium vat, hammer forge, turning shop, packing line, cave control room, battery engine, welding place, fire point, safety shower, tunnel switchboard, covered load, hospital ward, operating room, command office, briefing room, signals room, guard room, bag check, weapon store, off duty corner, miners stove
 - **base:** fuel depot, power corner, barracks square, stores yard, mortar corner, memorial yard, water point, bin store, parked scout, lorry park, fuel delivery, camp speakers, alarm tower, lone pylon, solar tree
 
 ### Village and hills (`village`)
 
-- **road:** field kitchen, forest camp, refugee stop, gun position, lookout post, road block, house building site, road building site, pit head, power crossing, timber landing, saw yard, farmyard, wind pump field, hay field, village green, market row, water tower yard, harvester stop, tank traps, old defence line, mortar pit, burnt house, ruined yard, ruined farm, well of the lost village, hen yard, bee garden, greenhouse row, hay trailer, cattle stop, orchard store, memorial square, playground, town water works, carpenter yard, boat yard, fishing camp, water works, dropped stores, spoil heaps, field gun post, ruined arch, lakeside lighthouse, old windmill, shell stack, supply lorry, first aid post, ground works, dud bomb, machine gun nest, hidden lorry, shooting range, pontoon park, mine smelter, digging works, concrete works, pit cage, works engine, end of the line, engine water crane, level crossing, cable laying, old catapult, giant crossbow, village smithy, camp cauldron, clock tower square, stone chapel, old cannon, bandstand green, parked bus, parked car, delivery stop, post box corner, petrol stop, big red barn, tractor yard, plough corner, round haystacks, dovecote yard, water mill, lake jetty, boat cradle, fish racks, garden bridge, storm tree, axe and stump, giant mushrooms, thatched cottage, corner shop, roller door garage, stilt cabin, log cabin, round stone tower, market hall, covered bridge, village gate, fishing boat ashore, combine harvester, horse stable, tree house, food cart, cafe tables, garden pergola, garden hedge gate, grape vines, hay wagon, sheep pen, pig sty, field sprayer, rope ferry, lifeboat station, harbour anchor, sea buoy, lobster pots, bicycle rack, street scooter, milk stand, street clock, orchard picking, round flower bed, small railway halt, bottle kiln, pile driver, settling tank, truck weighbridge, tipped ore wagon, road drill gang, road rolling, tunnel ring yard, drill jumbo, gold sluice, watch cabin, rail trolley, air cowls, brick delivery, siege tower, log wall, sundial square, ram at the gate, garden lanterns, hanging cage, mast trailer, blast wall, sand revetment, washing gate, farm cookhouse, timber bunkhouse, town wash house, castle keep, bridge building store, dug in tank, thrown track, recovery tank, mine roller tank, tank transporter, dummy tank, steel tank gates, border post, border tower, dug-up water main, honey stand, broken aqueduct, shot down watch tower, ruined church, church and cloister, breach in the wall, dry stream bridge, old well house, stone thrower, siege shields, boat slipway, fish smokehouse, net loft, old harbour crane, harbour light, canal lock, stream ford, village washing place, cider yard, grain elevator, sheep dip, threshing barn, cart shed, granary on stones, harvest yard, inn at the crossing, ship inn, pub with a cellar, chapel with pews, village school, doctor's house, village post office, blacksmith's cottage, castle gatehouse, castle great hall
+- **road:** field kitchen, forest camp, refugee stop, gun position, lookout post, road block, house building site, road building site, pit head, power crossing, timber landing, saw yard, farmyard, wind pump field, hay field, village green, market row, water tower yard, harvester stop, tank traps, old defence line, mortar pit, burnt house, ruined yard, ruined farm, well of the lost village, hen yard, bee garden, greenhouse row, hay trailer, cattle stop, orchard store, memorial square, playground, town water works, carpenter yard, boat yard, fishing camp, water works, dropped stores, spoil heaps, field gun post, ruined arch, lakeside lighthouse, old windmill, shell stack, supply lorry, first aid post, ground works, dud bomb, machine gun nest, hidden lorry, shooting range, pontoon park, mine smelter, digging works, concrete works, pit cage, works engine, end of the line, engine water crane, level crossing, cable laying, old catapult, giant crossbow, village smithy, camp cauldron, clock tower square, stone chapel, old cannon, bandstand green, parked bus, parked car, delivery stop, post box corner, petrol stop, big red barn, tractor yard, plough corner, round haystacks, dovecote yard, water mill, lake jetty, boat cradle, fish racks, garden bridge, storm tree, axe and stump, giant mushrooms, thatched cottage, corner shop, roller door garage, stilt cabin, log cabin, round stone tower, market hall, covered bridge, village gate, fishing boat ashore, combine harvester, horse stable, tree house, food cart, cafe tables, garden pergola, garden hedge gate, grape vines, hay wagon, sheep pen, pig sty, field sprayer, rope ferry, lifeboat station, harbour anchor, sea buoy, lobster pots, bicycle rack, street scooter, milk stand, street clock, orchard picking, round flower bed, small railway halt, bottle kiln, pile driver, settling tank, truck weighbridge, tipped ore wagon, road drill gang, road rolling, tunnel ring yard, drill jumbo, gold sluice, watch cabin, rail trolley, air cowls, brick delivery, siege tower, log wall, sundial square, ram at the gate, garden lanterns, hanging cage, mast trailer, blast wall, sand revetment, washing gate, farm cookhouse, timber bunkhouse, town wash house, castle keep, bridge building store, dug in tank, thrown track, recovery tank, mine roller tank, tank transporter, dummy tank, steel tank gates, border post, border tower, slide and seesaw, duck pond, dug-up water main, honey stand, broken aqueduct, shot down watch tower, ruined church, church and cloister, breach in the wall, dry stream bridge, old well house, stone thrower, siege shields, boat slipway, fish smokehouse, net loft, old harbour crane, harbour light, canal lock, stream ford, village washing place, cider yard, grain elevator, sheep dip, threshing barn, cart shed, granary on stones, harvest yard, inn at the crossing, ship inn, pub with a cellar, chapel with pews, village school, doctor's house, village post office, blacksmith's cottage, castle gatehouse, castle great hall
 - **ramp:** gun position, lookout post, road building site, power crossing, timber landing, ramp foot, held-up bank, road menders, timber chute, rockfall works, old defence line, mortar pit, cattle stop, old wall, giant crossbow, storm tree, round stone tower, grape vines, mast trailer, recovery tank
 - **bridge:** gun position, lookout post, road block, bridge rail, ferry stores, tank traps, old defence line, boat yard, fishing camp, water works, toll house, machine gun nest, pontoon park, old cannon, round stone tower, pile driver, garden lanterns, bridge building store, steel tank gates, border post, border tower, canal lock, stream ford
 - **mouth:** pit head, mouth lamps, mine mouth stores, rockfall works, smugglers door, tank traps, spoil heaps, dug earth, village tunnel, machine gun nest, mine smelter, pit cage, works engine, tunnel signal, engine water crane, tipped ore wagon, loading gauge, tunnel ring yard, drill jumbo, battery engine, rail trolley, air cowls, washing gate
 - **field:** Tiberium samples, harvester stop, overgrown greenhouse, giant mushrooms, washing gate
-- **end:** field kitchen, forest camp, refugee stop, lookout post, mortar pit, burnt house, ruined farm, well of the lost village, boat yard, fishing camp, dropped stores, field gun post, ruined arch, lakeside lighthouse, old windmill, shell stack, supply lorry, first aid post, dud bomb, hidden lorry, shooting range, old catapult, camp cauldron, clock tower square, stone chapel, old cannon, bandstand green, big red barn, tractor yard, plough corner, round haystacks, dovecote yard, water mill, lake jetty, boat cradle, fish racks, garden bridge, storm tree, axe and stump, giant mushrooms, thatched cottage, stilt cabin, log cabin, round stone tower, market hall, covered bridge, fishing boat ashore, combine harvester, horse stable, tree house, garden pergola, hay wagon, sheep pen, pig sty, field sprayer, rope ferry, lifeboat station, harbour anchor, sea buoy, lobster pots, orchard picking, round flower bed, siege tower, log wall, hanging cage, farm cookhouse, timber bunkhouse, town wash house, castle keep, dug in tank, mine roller tank, tank transporter, dummy tank, border tower, honey stand, broken aqueduct, shot down watch tower, ruined church, lost graveyard, church and cloister, breach in the wall, last wall of the castle, dry stream bridge, old well house, stone thrower, siege camp, boat slipway, fish smokehouse, net loft, old harbour crane, harbour light, fishing hamlet, grain elevator, sheep dip, threshing barn, old farm steading, harvest yard, pub with a cellar, chapel with pews, village school, doctor's house, village post office, blacksmith's cottage, castle gatehouse, castle great hall
+- **end:** field kitchen, forest camp, refugee stop, lookout post, mortar pit, burnt house, ruined farm, well of the lost village, boat yard, fishing camp, dropped stores, field gun post, ruined arch, lakeside lighthouse, old windmill, shell stack, supply lorry, first aid post, dud bomb, hidden lorry, shooting range, old catapult, camp cauldron, clock tower square, stone chapel, old cannon, bandstand green, big red barn, tractor yard, plough corner, round haystacks, dovecote yard, water mill, lake jetty, boat cradle, fish racks, garden bridge, storm tree, axe and stump, giant mushrooms, thatched cottage, stilt cabin, log cabin, round stone tower, market hall, covered bridge, fishing boat ashore, combine harvester, horse stable, tree house, garden pergola, hay wagon, sheep pen, pig sty, field sprayer, rope ferry, lifeboat station, harbour anchor, sea buoy, lobster pots, orchard picking, round flower bed, siege tower, log wall, hanging cage, farm cookhouse, timber bunkhouse, town wash house, castle keep, dug in tank, mine roller tank, tank transporter, dummy tank, border tower, slide and seesaw, duck pond, honey stand, broken aqueduct, shot down watch tower, ruined church, lost graveyard, church and cloister, breach in the wall, last wall of the castle, dry stream bridge, old well house, stone thrower, siege camp, boat slipway, fish smokehouse, net loft, old harbour crane, harbour light, fishing hamlet, grain elevator, sheep dip, threshing barn, old farm steading, harvest yard, pub with a cellar, chapel with pews, village school, doctor's house, village post office, blacksmith's cottage, castle gatehouse, castle great hall
 - **tunnel:** tunnel rack, drill point, ore tubs, pit props, tunnel barricade, sandbag wall, Tiberium leak, plank bay, night watch, tunnel rubble, battery bay, drill corner, mending bench, welding place, fire point, tunnel switchboard, tunnel pump, covered load, boot rack wall, drinks machine, fuse cupboard, air filter, stretcher wait, locked rifles, orders board, miners stove, emergency phone
 - **cavern:** ore works, cave store, hidden camp, Tiberium cellar, smugglers cave, boat cave, mushroom farm, Tiberium dig, cave loader, Tiberium vat, hammer forge, turning shop, packing line, cave control room, battery engine, welding place, fire point, safety shower, tunnel switchboard, covered load, hospital ward, operating room, command office, briefing room, signals room, guard room, bag check, weapon store, off duty corner, miners stove
 - **base:** fuel depot, barracks square, camp washing place, memorial yard, timber yard, water point, parked scout, lorry park, fuel delivery, camp speakers, alarm tower, lone pylon
@@ -366,8 +366,42 @@ Checked for every scene, also the ones you write.
 | broken flyover | a high road that came down, a work light where they searched | a city after the shelling | road, end | open or crossing or end | city | 13 x 8 m | burnt tram, street with fallen plant |
 | burnt tram | a burnt-out tram, warning lamps at both ends | a street that was fought over | road, end | street or crossing or end | city, town | 12 x 4 m | lit tram stop, broken flyover |
 | tram stopped at its stop | the tram burnt just behind its own stop | a main street after the fighting | road, end | street or open | city, town | 12 x 11 m | lit news stand |
-| neon bar front | half the wall is gone, the neon still says open | a ruined shopping street | road | street or crossing | city | 9 x 4 m | phone box row, street with fallen plant |
-| neon corner | a bar with its sign on, a phone box row beside it | the last lit corner of a street | road | street or crossing | city | 15 x 4 m | burnt tram |
+| neon bar front | the door stands open under the neon; glass each side, tables and a bar inside | a ruined shopping street | road | street or crossing | city | 9 x 8 m | phone box row, street with fallen plant |
+| neon corner | a bar with its sign on, a phone box row beside it | the last lit corner of a street | road | street or crossing | city | 16 x 8 m | burnt tram |
+| all-night diner | a diner you can walk into: red booths by the glass, a counter with stools, the grill behind it | a main street or a stop on a long road | road | street or crossing | city, town | 9 x 8 m | neon bar front, canopy filling station |
+| food shop | a shop you can walk into: full shelves, cold cases, a till by the door | the corner everybody walks to | road | street or crossing | city, town | 9 x 8 m | phone box row, self-service laundrette |
+| self-service laundrette | a laundrette you can walk into: a row of washers, dryers two high, a bench to wait on | a back street between blocks of flats | road | street | city, town | 9 x 8 m | food shop, back alley |
+| games arcade | an arcade you can walk into: ten lit machines and a pool table | a street that never slept | road | street or crossing | city | 9 x 8 m | neon bar front |
+| bar and arcade | two open doors side by side under neon: a bar and a games arcade | the street people went to at night | road | street | city | 21 x 8 m | all-night diner |
+| small cinema | a cinema you can walk into: red seats, a bright screen, popcorn by the door | a square people came to in the evening | road | street or crossing | city, town | 9 x 8 m | all-night diner |
+| street police station | a police station you can walk into: a desk, files, and a cell with its gate open | a street with trouble | road | street or crossing | city, town | 9 x 8 m | corner bank |
+| corner bank | a bank you can walk into: tellers behind glass and an open vault with gold | the corner of a main street | road | street or crossing | city, town | 9 x 8 m | street police station |
+| street clinic | a clinic you can walk into: a desk, waiting chairs, two beds and a curtain | a street near the fighting | road | street or crossing | city | 9 x 8 m | food shop |
+| station hotel | a hotel lobby you can walk into: a desk with keys, sofas, a lift | a square or a street by the station | road | street or crossing | city, town | 9 x 8 m | small cinema |
+| barber shop | a barber you can walk into: three chairs before the mirrors, a striped pole outside | a side street | road | street or crossing | city, town | 9 x 8 m | food shop |
+| gun shop | a gun shop you can walk into: rifles on the wall, pistols under glass | a street where people stopped trusting the police | road | street or crossing | city, town, desert | 9 x 8 m | street police station |
+| town swimming pool | a pool you can walk into and wade through: lanes, a guard's chair, loungers | a town with a school and a park | road | street or crossing | city, town | 9 x 8 m | log sauna |
+| log sauna | a sauna you can walk into: wooden steps, a stove with hot stones, a cold barrel | a cold country, or behind the swimming pool | road | street or crossing | snow, city, town | 9 x 8 m | town swimming pool |
+| weights gym | a gym you can walk into: running belts, weights, a punch bag | a city street, or beside a barracks | road | street or crossing | city, town | 9 x 8 m | street clinic |
+| red light nightclub | a nightclub you can walk into: a red dance floor, big speakers, a small bar | a street that never slept | road | street or crossing | city | 9 x 8 m | neon bar front |
+| red light house | a house you can walk into: red lamps, velvet sofas, heavy curtains, three closed doors | the red-light street of a city | road | street or crossing | city | 9 x 8 m | red light nightclub |
+| town bakery | a bakery you can walk into: a brick oven alight, shelves of bread, two tables | a corner of an old town | road | street or crossing | city, town | 9 x 8 m | street butcher |
+| street butcher | a butcher you can walk into: meat on hooks, a block with a cleaver, a cold case | a market street | road | street or crossing | city, town | 9 x 8 m | town bakery |
+| flower shop | a flower shop you can walk into: buckets of flowers, hanging baskets | a street by a park or a church | road | street or crossing | city, town | 9 x 8 m | town chapel |
+| town post office | a post office you can walk into: counters behind glass, letters in pigeon holes, sacks of mail | a square or a main street | road | street or crossing | city | 9 x 8 m | corner bank |
+| old schoolroom | a schoolroom you can walk into: desks before a blackboard, a map, a globe | near houses and a park | road | street or crossing | city | 9 x 8 m | old bookshop |
+| town chapel | a chapel you can walk into: pews, candles, windows of coloured glass | a quiet corner of a town, or beside graves | road | street or crossing | city | 9 x 8 m | flower shop |
+| radio studio | a radio station you can walk into: a mixing desk, a microphone, turntables, records | a city street under a tall mast | road | street or crossing | city, town | 9 x 8 m | record shop |
+| street casino | a casino you can walk into: slot machines, a card table, a wheel | a bright street of a city at night | road | street or crossing | city, town | 9 x 8 m | red light nightclub |
+| motorbike garage | a garage you can walk into: a motorbike on its stand, tools on the wall, tyres | a side street, or a road out of town | road | street or crossing | city, town | 9 x 8 m | record shop |
+| record shop | a record shop you can walk into: boxes of records, guitars on the wall | a street with a club and a bar | road | street or crossing | city, town | 9 x 8 m | radio studio |
+| town hall | a town hall you can walk into: a desk, a council table, flags, and a clock tower over it | the main square of a town | road, end | street or crossing or open | city, town | 13 x 10 m | fountain square |
+| town centre | the main square: a fountain between two benches, the town hall with its clock tower behind it | where the streets of a town meet | road, end | street or crossing or open | city, town | 16 x 18 m | market row, post box corner |
+| golden dome mosque | a mosque you can walk into: a golden dome, a minaret, a red carpet, a ring of lamps | a quiet corner of a town, with a yard before it | road, end | street or crossing or open | city, town, desert | 12 x 10 m | fountain square |
+| town park | a park: its gate, a pond with ducks, a broad tree with a round bench, a bandstand | between the houses of a town | road, end | street or crossing or open | city, town, grass | 17 x 18 m | playground |
+| slide and seesaw | a slide and a seesaw, with a bench under a broad tree | a park, or behind houses | road, end | street or crossing or open | city, town, grass, village | 6 x 10 m | town park |
+| duck pond | a round pond with ducks, reeds and lilies, two benches beside it | a park or a village green | road, end | street or crossing or open | city, town, grass, village | 8 x 8 m | town park |
+| old bookshop | a bookshop you can walk into: shelves to the ceiling, a reading chair | an old street by a school | road | street or crossing | city, town | 9 x 8 m | barber shop |
 | bus depot gate | a lit sign with a clock and the times of the buses | the way into a depot | road, end | street or crossing | city, town | 6 x 2 m | canopy filling station, parked bus |
 | bus depot yard | the sign in front, a bus behind it | a depot at the edge of town | road, end | street or open or end | city, town | 11 x 7 m | canopy filling station |
 | street with fallen plant | a cooling plant that fell off a roof, with a piece of the roof under it | below a tall building that was hit | road, end | street or end | city | 9 x 6 m | neon bar front, broken flyover |
@@ -379,10 +413,64 @@ Checked for every scene, also the ones you write.
 | chapel with pews | a chapel you can walk into: pews, an altar with candles, coloured windows and a bell over the door | a village or a quiet hill above it | road, end | street or farm or height | village, grass, town | 10 x 12 m | old wall |
 | village school | one school room you can walk into: desks before the blackboard, coats on their hooks, a bell on the roof | a village, a little way back from the road | road, end | street or farm or crossing | village, town, grass, snow | 12 x 11 m | playground, doctor's house |
 | doctor's house | a white house with a waiting room and a practice behind it: couch, medicines, scales; two doors | near the middle of a village or a small town | road, end | street or crossing or farm | village, town, snow | 12 x 11 m | village school |
-| village post office | a post office you can walk into: a counter with brass bars, pigeon holes, parcels, a letter box outside | the main street | road, end | street or crossing | village, town, city, snow | 12 x 11 m | post box corner, pub with a cellar |
+| village post office | a post office you can walk into: a counter with brass bars, pigeon holes, parcels, a letter box outside | the main street | road, end | street or crossing | village, town, snow | 12 x 11 m | post box corner, pub with a cellar |
 | blacksmith's cottage | a thatched cottage with the smith's open workshop beside it: forge, anvil, bed and hearth | the edge of a village, where carts and horses pass | road, end | street or farm or crossing | village, grass, town | 13 x 11 m | horse stable |
 | castle gatehouse | a gatehouse people walk through, with guard room, stairs, a drop gate and holes over the passage; too narrow for a tank, so it stands beside the road | the way into a castle | road, end | guard or height or crossing or farm | grass, village, town | 13 x 9 m | castle keep, castle great hall |
 | castle great hall | a hall you can walk into: a long laid table, a great hearth, high seats and a gallery with stairs | inside the walls of a castle | road, end | height or farm or guard or crossing | grass, village, town | 11 x 12 m | castle gatehouse, castle keep |
+| public library | a public library you can walk into: tall shelves, a reading table and a desk | a square, or a street by a school | road | street or crossing | city, town | 9 x 8 m | - |
+| town museum | a town museum you can walk into: a bust, a vase, a crystal under glass and old paintings | a square with a statue or a fountain | road | street or crossing | city, town | 9 x 8 m | - |
+| pet shop | a pet shop you can walk into: cages, a tank of fish, sacks of feed | a street with small shops | road | street or crossing | city, town | 9 x 8 m | - |
+| toy shop | a toy shop you can walk into: bears, a rocking horse, shelves of boxes | a street with a cinema or a square | road | street or crossing | city, town | 9 x 8 m | - |
+| tailor shop | a tailor shop you can walk into: coats on a rail, two dummies, a mirror and cloth | a side street in a town | road | street or crossing | city, town | 9 x 8 m | - |
+| shoe shop | a shoe shop you can walk into: shelves of boots and shoes, a bench to try them on | a shopping street | road | street or crossing | city, town | 9 x 8 m | - |
+| town pharmacy | a town pharmacy you can walk into: jars to the ceiling and a long counter | a street by a clinic | road | street or crossing | city, town | 9 x 8 m | - |
+| dentist room | a dentist room you can walk into: two chairs under their lamps, a sink, seats to wait on | a street with offices | road | street or crossing | city, town | 9 x 8 m | - |
+| pizza kitchen | a pizza kitchen you can walk into: a brick oven alight, tables and flour | a street with a cinema and a club | road | street or crossing | city, town | 9 x 8 m | - |
+| corner cafe | a corner cafe you can walk into: small tables, a cake counter, a red sofa | a corner by a square or a station | road | street or crossing | city, town | 9 x 8 m | - |
+| noodle bar | a noodle bar you can walk into: steaming pots behind a long counter with stools | a narrow street of a city at night | road | street or crossing | city, town | 9 x 8 m | - |
+| ice cream parlour | an ice cream parlour you can walk into: a long cold case of ice cream, stools, small tables | a street by a park or the water | road | street or crossing | city, town | 9 x 8 m | - |
+| sweet shop | a sweet shop you can walk into: jars of sweets on every wall | a street by a school | road | street or crossing | city, town | 9 x 8 m | - |
+| hardware shop | a hardware shop you can walk into: a bench of tools, crates, barrels of nails | a street near a building site | road | street or crossing | city, town, desert | 9 x 8 m | - |
+| paint shop | a paint shop you can walk into: tins of every colour and a table to mix them | a side street near a building site | road | street or crossing | city, town | 9 x 8 m | - |
+| television shop | a television shop you can walk into: rows of screens, all of them on | a bright shopping street | road | street or crossing | city, town | 9 x 8 m | - |
+| photo studio | a photo studio you can walk into: a camera on its legs before a cloth, lamps, prints on the wall | a street with offices and shops | road | street or crossing | city, town | 9 x 8 m | - |
+| art gallery | an art gallery you can walk into: paintings on white walls, two easels, a bust | a quiet street of old houses | road | street or crossing | city, town | 9 x 8 m | - |
+| piano bar | a piano bar you can walk into: a piano, small tables, red curtains | a street with a theatre or a hotel | road | street or crossing | city, town | 9 x 8 m | - |
+| small theatre | a small theatre you can walk into: a stage with red curtains and rows of seats | a square people came to in the evening | road | street or crossing | city, town | 9 x 8 m | - |
+| jeweller shop | a jeweller shop you can walk into: gold under glass, a safe behind the counter | the best street of a city | road | street or crossing | city, town | 9 x 8 m | - |
+| clock shop | a clock shop you can walk into: tall clocks and wall clocks, all at the same hour | an old street | road | street or crossing | city, town | 9 x 8 m | - |
+| pawn shop | a pawn shop you can walk into: a tall clock, a rocking horse, old things people gave up | a poor street of a city | road | street or crossing | city, town | 9 x 8 m | - |
+| newspaper office | a newspaper office you can walk into: desks with screens, papers in bales, a wall of notes | a city street with offices | road | street or crossing | city, town | 9 x 8 m | - |
+| print shop | a print shop you can walk into: two presses, bales of paper, prints drying | a street of workshops | road | street or crossing | city, town | 9 x 8 m | - |
+| street office | a street office you can walk into: desks, files, a map and a sofa | a city street, over the shops | road | street or crossing | city, town | 9 x 8 m | - |
+| travel agency | a travel agency you can walk into: a big map, posters of far places, two desks | a street by the station | road | street or crossing | city, town | 9 x 8 m | - |
+| taxi office | a taxi office you can walk into: a radio desk, a street map, a sofa for the drivers | a corner by a station or a club | road | street or crossing | city, town | 9 x 8 m | - |
+| ticket hall | a ticket hall you can walk into: ticket windows, a big clock, benches | beside a railway or a tram line | road | street or crossing | city, town | 9 x 8 m | - |
+| fire station | a fire station you can walk into: coats and helmets on hooks, hoses, a pole from upstairs | a wide street near the middle of a city | road | street or crossing | city, town | 9 x 8 m | - |
+| undertaker room | an undertaker room you can walk into: two coffins, tall lamps, heavy curtains | a street by a chapel or a graveyard | road | street or crossing | city, town | 9 x 8 m | - |
+| animal doctor | an animal doctor you can walk into: cages, a steel table, a shelf of jars | a street by a park, or a farm road | road | street or crossing | city, town | 9 x 8 m | - |
+| day nursery | a day nursery you can walk into: cots, toys on a rug, a rocking horse | a quiet street with houses | road | street or crossing | city, town | 9 x 8 m | - |
+| block of flats | a block of flats you can walk into: post boxes, a bench and a lift | a city street | road | street or crossing | city | 9 x 8 m | - |
+| small brewery | a small brewery you can walk into: two tall copper vats, barrels and a tasting bar | a street by a pub or the water | road | street or crossing | city, town | 9 x 8 m | - |
+| fish shop | a fish shop you can walk into: fish on ice, a tank, barrels | a street by a harbour or a market | road | street or crossing | city, town | 9 x 8 m | - |
+| fighting school | a fighting school you can walk into: a red mat, punch bags and lockers | an upper street of a city | road | street or crossing | city, town | 9 x 8 m | - |
+| metal workshop | a metal workshop you can walk into: lathes, a bench of tools, crates | a street of workshops, or behind a factory | road | street or crossing | city, town, desert | 9 x 8 m | - |
+| burger bar | a burger bar you can walk into: a hot plate, a counter and red benches | a corner by a car park or a cinema | road | street or crossing | city, town | 9 x 8 m | - |
+| sushi bar | a sushi bar you can walk into: a long counter, stools and fish on ice | a lane with lights at night | road | street or crossing | city, town | 9 x 8 m | - |
+| fried chicken shop | a fried chicken shop you can walk into: fryers, a hot counter and high stools | a busy street that is open late | road | street or crossing | city, town | 9 x 8 m | - |
+| phone shop | a phone shop you can walk into: glass counters and lit screens | a shopping street | road | street or crossing | city, town | 9 x 8 m | - |
+| eye doctor | an eye doctor you can walk into: a test chart, a big chair and shelves of glasses | a street with a chemist | road | street or crossing | city, town | 9 x 8 m | - |
+| tattoo studio | a tattoo studio you can walk into: a reclining chair, drawings on the wall and a lamp | a street of bars | road | street or crossing | city, town | 9 x 8 m | - |
+| computer cafe | a computer cafe you can walk into: two rows of screens and a coffee counter | a side street near a school | road | street or crossing | city, town | 9 x 8 m | - |
+| charity shop | a charity shop you can walk into: second-hand coats, books and old lamps | a quiet shopping street | road | street or crossing | city, town | 9 x 8 m | - |
+| carpet shop | a carpet shop you can walk into: rolls and rugs laid out | a market street | road | street or crossing | city, town | 9 x 8 m | - |
+| furniture shop | a furniture shop you can walk into: sofas, beds and tall clocks for sale | a wide shopping street | road | street or crossing | city, town | 9 x 8 m | - |
+| karaoke bar | a karaoke bar you can walk into: a small stage, a big screen and sofas | a street of bars | road | street or crossing | city, town | 9 x 8 m | - |
+| betting shop | a betting shop you can walk into: screens with the races and a pay desk | a street with a pub | road | street or crossing | city, town | 9 x 8 m | - |
+| tea room | a tea room you can walk into: round tables, a cake counter and a tall clock | a square or a street by a park | road | street or crossing | city, town | 9 x 8 m | - |
+| sports shop | a sports shop you can walk into: shoes, track suits and a punch bag | a shopping street or by a gym | road | street or crossing | city, town | 9 x 8 m | - |
+| town court | a town court you can walk into: the bench of the judge and rows of seats | a square beside the town hall | road | street or crossing | city, town | 9 x 8 m | - |
+| car showroom | a car showroom you can walk into: a shining car, a desk and keys | a wide road by a petrol station | road | street or crossing | city, town | 9 x 8 m | - |
 
 ### Ramp
 
@@ -988,10 +1076,111 @@ Checked for every scene, also the ones you write.
 - `rl-coolpipes` Cooling pipes with gauges and valves: beside a power station, a dock or a works hall
 - `rl-hopperbelt` Loading hopper on legs with its belt: a quay, a works or a quarry
 - `rl-hookblock` Crane hook block on its stand: a harbour quay, a shipyard or a crane under repair
-- `rl-neonshop` Shot-up shop front, the neon still on: a street of a ruined city at night
+- `rl-neonshop` Bar with a neon sign: door open, glass each side, tables and a bar inside: a street of a ruined city at night
 - `rl-busdepot` Bus depot sign, clock and waiting board: the way into a depot or a bus station
 - `rl-mainpit` Burst water main, dug up, with work lights: a street that is closed for repairs
 - `rl-roofplant` Roof-top air plant, fallen in the street: below a tall building that was hit
+- `rl-diner` Diner, booths, counter and grill inside, door open: a city street or a road stop at night
+- `rl-foodshop` Food shop, full shelves, cold cases and a till inside, door open: a city street that still has something to sell
+- `rl-laundrette` Laundrette, washers, dryers and a bench inside, door open: a back street between blocks of flats
+- `rl-arcade` Games arcade, lit machines and a pool table inside, door open: a street that never slept, before the war
+- `rl-cinema` Small cinema, the film still running, door open: a square or a main street that people came to in the evening
+- `rl-police` Police station, desk, files and an open cell inside, door open: a city street with trouble
+- `rl-bank` Bank, tellers behind glass and an open vault, door open: the corner of a main street
+- `rl-clinic` Clinic, desk, waiting chairs and two beds inside, door open: a city street near the fighting
+- `rl-hotel` Hotel lobby, desk with keys, sofas and a lift, door open: a square or a street by the station
+- `rl-barber` Barber, three chairs before the mirrors, door open: a side street in a town
+- `rl-gunshop` Gun shop, rifles on the wall and a glass counter, door open: a street where people stopped trusting the police
+- `rl-swimhall` Swimming pool, water to wade in, door open: a town with a school and a park
+- `rl-sauna` Sauna, hot stones and wooden steps to sit on, door open: a cold country, or a street behind the swimming pool
+- `rl-gym` Gym, weights, running belts and a punch bag inside, door open: a city street, or beside a barracks
+- `rl-nightclub` Nightclub, lit dance floor, big speakers and a small bar, door open: a street that never slept
+- `rl-rouge` House with the red lights, velvet sofas and heavy curtains inside, door open: the red-light street of a city at night
+- `rl-bookshop` Bookshop, shelves to the ceiling and a reading chair, door open: an old street by a school
+- `rl-bakery` Bakery, brick oven alight and shelves of bread, door open: a corner of an old town, near the market
+- `rl-butcher` Butcher, meat on hooks, block and cold case, door open: a market street
+- `rl-flowers` Flower shop, buckets and hanging baskets, door open: a street by a park, a church or a hospital
+- `rl-post` Post office, counters, sorting shelves and sacks of mail, door open: a square or a main street
+- `rl-school` Schoolroom, desks before the blackboard, door open: a town, near houses and a park
+- `rl-citychapel` Chapel, pews, candles and a coloured window, door open: a quiet corner of a town, or beside graves
+- `rl-radio` Radio station, mixing desk, microphones and records, door open: a city street under a tall mast
+- `rl-casino` Casino, card table, wheel and slot machines, door open: a bright street of a city at night
+- `rl-bikegarage` Bike garage, a motorbike on the stand and tools on the wall, door open: a side street, or a road out of town
+- `rl-records` Record shop, boxes of records and guitars on the wall, door open: a street with a club and a bar
+- `rl-publilibrary` Public library, door open: a square, or a street by a school
+- `rl-townmuseum` Town museum, door open: a square with a statue or a fountain
+- `rl-petshop` Pet shop, door open: a street with small shops
+- `rl-toyshop` Toy shop, door open: a street with a cinema or a square
+- `rl-tailorshop` Tailor shop, door open: a side street in a town
+- `rl-shoeshop` Shoe shop, door open: a shopping street
+- `rl-townpharmacy` Town pharmacy, door open: a street by a clinic
+- `rl-dentistroom` Dentist room, door open: a street with offices
+- `rl-pizzakitchen` Pizza kitchen, door open: a street with a cinema and a club
+- `rl-cornercafe` Corner cafe, door open: a corner by a square or a station
+- `rl-noodlebar` Noodle bar, door open: a narrow street of a city at night
+- `rl-icecrparlour` Ice cream parlour, door open: a street by a park or the water
+- `rl-sweetshop` Sweet shop, door open: a street by a school
+- `rl-hardwareshop` Hardware shop, door open: a street near a building site
+- `rl-paintshop` Paint shop, door open: a side street near a building site
+- `rl-televisishop` Television shop, door open: a bright shopping street
+- `rl-photostudio` Photo studio, door open: a street with offices and shops
+- `rl-artgallery` Art gallery, door open: a quiet street of old houses
+- `rl-pianobar` Piano bar, door open: a street with a theatre or a hotel
+- `rl-smalltheatre` Small theatre, door open: a square people came to in the evening
+- `rl-jewellershop` Jeweller shop, door open: the best street of a city
+- `rl-clockshop` Clock shop, door open: an old street
+- `rl-pawnshop` Pawn shop, door open: a poor street of a city
+- `rl-newspaoffice` Newspaper office, door open: a city street with offices
+- `rl-printshop` Print shop, door open: a street of workshops
+- `rl-streetoffice` Street office, door open: a city street, over the shops
+- `rl-travelagency` Travel agency, door open: a street by the station
+- `rl-taxioffice` Taxi office, door open: a corner by a station or a club
+- `rl-tickethall` Ticket hall, door open: beside a railway or a tram line
+- `rl-firestation` Fire station, door open: a wide street near the middle of a city
+- `rl-undertakroom` Undertaker room, door open: a street by a chapel or a graveyard
+- `rl-animaldoctor` Animal doctor, door open: a street by a park, or a farm road
+- `rl-daynursery` Day nursery, door open: a quiet street with houses
+- `rl-blockofflats` Block of flats, door open: a city street
+- `rl-smallbrewery` Small brewery, door open: a street by a pub or the water
+- `rl-fishshop` Fish shop, door open: a street by a harbour or a market
+- `rl-fightischool` Fighting school, door open: an upper street of a city
+- `rl-metaworkshop` Metal workshop, door open: a street of workshops, or behind a factory
+- `rl-burgerbar` Burger bar, door open: a corner by a car park or a cinema
+- `rl-sushibar` Sushi bar, door open: a lane with lights at night
+- `rl-friedchishop` Fried chicken shop, door open: a busy street that is open late
+- `rl-phoneshop` Phone shop, door open: a shopping street
+- `rl-eyedoctor` Eye doctor, door open: a street with a chemist
+- `rl-tattoostudio` Tattoo studio, door open: a street of bars
+- `rl-computercafe` Computer cafe, door open: a side street near a school
+- `rl-charityshop` Charity shop, door open: a quiet shopping street
+- `rl-carpetshop` Carpet shop, door open: a market street
+- `rl-furniturshop` Furniture shop, door open: a wide shopping street
+- `rl-karaokebar` Karaoke bar, door open: a street of bars
+- `rl-bettingshop` Betting shop, door open: a street with a pub
+- `rl-tearoom` Tea room, door open: a square or a street by a park
+- `rl-sportsshop` Sports shop, door open: a shopping street or by a gym
+- `rl-towncourt` Town court, door open: a square beside the town hall
+- `rl-carshowroom` Car showroom, door open: a wide road by a petrol station
+- `rl-townhall` Town hall with a clock tower, doors open: the middle of a town, on the main square
+- `rl-mosque` Mosque with a golden dome and a minaret, open: a quiet corner of a town, with a yard before it
+- `rl-parkgate` Park gate, brick posts and iron rails, open: the way into a park
+- `rl-parkpond` Park pond with ducks and reeds: the middle of a park
+- `rl-parktree` Broad tree with a round bench: a park or a square, for shade
+- `rl-parkslide` Playground slide and seesaw: a park, or behind houses
+- `rl-tower24` Office block, 24 m: along a big street
+- `rl-tower34` Tall office tower, 34 m: along a big street
+- `rl-hoteltower` Tall hotel, 34 m, its name in lights: one in a city: every other tower stays without a name
+- `rl-tower16` Flats over a shop front, 16 m: along a street
+- `rl-halfbuilt` Half-built block: bare floors, a ramp up, steel bars: a building site; players walk in and up
+- `rl-avenuelamp` Tall street light with two arms: the middle or the edge of a wide road
+- `rl-streettree` Street tree in its iron grid: along a pavement or in a park, where many trees stand
+- `rl-quayrail` Railing beside water or a drop, 18 m: along a quay, or beside a road that goes down
+- `rl-trashcan` Street litter bin: on a pavement by a crossing, a bench or a shop
+- `rl-alleybins` Bins and rubbish bags in an alley: behind shops
+- `rl-meter` Two parking meters: beside parked cars
+- `rl-tramwires` Tram pole with its wires: the middle of a street with tram rails
+- `rl-tunnelsign` Road tunnel sign over the way in, with lights: over the start of a road tunnel
+- `rl-cityarch` Arch over the street: the name of the town in lights: where the main street of a town begins
 - `rl-missile` Missile on its launcher trailer: hidden behind a base or at the far end of a road; two crews guard it
 - `rl-fieldgun` Field gun with its shield: on a rise or behind a camp, facing the way the enemy comes
 - `rl-searchlt` Searchlight on a tripod: at a gate, a bridge or a prison: sweeps the way in at night
@@ -1743,9 +1932,10 @@ Checked for every scene, also the ones you write.
 - `rd-hookblock` Crane hook block on its stand, dusty with desert sand: a harbour quay, a shipyard or a crane under repair
 - `rm-hookblock` Crane hook block on its stand, grown over with moss: a harbour quay, a shipyard or a crane under repair
 - `rb-hookblock` Crane hook block on its stand, burnt out: a harbour quay, a shipyard or a crane under repair
-- `rs-neonshop` Shot-up shop front, the neon still on, under snow: a street of a ruined city at night
-- `rd-neonshop` Shot-up shop front, the neon still on, dusty with desert sand: a street of a ruined city at night
-- `rm-neonshop` Shot-up shop front, the neon still on, grown over with moss: a street of a ruined city at night
+- `rs-neonshop` Bar with a neon sign: door open, glass each side, tables and a bar inside, under snow: a street of a ruined city at night
+- `rd-neonshop` Bar with a neon sign: door open, glass each side, tables and a bar inside, dusty with desert sand: a street of a ruined city at night
+- `rm-neonshop` Bar with a neon sign: door open, glass each side, tables and a bar inside, grown over with moss: a street of a ruined city at night
+- `rb-neonshop` Bar with a neon sign: door open, glass each side, tables and a bar inside, burnt out: a street of a ruined city at night
 - `rs-busdepot` Bus depot sign, clock and waiting board, under snow: the way into a depot or a bus station
 - `rd-busdepot` Bus depot sign, clock and waiting board, dusty with desert sand: the way into a depot or a bus station
 - `rm-busdepot` Bus depot sign, clock and waiting board, grown over with moss: the way into a depot or a bus station
@@ -1758,6 +1948,373 @@ Checked for every scene, also the ones you write.
 - `rd-roofplant` Roof-top air plant, fallen in the street, dusty with desert sand: below a tall building that was hit
 - `rm-roofplant` Roof-top air plant, fallen in the street, grown over with moss: below a tall building that was hit
 - `rb-roofplant` Roof-top air plant, fallen in the street, burnt out: below a tall building that was hit
+- `rs-diner` Diner, booths, counter and grill inside, door open, under snow: a city street or a road stop at night
+- `rd-diner` Diner, booths, counter and grill inside, door open, dusty with desert sand: a city street or a road stop at night
+- `rm-diner` Diner, booths, counter and grill inside, door open, grown over with moss: a city street or a road stop at night
+- `rs-foodshop` Food shop, full shelves, cold cases and a till inside, door open, under snow: a city street that still has something to sell
+- `rd-foodshop` Food shop, full shelves, cold cases and a till inside, door open, dusty with desert sand: a city street that still has something to sell
+- `rm-foodshop` Food shop, full shelves, cold cases and a till inside, door open, grown over with moss: a city street that still has something to sell
+- `rs-laundrette` Laundrette, washers, dryers and a bench inside, door open, under snow: a back street between blocks of flats
+- `rd-laundrette` Laundrette, washers, dryers and a bench inside, door open, dusty with desert sand: a back street between blocks of flats
+- `rm-laundrette` Laundrette, washers, dryers and a bench inside, door open, grown over with moss: a back street between blocks of flats
+- `rb-laundrette` Laundrette, washers, dryers and a bench inside, door open, burnt out: a back street between blocks of flats
+- `rs-arcade` Games arcade, lit machines and a pool table inside, door open, under snow: a street that never slept, before the war
+- `rd-arcade` Games arcade, lit machines and a pool table inside, door open, dusty with desert sand: a street that never slept, before the war
+- `rm-arcade` Games arcade, lit machines and a pool table inside, door open, grown over with moss: a street that never slept, before the war
+- `rb-arcade` Games arcade, lit machines and a pool table inside, door open, burnt out: a street that never slept, before the war
+- `rs-cinema` Small cinema, the film still running, door open, under snow: a square or a main street that people came to in the evening
+- `rd-cinema` Small cinema, the film still running, door open, dusty with desert sand: a square or a main street that people came to in the evening
+- `rm-cinema` Small cinema, the film still running, door open, grown over with moss: a square or a main street that people came to in the evening
+- `rb-cinema` Small cinema, the film still running, door open, burnt out: a square or a main street that people came to in the evening
+- `rs-police` Police station, desk, files and an open cell inside, door open, under snow: a city street with trouble
+- `rd-police` Police station, desk, files and an open cell inside, door open, dusty with desert sand: a city street with trouble
+- `rm-police` Police station, desk, files and an open cell inside, door open, grown over with moss: a city street with trouble
+- `rs-bank` Bank, tellers behind glass and an open vault, door open, under snow: the corner of a main street
+- `rd-bank` Bank, tellers behind glass and an open vault, door open, dusty with desert sand: the corner of a main street
+- `rm-bank` Bank, tellers behind glass and an open vault, door open, grown over with moss: the corner of a main street
+- `rs-clinic` Clinic, desk, waiting chairs and two beds inside, door open, under snow: a city street near the fighting
+- `rd-clinic` Clinic, desk, waiting chairs and two beds inside, door open, dusty with desert sand: a city street near the fighting
+- `rm-clinic` Clinic, desk, waiting chairs and two beds inside, door open, grown over with moss: a city street near the fighting
+- `rs-hotel` Hotel lobby, desk with keys, sofas and a lift, door open, under snow: a square or a street by the station
+- `rd-hotel` Hotel lobby, desk with keys, sofas and a lift, door open, dusty with desert sand: a square or a street by the station
+- `rm-hotel` Hotel lobby, desk with keys, sofas and a lift, door open, grown over with moss: a square or a street by the station
+- `rb-hotel` Hotel lobby, desk with keys, sofas and a lift, door open, burnt out: a square or a street by the station
+- `rs-barber` Barber, three chairs before the mirrors, door open, under snow: a side street in a town
+- `rd-barber` Barber, three chairs before the mirrors, door open, dusty with desert sand: a side street in a town
+- `rm-barber` Barber, three chairs before the mirrors, door open, grown over with moss: a side street in a town
+- `rs-gunshop` Gun shop, rifles on the wall and a glass counter, door open, under snow: a street where people stopped trusting the police
+- `rd-gunshop` Gun shop, rifles on the wall and a glass counter, door open, dusty with desert sand: a street where people stopped trusting the police
+- `rm-gunshop` Gun shop, rifles on the wall and a glass counter, door open, grown over with moss: a street where people stopped trusting the police
+- `rb-gunshop` Gun shop, rifles on the wall and a glass counter, door open, burnt out: a street where people stopped trusting the police
+- `rs-swimhall` Swimming pool, water to wade in, door open, under snow: a town with a school and a park
+- `rd-swimhall` Swimming pool, water to wade in, door open, dusty with desert sand: a town with a school and a park
+- `rm-swimhall` Swimming pool, water to wade in, door open, grown over with moss: a town with a school and a park
+- `rs-sauna` Sauna, hot stones and wooden steps to sit on, door open, under snow: a cold country, or a street behind the swimming pool
+- `rd-sauna` Sauna, hot stones and wooden steps to sit on, door open, dusty with desert sand: a cold country, or a street behind the swimming pool
+- `rm-sauna` Sauna, hot stones and wooden steps to sit on, door open, grown over with moss: a cold country, or a street behind the swimming pool
+- `rb-sauna` Sauna, hot stones and wooden steps to sit on, door open, burnt out: a cold country, or a street behind the swimming pool
+- `rs-gym` Gym, weights, running belts and a punch bag inside, door open, under snow: a city street, or beside a barracks
+- `rd-gym` Gym, weights, running belts and a punch bag inside, door open, dusty with desert sand: a city street, or beside a barracks
+- `rm-gym` Gym, weights, running belts and a punch bag inside, door open, grown over with moss: a city street, or beside a barracks
+- `rb-gym` Gym, weights, running belts and a punch bag inside, door open, burnt out: a city street, or beside a barracks
+- `rs-nightclub` Nightclub, lit dance floor, big speakers and a small bar, door open, under snow: a street that never slept
+- `rd-nightclub` Nightclub, lit dance floor, big speakers and a small bar, door open, dusty with desert sand: a street that never slept
+- `rm-nightclub` Nightclub, lit dance floor, big speakers and a small bar, door open, grown over with moss: a street that never slept
+- `rb-nightclub` Nightclub, lit dance floor, big speakers and a small bar, door open, burnt out: a street that never slept
+- `rs-rouge` House with the red lights, velvet sofas and heavy curtains inside, door open, under snow: the red-light street of a city at night
+- `rd-rouge` House with the red lights, velvet sofas and heavy curtains inside, door open, dusty with desert sand: the red-light street of a city at night
+- `rm-rouge` House with the red lights, velvet sofas and heavy curtains inside, door open, grown over with moss: the red-light street of a city at night
+- `rb-rouge` House with the red lights, velvet sofas and heavy curtains inside, door open, burnt out: the red-light street of a city at night
+- `rs-bookshop` Bookshop, shelves to the ceiling and a reading chair, door open, under snow: an old street by a school
+- `rd-bookshop` Bookshop, shelves to the ceiling and a reading chair, door open, dusty with desert sand: an old street by a school
+- `rm-bookshop` Bookshop, shelves to the ceiling and a reading chair, door open, grown over with moss: an old street by a school
+- `rb-bookshop` Bookshop, shelves to the ceiling and a reading chair, door open, burnt out: an old street by a school
+- `rs-bakery` Bakery, brick oven alight and shelves of bread, door open, under snow: a corner of an old town, near the market
+- `rd-bakery` Bakery, brick oven alight and shelves of bread, door open, dusty with desert sand: a corner of an old town, near the market
+- `rm-bakery` Bakery, brick oven alight and shelves of bread, door open, grown over with moss: a corner of an old town, near the market
+- `rb-bakery` Bakery, brick oven alight and shelves of bread, door open, burnt out: a corner of an old town, near the market
+- `rs-butcher` Butcher, meat on hooks, block and cold case, door open, under snow: a market street
+- `rd-butcher` Butcher, meat on hooks, block and cold case, door open, dusty with desert sand: a market street
+- `rm-butcher` Butcher, meat on hooks, block and cold case, door open, grown over with moss: a market street
+- `rs-flowers` Flower shop, buckets and hanging baskets, door open, under snow: a street by a park, a church or a hospital
+- `rd-flowers` Flower shop, buckets and hanging baskets, door open, dusty with desert sand: a street by a park, a church or a hospital
+- `rm-flowers` Flower shop, buckets and hanging baskets, door open, grown over with moss: a street by a park, a church or a hospital
+- `rb-flowers` Flower shop, buckets and hanging baskets, door open, burnt out: a street by a park, a church or a hospital
+- `rs-post` Post office, counters, sorting shelves and sacks of mail, door open, under snow: a square or a main street
+- `rd-post` Post office, counters, sorting shelves and sacks of mail, door open, dusty with desert sand: a square or a main street
+- `rm-post` Post office, counters, sorting shelves and sacks of mail, door open, grown over with moss: a square or a main street
+- `rs-school` Schoolroom, desks before the blackboard, door open, under snow: a town, near houses and a park
+- `rd-school` Schoolroom, desks before the blackboard, door open, dusty with desert sand: a town, near houses and a park
+- `rm-school` Schoolroom, desks before the blackboard, door open, grown over with moss: a town, near houses and a park
+- `rb-school` Schoolroom, desks before the blackboard, door open, burnt out: a town, near houses and a park
+- `rs-citychapel` Chapel, pews, candles and a coloured window, door open, under snow: a quiet corner of a town, or beside graves
+- `rd-citychapel` Chapel, pews, candles and a coloured window, door open, dusty with desert sand: a quiet corner of a town, or beside graves
+- `rm-citychapel` Chapel, pews, candles and a coloured window, door open, grown over with moss: a quiet corner of a town, or beside graves
+- `rs-radio` Radio station, mixing desk, microphones and records, door open, under snow: a city street under a tall mast
+- `rd-radio` Radio station, mixing desk, microphones and records, door open, dusty with desert sand: a city street under a tall mast
+- `rm-radio` Radio station, mixing desk, microphones and records, door open, grown over with moss: a city street under a tall mast
+- `rb-radio` Radio station, mixing desk, microphones and records, door open, burnt out: a city street under a tall mast
+- `rs-casino` Casino, card table, wheel and slot machines, door open, under snow: a bright street of a city at night
+- `rd-casino` Casino, card table, wheel and slot machines, door open, dusty with desert sand: a bright street of a city at night
+- `rm-casino` Casino, card table, wheel and slot machines, door open, grown over with moss: a bright street of a city at night
+- `rb-casino` Casino, card table, wheel and slot machines, door open, burnt out: a bright street of a city at night
+- `rs-bikegarage` Bike garage, a motorbike on the stand and tools on the wall, door open, under snow: a side street, or a road out of town
+- `rd-bikegarage` Bike garage, a motorbike on the stand and tools on the wall, door open, dusty with desert sand: a side street, or a road out of town
+- `rm-bikegarage` Bike garage, a motorbike on the stand and tools on the wall, door open, grown over with moss: a side street, or a road out of town
+- `rs-records` Record shop, boxes of records and guitars on the wall, door open, under snow: a street with a club and a bar
+- `rd-records` Record shop, boxes of records and guitars on the wall, door open, dusty with desert sand: a street with a club and a bar
+- `rm-records` Record shop, boxes of records and guitars on the wall, door open, grown over with moss: a street with a club and a bar
+- `rb-records` Record shop, boxes of records and guitars on the wall, door open, burnt out: a street with a club and a bar
+- `rs-publilibrary` Public library, door open, under snow: a square, or a street by a school
+- `rd-publilibrary` Public library, door open, dusty with desert sand: a square, or a street by a school
+- `rm-publilibrary` Public library, door open, grown over with moss: a square, or a street by a school
+- `rb-publilibrary` Public library, door open, burnt out: a square, or a street by a school
+- `rs-townmuseum` Town museum, door open, under snow: a square with a statue or a fountain
+- `rd-townmuseum` Town museum, door open, dusty with desert sand: a square with a statue or a fountain
+- `rm-townmuseum` Town museum, door open, grown over with moss: a square with a statue or a fountain
+- `rs-petshop` Pet shop, door open, under snow: a street with small shops
+- `rd-petshop` Pet shop, door open, dusty with desert sand: a street with small shops
+- `rm-petshop` Pet shop, door open, grown over with moss: a street with small shops
+- `rb-petshop` Pet shop, door open, burnt out: a street with small shops
+- `rs-toyshop` Toy shop, door open, under snow: a street with a cinema or a square
+- `rd-toyshop` Toy shop, door open, dusty with desert sand: a street with a cinema or a square
+- `rm-toyshop` Toy shop, door open, grown over with moss: a street with a cinema or a square
+- `rb-toyshop` Toy shop, door open, burnt out: a street with a cinema or a square
+- `rs-tailorshop` Tailor shop, door open, under snow: a side street in a town
+- `rd-tailorshop` Tailor shop, door open, dusty with desert sand: a side street in a town
+- `rm-tailorshop` Tailor shop, door open, grown over with moss: a side street in a town
+- `rb-tailorshop` Tailor shop, door open, burnt out: a side street in a town
+- `rs-shoeshop` Shoe shop, door open, under snow: a shopping street
+- `rd-shoeshop` Shoe shop, door open, dusty with desert sand: a shopping street
+- `rm-shoeshop` Shoe shop, door open, grown over with moss: a shopping street
+- `rs-townpharmacy` Town pharmacy, door open, under snow: a street by a clinic
+- `rd-townpharmacy` Town pharmacy, door open, dusty with desert sand: a street by a clinic
+- `rm-townpharmacy` Town pharmacy, door open, grown over with moss: a street by a clinic
+- `rs-dentistroom` Dentist room, door open, under snow: a street with offices
+- `rd-dentistroom` Dentist room, door open, dusty with desert sand: a street with offices
+- `rm-dentistroom` Dentist room, door open, grown over with moss: a street with offices
+- `rs-pizzakitchen` Pizza kitchen, door open, under snow: a street with a cinema and a club
+- `rd-pizzakitchen` Pizza kitchen, door open, dusty with desert sand: a street with a cinema and a club
+- `rm-pizzakitchen` Pizza kitchen, door open, grown over with moss: a street with a cinema and a club
+- `rs-cornercafe` Corner cafe, door open, under snow: a corner by a square or a station
+- `rd-cornercafe` Corner cafe, door open, dusty with desert sand: a corner by a square or a station
+- `rm-cornercafe` Corner cafe, door open, grown over with moss: a corner by a square or a station
+- `rb-cornercafe` Corner cafe, door open, burnt out: a corner by a square or a station
+- `rs-noodlebar` Noodle bar, door open, under snow: a narrow street of a city at night
+- `rd-noodlebar` Noodle bar, door open, dusty with desert sand: a narrow street of a city at night
+- `rm-noodlebar` Noodle bar, door open, grown over with moss: a narrow street of a city at night
+- `rb-noodlebar` Noodle bar, door open, burnt out: a narrow street of a city at night
+- `rs-icecrparlour` Ice cream parlour, door open, under snow: a street by a park or the water
+- `rd-icecrparlour` Ice cream parlour, door open, dusty with desert sand: a street by a park or the water
+- `rm-icecrparlour` Ice cream parlour, door open, grown over with moss: a street by a park or the water
+- `rs-sweetshop` Sweet shop, door open, under snow: a street by a school
+- `rd-sweetshop` Sweet shop, door open, dusty with desert sand: a street by a school
+- `rm-sweetshop` Sweet shop, door open, grown over with moss: a street by a school
+- `rb-sweetshop` Sweet shop, door open, burnt out: a street by a school
+- `rs-hardwareshop` Hardware shop, door open, under snow: a street near a building site
+- `rd-hardwareshop` Hardware shop, door open, dusty with desert sand: a street near a building site
+- `rm-hardwareshop` Hardware shop, door open, grown over with moss: a street near a building site
+- `rb-hardwareshop` Hardware shop, door open, burnt out: a street near a building site
+- `rs-paintshop` Paint shop, door open, under snow: a side street near a building site
+- `rd-paintshop` Paint shop, door open, dusty with desert sand: a side street near a building site
+- `rm-paintshop` Paint shop, door open, grown over with moss: a side street near a building site
+- `rs-televisishop` Television shop, door open, under snow: a bright shopping street
+- `rd-televisishop` Television shop, door open, dusty with desert sand: a bright shopping street
+- `rm-televisishop` Television shop, door open, grown over with moss: a bright shopping street
+- `rb-televisishop` Television shop, door open, burnt out: a bright shopping street
+- `rs-photostudio` Photo studio, door open, under snow: a street with offices and shops
+- `rd-photostudio` Photo studio, door open, dusty with desert sand: a street with offices and shops
+- `rm-photostudio` Photo studio, door open, grown over with moss: a street with offices and shops
+- `rs-artgallery` Art gallery, door open, under snow: a quiet street of old houses
+- `rd-artgallery` Art gallery, door open, dusty with desert sand: a quiet street of old houses
+- `rm-artgallery` Art gallery, door open, grown over with moss: a quiet street of old houses
+- `rs-pianobar` Piano bar, door open, under snow: a street with a theatre or a hotel
+- `rd-pianobar` Piano bar, door open, dusty with desert sand: a street with a theatre or a hotel
+- `rm-pianobar` Piano bar, door open, grown over with moss: a street with a theatre or a hotel
+- `rb-pianobar` Piano bar, door open, burnt out: a street with a theatre or a hotel
+- `rs-smalltheatre` Small theatre, door open, under snow: a square people came to in the evening
+- `rd-smalltheatre` Small theatre, door open, dusty with desert sand: a square people came to in the evening
+- `rm-smalltheatre` Small theatre, door open, grown over with moss: a square people came to in the evening
+- `rb-smalltheatre` Small theatre, door open, burnt out: a square people came to in the evening
+- `rs-jewellershop` Jeweller shop, door open, under snow: the best street of a city
+- `rd-jewellershop` Jeweller shop, door open, dusty with desert sand: the best street of a city
+- `rm-jewellershop` Jeweller shop, door open, grown over with moss: the best street of a city
+- `rb-jewellershop` Jeweller shop, door open, burnt out: the best street of a city
+- `rs-clockshop` Clock shop, door open, under snow: an old street
+- `rd-clockshop` Clock shop, door open, dusty with desert sand: an old street
+- `rm-clockshop` Clock shop, door open, grown over with moss: an old street
+- `rb-clockshop` Clock shop, door open, burnt out: an old street
+- `rs-pawnshop` Pawn shop, door open, under snow: a poor street of a city
+- `rd-pawnshop` Pawn shop, door open, dusty with desert sand: a poor street of a city
+- `rm-pawnshop` Pawn shop, door open, grown over with moss: a poor street of a city
+- `rb-pawnshop` Pawn shop, door open, burnt out: a poor street of a city
+- `rs-newspaoffice` Newspaper office, door open, under snow: a city street with offices
+- `rd-newspaoffice` Newspaper office, door open, dusty with desert sand: a city street with offices
+- `rm-newspaoffice` Newspaper office, door open, grown over with moss: a city street with offices
+- `rs-printshop` Print shop, door open, under snow: a street of workshops
+- `rd-printshop` Print shop, door open, dusty with desert sand: a street of workshops
+- `rm-printshop` Print shop, door open, grown over with moss: a street of workshops
+- `rs-streetoffice` Street office, door open, under snow: a city street, over the shops
+- `rd-streetoffice` Street office, door open, dusty with desert sand: a city street, over the shops
+- `rm-streetoffice` Street office, door open, grown over with moss: a city street, over the shops
+- `rb-streetoffice` Street office, door open, burnt out: a city street, over the shops
+- `rs-travelagency` Travel agency, door open, under snow: a street by the station
+- `rd-travelagency` Travel agency, door open, dusty with desert sand: a street by the station
+- `rm-travelagency` Travel agency, door open, grown over with moss: a street by the station
+- `rb-travelagency` Travel agency, door open, burnt out: a street by the station
+- `rs-taxioffice` Taxi office, door open, under snow: a corner by a station or a club
+- `rd-taxioffice` Taxi office, door open, dusty with desert sand: a corner by a station or a club
+- `rm-taxioffice` Taxi office, door open, grown over with moss: a corner by a station or a club
+- `rb-taxioffice` Taxi office, door open, burnt out: a corner by a station or a club
+- `rs-tickethall` Ticket hall, door open, under snow: beside a railway or a tram line
+- `rd-tickethall` Ticket hall, door open, dusty with desert sand: beside a railway or a tram line
+- `rm-tickethall` Ticket hall, door open, grown over with moss: beside a railway or a tram line
+- `rb-tickethall` Ticket hall, door open, burnt out: beside a railway or a tram line
+- `rs-firestation` Fire station, door open, under snow: a wide street near the middle of a city
+- `rd-firestation` Fire station, door open, dusty with desert sand: a wide street near the middle of a city
+- `rm-firestation` Fire station, door open, grown over with moss: a wide street near the middle of a city
+- `rs-undertakroom` Undertaker room, door open, under snow: a street by a chapel or a graveyard
+- `rd-undertakroom` Undertaker room, door open, dusty with desert sand: a street by a chapel or a graveyard
+- `rm-undertakroom` Undertaker room, door open, grown over with moss: a street by a chapel or a graveyard
+- `rb-undertakroom` Undertaker room, door open, burnt out: a street by a chapel or a graveyard
+- `rs-animaldoctor` Animal doctor, door open, under snow: a street by a park, or a farm road
+- `rd-animaldoctor` Animal doctor, door open, dusty with desert sand: a street by a park, or a farm road
+- `rm-animaldoctor` Animal doctor, door open, grown over with moss: a street by a park, or a farm road
+- `rs-daynursery` Day nursery, door open, under snow: a quiet street with houses
+- `rd-daynursery` Day nursery, door open, dusty with desert sand: a quiet street with houses
+- `rm-daynursery` Day nursery, door open, grown over with moss: a quiet street with houses
+- `rb-daynursery` Day nursery, door open, burnt out: a quiet street with houses
+- `rs-blockofflats` Block of flats, door open, under snow: a city street
+- `rd-blockofflats` Block of flats, door open, dusty with desert sand: a city street
+- `rm-blockofflats` Block of flats, door open, grown over with moss: a city street
+- `rs-smallbrewery` Small brewery, door open, under snow: a street by a pub or the water
+- `rd-smallbrewery` Small brewery, door open, dusty with desert sand: a street by a pub or the water
+- `rm-smallbrewery` Small brewery, door open, grown over with moss: a street by a pub or the water
+- `rs-fishshop` Fish shop, door open, under snow: a street by a harbour or a market
+- `rd-fishshop` Fish shop, door open, dusty with desert sand: a street by a harbour or a market
+- `rm-fishshop` Fish shop, door open, grown over with moss: a street by a harbour or a market
+- `rb-fishshop` Fish shop, door open, burnt out: a street by a harbour or a market
+- `rs-fightischool` Fighting school, door open, under snow: an upper street of a city
+- `rd-fightischool` Fighting school, door open, dusty with desert sand: an upper street of a city
+- `rm-fightischool` Fighting school, door open, grown over with moss: an upper street of a city
+- `rb-fightischool` Fighting school, door open, burnt out: an upper street of a city
+- `rs-metaworkshop` Metal workshop, door open, under snow: a street of workshops, or behind a factory
+- `rd-metaworkshop` Metal workshop, door open, dusty with desert sand: a street of workshops, or behind a factory
+- `rm-metaworkshop` Metal workshop, door open, grown over with moss: a street of workshops, or behind a factory
+- `rs-burgerbar` Burger bar, door open, under snow: a corner by a car park or a cinema
+- `rd-burgerbar` Burger bar, door open, dusty with desert sand: a corner by a car park or a cinema
+- `rm-burgerbar` Burger bar, door open, grown over with moss: a corner by a car park or a cinema
+- `rb-burgerbar` Burger bar, door open, burnt out: a corner by a car park or a cinema
+- `rs-sushibar` Sushi bar, door open, under snow: a lane with lights at night
+- `rd-sushibar` Sushi bar, door open, dusty with desert sand: a lane with lights at night
+- `rm-sushibar` Sushi bar, door open, grown over with moss: a lane with lights at night
+- `rb-sushibar` Sushi bar, door open, burnt out: a lane with lights at night
+- `rs-friedchishop` Fried chicken shop, door open, under snow: a busy street that is open late
+- `rd-friedchishop` Fried chicken shop, door open, dusty with desert sand: a busy street that is open late
+- `rm-friedchishop` Fried chicken shop, door open, grown over with moss: a busy street that is open late
+- `rb-friedchishop` Fried chicken shop, door open, burnt out: a busy street that is open late
+- `rs-phoneshop` Phone shop, door open, under snow: a shopping street
+- `rd-phoneshop` Phone shop, door open, dusty with desert sand: a shopping street
+- `rm-phoneshop` Phone shop, door open, grown over with moss: a shopping street
+- `rs-eyedoctor` Eye doctor, door open, under snow: a street with a chemist
+- `rd-eyedoctor` Eye doctor, door open, dusty with desert sand: a street with a chemist
+- `rm-eyedoctor` Eye doctor, door open, grown over with moss: a street with a chemist
+- `rs-tattoostudio` Tattoo studio, door open, under snow: a street of bars
+- `rd-tattoostudio` Tattoo studio, door open, dusty with desert sand: a street of bars
+- `rm-tattoostudio` Tattoo studio, door open, grown over with moss: a street of bars
+- `rb-tattoostudio` Tattoo studio, door open, burnt out: a street of bars
+- `rs-computercafe` Computer cafe, door open, under snow: a side street near a school
+- `rd-computercafe` Computer cafe, door open, dusty with desert sand: a side street near a school
+- `rm-computercafe` Computer cafe, door open, grown over with moss: a side street near a school
+- `rs-charityshop` Charity shop, door open, under snow: a quiet shopping street
+- `rd-charityshop` Charity shop, door open, dusty with desert sand: a quiet shopping street
+- `rm-charityshop` Charity shop, door open, grown over with moss: a quiet shopping street
+- `rb-charityshop` Charity shop, door open, burnt out: a quiet shopping street
+- `rs-carpetshop` Carpet shop, door open, under snow: a market street
+- `rd-carpetshop` Carpet shop, door open, dusty with desert sand: a market street
+- `rm-carpetshop` Carpet shop, door open, grown over with moss: a market street
+- `rb-carpetshop` Carpet shop, door open, burnt out: a market street
+- `rs-furniturshop` Furniture shop, door open, under snow: a wide shopping street
+- `rd-furniturshop` Furniture shop, door open, dusty with desert sand: a wide shopping street
+- `rm-furniturshop` Furniture shop, door open, grown over with moss: a wide shopping street
+- `rs-karaokebar` Karaoke bar, door open, under snow: a street of bars
+- `rd-karaokebar` Karaoke bar, door open, dusty with desert sand: a street of bars
+- `rm-karaokebar` Karaoke bar, door open, grown over with moss: a street of bars
+- `rb-karaokebar` Karaoke bar, door open, burnt out: a street of bars
+- `rs-bettingshop` Betting shop, door open, under snow: a street with a pub
+- `rd-bettingshop` Betting shop, door open, dusty with desert sand: a street with a pub
+- `rm-bettingshop` Betting shop, door open, grown over with moss: a street with a pub
+- `rb-bettingshop` Betting shop, door open, burnt out: a street with a pub
+- `rs-tearoom` Tea room, door open, under snow: a square or a street by a park
+- `rd-tearoom` Tea room, door open, dusty with desert sand: a square or a street by a park
+- `rm-tearoom` Tea room, door open, grown over with moss: a square or a street by a park
+- `rb-tearoom` Tea room, door open, burnt out: a square or a street by a park
+- `rs-sportsshop` Sports shop, door open, under snow: a shopping street or by a gym
+- `rd-sportsshop` Sports shop, door open, dusty with desert sand: a shopping street or by a gym
+- `rm-sportsshop` Sports shop, door open, grown over with moss: a shopping street or by a gym
+- `rs-towncourt` Town court, door open, under snow: a square beside the town hall
+- `rd-towncourt` Town court, door open, dusty with desert sand: a square beside the town hall
+- `rm-towncourt` Town court, door open, grown over with moss: a square beside the town hall
+- `rs-carshowroom` Car showroom, door open, under snow: a wide road by a petrol station
+- `rd-carshowroom` Car showroom, door open, dusty with desert sand: a wide road by a petrol station
+- `rm-carshowroom` Car showroom, door open, grown over with moss: a wide road by a petrol station
+- `rb-carshowroom` Car showroom, door open, burnt out: a wide road by a petrol station
+- `rs-townhall` Town hall with a clock tower, doors open, under snow: the middle of a town, on the main square
+- `rd-townhall` Town hall with a clock tower, doors open, dusty with desert sand: the middle of a town, on the main square
+- `rm-townhall` Town hall with a clock tower, doors open, grown over with moss: the middle of a town, on the main square
+- `rs-mosque` Mosque with a golden dome and a minaret, open, under snow: a quiet corner of a town, with a yard before it
+- `rd-mosque` Mosque with a golden dome and a minaret, open, dusty with desert sand: a quiet corner of a town, with a yard before it
+- `rm-mosque` Mosque with a golden dome and a minaret, open, grown over with moss: a quiet corner of a town, with a yard before it
+- `rs-parkgate` Park gate, brick posts and iron rails, open, under snow: the way into a park
+- `rd-parkgate` Park gate, brick posts and iron rails, open, dusty with desert sand: the way into a park
+- `rm-parkgate` Park gate, brick posts and iron rails, open, grown over with moss: the way into a park
+- `rs-parkpond` Park pond with ducks and reeds, under snow: the middle of a park
+- `rd-parkpond` Park pond with ducks and reeds, dusty with desert sand: the middle of a park
+- `rm-parkpond` Park pond with ducks and reeds, grown over with moss: the middle of a park
+- `rb-parkpond` Park pond with ducks and reeds, burnt out: the middle of a park
+- `rs-parktree` Broad tree with a round bench, under snow: a park or a square, for shade
+- `rd-parktree` Broad tree with a round bench, dusty with desert sand: a park or a square, for shade
+- `rm-parktree` Broad tree with a round bench, grown over with moss: a park or a square, for shade
+- `rb-parktree` Broad tree with a round bench, burnt out: a park or a square, for shade
+- `rs-parkslide` Playground slide and seesaw, under snow: a park, or behind houses
+- `rd-parkslide` Playground slide and seesaw, dusty with desert sand: a park, or behind houses
+- `rm-parkslide` Playground slide and seesaw, grown over with moss: a park, or behind houses
+- `rb-parkslide` Playground slide and seesaw, burnt out: a park, or behind houses
+- `rs-tower24` Office block, 24 m, under snow: along a big street
+- `rd-tower24` Office block, 24 m, dusty with desert sand: along a big street
+- `rm-tower24` Office block, 24 m, grown over with moss: along a big street
+- `rb-tower24` Office block, 24 m, burnt out: along a big street
+- `rs-tower34` Tall office tower, 34 m, under snow: along a big street
+- `rd-tower34` Tall office tower, 34 m, dusty with desert sand: along a big street
+- `rm-tower34` Tall office tower, 34 m, grown over with moss: along a big street
+- `rb-tower34` Tall office tower, 34 m, burnt out: along a big street
+- `rs-hoteltower` Tall hotel, 34 m, its name in lights, under snow: one in a city: every other tower stays without a name
+- `rd-hoteltower` Tall hotel, 34 m, its name in lights, dusty with desert sand: one in a city: every other tower stays without a name
+- `rm-hoteltower` Tall hotel, 34 m, its name in lights, grown over with moss: one in a city: every other tower stays without a name
+- `rb-hoteltower` Tall hotel, 34 m, its name in lights, burnt out: one in a city: every other tower stays without a name
+- `rs-tower16` Flats over a shop front, 16 m, under snow: along a street
+- `rd-tower16` Flats over a shop front, 16 m, dusty with desert sand: along a street
+- `rm-tower16` Flats over a shop front, 16 m, grown over with moss: along a street
+- `rb-tower16` Flats over a shop front, 16 m, burnt out: along a street
+- `rs-halfbuilt` Half-built block: bare floors, a ramp up, steel bars, under snow: a building site; players walk in and up
+- `rd-halfbuilt` Half-built block: bare floors, a ramp up, steel bars, dusty with desert sand: a building site; players walk in and up
+- `rm-halfbuilt` Half-built block: bare floors, a ramp up, steel bars, grown over with moss: a building site; players walk in and up
+- `rs-avenuelamp` Tall street light with two arms, under snow: the middle or the edge of a wide road
+- `rd-avenuelamp` Tall street light with two arms, dusty with desert sand: the middle or the edge of a wide road
+- `rm-avenuelamp` Tall street light with two arms, grown over with moss: the middle or the edge of a wide road
+- `rb-avenuelamp` Tall street light with two arms, burnt out: the middle or the edge of a wide road
+- `rs-streettree` Street tree in its iron grid, under snow: along a pavement or in a park, where many trees stand
+- `rd-streettree` Street tree in its iron grid, dusty with desert sand: along a pavement or in a park, where many trees stand
+- `rm-streettree` Street tree in its iron grid, grown over with moss: along a pavement or in a park, where many trees stand
+- `rb-streettree` Street tree in its iron grid, burnt out: along a pavement or in a park, where many trees stand
+- `rs-quayrail` Railing beside water or a drop, 18 m, under snow: along a quay, or beside a road that goes down
+- `rd-quayrail` Railing beside water or a drop, 18 m, dusty with desert sand: along a quay, or beside a road that goes down
+- `rm-quayrail` Railing beside water or a drop, 18 m, grown over with moss: along a quay, or beside a road that goes down
+- `rb-quayrail` Railing beside water or a drop, 18 m, burnt out: along a quay, or beside a road that goes down
+- `rs-trashcan` Street litter bin, under snow: on a pavement by a crossing, a bench or a shop
+- `rd-trashcan` Street litter bin, dusty with desert sand: on a pavement by a crossing, a bench or a shop
+- `rm-trashcan` Street litter bin, grown over with moss: on a pavement by a crossing, a bench or a shop
+- `rb-trashcan` Street litter bin, burnt out: on a pavement by a crossing, a bench or a shop
+- `rs-alleybins` Bins and rubbish bags in an alley, under snow: behind shops
+- `rd-alleybins` Bins and rubbish bags in an alley, dusty with desert sand: behind shops
+- `rm-alleybins` Bins and rubbish bags in an alley, grown over with moss: behind shops
+- `rb-alleybins` Bins and rubbish bags in an alley, burnt out: behind shops
+- `rs-meter` Two parking meters, under snow: beside parked cars
+- `rd-meter` Two parking meters, dusty with desert sand: beside parked cars
+- `rm-meter` Two parking meters, grown over with moss: beside parked cars
+- `rb-meter` Two parking meters, burnt out: beside parked cars
+- `rs-tramwires` Tram pole with its wires, under snow: the middle of a street with tram rails
+- `rd-tramwires` Tram pole with its wires, dusty with desert sand: the middle of a street with tram rails
+- `rm-tramwires` Tram pole with its wires, grown over with moss: the middle of a street with tram rails
+- `rb-tramwires` Tram pole with its wires, burnt out: the middle of a street with tram rails
+- `rs-tunnelsign` Road tunnel sign over the way in, with lights, under snow: over the start of a road tunnel
+- `rd-tunnelsign` Road tunnel sign over the way in, with lights, dusty with desert sand: over the start of a road tunnel
+- `rm-tunnelsign` Road tunnel sign over the way in, with lights, grown over with moss: over the start of a road tunnel
+- `rb-tunnelsign` Road tunnel sign over the way in, with lights, burnt out: over the start of a road tunnel
+- `rs-cityarch` Arch over the street: the name of the town in lights, under snow: where the main street of a town begins
+- `rd-cityarch` Arch over the street: the name of the town in lights, dusty with desert sand: where the main street of a town begins
+- `rm-cityarch` Arch over the street: the name of the town in lights, grown over with moss: where the main street of a town begins
+- `rb-cityarch` Arch over the street: the name of the town in lights, burnt out: where the main street of a town begins
 - `rs-missile` Missile on its launcher trailer, under snow: hidden behind a base or at the far end of a road; two crews guard it
 - `rd-missile` Missile on its launcher trailer, dusty with desert sand: hidden behind a base or at the far end of a road; two crews guard it
 - `rm-missile` Missile on its launcher trailer, grown over with moss: hidden behind a base or at the far end of a road; two crews guard it
@@ -2489,7 +3046,6 @@ Checked for every scene, also the ones you write.
 - `rs-flowerbed` Round flower bed with an urn, under snow: a park, a square or in front of a big house
 - `rd-flowerbed` Round flower bed with an urn, dusty with desert sand: a park, a square or in front of a big house
 - `rm-flowerbed` Round flower bed with an urn, grown over with moss: a park, a square or in front of a big house
-- `rb-flowerbed` Round flower bed with an urn, burnt out: a park, a square or in front of a big house
 - `rs-templegate` Gate of a ruined temple, under snow: the way into an old holy place: across a path
 - `rd-templegate` Gate of a ruined temple, dusty with desert sand: the way into an old holy place: across a path
 - `rm-templegate` Gate of a ruined temple, grown over with moss: the way into an old holy place: across a path

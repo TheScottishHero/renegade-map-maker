@@ -182,6 +182,7 @@ export function addSpawnerDefs(mapDdb, defs = spawnerDefs(), respawn = RESPAWN) 
     if (byId.has(def.id)) throw new Error('definition number ' + def.id + ' is already used by the game');
     const parts = kids(b, tpl.ds, tpl.de).map((top) => {
       if (top.t !== 0x100101) return chunk(top.t, u32(0x0b000000 + i * 8), false);
+      const pool = def.pool.map((p) => { if (typeof p === 'number') return p; const id = definitions().byName.get(p); if (!id) throw new Error('no game preset ' + p); return id; });
       const inner = kids(b, top.ds, top.de).map((k) => {
         if (k.t === 0x3c704876) {
           return chunk(k.t, Buffer.concat(kids(b, k.ds, k.de).map((leaf) => (leaf.t !== 0x100 ? b.subarray(leaf.p, leaf.de)
@@ -189,8 +190,8 @@ export function addSpawnerDefs(mapDdb, defs = spawnerDefs(), respawn = RESPAWN) 
         }
         if (k.t === 0x3c704877) {
           const m = micros(b, k).filter((q) => q.id !== 1);
-          const set = { 5: f32(respawn), 8: f32(0), 24: Buffer.from([0]) };
-          return chunk(k.t, join([...def.pool.map((p) => ({ id: 1, data: u32(p) })), ...m.map((q) => (set[q.id] ? { id: q.id, data: set[q.id] } : q))]));
+          const set = { 5: f32(def.respawn ?? respawn), 8: f32(def.vary ?? 0), 24: Buffer.from([0]), ...(def.off && { 20: Buffer.from([1]) }) };
+          return chunk(k.t, join([...pool.map((p) => ({ id: 1, data: u32(p) })), ...m.map((q) => (set[q.id] ? { id: q.id, data: set[q.id] } : q))]));
         }
         return b.subarray(k.p, k.de);
       });

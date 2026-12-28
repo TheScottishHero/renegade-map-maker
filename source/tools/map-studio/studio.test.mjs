@@ -222,9 +222,9 @@ test('no link between tunnels comes up inside a base', async () => {
   for (const h of up) assert.ok(h.min[0] > y.max[0] || h.max[1] < y.min[1] || h.min[1] > y.max[1], 'a way up in the yard at ' + h.min);
 });
 
-test('no built piece can be seen through: every face that is met first shows its front', async () => {
+for (const part of [0, 1, 2, 3, 4, 5]) test('no built piece can be seen through, part ' + (part + 1) + ' of 6: every face that is met first shows its front', async () => {
   const { gaps, INSIDE } = await import('../renegade-builder/piece-gaps.mjs'), { PIECES } = await import('../renegade-builder/base-pieces.mjs');
-  const bad = Object.keys(PIECES).map((n) => gaps(n, INSIDE[n] ? {} : { eyes: 12, lines: 220 })).filter((r) => r.bad); assert.deepEqual(bad.map((r) => r.name + ' ' + JSON.stringify(r.where[0])), []);
+  const bad = Object.keys(PIECES).filter((_, i) => i % 6 === part).map((n) => gaps(n, INSIDE[n] ? {} : { eyes: 12, lines: 220 })).filter((r) => r.bad); assert.deepEqual(bad.map((r) => r.name + ' ' + JSON.stringify(r.where[0])), []);
   const { SHIP_PIECES } = await import('../renegade-builder/ship-pieces.mjs'); assert.ok(gaps('hull-shard').seen > 1000 && SHIP_PIECES['hull-shard']);
 });
 test('the launch pad: a clear trench under the rocket, a control room with three ways out, ramps a player can walk', async () => {

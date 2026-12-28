@@ -1,5 +1,24 @@
 # Changes
 
+## 1.2.0 (28 December 2026)
+
+- **Whole cities.** `city "grand theft" name=...`: 816 x 338 m, two bases, 24 blocks, a river with two bridges, a road tunnel under it, tram rails, crossings, lights, a town hall square, a park, building sites with a crane and bulldozers, a railway station, a battlefield with wrecks. People can drive the cars. What stands in each block is a list of words in `presets/cities.json`: `guides/CITIES.md`.
+- **The map breakdown tool.** `read <map.mix or name>` takes a finished map apart, also the game's own: size, buildings, guns, what appears where, ways for tanks, objects, textures, and a picture from above.
+- **54 buildings to walk into without drawing one**: `presets/buildings.json`, from a library to a car showroom, all furnished. More drawn ones: town hall, mosque, park, town centre, night club, casino, sauna, swimming pool and others. `building "<name>"` photographs any of them.
+- **Small bases**: only Power Plant, Refinery with Tiberium behind it, and Barracks or Hand of Nod, with two guns at the entrance. The harvester still comes.
+- **Players start inside the buildings of their own base and nowhere else.** The spawn check now looks at every start point in the finished map and refuses one that is outside, in the city or on the wrong side.
+- **Power-ups that move about**: health, armour, ammunition and weapons appear in shops and on street corners, the same for both teams.
+- **START-HERE.pdf**: the guide for a person, from downloading Ollama to a finished map, how to use a picture, and a catalogue of everything in stock. Made from `guides/start-here.html`.
+- **`guides/WORK-LIKE-THIS.md`**: how to make, check and mend a map, step by step, for any AI.
+- **The gap rule.** `gaps` finds places where you can see through a built object, and every map is now checked for it: nothing with a gap gets into a map.
+- **Faster building.** What is hidden of each object is worked out once and kept in `data/cache`.
+- **Lighter objects.** Faces that nobody can see are no longer in the file, and small round things have fewer sides. What somebody could still see through a slit or at a corner stays. The city went from 645,000 to under 480,000 layers.
+- A map name can have any length; `map=C&C_<Name>` is used exactly as written.
+- The walking test no longer takes a pillar for a hole, and the review pictures can show packed .tga textures.
+- **The bar in a city is a real bar.** It was a broken front with a wall behind the door. Now the door stands open, there is glass on each side you can look through, and tables, chairs, stools and a bar inside.
+- **Four more places to walk into in a city or a town**, built the same way: an all-night diner, a food shop, a self-service laundrette and a games arcade; and a bar and an arcade side by side. Ask for them by name.
+- New material for made things: `X.pane`, glass that shows what stands behind it. The review pictures show it too.
+
 ## 1.1.0 (28 December 2026)
 
 - **A map from a drawing.** `ask "..." picture=plan.jpg`: an AI on your own computer that can see reads the plan, the program turns it into metres, builds the map and says what is as drawn and what is not. `drawing` only looks. Plans can be corrected or written by hand.

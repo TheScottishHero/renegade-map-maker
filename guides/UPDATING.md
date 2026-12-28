@@ -35,3 +35,7 @@ First number: something old stops working. Second: something new. Third: a repai
 ## Getting the newest
 
 `git pull`, then `node map.mjs setup`. Your `config.json`, your game data and your maps stay.
+
+## The guide for people
+
+`START-HERE.pdf` is printed from `guides/start-here.html`. New themes, structures or objects: `node source/tools/map-studio/catalogue-data.mjs` lists what is in stock now. Bring the catalogue in the `.html` up to date with it, open it in Chrome and print it as a PDF (no headers and footers of the browser, background graphics on).

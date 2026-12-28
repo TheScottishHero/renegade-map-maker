@@ -19,6 +19,14 @@ import { HOMES } from './cool-homes.mjs';
 import { GATES, GATE_FRONTS } from './cool-gates.mjs';
 import { TANK_PIECES } from './cool-tanks.mjs';
 import { CITY } from './cool-city.mjs';
+import { SHOPS } from './cool-shops.mjs';
+import { SHOPS_2 } from './cool-shops-2.mjs';
+import { SHOPS_3 } from './cool-shops-3.mjs';
+import { SHOPS_4 } from './cool-shops-4.mjs';
+import { RECIPE_PIECES } from './furniture.mjs';
+import { CENTRE } from './cool-centre.mjs';
+import { AVENUE } from './cool-avenue.mjs';
+import { onlySeen } from './unseen-faces.mjs';
 import { LANDS } from './cool-lands.mjs';
 import { SCIENCE } from './cool-science.mjs';
 import { RUINS } from './cool-ruins.mjs';
@@ -42,6 +50,7 @@ function tools({ face }, note = () => {}) {
     const at = (f, m) => (typeof f === 'function' ? m(f(x0, y0), f(x1, y0), f(x0, y1), f(x1, y1)) : f); note([x0, x1, y0, y1], at(lo, Math.min), at(hi, Math.max));
   };
   const tube = (p, q, r, tex, n = 8, rq = r, inside = false) => {
+    const thick = Math.max(r, rq); n = Math.min(n, thick < 0.022 ? 3 : thick < 0.035 ? 4 : thick < 0.08 ? 5 : thick < 0.16 ? 6 : thick < 0.22 ? 7 : n);   // a rod as thin as a finger needs no eight sides
     const d = [0, 1, 2].map((k) => q[k] - p[k]), len = Math.hypot(...d), f = d.map((v) => v / len);
     const u = Math.abs(f[2]) > 0.95 ? [1, 0, 0] : ((h) => [-f[1] / h, f[0] / h, 0])(Math.hypot(f[0], f[1])), v = [f[1] * u[2] - f[2] * u[1], f[2] * u[0] - f[0] * u[2], f[0] * u[1] - f[1] * u[0]];
     const at = (c, i, s) => { const a = 2 * Math.PI * i / n; return [0, 1, 2].map((k) => c[k] + s * (u[k] * Math.cos(a) + v[k] * Math.sin(a))); }, round = Math.max(1, Math.round(2 * Math.PI * r / 2.5));
@@ -115,7 +124,7 @@ export const FRONTS = {
 };
 const front = (style, W, H) => ({ title: 'Tunnel front, ' + style + ', ' + 2 * W + ' m wide', make: (s) => FRONTS[style](s, W, H) });
 
-const pole = (t, x, y, h, r = 0.1) => { t.b(x - 0.3, x + 0.3, y - 0.3, y + 0.3, -0.3, 0.35, X.conc); t.tube([x, y, 0.3], [x, y, h], r, X.dark, 8, r * 0.7); };
+const pole = (t, x, y, h, r = 0.1, foot = X.conc) => { t.b(x - 0.3, x + 0.3, y - 0.3, y + 0.3, -0.3, 0.35, foot); t.tube([x, y, 0.3], [x, y, h], r, X.dark, r < 0.13 ? 6 : 8, r * 0.7); };
 const paving = (w, d, tex, kerb) => (t) => { t.b(-w / 2, w / 2, -d / 2, d / 2, -0.3, 0.07, X.conc, tex); if (kerb) for (const s of [-1, 1]) t.b(-w / 2, w / 2, s < 0 ? -d / 2 - 0.25 : d / 2, s < 0 ? -d / 2 : d / 2 + 0.25, -0.3, 0.12, X.clean); };
 
 // a 6 m shipping container with its middle at x, y and its foot at z
@@ -130,9 +139,9 @@ const DRAWN = {
   ...RUINS,
   ...SCIENCE,
   ...LANDS,
-  ...CITY,
+  ...CITY, ...SHOPS, ...SHOPS_2, ...SHOPS_3, ...SHOPS_4, ...RECIPE_PIECES, ...CENTRE, ...AVENUE,
   ...coolPieces(TEX), ...ARMY_PIECES, ...WORK_PIECES, ...TOWN_PIECES, ...WONDER_THINGS, ...WORK_PIECES_2, ...TOWN_PIECES_2, ...WONDER_THINGS_2, ...WORK_PIECES_3, ...TOWN_PIECES_3, ...WONDER_THINGS_3, ...HOMES, ...GATES, ...TANK_PIECES,
-  'rl-lamp': { title: 'Lamp post', use: 'lights a road or a yard', draw: (t) => { pole(t, 0, 0, 7, 0.12); t.tube([0, 0, 6.9], [0, -1.7, 7.3], 0.06, X.dark, 6); t.b(-0.22, 0.22, -2.3, -1.5, 7.25, 7.42, X.dark); t.b(-0.16, 0.16, -2.2, -1.6, 7.17, 7.25, X.glass); } },
+  'rl-lamp': { title: 'Lamp post', use: 'lights a road or a yard', draw: (t) => { pole(t, 0, 0, 7, 0.12, X.dark); t.tube([0, 0, 6.9], [0, -1.7, 7.3], 0.06, X.dark, 6); t.b(-0.22, 0.22, -2.3, -1.5, 7.25, 7.42, X.dark); t.b(-0.16, 0.16, -2.2, -1.6, 7.17, 7.25, X.glass); } },
   'rl-flood': { title: 'Floodlight mast', use: 'lights a whole yard', draw: (t) => { pole(t, 0, 0, 11, 0.16); for (let z = 2; z < 10.5; z += 0.6) t.b(-0.3, 0.3, 0.12, 0.17, z, z + 0.05, X.dark); t.b(-1.5, 1.5, -0.1, 0.1, 10.6, 10.8, X.dark); for (const x of [-1.2, -0.4, 0.4, 1.2]) { t.b(x - 0.28, x + 0.28, -0.4, -0.1, 10.75, 11.3, X.dark); t.b(x - 0.23, x + 0.23, -0.46, -0.4, 10.8, 11.25, X.glass); } } },
   'rl-powerline': { title: 'Two power poles with their wires', use: 'brings power to a base, a village or a site', draw: (t) => {
     const L = 12, arm = (x) => { t.tube([x, 0, -0.3], [x, 0, 8.6], 0.17, X.bark, 8, 0.12); for (const z of [8, 7.2]) { t.b(x - 0.07, x + 0.07, -1.2, 1.2, z, z + 0.15, X.wood); for (const y of [-1.05, 0, 1.05]) if (y || z > 7.5) t.tube([x, y, z + 0.15], [x, y, z + 0.38], 0.06, X.clean, 6); } }; arm(-L); arm(L); t.tube([L, 0, 7], [L + 2.6, 0, -0.2], 0.02, X.dark, 4); t.tube([-L, 0, 7], [-L - 2.6, 0, -0.2], 0.02, X.dark, 4);
@@ -198,7 +207,7 @@ const DRAWN = {
   'rl-solar': { title: 'Row of solar panels', use: 'quiet power for a post far from the wires', draw: (t) => { for (const x of [-2.6, 0, 2.6]) { t.b(x - 0.2, x + 0.2, -0.75, -0.45, -0.3, 0.12, X.conc); t.b(x - 0.2, x + 0.2, 0.75, 1.05, -0.3, 0.12, X.conc); t.tube([x, -0.6, 0.1], [x, -0.6, 0.75], 0.05, X.steel, 5); t.tube([x, 0.9, 0.1], [x, 0.9, 1.85], 0.05, X.steel, 5); } const z = (_, y) => 1.18 + 0.72 * y; t.b(-3.3, 3.3, -0.95, 1.2, (x, y) => z(x, y) - 0.07, z, X.steel, X.window, X.dark); for (const x of [-3.3, -1.1, 1.1, 3.2]) t.b(x, x + 0.08, -0.96, 1.21, (q, y) => z(q, y) - 0.02, (q, y) => z(q, y) + 0.03, X.steel); } },
   'rl-turbine': { title: 'Wind turbine, 24 m', use: 'power on an open hill or a snowfield', draw: (t) => { t.tube([0, 0, -0.3], [0, 0, 0.3], 1.9, X.conc, 12); t.tube([0, 0, 0.3], [0, 0, 18], 0.75, X.clean, 14, 0.4); t.b(-0.5, 0.5, -1.2, 1.7, 17.8, 18.9, X.clean); t.tube([0, -1.2, 18.35], [0, -1.8, 18.35], 0.42, X.clean, 10, 0.15); t.b(-0.35, 0.35, -0.78, -0.68, 0.3, 2.3, X.steel); for (let i = 0; i < 3; i++) { const a = 0.5 + 2 * Math.PI * i / 3, c = Math.cos(a), s = Math.sin(a), p = (r, w, y) => [r * c - w * s, y, 18.35 + r * s + w * c], A = p(0.3, -0.25, -1.5), B = p(0.3, 0.25, -1.4), C = p(6, 0.12, -1.42), D = p(6, -0.12, -1.5), E = p(1.4, 0.45, -1.35); t.face(X.clean, [A, B, E, C, D].slice(0, 3), [[0, 0], [0.3, 0], [0.3, 0.5]]); t.face(X.clean, [A, E, C, D], [[0, 0], [0.3, 0.5], [0.2, 2.4], [0, 2.4]]); t.face(X.clean, [E, B, A], [[0.3, 0.5], [0.3, 0], [0, 0]]); t.face(X.clean, [D, C, E, A], [[0, 2.4], [0.2, 2.4], [0.3, 0.5], [0, 0]]); } } },
   'rl-signals': { title: 'Traffic lights', use: 'a crossroads in a town', draw: (t) => { t.tube([0, 0, -0.3], [0, 0, 5.4], 0.1, X.dark, 8, 0.08); t.tube([0, 0, 5.2], [3.2, 0, 5.5], 0.06, X.dark, 6); for (const [x, z] of [[3, 4.4], [0, 2.6]]) { t.b(x - 0.2, x + 0.2, -0.28, 0.08, z, z + 1.05, X.dark); for (let k = 0; k < 3; k++) { t.b(x - 0.12, x + 0.12, -0.31, -0.28, z + 0.08 + 0.33 * k, z + 0.31 + 0.33 * k, k === 2 ? X.red : X.dark); } } t.b(-0.25, 0.25, -0.2, 0.2, -0.3, 0.25, X.conc); } },
-  'rl-bench': { title: 'Bench and litter bin', use: 'a street or a square', draw: (t) => { for (const x of [-0.8, 0.8]) { t.b(x - 0.06, x + 0.06, -0.25, 0.25, -0.3, 0.45, X.conc); t.b(x - 0.05, x + 0.05, 0.2, 0.28, 0.45, 0.95, X.dark); } for (const y of [-0.22, -0.05, 0.12]) t.b(-1, 1, y, y + 0.13, 0.45, 0.5, X.wood); for (const z of [0.62, 0.8]) t.b(-1, 1, 0.16, 0.2, z, z + 0.12, X.wood); t.tube([1.7, 0, -0.3], [1.7, 0, 0.9], 0.26, X.rib, 10); t.tube([1.7, 0, 0.9], [1.7, 0, 0.96], 0.3, X.dark, 10); } },
+  'rl-bench': { title: 'Bench and litter bin', use: 'a street or a square', draw: (t) => { for (const x of [-0.8, 0.8]) { t.b(x - 0.06, x + 0.06, -0.25, 0.25, -0.3, 0.45, X.dark); t.b(x - 0.05, x + 0.05, 0.2, 0.28, 0.45, 0.95, X.dark); } for (const y of [-0.22, -0.05, 0.12]) t.b(-1, 1, y, y + 0.13, 0.45, 0.5, X.wood); for (const z of [0.62, 0.8]) t.b(-1, 1, 0.16, 0.2, z, z + 0.12, X.wood); t.tube([1.7, 0, -0.3], [1.7, 0, 0.9], 0.26, X.rib, 10); t.tube([1.7, 0, 0.9], [1.7, 0, 0.96], 0.3, X.dark, 10); } },
   'rl-hydrant': { title: 'Fire hydrant', use: 'a street corner', draw: (t) => { t.tube([0, 0, -0.3], [0, 0, 0.1], 0.2, X.dark, 8); t.tube([0, 0, 0.1], [0, 0, 0.7], 0.14, X.red, 8); t.tube([0, 0, 0.7], [0, 0, 0.88], 0.17, X.red, 8, 0.05); for (const s of [-1, 1]) t.tube([0, 0, 0.5], [s * 0.24, 0, 0.5], 0.07, X.dark, 6); t.tube([0, 0, 0.45], [0, -0.24, 0.45], 0.08, X.dark, 6); } },
   'rl-billboard': { title: 'Billboard, bare', use: 'beside the road into a town; its poster is gone', draw: (t) => { for (const x of [-2.4, 2.4]) { t.b(x - 0.16, x + 0.16, -0.05, 0.27, -0.3, 6, X.beam); t.tube([x, 1.9, -0.3], [x, 0.2, 3.6], 0.08, X.wood, 4); } t.b(-3.4, 3.4, -0.17, -0.05, 2.8, 6.2, X.plank); t.b(-3.5, 3.5, -0.22, -0.17, 2.7, 2.85, X.dark); t.b(-3.5, 3.5, -0.22, -0.17, 6.1, 6.25, X.dark); t.b(-3.4, 3.4, -1, -0.25, 2.5, 2.56, X.tread); for (const x of [-2, 0, 2]) { t.tube([x, -0.2, 6.2], [x, -0.95, 6.5], 0.03, X.dark, 4); t.b(x - 0.2, x + 0.2, -1.1, -0.85, 6.4, 6.52, X.dark); t.b(x - 0.15, x + 0.15, -1.05, -0.9, 6.35, 6.4, X.glass); } } },
   'rl-stall': { title: 'Market stall', use: 'a village square', draw: (t) => { for (const x of [-1.6, 1.6]) for (const y of [-0.8, 0.9]) t.b(x - 0.05, x + 0.05, y - 0.05, y + 0.05, -0.3, y < 0 ? 2.15 : 2.7, X.wood); t.b(-1.85, 1.85, -1.2, 1.1, (_, y) => 2.3 + 0.32 * y, (_, y) => 2.36 + 0.32 * y, X.plank, X.rib); t.b(-1.6, 1.6, -0.8, 0.1, -0.1, 0.85, X.plank, X.wood); for (const [x, y] of [[-1.1, -0.35], [-0.2, -0.4], [0.7, -0.3]]) t.b(x - 0.32, x + 0.32, y - 0.25, y + 0.25, 0.85, 1.1, T('l01-woodbox')); } },
@@ -280,11 +289,11 @@ const whole = (p) => (p.inside ? (s) => { const open = s.note && ((q, z0, z1) =>
 const drawing = (p) => (p.finish ? finished(whole(p.finish[0]), p.finish[1]) : whole(p));
 // what stands in a house: a kitchen is found by its stove, though the map holds one object
 export const insideOf = (name) => (DRAWN[baseName(name)]?.inside ?? []).map((q) => q[0]);
-export const REAL_PIECES = Object.fromEntries(Object.entries(DRAWN).map(([n, p]) => [n, { title: p.title, use: p.use, make: (s) => drawing(p)(s) }]));
+export const REAL_PIECES = Object.fromEntries(Object.entries(DRAWN).map(([n, p]) => [n, { title: p.title, use: p.use, make: onlySeen((s) => drawing(p)(s)) }]));
 export const isReal = (n) => typeof n === 'string' && Object.hasOwn(DRAWN, n.toLowerCase());
 
 // a drawing on trial (workshop.mjs): known until the program ends, written nowhere
-export function tryPiece(name, p) { DRAWN[name] = p; REAL_PIECES[name] = { title: p.title, use: p.use, make: (s) => drawing(p)(s) }; sizes.delete(name); }
+export function tryPiece(name, p) { DRAWN[name] = p; REAL_PIECES[name] = { title: p.title, use: p.use, make: onlySeen((s) => drawing(p)(s)) }; sizes.delete(name); }
 
 // what of a piece a player or a tank runs into: every block between knee and tank height, and its whole size
 const sizes = new Map();

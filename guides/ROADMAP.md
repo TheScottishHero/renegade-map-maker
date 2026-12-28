@@ -12,7 +12,11 @@ Ask of everything: would it really be there? If not, leave it out.
 | Bunker or cave hall | command room, briefing room, radio room, armoury, guard room with cells, hospital, laboratory, stores | kitchen, dining tables, beds, laundry |
 | Tunnel | pipes, lamps, rails, tools, drums, a guard post | furniture |
 | Mine | carts, ore, tools, a stove for the miners | offices, houses |
-| Base yard | fuel, crates, workshop, power, sandbags | anything in the way of tanks or the harvester |
+| Base yard | the game's buildings and defences, a gate, lights, generators, a few plants; a work yard only when the wish names a base style | crates, drums, logs, boards, barriers, not even in tidy heaps; anything before a door, a gate, a tank or the harvester |
+| City street | shops with a room behind the door, lamps, crossings, trams, parked cars, trash cans, benches, trees | the same sign twenty times, a door that leads nowhere |
+| City building site | crane, bulldozer, roller, mixer, half-built house | diggers in a park or on a shopping street |
+| Inside the team's own base buildings | every start point of the players | start points in a yard, a street, a shop or on the runway |
+| Shops and street corners | power-ups that move about, the same for both teams | power-ups in a base entrance or on a harvester road |
 | Roadside | farms, stalls, huts, wrecks, signs, camps | things with no reason to be there |
 
 Write the wish the same way: "a farm with a cookhouse and a bunkhouse", not "a kitchen in the cave".
@@ -34,4 +38,5 @@ Write the wish the same way: "a farm with a cookhouse and a bunkhouse", not "a k
 1. Do the open tasks in `presets/local-tasks.json`: `node map.mjs foreman`.
 2. One good map in every theme (`node map.mjs themes`), each with its own outline and story.
 3. Several different maps from one request, no two in the same land.
-4. A person plays the best ones. What they say goes into `LESSONS.md` and becomes a rule here.
+4. A second city with a plan of its own: `guides/CITIES.md`, and `presets/cities.json` for the plan.
+5. A person plays the best ones. What they say goes into `LESSONS.md` and becomes a rule here.

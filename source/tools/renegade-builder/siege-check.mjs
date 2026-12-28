@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { heightAt } from './terrain-field.mjs';
+import { missingFrom } from './small-base.mjs';
 import { HALF_ROAD, PAVEMENT, OFFICE_DEPTH } from './city-street.mjs';
 
 export const DEFENCE_RANGE = 120;   // metres; assumed, not measured in game
@@ -49,9 +50,10 @@ export function siege(d, trace) {
   };
   const { x: W, y: H } = d.extent, out = {};
   for (const [team, side, plant, defence] of [['GDI', -1, 'GDI_Power_Plant', 'GDI_Advanced_Guard_Tower'], ['Nod', 1, 'Nod_Power_Plant', 'Nod_Obelisk']]) {
-    const P = [...d.pads[plant]], D = [...d.pads[defence]];
+    // 28 Dec: a base without its main defence (small-base.mjs) has nothing that sees far: only the way in and the places to shoot the Power Plant from count
+    const none = missingFrom(d).includes(defence), P = [...d.pads[plant]], D = none ? [d.pads[plant][0] - side * 82, 0] : [...d.pads[defence]];
     const eye = [D[0], D[1], height(...D) + DEFENCE_TOP];
-    const watched = (x, y) => !inCave(x, y) && Math.hypot(x - D[0], y - D[1]) < DEFENCE_RANGE && sees(eye, [x, y, walkAt(x, y) + 1]);
+    const watched = (x, y) => !none && !inCave(x, y) && Math.hypot(x - D[0], y - D[1]) < DEFENCE_RANGE && sees(eye, [x, y, walkAt(x, y) + 1]);
     // walk outwards from the middle, never into sight of the defence
     // a shaped map can have a mountain in its middle: start where a road meets the middle line
     const road = (d.terrain.network?.outline?.strokes ?? []).map((s) => s.path.reduce((a, p) => (Math.abs(p[0]) < Math.abs(a[0]) ? p : a))).sort((a, b) => Math.abs(a[0]) - Math.abs(b[0]) || Math.abs(a[1]) - Math.abs(b[1]))[0];
@@ -82,7 +84,7 @@ export function siege(d, trace) {
     const problems = [];
     if (!reached) problems.push('infantry cannot get to the ' + team + ' Power Plant without the defence seeing them');
     if (spots.plant < NEEDED) problems.push('nowhere to shoot the ' + team + ' Power Plant from (' + spots.plant + ' spots)');
-    if (spots.defence < NEEDED) problems.push('nowhere to shoot the ' + team + ' defence from (' + spots.defence + ' spots)');
+    if (!none && spots.defence < NEEDED) problems.push('nowhere to shoot the ' + team + ' defence from (' + spots.defence + ' spots)');
     if (trace) trace[team] = { seen, watched, walkAt };
     out[team] = { sneakIn: reached, spots, problems };
   }

@@ -5,6 +5,7 @@
 import { pathToFileURL } from 'node:url';
 import { heightAt } from './terrain-field.mjs';
 import { loadDesignFile } from './check-object-placement.mjs';
+import { isReal, realSize } from './real-pieces.mjs';
 // open: the aim. 27 Dec, the owner: "the figures just a guide": a little over is a note, only a map over openMost is refused
 export const RULE = { open: 0.6, openMost: 0.65, ways: 2, tunnels: 2 };
 const G = 4;
@@ -37,6 +38,15 @@ export function routes(d) {
     };
     const over = walk(null); if (over) { const at = over.find(([i]) => Math.abs(i * G) <= 146) ?? over[0]; out.over[team] = at.map((v) => v * G); }
     out.ways[team] = over ? ['open front'] : Object.keys(GAPS).filter((k) => walk(k));
+  }
+  // 28 Dec: a city (city-grid.mjs) is level ground cut up by its blocks, not by rock. There the streets are the ways in: at least three long ones to each base,
+  // and a road tunnel. What closes the view is the houses: at least half of the blocks must have a row of them
+  const grid = d.terrain.network?.grid;
+  if (grid) {
+    const long = grid.roads.filter((r) => r.along === 'x' && r.w >= 12), ends = [...new Set(long.map((r) => r.at))].filter((y) => Math.min(...long.filter((r) => r.at === y).map((r) => r.from)) < -170), built = [-1, 1].map((s) => grid.blocks.filter((b) => (d.extra_models ?? []).filter((m) => m.at && m.at[0] * s > 0 && -Math.abs(m.at[0]) > b.min[0] && -Math.abs(m.at[0]) < b.max[0] && m.at[1] > b.min[1] && m.at[1] < b.max[1] && isReal(m.model) && realSize(m.model).hi[2] > 3.5 && realSize(m.model).hi[0] - realSize(m.model).lo[0] > 6).length >= 2).length);
+    out.city = { streets: ends.length, builtBlocks: built, of: grid.blocks.length }; out.ways = { GDI: ends.map((y) => 'street at ' + y), Nod: ends.map((y) => 'street at ' + y) }; out.over = {}; out.tunnels = Math.ceil(mouths.length / 2); out.problems = [];
+    if (ends.length < 3) out.problems.push('only ' + ends.length + ' long streets from the middle to a base'); if (out.tunnels < 1) out.problems.push('no road tunnel'); for (const [i, n] of built.entries()) if (n < grid.blocks.length / 2) out.problems.push('only ' + n + ' of ' + grid.blocks.length + ' blocks of the ' + ['west', 'east'][i] + ' half have houses');
+    return out;
   }
   out.tunnels = Math.floor(mouths.length / 2);   // mouths come in pairs, one pair for each way through
   out.problems = [];

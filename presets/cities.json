@@ -1,0 +1,248 @@
+{
+ "_about": "Whole cities for node map.mjs city <plan> name=<new map>. West is GDI's half, east is Nod's. Each half has twelve blocks of 58 x 58 m: rows top, north, south, bottom, each with A (by the river), B and C (by the base). A block is { is, says, shops, towers }. is: shops, square, park, site, battle, garage, mosque, station, hospital, school, market, carpark, works or church. shops: names of structures with one building in them (node map.mjs structures); how many fit: shops 10 in the north and south rows and 5 in the top and bottom rows, market 5, church 5, battle 4, works 4, mosque 3, station 2, hospital 2, school 1. towers: rl-tower16, rl-tower24, rl-tower34, up to 3. Give both halves blocks of the same weight, and the same block the same kind where the game is decided (south A).",
+ "cities": {
+  "grand theft": {
+   "says": "A city by night: neon, cars to drive, a river with two bridges and a road tunnel under it",
+   "time": "night",
+   "west": {
+    "top A": {
+     "is": "shops",
+     "says": "bar street",
+     "shops": [
+      "neon bar front",
+      "karaoke bar",
+      "red light house",
+      "piano bar",
+      "tattoo studio"
+     ],
+     "towers": [
+      "rl-tower24",
+      "rl-tower34"
+     ]
+    },
+    "top B": {
+     "is": "shops",
+     "says": "flats and a library",
+     "shops": [
+      "public library",
+      "block of flats",
+      "sweet shop",
+      "tea room",
+      "charity shop"
+     ],
+     "towers": [
+      "rl-tower16",
+      "rl-tower24"
+     ]
+    },
+    "top C": {
+     "is": "carpark",
+     "says": "car park"
+    },
+    "north A": {
+     "is": "square",
+     "says": "town hall square"
+    },
+    "north B": {
+     "is": "shops",
+     "says": "shopping block",
+     "shops": [
+      "town bakery",
+      "corner cafe",
+      "toy shop",
+      "television shop",
+      "phone shop",
+      "small theatre",
+      "noodle bar",
+      "jeweller shop"
+     ],
+     "towers": [
+      "rl-tower24",
+      "rl-tower34"
+     ]
+    },
+    "north C": {
+     "is": "hospital",
+     "says": "hospital",
+     "shops": [
+      "eye doctor",
+      "dentist room"
+     ]
+    },
+    "south A": {
+     "is": "battle",
+     "says": "where the tanks met",
+     "shops": [
+      "record shop",
+      "pizza kitchen",
+      "pawn shop",
+      "paint shop"
+     ]
+    },
+    "south B": {
+     "is": "site",
+     "says": "building site"
+    },
+    "south C": {
+     "is": "market",
+     "says": "market",
+     "shops": [
+      "fish shop",
+      "street butcher",
+      "flower shop",
+      "carpet shop"
+     ]
+    },
+    "bottom A": {
+     "is": "shops",
+     "says": "by the tunnel",
+     "shops": [
+      "taxi office",
+      "hardware shop",
+      "burger bar",
+      "computer cafe",
+      "betting shop"
+     ],
+     "towers": [
+      "rl-tower34",
+      "rl-tower16"
+     ]
+    },
+    "bottom B": {
+     "is": "station",
+     "says": "railway station",
+     "shops": [
+      "food shop",
+      "newspaper office"
+     ]
+    },
+    "bottom C": {
+     "is": "works",
+     "says": "fire station and works",
+     "shops": [
+      "fire station",
+      "metal workshop",
+      "small brewery"
+     ]
+    }
+   },
+   "east": {
+    "top A": {
+     "is": "shops",
+     "says": "casino street",
+     "shops": [
+      "street casino",
+      "red light nightclub",
+      "neon bar front",
+      "sushi bar",
+      "fried chicken shop"
+     ],
+     "towers": [
+      "rl-tower34",
+      "rl-tower24"
+     ]
+    },
+    "top B": {
+     "is": "shops",
+     "says": "museum street",
+     "shops": [
+      "town museum",
+      "art gallery",
+      "old bookshop",
+      "town court",
+      "travel agency"
+     ],
+     "towers": [
+      "rl-tower24",
+      "rl-tower16"
+     ]
+    },
+    "top C": {
+     "is": "school",
+     "says": "school"
+    },
+    "north A": {
+     "is": "park",
+     "says": "town park"
+    },
+    "north B": {
+     "is": "mosque",
+     "says": "mosque and its yard",
+     "shops": [
+      "shoe shop",
+      "tea room",
+      "pet shop"
+     ]
+    },
+    "north C": {
+     "is": "shops",
+     "says": "shopping block",
+     "shops": [
+      "small cinema",
+      "games arcade",
+      "sports shop",
+      "furniture shop",
+      "corner bank",
+      "barber shop",
+      "all-night diner",
+      "tailor shop"
+     ],
+     "towers": [
+      "rl-tower34",
+      "rl-tower24"
+     ]
+    },
+    "south A": {
+     "is": "battle",
+     "says": "where the tanks met",
+     "shops": [
+      "photo studio",
+      "ice cream parlour",
+      "tailor shop",
+      "clock shop"
+     ]
+    },
+    "south B": {
+     "is": "site",
+     "says": "building site"
+    },
+    "south C": {
+     "is": "garage",
+     "says": "petrol station and garage"
+    },
+    "bottom A": {
+     "is": "shops",
+     "says": "by the tunnel",
+     "shops": [
+      "print shop",
+      "gun shop",
+      "station hotel",
+      "self-service laundrette",
+      "street office"
+     ],
+     "towers": [
+      "rl-tower16",
+      "rl-tower34"
+     ]
+    },
+    "bottom B": {
+     "is": "station",
+     "says": "railway station",
+     "shops": [
+      "corner cafe",
+      "town post office"
+     ]
+    },
+    "bottom C": {
+     "is": "works",
+     "says": "police and works",
+     "shops": [
+      "street police station",
+      "motorbike garage",
+      "car showroom"
+     ]
+    }
+   }
+  }
+ }
+}

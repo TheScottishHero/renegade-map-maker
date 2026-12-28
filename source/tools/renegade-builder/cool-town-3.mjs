@@ -1,7 +1,7 @@
 // cool-town-3.mjs (27 Dec 2026, the owner: "make me 1000 more", "ensure these objects make sense when used"): 70 everyday things: what stands in barracks, kitchens,
 // offices, sick rooms and guard rooms (floor or wall, back to +y, front to -y, under 2.6 m), and what stands in streets, gardens and harbours.
 // Tools: cool-draw.mjs, the ones of cool-town-2.mjs, and kit3 below for furniture.
-import { X, piece as P0, each, ring, PAIR, FOUR } from './cool-draw.mjs';
+import { X, piece as P0, each, ring, PAIR, FOUR, fewSides } from './cool-draw.mjs';
 function more(t) {
   const { face, note, obox, tube } = t;
   // a skin over a row of outlines (each the same number of points, bulging outwards). tex may be a function of row and side; it turns itself the right way out
@@ -15,7 +15,7 @@ function more(t) {
     if (keep) { const all = loops.flat(), m = (k, f) => f(...all.map((p) => p[k])); note([m(0, Math.min), m(0, Math.max), m(1, Math.min), m(1, Math.max)], m(2, Math.min), m(2, Math.max)); }
   };
   // a turned shape: prof = [radius, height] from the foot up. lean moves it sideways with height
-  const lathe = (tex, x, y, prof, n = 12, { turn = 0, lean = [0, 0], s = 2.5, keep = true } = {}) => {
+  const lathe = (tex, x, y, prof, n = 12, { turn = 0, lean = [0, 0], s = 2.5, keep = true } = {}) => { n = fewSides(n, Math.max(...prof.map((q) => q[0])));
     const z0 = prof[0][1], big = Math.max(...prof.map((p) => p[0])), round = Math.max(1, Math.round(TAU * big / s)), at = (q, k) => { const [r, z] = prof[q]; return ring(r, k, n, z, x + lean[0] * (z - z0), y + lean[1] * (z - z0), turn); }; let v = 0;
     const T = (q, k) => (typeof tex === 'function' ? tex(q, k) : tex);
     prof.slice(1).forEach(([r, z], q) => { const w = v + Math.hypot(r - prof[q][0], z - prof[q][1]) / s; each(n, (k) => { const f = T(q, k), a = round * k / n, c = round * (k + 1) / n; if (f) face(f, [at(q, k), at(q, k + 1), at(q + 1, k + 1), at(q + 1, k)], [[a, v], [c, v], [c, w], [a, w]]); }); v = w; });

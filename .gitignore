@@ -37,3 +37,6 @@ source/tools/renegade-builder/designs/*.design.json
 # plans read from your own pictures. The examples belong to the package
 /drawings/*
 !/drawings/examples/
+
+# the self test of map-rename.mjs writes here
+/source/updateforclaude/hub/

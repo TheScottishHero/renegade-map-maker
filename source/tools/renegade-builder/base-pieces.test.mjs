@@ -1,5 +1,5 @@
 // base-pieces.test.mjs (7 Dec 2026): our concrete pieces load like any other building, stop players, and the deck can be walked up.
-import { isReal, realSize } from './real-pieces.mjs';
+import { isReal } from './real-pieces.mjs';
 import test from 'node:test';
 import { UNDER_PIECES } from './underground.mjs';
 import { VAULT_PIECES } from './vault-pieces.mjs';
@@ -49,12 +49,7 @@ for (const model of Object.keys(PIECES).filter((m) => !DECKED[m] && DECKED[m] !=
   });
 }
 
-// real-life pieces go up to 45 cm into the ground, so none hovers on a slope. Where the file's foot and middle are must be exactly what putReal() reckons with
-for (const model of Object.keys(PIECES).filter(isReal)) test(model + ': loads solid, its foot in the ground, its middle where the placer thinks', () => {
-  const { p, tris } = load(model), { lo, hi } = realSize(model);
-  assert.ok(tris.length >= 8); assert.ok(lo[2] <= 0 && lo[2] >= -0.45, 'foot ' + lo[2]);
-  [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, lo[2]].forEach((v, i) => assert.ok(Math.abs(p.anchor[i] - v) < 0.02, i + ': ' + p.anchor + ' against ' + v));
-});
+// the real-life pieces (3000 of them) have four files of their own, so that they run side by side: real-pieces-1.test.mjs to -4
 
 test('wall faces look outwards', () => {
   const { tris } = load('wall-high');

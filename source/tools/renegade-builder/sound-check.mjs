@@ -137,7 +137,7 @@ export function soundCheck(design, mixFile, dir) {
   for (const o of unmeasured) faults.push({ kind: 'cannot be measured', what: o.model + ' at ' + o.at });
   // the surfaces a player sees as ground, wall or roof. Pipes, beams, lamps and cave mouth trim (CD CL CP CG) and the glow of street lamps (SL) or on the
   // Tiberium field are laid over these, and so are a waterfall's water, spray and pool (WF WS WP; its rock, WR, is judged); hole-check looks at the mouths from every side
-  const ground = (t) => t.owner === 0 && /^PW_(?!C[DLPG]\d|W[FSP]\d|TIB|SL\d)/i.test(t.mesh);
+  const ground = (t) => t.owner === 0 && /^PW_(?!C[DLPG]\d|W[FSP]\d|TIB|SL\d|S[RP]\d)/i.test(t.mesh);
   // the outer rim has nothing beyond it; it is behind the mountains, out of play
   const rim = (p) => ext.x - Math.abs(p[0]) < 3 || ext.y - Math.abs(p[1]) < 3 || (N.outline && openness(N.outline, p[0], p[1]) < -(N.outline.run ?? 26) - 20);
   const gaps = openEdges(tris, ground, (a, b) => rim(a) && rim(b)), spots = [];

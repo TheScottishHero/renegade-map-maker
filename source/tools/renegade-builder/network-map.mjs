@@ -13,6 +13,7 @@ import { finishWays, wallOf, wallPer, wayPlan } from './way-down.mjs';
 import { portals, bulkheads } from './cave-portal.mjs';
 import { waterfalls } from './waterfall.mjs';
 import { streets } from './city-street.mjs';
+import { cityGrid } from './city-grid.mjs';
 import { snowPileHeight } from './snow-piles.mjs';
 // network-map.mjs (3 Dec 2026): tunnels first, terrain joined to them. Everything is cut from one grid of cells, so tunnel floors, walls,
 // ceilings, stone kerbs and the ground above share their corners and cannot gap.
@@ -652,7 +653,8 @@ function allMeshes(d, half = 0) {
     const n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
     if (Math.hypot(...n) < 1e-6) return;
     if (raw[0] * want[0] + raw[1] * want[1] + raw[2] * want[2] < 0) [b, c] = [c, b];
-    const key = `${group}_${passes.map((s) => s.tex + (s.add ? '*' : '') + (s.scroll ?? '')).join('+')}_${Math.floor((a[0] + b[0] + c[0]) / 96)}_${Math.floor((a[1] + b[1] + c[1]) / 96)}`;
+    const far = /^S[RPL]$/.test(group) && N.grid ? 420 : 96;   // a third of it is metres. The streets of a city are few triangles: long pieces
+    const key = `${group}_${passes.map((s) => s.tex + (s.add ? '*' : '') + (s.scroll ?? '')).join('+')}_${Math.floor((a[0] + b[0] + c[0]) / far)}_${Math.floor((a[1] + b[1] + c[1]) / far)}`;
     if (!groups.has(key)) groups.set(key, { group, passes, verts: [], tris: [], light: [], surf: [], at: new Map(), ...(DECOR_GROUPS.has(group) && { decor: true }) });
     const m = groups.get(key);
     m.surf.push(surf);
@@ -857,7 +859,7 @@ function allMeshes(d, half = 0) {
   portals(roofedCaves, { add, roof: archHeight, rock: selected?.wall ?? CAVE_ROCK });
   waterfalls(N.falls ?? [], { add, heightAt: L.height, ...(N.valley && { stone: CAVE_ROCK, sink: 9 }) });
   if (N.valley) { water(N.valley, { add }); curtains(N.valley, { add, heightAt: L.height }); }
-  streets(N.streets ?? [], { add });
+  streets(N.streets ?? [], { add }); if (N.grid) cityGrid(N.grid, { add });
 
   // ---- walls: on each cell edge, wherever one side is air and the other is solid
   // 27 Dec: beside a rock pillar of a cliff gallery the ground climbs 15 m within half a metre and crosses the lines of the hall's floor and roof.

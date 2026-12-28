@@ -26,7 +26,8 @@ import { reserveRouteMargins } from './traversal-routes.mjs';
 import { addSpawners } from './ldd-add-spawners.mjs';
 import { writeMix, readMix } from './mix-lib.mjs';
 import { patchLevelStatics } from './lsd-gen.mjs';
-import { doorStatics, addVaultSpawners, addSpawnerDefs } from './vaults.mjs';
+import { doorStatics, addVaultSpawners, addSpawnerDefs, spawnerDefs } from './vaults.mjs';
+import { missingFrom, removeBuildings, ownUsed } from './small-base.mjs';
 import { generateDesign } from './design-gen.mjs';
 import { addZones } from './ldd-add-zones.mjs';
 import { pasteDynamic } from './ldd-paste-dynamic.mjs';
@@ -61,8 +62,9 @@ const FITS = T + '/game-data/catalog/building-shell-fits.json';
 const outDir = process.argv.slice(2).find((a) => !a.startsWith('--'));
 const nameArg=process.argv.find((x)=>x.startsWith('--map-name=')), nameIndex=process.argv.indexOf('--map-name'), MAP_NAME=nameArg?nameArg.slice(11):nameIndex>=0?process.argv[nameIndex+1]:'C&C_Peniswar';
 if (!outDir) { console.error('usage: node peniswar-build.mjs <out-dir> [--map-name C&C_<Name>]'); process.exit(1); }
-if (!/^C&C_[A-Za-z0-9_]+$/.test(MAP_NAME)||MAP_NAME.length>21) throw new Error('map name must be C&C_ plus up to 17 letters, digits or underscores (21 characters total)');
-const MAP_FILE=MAP_NAME.toLowerCase(), MAP_MODEL=MAP_NAME.toUpperCase(), OLD_MAP='C&C_Peniswar';
+if (!/^C&C_[A-Za-z0-9_]+$/.test(MAP_NAME)) throw new Error('map name must be C&C_ plus letters, digits or underscores');
+// 28 Dec: a model name inside a map holds 15 letters. A longer map name keeps its .mix, .lsd and .ldd; the ground model in it gets the first 15
+const INNER=MAP_NAME.slice(0,15), INNER_FILE=INNER.toLowerCase(), MAP_FILE=MAP_NAME.toLowerCase(), MAP_MODEL=INNER.toUpperCase(), OLD_MAP='C&C_Peniswar';
 mkdirSync(outDir, { recursive: true });
 const log = [];
 const say = (s) => { log.push(s); console.log(s); };
@@ -118,7 +120,8 @@ const B = [
   { key: 'Nod_Airstrip', node: 'mp_Nod_Airstrip', enc: 'enc_natr', pad: [209, -13], yaw: 2 },
   { key: 'Nod_Obelisk', node: 'mp_Nod_Obelisk', enc: 'enc_nobl', pad: [158, 0], yaw: 2 },
 ];
-if (DESIGN?.baseDefences === 'none') for (let i = B.length - 1; i >= 0; i--) if (['GDI_Advanced_Guard_Tower','Nod_Obelisk'].includes(B[i].key)) B.splice(i,1);
+const absent = [];   // buildings this map does not have: their records go out of the level (28 Dec; before, they stayed alive where the source level had them)
+for (let i = B.length - 1; i >= 0; i--) if (missingFrom(DESIGN).includes(B[i].key)) absent.push(...B.splice(i,1));
 // a design file may carry its own pads (footprint centres) for the ten buildings
 // design.only: build just these buildings (test maps); the others get no shell and their game records are parked far below the map
 const ONLY = DESIGN && DESIGN.only ? new Set(DESIGN.only) : null;
@@ -375,10 +378,10 @@ if (DESIGN && process.argv.includes('--merge-interiors')) {
   }
   say(`interiors: ${n} meshes merged`);
 }
-const fixed = fixModelName(Buffer.concat(parts), MAP_NAME);
+const fixed = fixModelName(Buffer.concat(parts), INNER);
 const terrainFinal = fixed.data;
 say('model: renamed to ' + MAP_MODEL + ' (the file name), hierarchy ' + fixed.hierName + ', ' + fixed.meshes + ' meshes listed in the model');
-const terrainFile = join(outDir, MAP_FILE+'.w3d'); writeFileSync(terrainFile, terrainFinal);
+const terrainFile = join(outDir, INNER_FILE+'.w3d'); writeFileSync(terrainFile, terrainFinal);
 say(`terrain written: ${terrainFinal.length} bytes, ${listMeshes(terrainFinal).length} meshes`);
 const ground2 = loadGround(terrainFile, { groups: ['PW'] });             // map ground only (not the buildings) for spawns and pickups
 
@@ -394,6 +397,7 @@ const nameOf = (r) => presetNames.get(r[5]) || r[3];
 const idOf = (inst) => { const r = nodes.find((x) => nameOf(x).includes(inst)); return r ? +r[4] : null; };
 if (extras.length) writeFileSync(lddIn, cloneDefenceControllers(readFileSync(lddIn), extras.map(b => ({ sourceNode: idOf(B.find(p => p.key === b.key).node), node: b.extraNode }))));
 const bMoves = [...placed, ...hidden].map((p) => ({ node: p.extraNode ?? idOf(p.node), x: +p.record[0].toFixed(3), y: +p.record[1].toFixed(3), z: +p.record[2].toFixed(3) }));
+if (absent.length) { const r = removeBuildings(readFileSync(lddIn), absent.map((b) => idOf(b.node))); writeFileSync(lddIn, r.data); say(`buildings taken out of the level: ${absent.map((b) => b.key).join(', ')} (${r.gone})`); }
 if (bMoves.some((m) => !m.node)) throw new Error('a building node was not found in the level');
 writeFileSync(join(outDir, 'building-moves.json'), JSON.stringify(bMoves));
 const lddB = join(outDir, 'level-buildings.ldd');
@@ -470,10 +474,11 @@ if (DESIGN?.pickups_off?.length) { const off = pickups.filter((r) => DESIGN.pick
 // (catalog/spawner-defs.csv). points: extra spots; the game picks one of them at random each time. Mirrored maps get a mirrored copy.
 if (DESIGN && DESIGN.spawners && DESIGN.spawners.length) {
   const defs = new Map(readFileSync(T + '/game-data/catalog/spawner-defs.csv', 'utf8').trim().split('\n').slice(1).map((l) => l.split(',')).map((r) => [r[0], +r[1]]));
+  for (const o of ownUsed(DESIGN)) defs.set(o.name, o.id);   // small-base.mjs: this map's own spawners
   const mir = DESIGN.terrain && DESIGN.terrain.mirror, list = [];
   for (const s of DESIGN.spawners) for (const sg of mir && s.mirror !== false ? [1, -1] : [1]) list.push({ ...s, at: [s.at[0] * sg, s.at[1]], points: (s.points || []).map((p) => [p[0] * sg, p[1]]) });
   const zAt = (p, lift = 0) => (ground2.height(p[0], p[1], 'top') ?? 0) + 0.3 + lift;   // 2 Dec: s.lift (emplacements sat sunk in the ground, the owner photo)
-  const items = list.map((s, i) => { const id = defs.get(s.preset); if (!id) throw new Error('unknown spawner preset ' + s.preset + ' (see game-data/catalog/spawner-defs.csv)'); return { preset: id, node: 1800001 + i, pos: [s.at[0], s.at[1], zAt(s.at, s.lift)], points: [s.at, ...s.points].map((p) => [p[0], p[1], zAt(p, s.lift)]) }; });
+  const items = list.map((s, i) => { const id = defs.get(s.preset); if (!id) throw new Error('unknown spawner preset ' + s.preset + ' (see game-data/catalog/spawner-defs.csv)'); return { preset: id, deg: s.deg, node: 1800001 + i, pos: [s.at[0], s.at[1], zAt(s.at, s.lift)], points: [s.at, ...s.points].map((p) => [p[0], p[1], zAt(p, s.lift)]) }; });
   const r = addSpawners(readFileSync(lddS), items); writeFileSync(lddS, r.data);
   const cnt = {}; for (const s of list) cnt[s.preset] = (cnt[s.preset] || 0) + 1;
   say(`spawners added: ${Object.entries(cnt).map(([k, v]) => v + 'x ' + k).join(', ')} (${items.reduce((a, it) => a + it.points.length, 0)} spawn points)`);
@@ -809,8 +814,8 @@ const out = [
   { name: MAP_FILE+'.ldd', data: swapLddHeader(readFileSync(lddS), MAP_NAME+'.lsd') },
   { name: MAP_FILE+'.lsd', data: lsdFixed },
   { name: MAP_FILE+'.dep', data: UNDER ? readFileSync(UNDER_DIR + 'C&C_TestSpawn.dep') : DEP },
-  { name: MAP_FILE+'.ddb', data: DESIGN?.vaults ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, MAP_NAME)) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, MAP_NAME) },
-  { name: MAP_FILE+'.w3d', data: terrainFinal },
+  { name: MAP_FILE+'.ddb', data: DESIGN?.vaults || ownUsed(DESIGN).length ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), [...(DESIGN.vaults ? spawnerDefs() : []), ...ownUsed(DESIGN)]) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER) },
+  { name: INNER_FILE+'.w3d', data: terrainFinal },
   { name: 's_a_human.w3d', data: get('s_a_human.w3d').data },
   ...[...[...tintedModels.values()].filter(Boolean)].map(({ name, data }) => ({ name, data })),
   ...ownModels,
@@ -843,5 +848,5 @@ const mix = join(outDir, MAP_NAME+'.mix');
 const r = writeMix(mix, out);
 say(`package: ${mix} ${r.files} entries, ${r.bytes} bytes`);
 // top-down picture of the finished map (terrain, buildings, props) like the in-game overhead map, written next to the package
-try { execFileSync(process.execPath, [join(import.meta.dirname, 'terrain-study.mjs'), 'ours:' + join(outDir, MAP_FILE+'.w3d'), '--png=' + outDir, '--top'], { stdio: 'ignore' }); say(`overhead picture: ${join(outDir, 'ours_' + MAP_FILE.replace(/[^a-z0-9]+/g,'_') + '.w3d.png')}`); } catch (e) { say('overhead picture failed: ' + e.message); }
+try { execFileSync(process.execPath, [join(import.meta.dirname, 'terrain-study.mjs'), 'ours:' + join(outDir, INNER_FILE+'.w3d'), '--png=' + outDir, '--top'], { stdio: 'ignore' }); say(`overhead picture: ${join(outDir, 'ours_' + INNER_FILE.replace(/[^a-z0-9]+/g,'_') + '.w3d.png')}`); } catch (e) { say('overhead picture failed: ' + e.message); }
 writeFileSync(join(outDir, 'build-log.txt'), log.join('\n'));

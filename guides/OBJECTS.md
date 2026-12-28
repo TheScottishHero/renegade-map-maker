@@ -1,6 +1,6 @@
 # Objects built for these maps
 
-Written by `node map.mjs structures guide`. 538 separate designs, 2507 objects with their versions.
+Written by `node map.mjs structures guide`. 639 separate designs, 2975 objects with their versions.
 
 To get one, name its scene in the wish ("with a fallen meteor"). The program also picks scenes itself where the land and the spot give a reason.
 
@@ -92,10 +92,111 @@ Versions have the same size: `rs-` snow lies on it, `rd-` desert sand, `rm-` mos
 | rl-coolpipes | Cooling pipes with gauges and valves | beside a power station, a dock or a works hall | cooling pipe rack | s d m b |
 | rl-hopperbelt | Loading hopper on legs with its belt | a quay, a works or a quarry | loading hopper | s d m b |
 | rl-hookblock | Crane hook block on its stand | a harbour quay, a shipyard or a crane under repair | hook block stand | s d m b |
-| rl-neonshop | Shot-up shop front, the neon still on | a street of a ruined city at night | neon bar front, neon corner | s d m |
+| rl-neonshop | Bar with a neon sign: door open, glass each side, tables and a bar inside | a street of a ruined city at night | neon bar front, neon corner, bar and arcade | s d m b |
 | rl-busdepot | Bus depot sign, clock and waiting board | the way into a depot or a bus station | bus depot gate, bus depot yard | s d m b |
 | rl-mainpit | Burst water main, dug up, with work lights | a street that is closed for repairs | dug-up water main | s d m b |
 | rl-roofplant | Roof-top air plant, fallen in the street | below a tall building that was hit | street with fallen plant | s d m b |
+| rl-diner | Diner, booths, counter and grill inside, door open | a city street or a road stop at night | all-night diner | s d m |
+| rl-foodshop | Food shop, full shelves, cold cases and a till inside, door open | a city street that still has something to sell | food shop | s d m |
+| rl-laundrette | Laundrette, washers, dryers and a bench inside, door open | a back street between blocks of flats | self-service laundrette | s d m b |
+| rl-arcade | Games arcade, lit machines and a pool table inside, door open | a street that never slept, before the war | games arcade, bar and arcade | s d m b |
+| rl-cinema | Small cinema, the film still running, door open | a square or a main street that people came to in the evening | small cinema | s d m b |
+| rl-police | Police station, desk, files and an open cell inside, door open | a city street with trouble | street police station | s d m |
+| rl-bank | Bank, tellers behind glass and an open vault, door open | the corner of a main street | corner bank | s d m |
+| rl-clinic | Clinic, desk, waiting chairs and two beds inside, door open | a city street near the fighting | street clinic | s d m |
+| rl-hotel | Hotel lobby, desk with keys, sofas and a lift, door open | a square or a street by the station | station hotel | s d m b |
+| rl-barber | Barber, three chairs before the mirrors, door open | a side street in a town | barber shop | s d m |
+| rl-gunshop | Gun shop, rifles on the wall and a glass counter, door open | a street where people stopped trusting the police | gun shop | s d m b |
+| rl-swimhall | Swimming pool, water to wade in, door open | a town with a school and a park | town swimming pool | s d m |
+| rl-sauna | Sauna, hot stones and wooden steps to sit on, door open | a cold country, or a street behind the swimming pool | log sauna | s d m b |
+| rl-gym | Gym, weights, running belts and a punch bag inside, door open | a city street, or beside a barracks | weights gym | s d m b |
+| rl-nightclub | Nightclub, lit dance floor, big speakers and a small bar, door open | a street that never slept | red light nightclub | s d m b |
+| rl-rouge | House with the red lights, velvet sofas and heavy curtains inside, door open | the red-light street of a city at night | red light house | s d m b |
+| rl-bookshop | Bookshop, shelves to the ceiling and a reading chair, door open | an old street by a school | old bookshop | s d m b |
+| rl-bakery | Bakery, brick oven alight and shelves of bread, door open | a corner of an old town, near the market | town bakery | s d m b |
+| rl-butcher | Butcher, meat on hooks, block and cold case, door open | a market street | street butcher | s d m |
+| rl-flowers | Flower shop, buckets and hanging baskets, door open | a street by a park, a church or a hospital | flower shop | s d m b |
+| rl-post | Post office, counters, sorting shelves and sacks of mail, door open | a square or a main street | town post office | s d m |
+| rl-school | Schoolroom, desks before the blackboard, door open | a town, near houses and a park | old schoolroom | s d m b |
+| rl-citychapel | Chapel, pews, candles and a coloured window, door open | a quiet corner of a town, or beside graves | town chapel | s d m |
+| rl-radio | Radio station, mixing desk, microphones and records, door open | a city street under a tall mast | radio studio | s d m b |
+| rl-casino | Casino, card table, wheel and slot machines, door open | a bright street of a city at night | street casino | s d m b |
+| rl-bikegarage | Bike garage, a motorbike on the stand and tools on the wall, door open | a side street, or a road out of town | motorbike garage | s d m |
+| rl-records | Record shop, boxes of records and guitars on the wall, door open | a street with a club and a bar | record shop | s d m b |
+| rl-publilibrary | Public library, door open | a square, or a street by a school | public library | s d m b |
+| rl-townmuseum | Town museum, door open | a square with a statue or a fountain | town museum | s d m |
+| rl-petshop | Pet shop, door open | a street with small shops | pet shop | s d m b |
+| rl-toyshop | Toy shop, door open | a street with a cinema or a square | toy shop | s d m b |
+| rl-tailorshop | Tailor shop, door open | a side street in a town | tailor shop | s d m b |
+| rl-shoeshop | Shoe shop, door open | a shopping street | shoe shop | s d m |
+| rl-townpharmacy | Town pharmacy, door open | a street by a clinic | town pharmacy | s d m |
+| rl-dentistroom | Dentist room, door open | a street with offices | dentist room | s d m |
+| rl-pizzakitchen | Pizza kitchen, door open | a street with a cinema and a club | pizza kitchen | s d m |
+| rl-cornercafe | Corner cafe, door open | a corner by a square or a station | corner cafe | s d m b |
+| rl-noodlebar | Noodle bar, door open | a narrow street of a city at night | noodle bar | s d m b |
+| rl-icecrparlour | Ice cream parlour, door open | a street by a park or the water | ice cream parlour | s d m |
+| rl-sweetshop | Sweet shop, door open | a street by a school | sweet shop | s d m b |
+| rl-hardwareshop | Hardware shop, door open | a street near a building site | hardware shop | s d m b |
+| rl-paintshop | Paint shop, door open | a side street near a building site | paint shop | s d m |
+| rl-televisishop | Television shop, door open | a bright shopping street | television shop | s d m b |
+| rl-photostudio | Photo studio, door open | a street with offices and shops | photo studio | s d m |
+| rl-artgallery | Art gallery, door open | a quiet street of old houses | art gallery | s d m |
+| rl-pianobar | Piano bar, door open | a street with a theatre or a hotel | piano bar | s d m b |
+| rl-smalltheatre | Small theatre, door open | a square people came to in the evening | small theatre | s d m b |
+| rl-jewellershop | Jeweller shop, door open | the best street of a city | jeweller shop | s d m b |
+| rl-clockshop | Clock shop, door open | an old street | clock shop | s d m b |
+| rl-pawnshop | Pawn shop, door open | a poor street of a city | pawn shop | s d m b |
+| rl-newspaoffice | Newspaper office, door open | a city street with offices | newspaper office | s d m |
+| rl-printshop | Print shop, door open | a street of workshops | print shop | s d m |
+| rl-streetoffice | Street office, door open | a city street, over the shops | street office | s d m b |
+| rl-travelagency | Travel agency, door open | a street by the station | travel agency | s d m b |
+| rl-taxioffice | Taxi office, door open | a corner by a station or a club | taxi office | s d m b |
+| rl-tickethall | Ticket hall, door open | beside a railway or a tram line | ticket hall | s d m b |
+| rl-firestation | Fire station, door open | a wide street near the middle of a city | fire station | s d m |
+| rl-undertakroom | Undertaker room, door open | a street by a chapel or a graveyard | undertaker room | s d m b |
+| rl-animaldoctor | Animal doctor, door open | a street by a park, or a farm road | animal doctor | s d m |
+| rl-daynursery | Day nursery, door open | a quiet street with houses | day nursery | s d m b |
+| rl-blockofflats | Block of flats, door open | a city street | block of flats | s d m |
+| rl-smallbrewery | Small brewery, door open | a street by a pub or the water | small brewery | s d m |
+| rl-fishshop | Fish shop, door open | a street by a harbour or a market | fish shop | s d m b |
+| rl-fightischool | Fighting school, door open | an upper street of a city | fighting school | s d m b |
+| rl-metaworkshop | Metal workshop, door open | a street of workshops, or behind a factory | metal workshop | s d m |
+| rl-burgerbar | Burger bar, door open | a corner by a car park or a cinema | burger bar | s d m b |
+| rl-sushibar | Sushi bar, door open | a lane with lights at night | sushi bar | s d m b |
+| rl-friedchishop | Fried chicken shop, door open | a busy street that is open late | fried chicken shop | s d m b |
+| rl-phoneshop | Phone shop, door open | a shopping street | phone shop | s d m |
+| rl-eyedoctor | Eye doctor, door open | a street with a chemist | eye doctor | s d m |
+| rl-tattoostudio | Tattoo studio, door open | a street of bars | tattoo studio | s d m b |
+| rl-computercafe | Computer cafe, door open | a side street near a school | computer cafe | s d m |
+| rl-charityshop | Charity shop, door open | a quiet shopping street | charity shop | s d m b |
+| rl-carpetshop | Carpet shop, door open | a market street | carpet shop | s d m b |
+| rl-furniturshop | Furniture shop, door open | a wide shopping street | furniture shop | s d m |
+| rl-karaokebar | Karaoke bar, door open | a street of bars | karaoke bar | s d m b |
+| rl-bettingshop | Betting shop, door open | a street with a pub | betting shop | s d m b |
+| rl-tearoom | Tea room, door open | a square or a street by a park | tea room | s d m b |
+| rl-sportsshop | Sports shop, door open | a shopping street or by a gym | sports shop | s d m |
+| rl-towncourt | Town court, door open | a square beside the town hall | town court | s d m |
+| rl-carshowroom | Car showroom, door open | a wide road by a petrol station | car showroom | s d m b |
+| rl-townhall | Town hall with a clock tower, doors open | the middle of a town, on the main square | town hall, town centre | s d m |
+| rl-mosque | Mosque with a golden dome and a minaret, open | a quiet corner of a town, with a yard before it | golden dome mosque | s d m |
+| rl-parkgate | Park gate, brick posts and iron rails, open | the way into a park | town park | s d m |
+| rl-parkpond | Park pond with ducks and reeds | the middle of a park | town park, duck pond | s d m b |
+| rl-parktree | Broad tree with a round bench | a park or a square, for shade | town park, slide and seesaw | s d m b |
+| rl-parkslide | Playground slide and seesaw | a park, or behind houses | slide and seesaw | s d m b |
+| rl-tower24 | Office block, 24 m | along a big street | - | s d m b |
+| rl-tower34 | Tall office tower, 34 m | along a big street | - | s d m b |
+| rl-hoteltower | Tall hotel, 34 m, its name in lights | one in a city: every other tower stays without a name | - | s d m b |
+| rl-tower16 | Flats over a shop front, 16 m | along a street | - | s d m b |
+| rl-halfbuilt | Half-built block: bare floors, a ramp up, steel bars | a building site; players walk in and up | - | s d m |
+| rl-avenuelamp | Tall street light with two arms | the middle or the edge of a wide road | - | s d m b |
+| rl-streettree | Street tree in its iron grid | along a pavement or in a park, where many trees stand | - | s d m b |
+| rl-quayrail | Railing beside water or a drop, 18 m | along a quay, or beside a road that goes down | - | s d m b |
+| rl-trashcan | Street litter bin | on a pavement by a crossing, a bench or a shop | - | s d m b |
+| rl-alleybins | Bins and rubbish bags in an alley | behind shops | - | s d m b |
+| rl-meter | Two parking meters | beside parked cars | - | s d m b |
+| rl-tramwires | Tram pole with its wires | the middle of a street with tram rails | - | s d m b |
+| rl-tunnelsign | Road tunnel sign over the way in, with lights | over the start of a road tunnel | - | s d m b |
+| rl-cityarch | Arch over the street: the name of the town in lights | where the main street of a town begins | - | s d m b |
 | rl-missile | Missile on its launcher trailer | hidden behind a base or at the far end of a road; two crews guard it | missile site | s d m b |
 | rl-fieldgun | Field gun with its shield | on a rise or behind a camp, facing the way the enemy comes | field gun post | s d m b |
 | rl-searchlt | Searchlight on a tripod | at a gate, a bridge or a prison: sweeps the way in at night | searchlight post | s d m b |
@@ -105,7 +206,7 @@ Versions have the same size: `rs-` snow lies on it, `rd-` desert sand, `rm-` mos
 | rl-meteor | Meteorite, still glowing | in a crater or far out on open ground, with burnt earth round it | fallen meteor | s d m |
 | rl-obelisk | Carved standing stone, 7 m | an old desert people set it up: by a road, a pass or a temple | standing stone | s d m |
 | rl-archruin | Broken stone arch, 8 m wide | all that is left of an old gate: across a path or on a hill | ruined arch | s d m |
-| rl-fountain | Stone fountain with running water | the middle of a town square or a courtyard | fountain square | s d m |
+| rl-fountain | Stone fountain with running water | the middle of a town square or a courtyard | fountain square, town centre | s d m |
 | rl-lighthouse | Lighthouse, 15 m | by a lake or a river: seen from the whole map | lakeside lighthouse | s d m b |
 | rl-windmill | Old stone windmill with four sails | on a rise in farm country or behind a village | old windmill | s d m b |
 | rl-shells | Stack of big shells | beside a gun or an ammunition store | shell stack, flak gun | s d m b |
@@ -161,7 +262,7 @@ Versions have the same size: `rs-` snow lies on it, `rd-` desert sand, `rm-` mos
 | rl-clocktower | Stone clock tower | the middle of a town square | clock tower square | s d m |
 | rl-chapel | Small stone chapel | on a quiet hill or at the edge of a village | stone chapel | s d m |
 | rl-oldcannon | Old cannon on a stone plinth | a town square, a harbour or a fort | old cannon | s d m |
-| rl-bandstand | Round bandstand with a roof | a park, a village green or a square by the water | bandstand green | s d m b |
+| rl-bandstand | Round bandstand with a roof | a park, a village green or a square by the water | bandstand green, town park | s d m b |
 | rl-kiosk | Street kiosk | a street corner, a square or a station front | street kiosk | s d m b |
 | rl-bus | Parked bus | a bus stop, a square or left beside the road | parked bus, bus depot yard | s d m b |
 | rl-car | Parked car | beside a street, a house or a filling station | parked car, petrol stop | s d m b |
@@ -287,7 +388,7 @@ Versions have the same size: `rs-` snow lies on it, `rd-` desert sand, `rm-` mos
 | rl-streetclock | Iron street clock | a square, a station or a shopping street | street clock | s d m b |
 | rl-appletree | Apple tree, ladder and crates | an orchard or a garden at picking time | orchard picking | s d m b |
 | rl-cactus | Group of tall cactus | a desert valley | cactus group | s d m b |
-| rl-flowerbed | Round flower bed with an urn | a park, a square or in front of a big house | round flower bed | s d m b |
+| rl-flowerbed | Round flower bed with an urn | a park, a square or in front of a big house | round flower bed | s d m |
 | rl-templegate | Gate of a ruined temple | the way into an old holy place: across a path | ruined temple gate | s d m |
 | rl-habdome | Living dome with an airlock | a base on empty ground, where nothing grows | living dome | s d m b |
 | rl-ringgate | Machine with a big glowing frame | nobody knows where it leads: a secret laboratory or a far place | ring machine | s d m b |

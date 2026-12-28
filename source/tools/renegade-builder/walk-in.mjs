@@ -49,7 +49,7 @@ export function walkIn(tris, ground, ladders = [], holes = []) {
     for (let i = r[0][0]; i <= r[0][1]; i++) for (let j = r[1][0]; j <= r[1][1]; j++) bins[j * nx + i].push(t);
   }
   const centre = (i, j) => [lo[0] + (i + 0.5) * CELL + 0.0013, lo[1] + (j + 0.5) * CELL + 0.0017];
-  const nodes = [], at = Array.from({ length: nx * ny }, () => []);
+  const nodes = [], at = Array.from({ length: nx * ny }, () => []), laid = Array.from({ length: nx * ny }, () => []);   // laid: every floor in a spot, also one with no room to stand on it (28 Dec: bars on a pillar made its floor count as a hole)
   for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
     const [x, y] = centre(i, j), faces = [];
     for (const t of bins[j * nx + i]) {
@@ -58,7 +58,7 @@ export function walkIn(tris, ground, ladders = [], holes = []) {
       faces.push({ z: 1000 - d, flat: len > 0 && Math.abs(n[2]) / len > 0.65 });
     }
     // the build cuts the ground away under floors, so ground only exists where no floor lies just below it
-    const levels = faces.filter((f) => f.flat).map((f) => f.z);
+    const levels = faces.filter((f) => f.flat).map((f) => f.z); laid[j * nx + i] = levels.slice();
     if (!holed(x, y) && !levels.some((z) => z <= ground + 0.06 && z > ground - 0.45)) levels.push(ground);
     levels.sort((a, b) => a - b);
     for (const z of levels) {
@@ -77,7 +77,7 @@ export function walkIn(tris, ground, ladders = [], holes = []) {
     for (const [di, dj] of [[1, 0], [0, 1], [-1, 0], [0, -1]]) {
       const i = a.i + di, j = a.j + dj; if (i < 0 || j < 0 || i >= nx || j >= ny) continue;
       for (const ib of at[j * nx + i]) { const b = nodes[ib]; // nobody falls through a floor: no other floor in that spot between where you are and where you would land
-        const under = at[j * nx + i].some((k) => nodes[k].real && nodes[k].z > b.z + 0.1 && nodes[k].z <= a.z + STEP);
+        const under = laid[j * nx + i].some((z) => z > b.z + 0.1 && z <= a.z + 0.1) || at[j * nx + i].some((k) => nodes[k].real && nodes[k].z > b.z + 0.1 && nodes[k].z <= a.z + STEP);   // a floor nobody can stand on counts only when it lies underfoot: a table top beside you is no floor
         if (b.z - a.z <= STEP && !under && !blocked(a, b)) link(ia, ib); }
     }
   });

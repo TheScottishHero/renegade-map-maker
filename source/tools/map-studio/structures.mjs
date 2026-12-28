@@ -6,11 +6,14 @@
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { sizeOf, boxOf as looseBox, looseAt } from './fit-out.mjs';
+import { RECIPE_PRESETS, RECIPE_WORDS } from '../renegade-builder/furniture.mjs';
 import { solids, LIMITS as JAM } from '../renegade-builder/move-check.mjs';
 import { REAL_PIECES, isReal, putReal, realBox, realSize } from '../renegade-builder/real-pieces.mjs';
 
 const FILE = new URL('../../../presets/structures.json', import.meta.url);
 export const LIB = JSON.parse(fs.readFileSync(FILE, 'utf8')), ALL = LIB.structures;
+// 28 Dec: the buildings of presets/buildings.json bring their own preset and words
+for (const [n, S] of Object.entries(RECIPE_PRESETS)) { if (ALL[n]) throw new Error('presets/buildings.json: there is already a structure called ' + n); ALL[n] = S; LIB.called[n] = RECIPE_WORDS[n]; }
 export const GAP = 1.7, LIMITS = { tunnel: [9, 2.4], cavern: [13, 7.2] };
 const known = (m) => isReal(m) || (() => { try { return Number.isFinite(sizeOf(m).lo[0]); } catch { return false; } })();
 const span = (m, deg) => { const { lo, hi } = isReal(m) ? realSize(m) : sizeOf(m), w = hi[0] - lo[0], d = hi[1] - lo[1]; return deg % 180 ? [d, w] : [w, d]; };
@@ -80,6 +83,8 @@ const sure = (wish, pattern) => new RegExp('\\b(?:' + pattern + ')\\b', 'i').tes
 // 27 Dec: one word may call a different house in each land ("kitchen": timber on a farm, stone in a town). Where a scene of this land answers the word, the others stay away
 export const wished = (wish = '', look = null) => {
   const named = (n) => sure(wish, n.replace(/[-\s]+/g, '[-\\s]+') + 's?'), called = (n) => LIB.called?.[n] && sure(wish, LIB.called[n]), hit = Object.keys(ALL).filter((n) => named(n) || called(n));
+  // 28 Dec: `over`: a cafe people walk into answers "a cafe", and the three tables outside one stay away unless they are named
+  for (const n of [...hit]) if (!look || ALL[n].looks.includes(look)) for (const q of ALL[n].over ?? []) if (hit.includes(q) && !named(q)) hit.splice(hit.indexOf(q), 1);
   return look ? hit.filter((n) => named(n) || ALL[n].looks.includes(look) || !hit.some((q) => LIB.called?.[q] === LIB.called[n] && ALL[q].looks.includes(look))) : hit;
 };
 

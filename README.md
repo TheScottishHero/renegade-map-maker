@@ -1,10 +1,19 @@
 # Renegade Map Maker
 
+## [START HERE: the full guide (PDF)](START-HERE.pdf)
+
+<a href="START-HERE.pdf"><img src="pictures/start-here.jpg" height="360" alt="The guide: open START-HERE.pdf"></a>
+
+Every step from downloading Ollama to your first map, how to use a picture, every command, and a catalogue of all themes, buildings, structures and objects.
+
+**[Download the map maker](https://github.com/TheScottishHero/renegade-map-maker/releases/latest)** · [Open the guide](START-HERE.pdf)
+
 Say what map you want, and an AI builds it: ground, tunnels, bases, scenes, then more than 30 checks and pictures to look at. For the Command & Conquer mode of C&C Renegade.
 
 | | | |
 |---|---|---|
 | ![A valley with waterfalls](pictures/waterfall-valley.jpg) | ![A tunnel into a hill](pictures/mine-entrance.jpg) | ![A hall under the ground](pictures/underground-hall.jpg) |
+| ![A city](pictures/city.jpg) | ![Shops people can walk into](pictures/city-shops.jpg) | ![A building site](pictures/city-building-site.jpg) |
 | ![A base in the snow](pictures/snow-base.jpg) | ![A shelter in the snow](pictures/snow-shelter.jpg) | ![A tunnel at night](pictures/night-tunnel.jpg) |
 
 Maps made with this package, photographed by its own picture tool, not in the game.
@@ -24,6 +33,8 @@ A chat window alone cannot build maps: it cannot run the tools. Let the package 
 3. Type what you want: `node map.mjs ask "make a snowy valley at night with a lab, a fuel station and a bridge"`
 
 **You have a drawing?** `node map.mjs ask "green valley at dusk" picture="plan.jpg" name=myvalley`. Your AI must be able to see pictures.
+
+**A whole city?** `node map.mjs city "grand theft" name=mycity`. **Curious what is in a map you have?** `node map.mjs read Under`, or give it any `.mix`.
 
 It takes about ten minutes. The map is then in `output/maps/<name>/with-base-spawns/`: copy the `.mix` into the `Data` folder of your game. More: `INSTALL.md`.
 
@@ -58,7 +69,7 @@ Before you change anything in the program, read `AGENTS.md`. A small AI without 
 | `source/` | every tool: designing, building, checking, pictures, reviewing, tests |
 | `data/`, `output/`, `logs/` | made on your computer and never shared |
 
-Guides: `guides/ROADMAP.md` (what a good map is), `guides/ADDING-THINGS.md`, `guides/UPDATING.md` (adding to this package and uploading it), `guides/EDIT-A-MAP.md`, `guides/THINK-LIKE-THIS.md` (how Claude turns a drawing into a map, for any AI to follow), `guides/MAP-FROM-A-DRAWING.md`, `guides/STRUCTURES.md`, `guides/OBJECTS.md`, `guides/TUNNELS.md`, `guides/DESIGN-IDEAS.md`, `guides/LESSONS.md`.
+Guides: `guides/ROADMAP.md` (what a good map is), `guides/ADDING-THINGS.md`, `guides/UPDATING.md` (adding to this package and uploading it), `guides/EDIT-A-MAP.md`, `guides/THINK-LIKE-THIS.md` (how Claude turns a drawing into a map, for any AI to follow), `guides/WORK-LIKE-THIS.md` (how to make, check and mend a map, step by step), `guides/CITIES.md`, `guides/MAP-FROM-A-DRAWING.md`, `guides/STRUCTURES.md`, `guides/OBJECTS.md`, `guides/TUNNELS.md`, `guides/DESIGN-IDEAS.md`, `guides/LESSONS.md`.
 
 ## What every map has
 

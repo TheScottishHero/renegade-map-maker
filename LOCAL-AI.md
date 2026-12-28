@@ -5,7 +5,7 @@ Two ways to work. Look at what you have:
 - **You have tools** (`make_map`, `finish`...): use only the tools. Do not type commands. Read part 1.
 - **You have a command line**: use the commands. Read part 2.
 
-What belongs where: `guides/ROADMAP.md`. The person has a drawing or picture: `guides/THINK-LIKE-THIS.md`. You need no other file.
+What belongs where: `guides/ROADMAP.md`. The person has a drawing or picture: `guides/THINK-LIKE-THIS.md`. A map that fails, or a change to the program: `guides/WORK-LIKE-THIS.md`. You need no other file.
 
 ## 1. With tools
 
@@ -36,6 +36,10 @@ Every command prints JSON. Read `ok` first.
 7. `node map.mjs tanks <name>`: how the map drives. `tips` are notes for the next map, not faults.
 8. `node map.mjs pictures <name>`: open every picture. The checks cannot see ugly or senseless. If you cannot see pictures, say so and leave the looking to the owner.
 
+**A whole city** ("a city like grand theft auto", "streets with shops and cars"): `node map.mjs city "grand theft" name=<name>`, under a minute. For a city of your own follow the six steps in `guides/CITIES.md`.
+
+**"What is in this map?"**: `node map.mjs read <map.mix or name>`. Read `output/read/<map>/REPORT.md` and tell the person what it says. It is a description, never a plan to copy.
+
 One map takes three to seven minutes, longer when the computer is busy. Run at most two at once.
 
 ## 3. A good wish
@@ -57,8 +61,8 @@ Good: `ruined city by night with streets, bunkers and a cave`. Too thin: `a cool
 | time | day, dusk, night |
 | big things to find | bridge over an open canyon, high steel bridge, great dam, crashed spaceship (own lab inside), rocket launch pad, lost temple (desert), giant radio dish (snow), foundry with molten metal (industry), medieval castle (green), Tiberium reactor (waste, night), train station (city), waterfall lake (`shape=lake-valley`, dusk), lab, mine, bunkers, cave, farm, streets, sniper cliffs |
 | small things in both bases | oil well, helipad, radio mast, lookout tower, fuel station, substation, water tower, crane, silo, wind turbine, satellite dish, solar panel, workshop, flagpole |
-| ready-made scenes | exact names from `guides/STRUCTURES.md` (605 groups), like `oil field`, `pit head`, `hidden camp`. By place: `node map.mjs structures look=desert at=ramp` |
-| single objects | `guides/OBJECTS.md` (426 designs): name the scene, like `a tunnel borer and a fallen meteor` |
+| ready-made scenes | exact names from `guides/STRUCTURES.md` (693 groups), like `oil field`, `pit head`, `hidden camp`. By place: `node map.mjs structures look=desert at=ramp` |
+| single objects | `guides/OBJECTS.md` (639 designs): name the scene, like `a tunnel borer and a fallen meteor` |
 | an unusual outline | `shape=` crash-valley, deep-bowl, high-arch, great-cross, anchor, heart-valley, spectacles, braid, paw-print, or say "heart shaped", "goggles", "braided", "paw print" in the wish (all: `node map.mjs shapes`) |
 | tunnels into the bases | `entrance=` concrete, brick, timber, blast, rockcut, highway, ice (snow only), vault |
 | base gates | `gate=` checkpoint, gantry, chicane, strongpoint, bunkers, logs, pass, street |
@@ -71,6 +75,8 @@ What each of these looks like: `node map.mjs pieces`. If you leave them out, one
 
 - Both bases the same, with their defences. A fair way to the middle for both teams.
 - Nothing blocks a door of a building or a way into a base. The program refuses it; do not ask for it again with other words.
+- No gaps: nobody can see through an object. The program checks every object on the map (`node map.mjs gaps <name>`).
+- Players start inside the buildings of their own base, nowhere else. Never ask for start points in a yard, a street or a shop.
 - In a base stand only the game's buildings and defences, huts and works of their own, floors, lamps and generators (`in_a_base` in `presets/real-life.json`). No crates, drums, logs, boards or barriers, not even in tidy heaps.
 - No crate, drum or log lies about by itself. Ask for a whole place (a digger site, a med bay, a fuel station), never for single things. Generators and lamp posts may stand alone.
 - A thing stands where it would really be: a dam at the end of a lake, diggers on a building site, a bunker tower on a hill, a kitchen in a house.

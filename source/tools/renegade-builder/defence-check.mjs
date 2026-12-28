@@ -1,6 +1,7 @@
 // defence-check.mjs (25 Dec 2026, the owner: "Nod have obelisk and 2 turrets, GDI have advanced guard tower and 2 gun turrets that are PC controlled").
 // Counts what is really in the finished map, not what the design asked for. Usage: node defence-check.mjs <built mix>
 import { readMix } from './mix-lib.mjs';
+import { buildingRecords } from './small-base.mjs';
 
 const kids = (b, s, e) => { const out = []; for (let p = s; p + 8 <= e;) { const raw = b.readUInt32LE(p + 4), size = raw & 0x7fffffff; if (p + 8 + size > e) break; out.push({ t: b.readUInt32LE(p), ds: p + 8, de: p + 8 + size, c: raw >>> 31 }); p += 8 + size; } return out; };
 const field = (b, k, chunk, id) => {
@@ -21,9 +22,10 @@ export function defences(ldd) {
   return out;
 }
 if (process.argv[1] && /defence-check\.mjs$/.test(process.argv[1])) {
-  const m = readMix(process.argv[2]), d = defences(Buffer.from(m.entries.find((e) => /\.ldd$/i.test(e.name)).data)), bad = [];
+  // 28 Dec: a map without the War Factory's building record has small bases (small-base.mjs): no main defence there, two guns each
+  const m = readMix(process.argv[2]), small = buildingRecords(Buffer.from(m.entries.find((e) => /\.ldd$/i.test(e.name)).data)).found.length === 6, d = defences(Buffer.from(m.entries.find((e) => /\.ldd$/i.test(e.name)).data)), bad = [];
   for (const [side, main] of [['GDI', 'Advanced Guard Tower'], ['Nod', 'Obelisk']]) {
-    if (d[side].main !== 1) bad.push(`${side} has ${d[side].main} working ${main}, not 1`);
+    if (d[side].main !== (small ? 0 : 1)) bad.push(`${side} has ${d[side].main} working ${main}, not ${small ? 0 : 1}`);
     if (d[side].guns !== 2) bad.push(`${side} has ${d[side].guns} gun turrets, not 2`);
   }
   console.log(JSON.stringify(d)); for (const b of bad) console.log('FAIL ' + b);

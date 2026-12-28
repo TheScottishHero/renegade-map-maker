@@ -13,6 +13,10 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
     node map.mjs explain <name>                 why it failed and what to do
     node map.mjs tanks <name>                   how a finished map drives
     node map.mjs pictures <name>                photographs to look at
+    node map.mjs read <map.mix | name>          takes a finished map apart: what is in it, where, and how tanks get across (output/read/<map>/REPORT.md)
+    node map.mjs city "<plan>" name= map=       a whole city from presets/cities.json (guides/CITIES.md)
+    node map.mjs gaps [<map> | <object>]        can anybody see through an object we built? One map, one object, or all
+    node map.mjs building "<name>"              photographs one building inside and out, and tries to walk into it
     node map.mjs edit hourglass name=<new>      the game's own Hourglass with a repair pad in each base and guard towers, all else the same (guides/EDIT-A-MAP.md)
     node map.mjs structures | pieces            ready scenes, tunnels, gates, bases
     node map.mjs routes <shape>                 a ground plan as a picture
@@ -28,16 +32,20 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
 2. Never loosen a check to get a pass. Find the cause.
 3. Every build gets a new name. Never overwrite a map.
 4. Not one open field: narrow bent roads, arenas and at least two tunnels. A base has three ways in: gate, front tunnel, back road (`routes-check.mjs`). Draw new ground plans in `presets/shapes.json` and look at them with `node map.mjs routes <shape>`.
-5. Both bases stay the same; the ground between them differs left and right, and must stay fair (`halves-check.mjs`). Nod: Obelisk and 2 turrets. GDI: Advanced Guard Tower and 2 guard towers.
+5. Both bases stay the same; the ground between them differs left and right, and must stay fair (`halves-check.mjs`). Nod: Obelisk and 2 turrets. GDI: Advanced Guard Tower and 2 guard towers. Only a city has small bases: three buildings and two guns each (`guides/CITIES.md`).
 6. Only things that belong: `rules/theme-fit.json` decides.
 7. Every place needs a purpose: `guides/ROADMAP.md` says what belongs where. Kitchens, beds and wash rooms go in houses and castles, never in a tunnel. Do not scatter objects at random. One map tells one story: a new scene from the past, from space or from the railway gets a `story` (`presets/structures.json`).
 8. A new map gets a layout of its own: never copy a map of the game for it. But "use the original map and change ..." means that very map with only the change, under a new name: `guides/EDIT-A-MAP.md`.
 9. `data/`, `output/` and `logs/` stay on this machine. Share only what `pack` makes.
 10. The game's own files are read-only.
+11. Players start inside the buildings of their own base and nowhere else, on every map. The program places them; `check-spawns.mjs` reads the finished map and refuses any other place.
+12. **No gaps.** Nobody may see through an object we built. Every map is checked for it. After drawing or changing an object: `node map.mjs gaps <object>`. After changing how objects are drawn: `node map.mjs gaps` for all. Mend the drawing, never the check: each side needs a face, and its corners run against the clock as you look at it from outside.
+
+How to work, step by step, and how to mend a fault: `guides/WORK-LIKE-THIS.md`.
 
 ## How a map is made
 
-wish → `expand.mjs` (theme, shape, choices) → `compose.mjs` (bases, tunnels and the middle once; then the west half and the east half apart, joined at the middle) → `field-dress.mjs` and `fit-out.mjs` (scenes, rooms) → `settle.mjs` (stands every object on the real ground) → the builder → 34 or 35 checks on the finished file → `repair.mjs` (takes out a prop that still fails, with its twin, and builds once more).
+wish → `expand.mjs` (theme, shape, choices) → `compose.mjs` (bases, tunnels and the middle once; then the west half and the east half apart, joined at the middle) → `field-dress.mjs` and `fit-out.mjs` (scenes, rooms) → `settle.mjs` (stands every object on the real ground) → the builder → 35 or 36 checks on the finished file → `repair.mjs` (takes out a prop that still fails, with its twin, and builds once more).
 
 ## Rules for a new outline
 
@@ -61,7 +69,9 @@ First `node map.mjs explain <name>` (from `rules/fixes.json`). Past faults and t
 | objects too bright at night | `HOURS` in `tint-names.mjs` |
 | cannot sneak to the Power Plant | a big place blocking the back road, in `compose.mjs` |
 | blocks a door, stands by itself | `base-doors.mjs`, `rules/base-doors.json` |
+| see through an object | `gaps-check.mjs` names the object and the place; then its drawing in `cool-*.mjs`, or `unseen-faces.mjs` |
 | light enough to draw | `draw-work.mjs`, then `lighter-ground.mjs`, `valley.mjs`, `one-mesh.mjs` |
+| light enough to draw, in a city | fewer full shops in `presets/cities.json`; `unseen-faces.mjs` already leaves out what nobody sees |
 | harvester | `rules/base-solids.json`; make it again with `measure-bases.mjs` |
 
 ## Adding things

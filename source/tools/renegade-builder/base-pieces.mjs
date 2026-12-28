@@ -113,5 +113,8 @@ export function basePiece(name, stem) {
   const s = shapes();
   piece.make(s);
   const tpl = { ...loadTemplates(TEMPLATE), flatMaterials: true, meshAttributes: 0xb0 };
-  return Buffer.concat([...s.meshes].map(([texture, m], i) => meshChunk({ ...m, name: 'PIECE' + i, container: stem.toUpperCase(), texture, surface: SURFACE_CONCRETE }, tpl)));
+  // 28 Dec: a picture with a star behind its name is glass: drawn as light over what stands behind it, last of all
+  // with a wave after the star it is water to wade in: seen, and nobody runs into it
+  const glass = (q) => q.includes('*'), list = [...s.meshes].sort((p, q) => glass(p[0]) - glass(q[0]));
+  return Buffer.concat(list.map(([texture, m], i) => { const name = texture.replace(/[*~]/g, ''); return meshChunk({ ...m, name: 'PIECE' + i, container: stem.toUpperCase(), texture: name, surface: SURFACE_CONCRETE, ...(glass(texture) && { passes: [{ texture: name, uvs: m.uvs, alpha: m.verts.map(() => 0.4), add: true }] }) }, texture.endsWith('~') ? { ...tpl, meshAttributes: 0 } : tpl); }));
 }

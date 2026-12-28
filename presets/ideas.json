@@ -583,6 +583,13 @@
    "wish": "C shaped jungle ruins by day with a twin tunnel, a totem clearing, a stepped pyramid and temple fires"
   },
   {
+   "name": "Neon Mile",
+   "theme": "night-city",
+   "shape": "t-junction",
+   "interest": "The power never failed in one street: every door still stands open.",
+   "wish": "T junction in a ruined city at night with streets, a bar, a diner and a games arcade"
+  },
+  {
    "name": "Last Radio Call",
    "theme": "jungle-ruins",
    "shape": "canyon-maze",

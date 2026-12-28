@@ -22,6 +22,11 @@ export function meshes(b) {
         if (t === 2 && !m.v.length) for (let i = p; i + 12 <= q; i += 12) m.v.push([0, 4, 8].map((o) => b.readFloatLE(i + o)));
         if (t === 0x20 && !m.t.length) for (let i = p; i + 32 <= q; i += 32) m.t.push([0, 4, 8].map((o) => b.readUInt32LE(i + o)));
         if (t === 0x2d && !m.colour) m.colour = [b[p + 8], b[p + 9], b[p + 10]];   // a mesh with no picture still has a paint colour
+        // 28 Dec: glass. One pass whose picture is added to what stands behind it (shader: goes on 1, comes from 1)
+        if (t === 0x29) m.blend = Array.from({ length: (q - p) / 16 }, (_, i) => b[p + i * 16 + 3] === 1 && b[p + i * 16 + 7] === 1);
+        if (t === 0x38) m.passes = (m.passes ?? 0) + 1;
+        if (t === 0x3a && m.shaderId === undefined) m.shaderId = b.readUInt32LE(p);
+        if (t === 0x3b && !m.dcg) { m.dcg = []; for (let i = p; i + 4 <= q; i += 4) m.dcg.push(b[i] / 255); }
         if (t === 0x32) m.names.push(text(b, p, q).toLowerCase());
         if (t === 0x49 && !m.texIds) { m.texIds = []; for (let i = p; i + 4 <= q; i += 4) m.texIds.push(b.readUInt32LE(i)); }   // one id, or one per face
         if (t === 0x4a && !m.uv) { m.uv = []; for (let i = p; i + 8 <= q; i += 8) m.uv.push([b.readFloatLE(i), b.readFloatLE(i + 4)]); }
@@ -30,12 +35,22 @@ export function meshes(b) {
         if (sub || [0x23, 0x24, 0x2a, 0x30, 0x31, 0x38, 0x48].includes(t)) walk(p, q);
       });
     })(s, e);
+    if (m.passes === 1 && m.blend?.[m.shaderId ?? 0] && m.uv?.length === m.v.length && m.names.length === 1) m.layers = [{ texture: m.names[0], uvs: m.uv, alpha: m.dcg?.length === m.v.length ? m.dcg : null, add: true }];
     out.push(m);
   });
   return out;
 }
 
+// a packed picture (kind 10: runs of the same colour) is unpacked, one with a colour list (kinds 1 and 9) gets its colours; then it is read like a plain one
+function unpackedTGA(b) {
+  const kind = b[2], n = b[16] / 8, count = b.readUInt16LE(12) * b.readUInt16LE(14), step = b[24 - 17] / 8, list = 18 + b[0], colours = b.readUInt16LE(5) * (b[1] ? step : 0); let at = list + colours, px = b.subarray(at);
+  if (kind >= 9) { px = Buffer.alloc(count * n); for (let o = 0; o < px.length && at < b.length;) { const h = b[at++], c = (h & 127) + 1; if (h & 128) { for (let k = 0; k < c; k++, o += n) b.copy(px, o, at, at + n); at += n; } else { b.copy(px, o, at, at + c * n); at += c * n; o += c * n; } } }
+  const head = Buffer.from(b.subarray(0, 18)); head[0] = 0; head[1] = 0; head[2] = 2;
+  if (kind === 1 || kind === 9) { if (n !== 1 || step < 3) return b; const out = Buffer.alloc(count * 3); for (let i = 0; i < count; i++) b.copy(out, i * 3, list + px[i] * step, list + px[i] * step + 3); head[16] = 24; return Buffer.concat([head, out]); }
+  return Buffer.concat([head, px]);
+}
 function plainTGA(b) {
+  if ([1, 9, 10].includes(b[2])) b = unpackedTGA(b);
   if (b[2] !== 2 || b[16] < 24) return null;
   const w = b.readUInt16LE(12), h = b.readUInt16LE(14), n = b[16] / 8, from = 18 + b[0], down = b[17] & 0x20, rgb = Buffer.alloc(w * h * 3);
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const p = from + ((down ? y : h - 1 - y) * w + x) * n, o = (y * w + x) * 3; rgb[o] = b[p + 2]; rgb[o + 1] = b[p + 1]; rgb[o + 2] = b[p]; }
@@ -51,7 +66,7 @@ export function renderSheet(houses, ownDDS, outPath, W = 640, H = 440, angles = 
       let im = null;
       try {
         const bytes = own ?? (file ? readFileSync(file) : null);
-        im = bytes ? decodeDDS(bytes) : null;
+        im = bytes?.toString('latin1', 0, 4) === 'DDS ' ? decodeDDS(bytes) : null;
         if (im && CUT_OUT.test(name)) im.alpha = decodeAlpha(bytes);
         const tga = !im && archive.map((d) => d + base + '.tga').find(existsSync); if (tga) im = plainTGA(readFileSync(tga));   // a few game pictures are only there as .tga
       } catch { im = null; }

@@ -58,11 +58,13 @@ export function moveCheck(d) {
   // 27 Dec: a gallery cut into a cliff stands higher than the field; a cutting without a roof is a hole in the ground here (tunnel-join.mjs walks through it)
   const hallAt = (x, y) => caves.filter((r) => r.z && -Math.abs(x) >= r.min[0] && -Math.abs(x) <= r.max[0] && y >= r.min[1] && y <= r.max[1]), raised = (x, y) => Math.max(0, ...hallAt(x, y).map((r) => caveFloor(r, -Math.abs(x), y)));
   const pit = (x, y) => hallAt(x, y).some((r) => r.open && caveFloor(r, -Math.abs(x), y) < -0.9);
+  // 28 Dec: the deck of a road bridge in a city is the ground there
+  const decks = d.terrain.network?.grid ? (d.extra_models ?? []).filter((m) => m.model === 'lake-bridge') : [], deck = (x, y) => decks.find((b) => Math.abs(x - b.at[0]) <= 17 && Math.abs(y - b.at[1]) <= 5.2);
   const half = new Map();
   const z = new Float32Array(nx * ny), at = (i, j) => [-W + i * G, -H + j * G];
   for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) {
     const [x, y] = at(i, j), id = (d.terrain.network?.east ? x : Math.abs(x)) + ',' + y;
-    if (!half.has(id)) half.set(id, inCave(x, y) ? raised(x, y) : heightAt(d, x, y));
+    if (!half.has(id)) half.set(id, deck(x, y) ? (deck(x, y).z ?? 0) + 0.1 : inCave(x, y) ? raised(x, y) : heightAt(d, x, y));
     z[j * nx + i] = half.get(id);
   }
   const things = solids(d), blocked = (grow) => {
@@ -107,7 +109,7 @@ export function moveCheck(d) {
     if (group.length >= LIMITS.trapCells) { const p = group.map((g) => at(g % nx, (g - g % nx) / nx)); traps.push({ at: [0, 1].map((k) => Math.round(p.reduce((s, q) => s + q[k], 0) / p.length)), m2: group.length * G * G }); }
   }
   // tanks: from each base's vehicle building to the middle and over
-  const doors = ['GDI_War_Factory', 'Nod_Airstrip'].map((k) => d.pads?.[k]).filter(Boolean).map((p) => near([p[0] - Math.sign(p[0]) * 60, p[1]], tank));
+  const doors = decks.length ? ['GDI_Refinery', 'Nod_Refinery'].map((k) => near([d.pads[k][0] - Math.sign(d.pads[k][0]) * 36, 4], tank)) : ['GDI_War_Factory', 'Nod_Airstrip'].map((k) => d.pads?.[k]).filter(Boolean).map((p) => near([p[0] - Math.sign(p[0]) * 60, p[1]], tank));
   const drive = flood(doors.slice(0, 1), tank, LIMITS.driveUp, false, true);
   const crossTank = doors.length === 2 && !!drive[doors[1]];
   const mid = Math.round(W / G), lanesOf = (seen, wide) => { let n = 0, run = 0; for (let j = 0; j <= ny; j++) { if (j < ny && seen[j * nx + mid]) run++; else { if (run * G >= wide) n++; run = 0; } } return n; };
@@ -131,7 +133,7 @@ export function moveCheck(d) {
     }
     return Infinity;
   };
-  const toMiddle = { 'on foot': home.map((h) => wayTo(h, foot, LIMITS.walkUp)), 'in a tank': [-1, 1].map((s) => near([s * (190 - slideOf(d)), -84], tank)).map((h) => wayTo(h, tank, LIMITS.driveUp)) };
+  const toMiddle = { 'on foot': home.map((h) => wayTo(h, foot, LIMITS.walkUp)), 'in a tank': [-1, 1].map((s) => near(decks.length ? [d.pads[s < 0 ? 'GDI_Refinery' : 'Nod_Refinery'][0] - s * 36, 4] : [s * (190 - slideOf(d)), -84], tank)).map((h) => wayTo(h, tank, LIMITS.driveUp)) };
   const high = [-1, 1].map((s) => { let n = 0, all = 0; for (let k = 0; k < nx * ny; k++) if (go[k]) { const x = at(k % nx, 0)[0]; if (x * s <= 0 || Math.abs(x) > 176) continue; all++; if (z[k] > 3) n++; } return Math.round(100 * n / Math.max(1, all)); });
   let walk = 0; for (const v of go) walk += v;
   const lanes = { foot: lanesOf(go, 4), tank: lanesOf(drive, 6) };

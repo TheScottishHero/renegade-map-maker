@@ -1,7 +1,7 @@
 // cool-city.mjs (28 Dec 2026): 16 objects for ruined cities, industry and harbours at night. Each has a lamp of its own (CITY_GLOW), because night cities looked dark and empty.
 import { X, piece as P0, each, ring, PAIR, FOUR } from './cool-draw.mjs';
 // the lamp picture is a grid with dark bars: a lit thing here takes only its bright patch, so small lamps, letters and strips really look lit
-const lit = (t) => { const uv = [[0.385, 0.17], [0.425, 0.17], [0.425, 0.22], [0.385, 0.22]], g = (p) => t.face(X.glass, p, p.map((_, k) => uv[k % 4]));
+export const lit = (t) => { const uv = [[0.385, 0.17], [0.425, 0.17], [0.425, 0.22], [0.385, 0.22]], g = (p) => t.face(X.glass, p, p.map((_, k) => uv[k % 4]));
   const lamp = (x, y, z, w = 0.5) => { t.b(x - w / 2 - 0.08, x + w / 2 + 0.08, y, y + 0.3, z - 0.2, z + 0.2, X.dark); L2.b(x - w / 2, x + w / 2, y - 0.08, y, z - 0.12, z + 0.12, X.glass); };
   const L2 = { ...t, lamp,
     b: (x0, x1, y0, y1, lo, hi, side, top = side, bottom = side) => { if (side !== X.glass) return t.b(x0, x1, y0, y1, lo, hi, side, top, bottom); const q = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]]; each(4, (k) => { const a = q[k], c = q[(k + 1) % 4]; g([[...a, lo], [...c, lo], [...c, hi], [...a, hi]]); }); const cap = q.map((p) => [...p, hi]), foot = [...q].reverse().map((p) => [...p, lo]); if (top === X.glass) g(cap); else t.face(top, cap, q.map((p) => [p[0] / 2.5, p[1] / 2.5])); g(foot); },
@@ -9,11 +9,13 @@ const lit = (t) => { const uv = [[0.385, 0.17], [0.425, 0.17], [0.425, 0.22], [0
 const P = (title, use, draw) => P0(title, use, (t) => draw(lit(t)));
 const F = -0.35, lerp = (a, b, k) => a + (b - a) * k;
 // a hanging strip light under a ceiling at z; a work light on a tripod looking to -y; a round gauge looking to -y
-const strip = ({ b }, x, y, z, l = 1.4, along = 'x') => { const w = along === 'x' ? [l / 2, 0.12] : [0.12, l / 2]; b(x - w[0] - 0.05, x + w[0] + 0.05, y - w[1] - 0.05, y + w[1] + 0.05, z - 0.08, z + 0.02, X.dark); b(x - w[0], x + w[0], y - w[1], y + w[1], z - 0.14, z - 0.08, X.glass); };
+export const strip = ({ b }, x, y, z, l = 1.4, along = 'x') => { const w = along === 'x' ? [l / 2, 0.12] : [0.12, l / 2]; b(x - w[0] - 0.05, x + w[0] + 0.05, y - w[1] - 0.05, y + w[1] + 0.05, z - 0.08, z + 0.02, X.dark); b(x - w[0], x + w[0], y - w[1], y + w[1], z - 0.14, z - 0.08, X.glass); };
 const worklight = ({ b, tube }, x, y, h, side = -1) => { each(3, (k) => { const q = ring(0.55, k, 3, F, x, y, 0.5); tube(q, [x, y, h * 0.55], 0.035, X.yellow, 5); }); tube([x, y, h * 0.5], [x, y, h], 0.04, X.steel, 6); b(x - 0.5, x + 0.5, y - 0.04, y + 0.04, h - 0.05, h + 0.05, X.steel); for (const s of PAIR) { const c = x + s * 0.32; b(c - 0.22, c + 0.22, y - 0.1, y + 0.1, h + 0.03, h + 0.36, X.yellow); b(c - 0.17, c + 0.17, ...(side < 0 ? [y - 0.14, y - 0.1] : [y + 0.1, y + 0.14]), h + 0.08, h + 0.31, X.glass); } };
 const gauge = ({ tube }, x, y, z, r = 0.16) => { tube([x, y, z], [x, y - 0.1, z], r, X.dark, 8); tube([x, y - 0.09, z], [x, y - 0.12, z], r * 0.82, X.glass, 8); tube([x, y - 0.12, z], [x + r * 0.45, y - 0.13, z + r * 0.45], 0.014, X.red, 4); };
 const stackOf = ({ tube }, x, y, z0, z1, r = 0.13, n = 6) => { n = 3; tube([x, y, z0], [x, y, z1], r * 0.5, X.wood, 4); each(n, (k) => { const z = lerp(z0, z1, (k + 0.5) / n); tube([x, y, z - 0.09], [x, y, z + 0.09], r * 1.35, X.wood, 5, r * 0.7); }); };
 const rubble = ({ obox }, list, tex = X.conc) => list.forEach(([x, y, s], k) => obox(tex, [x, y, s * 0.25], [s, s * 0.75, s * 0.7], k * 1.3, 0.35 * (k % 3 - 1), 0.25));
+// the same drawing moved dy along y, so that a deep piece still has its middle at 0, 0
+export const back = (t, dy) => ({ ...t, b: (x0, x1, y0, y1, ...r) => t.b(x0, x1, y0 + dy, y1 + dy, ...r), tube: (p, q, ...r) => t.tube([p[0], p[1] + dy, p[2]], [q[0], q[1] + dy, q[2]], ...r), obox: (tex, c, ...r) => t.obox(tex, [c[0], c[1] + dy, c[2]], ...r), ball: (tex, x, y, ...r) => t.ball(tex, x, y + dy, ...r) });
 export const CITY = {
   'rl-tramstop': P('Tram stop, lit shelter and track', 'beside a city street, night or day', (t) => {
     const { b, tube, board } = t; b(-5.2, 5.2, -0.6, 2.2, F, 0.32, X.conc, X.clean); b(-5.2, 5.2, -0.6, -0.35, 0.32, 0.335, X.yellow);
@@ -109,16 +111,31 @@ export const CITY = {
     const h = Array.from({ length: 11 }, (_, k) => { const a = Math.PI * (0.5 - k * 0.133); return [0.02 + 0.42 * Math.cos(a), 0, 0.9 + 0.42 * Math.sin(a)]; }); each(10, (k) => { tube(h[k], h[k + 1], 0.15 - k * 0.009, X.steel, 8, 0.15 - (k + 1) * 0.009); });
     b(-0.55, 0.5, -0.4, 0.4, 0.14, 0.42, X.wood); b(1.6, 1.7, -0.25, 0.25, 0.1, 0.9, X.steel); for (const s of PAIR) { b(s * 1.35 - 0.25, s * 1.35 + 0.25, -0.42, -0.16, 3.5, 3.8, X.dark); b(s * 1.35 - 0.19, s * 1.35 + 0.19, -0.46, -0.42, 3.55, 3.75, X.glass); b(s * 1.35 - 0.04, s * 1.35 + 0.04, -0.2, 0, 3.75, 3.9, X.dark); }
   }),
-  'rl-neonshop': P('Shot-up shop front, the neon still on', 'a street of a ruined city at night', (t) => {
-    const { b, tube, board, obox } = t; b(-4.2, 4.2, -1.5, 1.5, F, 0.16, X.conc, X.tile); for (const [x0, x1] of [[-4.1, -3.6], [-0.95, -0.65], [0.65, 0.95], [3.6, 4.1]]) b(x0, x1, -0.6, -0.2, 0.16, 3, X.grey); for (const s of PAIR) { b(...(s < 0 ? [-3.6, -0.95] : [0.95, 3.6]), -0.55, -0.25, 0.16, 0.7, X.grey, X.clean); }
-    b(-4.1, 4.1, -0.6, -0.2, 2.9, 3.9, X.grey); b(-4.1, -1.6, -0.6, -0.2, 3.9, 5.1, X.grey); b(-1.6, 0.2, -0.6, -0.2, 3.9, 4.5, X.grey); b(3.1, 4.1, -0.6, -0.2, 3.9, 4.7, X.grey); b(-4.1, 4.1, 1.2, 1.4, 0.16, 2.9, X.grey, X.clean); for (const s of PAIR) b(...(s < 0 ? [-4.1, -3.85] : [3.85, 4.1]), -0.2, 1.2, 0.16, 2.9, X.grey); b(-4.1, 4.1, -0.2, 1.4, 2.9, 3.06, X.conc, X.rough);
-    b(-3.6, -0.95, -0.42, -0.38, 0.7, 2.9, X.window); b(0.95, 1.7, -0.42, -0.38, 0.7, 2.9, X.window); b(1.7, 2.6, -0.42, -0.38, 0.7, 1.3, X.window); b(-0.65, -0.55, -0.45, -0.35, 0.16, 2.9, X.wood); b(0.55, 0.65, -0.45, -0.35, 0.16, 2.9, X.wood); obox(X.wood, [0.95, 0.15, 1.35], [0.07, 1.1, 2.3], 0.2);
-    for (const x of [-2.2, 2.2]) strip(t, x, 0.4, 2.9, 2); each(2, (k) => b(-3.4, 3.4, 0.85, 1.2, 1 + k * 0.75, 1.06 + k * 0.75, X.wood)); each(9, (k) => b(-3.2 + k * 0.72, -2.85 + k * 0.72, 0.9, 1.15, 1.06 + 0.75 * (k % 2), 1.38 + 0.75 * (k % 2), [X.red, X.box, X.gold, X.army][k % 4]));
-    // neon: a dark board with bright bars round it, letters of light, and an arrow standing out to the side
-    b(-3.4, 1.9, -0.76, -0.6, 3.05, 3.85, X.dark); for (const z of [3.1, 3.8]) tube([-3.33, -0.79, z], [1.83, -0.79, z], 0.035, X.red, 6); for (const x of [-3.33, 1.83]) tube([x, -0.79, 3.1], [x, -0.79, 3.8], 0.035, X.red, 6);
+  'rl-neonshop': P('Bar with a neon sign: door open, glass each side, tables and a bar inside', 'a street of a ruined city at night', (t0) => {
+    // 28 Dec (the owner: "bar door should be open", "glass each side and chairs and bar inside"): it was a front with a wall 1.4 m behind the door. Now people walk in
+    const t = back(t0, -1.85), { b, tube } = t, FRONT = [-0.6, -0.2], both = (x0, x1, ...r) => { b(x0, x1, ...r); b(-x1, -x0, ...r); };
+    b(-4.4, 4.4, -1.7, 5.4, F, 0.16, X.conc, X.tile); b(-4.25, 4.25, 5, 5.25, 0.16, 4.3, X.brick, X.clean); both(4, 4.25, -0.2, 5, 0.16, 4.3, X.brick, X.clean); b(-4, 4, -0.2, 5, 3, 3.2, X.deck, X.rough);
+    // the front: stone piers, a low wall under each window, brick above with a stone edge
+    both(3.75, 4.25, ...FRONT, 0.16, 2.8, X.grey); both(0.9, 1.2, ...FRONT, 0.16, 2.8, X.grey); both(1.2, 3.75, ...FRONT, 0.16, 0.75, X.grey); b(-4.25, 4.25, ...FRONT, 2.8, 4.3, X.brick); b(-4.4, 4.4, -0.72, -0.1, 4.3, 4.48, X.clean); b(-4.35, 4.35, -0.7, -0.6, 2.8, 2.92, X.clean);
+    // glass you can look through, in wooden frames
+    for (const x of [-3.75, 1.2]) { b(x + 0.08, x + 2.47, -0.42, -0.4, 0.83, 2.72, X.pane); b(x, x + 2.55, -0.52, -0.3, 0.75, 0.83, X.wood); b(x, x + 2.55, -0.52, -0.3, 2.72, 2.8, X.wood); for (const q of [0, 1.235, 2.47]) b(x + q, x + q + 0.08, -0.52, -0.3, 0.83, 2.72, X.wood); }
+    // the way in, 1.6 m clear, and the door wide open against the inside
+    both(0.8, 0.9, -0.64, -0.16, 0.16, 2.8, X.wood); b(-0.8, 0.8, -0.64, -0.16, 2.7, 2.8, X.wood); b(0.84, 0.91, -0.16, 1.4, 0.2, 2.68, X.oak); tube([0.84, 1.25, 1.25], [0.74, 1.25, 1.25], 0.035, X.gold, 6);
+    for (const x of [-2.4, 2.4]) strip(t, x, 1.4, 3, 1.6); strip(t, -0.4, 3.3, 3, 3);
+    // the bar: a counter with a foot rail and taps, five stools, bottles on two shelves before a mirror
+    b(-3.2, 2.4, 3, 3.6, 0.16, 1.18, X.plank, X.deck); b(-3.3, 2.5, 2.88, 3.68, 1.18, 1.26, X.oak); tube([-3.2, 2.86, 0.36], [2.4, 2.86, 0.36], 0.03, X.gold, 6);
+    each(5, (k) => { const x = -2.7 + k * 1.15; tube([x, 2.4, 0.16], [x, 2.4, 0.2], 0.2, X.steel, 10); tube([x, 2.4, 0.2], [x, 2.4, 0.84], 0.035, X.steel, 6); tube([x, 2.4, 0.84], [x, 2.4, 0.93], 0.2, X.red, 10); });
+    b(-0.75, 0.05, 3.2, 3.42, 1.26, 1.62, X.steel); each(3, (k) => { const x = -0.6 + k * 0.25; tube([x, 3.2, 1.5], [x, 3.06, 1.46], 0.02, X.gold, 5); tube([x, 3.3, 1.62], [x, 3.26, 1.84], 0.025, X.red, 5); });
+    b(-3.1, 2.3, 4.94, 5, 1.2, 2.6, X.window); each(2, (k) => b(-3.2, 2.4, 4.7, 5, 1.3 + k * 0.62, 1.36 + k * 0.62, X.oak)); b(-3.2, 2.4, 4.6, 5, 0.16, 0.95, X.plank, X.oak);
+    each(20, (k) => { const x = -2.95 + (k % 10) * 0.56, z = 1.36 + 0.62 * Math.floor(k / 10), h = 0.24 + 0.05 * (k % 3); tube([x, 4.82, z], [x, 4.82, z + h], 0.05, [X.army, X.red, X.gold, X.oak][k % 4], 7); tube([x, 4.82, z + h], [x, 4.82, z + h + 0.1], 0.02, X.dark, 5); });
+    // a table with two chairs behind each window
+    for (const c of [-2.5, 2.5]) { tube([c, 0.95, 0.16], [c, 0.95, 0.2], 0.28, X.dark, 10); tube([c, 0.95, 0.2], [c, 0.95, 0.88], 0.05, X.dark, 6); tube([c, 0.95, 0.88], [c, 0.95, 0.94], 0.5, X.oak, 14); tube([c + 0.15, 0.85, 0.94], [c + 0.15, 0.85, 1.1], 0.045, X.gold, 7); tube([c - 0.2, 1.05, 0.94], [c - 0.2, 1.05, 1.1], 0.045, X.gold, 7);
+      for (const q of PAIR) { const x = c + q * 0.85; b(x - 0.21, x + 0.21, 0.74, 1.16, 0.58, 0.63, X.wood); for (const u of PAIR) for (const v of [0.77, 1.13]) b(x + u * 0.18 - 0.025, x + u * 0.18 + 0.025, v - 0.025, v + 0.025, 0.16, u === q ? 1.15 : 0.58, X.wood); b(...[x + q * 0.16, x + q * 0.2].sort((m, n) => m - n), 0.77, 1.13, 0.9, 1.12, X.wood); } }
+    // neon: a dark board with bright bars round it, letters of light, and a sign standing out to the side
+    b(-2.7, 2.7, -0.76, -0.6, 3.05, 3.95, X.dark); for (const z of [3.1, 3.9]) tube([-2.63, -0.79, z], [2.63, -0.79, z], 0.035, X.red, 6); for (const x of [-2.63, 2.63]) tube([x, -0.79, 3.1], [x, -0.79, 3.9], 0.035, X.red, 6);
     const GL = { B: [[0, 0, 0, 1], [0, 1, 1, 0.75], [1, 0.75, 0, 0.5], [0, 0.5, 1, 0.25], [1, 0.25, 0, 0]], A: [[0, 0, 0.5, 1], [0.5, 1, 1, 0], [0.22, 0.4, 0.78, 0.4]], R: [[0, 0, 0, 1], [0, 1, 1, 0.75], [1, 0.75, 0, 0.5], [0, 0.5, 1, 0]], O: [[0, 0, 0, 1], [0, 1, 1, 1], [1, 1, 1, 0], [1, 0, 0, 0]], P: [[0, 0, 0, 1], [0, 1, 1, 0.75], [1, 0.75, 0, 0.5]], E: [[0, 0, 0, 1], [0, 1, 1, 1], [0, 0.5, 0.8, 0.5], [0, 0, 1, 0]], N: [[0, 0, 0, 1], [0, 1, 1, 0], [1, 0, 1, 1]] };
-    [...'BAR OPEN'].forEach((c, i) => (GL[c] ?? []).forEach(([a, z, d, e]) => { const x = -3.05 + i * 0.61, p = (u, v) => [x + u * 0.36, -0.79, 3.23 + v * 0.44]; tube(p(a, z), p(d, e), 0.034, X.glass, 5); }));
-    b(2.75, 2.95, -1.5, -0.6, 3.1, 4.6, X.dark); for (const s of PAIR) b(...(s < 0 ? [2.72, 2.75] : [2.95, 2.98]), -1.42, -0.68, 3.2, 4.5, X.glass); b(2.7, 3, -1.55, -1.48, 3.05, 4.65, X.red); rubble(t, [[2.4, -1.15, 0.6], [1.6, -1.25, 0.4], [3.2, -1.2, 0.45]], X.grey);
+    [...'BAR OPEN'].forEach((c, i) => (GL[c] ?? []).forEach(([a, z, d, e]) => { const x = -2.315 + i * 0.61, p = (u, v) => [x + u * 0.36, -0.79, 3.28 + v * 0.44]; tube(p(a, z), p(d, e), 0.034, X.glass, 5); }));
+    b(3.5, 3.7, -1.45, -0.6, 3.05, 4.2, X.dark); for (const s of PAIR) b(...(s < 0 ? [3.47, 3.5] : [3.7, 3.73]), -1.37, -0.68, 3.15, 4.1, X.glass); b(3.45, 3.75, -1.5, -1.43, 3, 4.25, X.red);
   }),
   'rl-busdepot': P('Bus depot sign, clock and waiting board', 'the way into a depot or a bus station', (t) => {
     const { b, tube, board, ball } = t; b(-3, 3, -0.9, 0.9, F, 0.5, X.grey, X.clean); b(-2.8, 2.8, -0.7, 0.7, 0.5, 0.56, X.moss); for (const x of [-2.3, 2.3]) { b(x - 0.18, x + 0.18, -0.22, 0.22, 0.5, 5.4, X.steel); b(x - 0.3, x + 0.3, -0.34, 0.34, 0.5, 0.8, X.conc); }
@@ -148,5 +165,5 @@ export const CITY = {
 const L = (x, y, z, reach, colour = [1, 0.82, 0.55]) => ({ x, y, z, reach, colour }), WHITE = [0.92, 0.96, 1];
 export const CITY_GLOW = { effects: {}, lamps: {
   'rl-tramstop': L(0, 0.6, 2.3, 8, WHITE), 'rl-newsstand': L(0, -0.9, 2, 6), 'rl-fillstation': L(0, 0, 3.8, 11, WHITE), 'rl-phonerow': L(0, -0.9, 2, 5), 'rl-lightgantry': L(0, -1.5, 5, 9, [1, 0.75, 0.4]), 'rl-flyover': L(0.4, -4.2, 1.9, 8), 'rl-burnttram': L(0, -2.2, 1.2, 6, [1, 0.62, 0.25]), 'rl-sitehoard': L(0, -0.7, 2.2, 8),
-  'rl-switchyard': L(0, -1.6, 4, 9, WHITE), 'rl-coolpipes': L(0, -1.9, 2.7, 7), 'rl-hopperbelt': L(-1, -2, 3.7, 9), 'rl-hookblock': L(0, -1, 3.4, 6), 'rl-neonshop': L(0, -1.6, 3.2, 8, [1, 0.42, 0.42]), 'rl-busdepot': L(0, -1.4, 3.6, 8, WHITE), 'rl-mainpit': L(0, 0.5, 2.3, 8, WHITE), 'rl-roofplant': L(-1.7, -1.9, 1.9, 7, WHITE),
+  'rl-switchyard': L(0, -1.6, 4, 9, WHITE), 'rl-coolpipes': L(0, -1.9, 2.7, 7), 'rl-hopperbelt': L(-1, -2, 3.7, 9), 'rl-hookblock': L(0, -1, 3.4, 6), 'rl-neonshop': L(0, -1.9, 2.3, 9, [1, 0.62, 0.45]), 'rl-busdepot': L(0, -1.4, 3.6, 8, WHITE), 'rl-mainpit': L(0, 0.5, 2.3, 8, WHITE), 'rl-roofplant': L(-1.7, -1.9, 1.9, 7, WHITE),
 } };
