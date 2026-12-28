@@ -1,0 +1,3234 @@
+{
+ "dsp_pedistal": {
+  "placed": 42,
+  "maps": 21,
+  "size": {
+   "w": 2.9,
+   "l": 2.9,
+   "h": 1
+  },
+  "where": {
+   "indoors": 36,
+   "tunnel or underground": 36,
+   "outdoors": 24,
+   "under cover": 5
+  },
+  "groundMaterial": {
+   "rock": 5,
+   "water": 5
+  },
+  "floorGapM": {
+   "low": 0.04,
+   "mid": 4.08,
+   "high": 5.89
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 2.2,
+   "mid": 6.3,
+   "high": 7
+  },
+  "nearestPropM": {
+   "low": 23.4,
+   "mid": 128,
+   "high": 280.3
+  },
+  "toBaseM": {
+   "low": 26,
+   "mid": 47,
+   "high": 60
+  }
+ },
+ "dsp_rock2": {
+  "placed": 23,
+  "maps": 7,
+  "size": {
+   "w": 4.7,
+   "l": 4.6,
+   "h": 4.2
+  },
+  "where": {
+   "outdoors": 78,
+   "tunnel or underground": 17,
+   "under cover": 4
+  },
+  "groundMaterial": {
+   "sand": 4
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.4,
+   "mid": 3.9,
+   "high": 8.9
+  },
+  "nearestPropM": {
+   "low": 5.8,
+   "mid": 6.4,
+   "high": 38.4
+  },
+  "toBaseM": {
+   "low": 58,
+   "mid": 69,
+   "high": 127
+  }
+ },
+ "dsp_gtcrys": {
+  "placed": 305,
+  "maps": 5,
+  "size": {
+   "w": 3.7,
+   "l": 3.3,
+   "h": 1.3
+  },
+  "where": {
+   "outdoors": 81,
+   "under cover": 9,
+   "tunnel or underground": 8,
+   "indoors": 2
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 0,
+   "mid": 0.43,
+   "high": 2.05
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 11,
+   "high": 54
+  },
+  "wallM": {
+   "low": 0.5,
+   "mid": 4.1,
+   "high": 7.9
+  },
+  "nearestPropM": {
+   "low": 3.3,
+   "mid": 5.4,
+   "high": 8
+  },
+  "toBaseM": {
+   "low": 75,
+   "mid": 116,
+   "high": 155
+  }
+ },
+ "dsp_tibtree2": {
+  "placed": 14,
+  "maps": 7,
+  "size": {
+   "w": 4.8,
+   "l": 6.2,
+   "h": 5.6
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {
+   "sand": 7
+  },
+  "floorGapM": {
+   "low": -0.03,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 2.7,
+   "mid": 7,
+   "high": 8.8
+  },
+  "nearestPropM": {
+   "low": 0,
+   "mid": 6.1,
+   "high": 73.4
+  },
+  "toBaseM": {
+   "low": 67,
+   "mid": 145,
+   "high": 169
+  }
+ },
+ "dsp_btcrys": {
+  "placed": 107,
+  "maps": 2,
+  "size": {
+   "w": 3.7,
+   "l": 3.3,
+   "h": 1.3
+  },
+  "where": {
+   "outdoors": 79,
+   "tunnel or underground": 14,
+   "indoors": 4,
+   "under cover": 3
+  },
+  "groundMaterial": {
+   "tiberium": 2
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0.01
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 33,
+   "high": 63
+  },
+  "wallM": {
+   "low": 0.3,
+   "mid": 3.3,
+   "high": 8
+  },
+  "nearestPropM": {
+   "low": 2.8,
+   "mid": 4.9,
+   "high": 7.4
+  },
+  "toBaseM": {
+   "low": 64,
+   "mid": 94,
+   "high": 134
+  }
+ },
+ "dsp_gdicapped": {
+  "placed": 7,
+  "maps": 7,
+  "size": {
+   "w": 2.9,
+   "l": 2.9,
+   "h": 1
+  },
+  "where": {
+   "tunnel or underground": 71,
+   "indoors": 29
+  },
+  "groundMaterial": {
+   "snow": 14
+  },
+  "floorGapM": {
+   "low": 0.06,
+   "mid": 0.06,
+   "high": 0.06
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 6.3,
+   "mid": 6.6,
+   "high": 7.9
+  },
+  "nearestPropM": {
+   "low": 31.8,
+   "mid": 81.2,
+   "high": 221.9
+  },
+  "toBaseM": {
+   "low": 21,
+   "mid": 53,
+   "high": 59
+  }
+ },
+ "dsp_nodcapped": {
+  "placed": 7,
+  "maps": 7,
+  "size": {
+   "w": 2.9,
+   "l": 2.9,
+   "h": 1
+  },
+  "where": {
+   "indoors": 71,
+   "tunnel or underground": 29
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": 2.4,
+   "mid": 2.5,
+   "high": 2.9
+  },
+  "nearestPropM": {
+   "low": 15.9,
+   "mid": 81.8,
+   "high": 221.9
+  },
+  "toBaseM": {
+   "low": 14,
+   "mid": 51,
+   "high": 68
+  }
+ },
+ "dsp_rock3": {
+  "placed": 5,
+  "maps": 2,
+  "size": {
+   "w": 2.8,
+   "l": 2.3,
+   "h": 3.4
+  },
+  "where": {
+   "outdoors": 80,
+   "tunnel or underground": 20
+  },
+  "groundMaterial": {
+   "sand": 20
+  },
+  "floorGapM": {
+   "low": -0.03,
+   "mid": 0.03,
+   "high": 6.22
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 2
+  },
+  "wallM": {
+   "low": 3.8,
+   "mid": 6.1,
+   "high": 7.6
+  },
+  "nearestPropM": {
+   "low": 5.5,
+   "mid": 26.3,
+   "high": 94.3
+  },
+  "toBaseM": {
+   "low": 49,
+   "mid": 62,
+   "high": 205
+  }
+ },
+ "dsp_stibduble": {
+  "placed": 14,
+  "maps": 2,
+  "size": {
+   "w": 0.2,
+   "l": 0.3,
+   "h": 0.4
+  },
+  "where": {
+   "outdoors": 93,
+   "under cover": 7
+  },
+  "groundMaterial": {
+   "sand": 93
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0.01,
+   "high": 0.08
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 4
+  },
+  "wallM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "nearestPropM": {
+   "low": 2.5,
+   "mid": 4.7,
+   "high": 7
+  },
+  "toBaseM": {
+   "low": 144,
+   "mid": 161,
+   "high": 178
+  }
+ },
+ "dsp_tibsingle": {
+  "placed": 31,
+  "maps": 2,
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.4
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {
+   "tiberium": 74,
+   "sand": 26
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0.05,
+   "high": 0.06
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 3,
+   "high": 5
+  },
+  "wallM": {
+   "low": 6.2,
+   "mid": 8.3,
+   "high": 9.6
+  },
+  "nearestPropM": {
+   "low": 2.5,
+   "mid": 3.5,
+   "high": 6.1
+  },
+  "toBaseM": {
+   "low": 104,
+   "mid": 118,
+   "high": 165
+  }
+ },
+ "dsp_metdrum03": {
+  "placed": 9,
+  "maps": 4,
+  "size": {
+   "w": 1,
+   "l": 0.9,
+   "h": 1.8
+  },
+  "where": {
+   "outdoors": 78,
+   "indoors": 11,
+   "tunnel or underground": 11
+  },
+  "groundMaterial": {
+   "metal": 22
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 54.15,
+   "high": 79.6
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.6,
+   "mid": 0.8,
+   "high": 8.5
+  },
+  "nearestPropM": {
+   "low": 0.4,
+   "mid": 1.9,
+   "high": 7.4
+  },
+  "toBaseM": {
+   "low": 252,
+   "mid": 253,
+   "high": 253
+  }
+ },
+ "dsp_metdrum02": {
+  "placed": 5,
+  "maps": 4,
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.7
+  },
+  "where": {
+   "outdoors": 60,
+   "indoors": 20,
+   "tunnel or underground": 20
+  },
+  "groundMaterial": {
+   "metal": 40
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 1.38,
+   "high": 54.4
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.7,
+   "mid": 0.9,
+   "high": 0.9
+  },
+  "nearestPropM": {
+   "low": 0.4,
+   "mid": 1.2,
+   "high": 3.2
+  },
+  "toBaseM": {
+   "low": 252,
+   "mid": 252,
+   "high": 252
+  }
+ },
+ "dsp_metdrum08": {
+  "placed": 6,
+  "maps": 3,
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.5
+  },
+  "where": {
+   "outdoors": 67,
+   "tunnel or underground": 33
+  },
+  "groundMaterial": {
+   "metal": 33
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 1.32,
+   "high": 68.8
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.5,
+   "mid": 0.7,
+   "high": 0.7
+  },
+  "nearestPropM": {
+   "low": 0.5,
+   "mid": 1.3,
+   "high": 2.8
+  },
+  "toBaseM": {
+   "low": 248,
+   "mid": 248,
+   "high": 248
+  }
+ },
+ "dsp_metdrum07": {
+  "placed": 5,
+  "maps": 4,
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.5
+  },
+  "where": {
+   "outdoors": 60,
+   "tunnel or underground": 40
+  },
+  "groundMaterial": {
+   "metal": 40
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 1.32,
+   "high": 1.32
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.4,
+   "mid": 0.6,
+   "high": 0.6
+  },
+  "nearestPropM": {
+   "low": 0.5,
+   "mid": 1.3,
+   "high": 9.9
+  },
+  "toBaseM": {
+   "low": 247,
+   "mid": 248,
+   "high": 248
+  }
+ },
+ "dsp_rock1": {
+  "placed": 12,
+  "maps": 3,
+  "size": {
+   "w": 3.1,
+   "l": 5.9,
+   "h": 3.4
+  },
+  "where": {
+   "outdoors": 92,
+   "tunnel or underground": 8
+  },
+  "groundMaterial": {
+   "sand": 8,
+   "rock": 8
+  },
+  "floorGapM": {
+   "low": 0.15,
+   "mid": 17.82,
+   "high": 17.82
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 33,
+   "high": 33
+  },
+  "wallM": {
+   "low": 3.8,
+   "mid": 6.2,
+   "high": 8.9
+  },
+  "nearestPropM": {
+   "low": 5.8,
+   "mid": 6.6,
+   "high": 25
+  },
+  "toBaseM": {
+   "low": 68,
+   "mid": 73,
+   "high": 210
+  }
+ },
+ "dsp_tibsingl2": {
+  "placed": 24,
+  "maps": 2,
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.3
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {
+   "tiberium": 83,
+   "sand": 17
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0.05,
+   "high": 0.07
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 3,
+   "high": 5
+  },
+  "wallM": {
+   "low": 2.5,
+   "mid": 9.3,
+   "high": 9.5
+  },
+  "nearestPropM": {
+   "low": 2.1,
+   "mid": 3.4,
+   "high": 5.2
+  },
+  "toBaseM": {
+   "low": 103,
+   "mid": 114,
+   "high": 138
+  }
+ },
+ "o_barrl_ful_sid": {
+  "placed": 6,
+  "maps": 3,
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.2
+  },
+  "where": {
+   "tunnel or underground": 100
+  },
+  "groundMaterial": {
+   "rock": 67
+  },
+  "floorGapM": {
+   "low": 0.59,
+   "mid": 0.59,
+   "high": 0.59
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 1.4,
+   "mid": 2.1,
+   "high": 2.1
+  },
+  "nearestPropM": {
+   "low": 1,
+   "mid": 1,
+   "high": 1
+  },
+  "toBaseM": {
+   "low": 94,
+   "mid": 95,
+   "high": 96
+  }
+ },
+ "o_barrl_tox_sid": {
+  "placed": 6,
+  "maps": 3,
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.2
+  },
+  "where": {
+   "tunnel or underground": 50,
+   "indoors": 50
+  },
+  "groundMaterial": {
+   "rock": 33,
+   "metal": 33
+  },
+  "floorGapM": {
+   "low": 0.32,
+   "mid": 0.32,
+   "high": 0.32
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.8,
+   "mid": 1.3,
+   "high": 1.3
+  },
+  "nearestPropM": {
+   "low": 0.9,
+   "mid": 1.4,
+   "high": 1.4
+  },
+  "toBaseM": {
+   "low": 81,
+   "mid": 83,
+   "high": 83
+  }
+ },
+ "o_barrl_toxic": {
+  "placed": 18,
+  "maps": 3,
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.2
+  },
+  "where": {
+   "tunnel or underground": 67,
+   "indoors": 33
+  },
+  "groundMaterial": {
+   "rock": 44,
+   "metal": 22
+  },
+  "floorGapM": {
+   "low": 0.58,
+   "mid": 0.58,
+   "high": 0.59
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.3,
+   "mid": 1,
+   "high": 1.3
+  },
+  "nearestPropM": {
+   "low": 0.6,
+   "mid": 0.8,
+   "high": 5.5
+  },
+  "toBaseM": {
+   "low": 82,
+   "mid": 84,
+   "high": 85
+  }
+ },
+ "o_barrl_bio": {
+  "placed": 9,
+  "maps": 3,
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.2
+  },
+  "where": {
+   "tunnel or underground": 100
+  },
+  "groundMaterial": {
+   "metal": 67
+  },
+  "floorGapM": {
+   "low": 0.59,
+   "mid": 0.59,
+   "high": 0.59
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 8
+  },
+  "wallM": {
+   "low": 1.2,
+   "mid": 1.7,
+   "high": 2.7
+  },
+  "nearestPropM": {
+   "low": 0.7,
+   "mid": 0.7,
+   "high": 0.9
+  },
+  "toBaseM": {
+   "low": 78,
+   "mid": 79,
+   "high": 79
+  }
+ },
+ "dsp_o2tank": {
+  "placed": 10,
+  "maps": 4,
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 2.2
+  },
+  "where": {
+   "tunnel or underground": 90,
+   "outdoors": 10
+  },
+  "groundMaterial": {
+   "metal": 60
+  },
+  "floorGapM": {
+   "low": 1.08,
+   "mid": 1.08,
+   "high": 1.09
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.1,
+   "mid": 0.3,
+   "high": 0.5
+  },
+  "nearestPropM": {
+   "low": 1,
+   "mid": 1,
+   "high": 1
+  },
+  "toBaseM": {
+   "low": 135,
+   "mid": 136,
+   "high": 173
+  }
+ },
+ "dsp_fusebox": {
+  "placed": 18,
+  "maps": 4,
+  "size": {
+   "w": 0.5,
+   "l": 0.8,
+   "h": 0.9
+  },
+  "where": {
+   "tunnel or underground": 78,
+   "outdoors": 22
+  },
+  "groundMaterial": {
+   "metal": 33,
+   "road": 6
+  },
+  "floorGapM": {
+   "low": -0.01,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 1,
+   "high": 2
+  },
+  "wallM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "nearestPropM": {
+   "low": 0,
+   "mid": 11.9,
+   "high": 69.8
+  },
+  "toBaseM": {
+   "low": 66,
+   "mid": 123,
+   "high": 172
+  }
+ },
+ "dsp_ltibquad": {
+  "placed": 13,
+  "maps": 2,
+  "size": {
+   "w": 0.5,
+   "l": 0.6,
+   "h": 1.3
+  },
+  "where": {
+   "outdoors": 54,
+   "tunnel or underground": 31,
+   "under cover": 15
+  },
+  "groundMaterial": {
+   "water": 23,
+   "tiberium": 8
+  },
+  "floorGapM": {
+   "low": -0.03,
+   "mid": 4.81,
+   "high": 11.91
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 13,
+   "high": 38
+  },
+  "wallM": {
+   "low": 0,
+   "mid": 0,
+   "high": 8.8
+  },
+  "nearestPropM": {
+   "low": 0.9,
+   "mid": 4.4,
+   "high": 5.6
+  },
+  "toBaseM": {
+   "low": 91,
+   "mid": 100,
+   "high": 108
+  }
+ },
+ "dsp_mtibtriple": {
+  "placed": 6,
+  "maps": 2,
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 0.7
+  },
+  "where": {
+   "tunnel or underground": 50,
+   "outdoors": 33,
+   "under cover": 17
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 8.52,
+   "mid": 10.06,
+   "high": 10.58
+  },
+  "slopeDeg": {
+   "low": 13,
+   "mid": 13,
+   "high": 20
+  },
+  "wallM": {
+   "low": 0,
+   "mid": 0,
+   "high": 7
+  },
+  "nearestPropM": {
+   "low": 0.7,
+   "mid": 3.4,
+   "high": 10.1
+  },
+  "toBaseM": {
+   "low": 100,
+   "mid": 104,
+   "high": 110
+  }
+ },
+ "dsp_ramp": {
+  "placed": 18,
+  "maps": 3,
+  "size": {
+   "w": 5.1,
+   "l": 1.5,
+   "h": 2.3
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 1.34,
+   "mid": 1.41,
+   "high": 1.41
+  },
+  "slopeDeg": {
+   "low": 7,
+   "mid": 13,
+   "high": 13
+  },
+  "wallM": {
+   "low": 0.8,
+   "mid": 5.7,
+   "high": 6.9
+  },
+  "nearestPropM": {
+   "low": 0,
+   "mid": 1.5,
+   "high": 3.5
+  },
+  "toBaseM": {
+   "low": 58,
+   "mid": 70,
+   "high": 124
+  }
+ },
+ "vdx_nod_buggy": {
+  "placed": 5,
+  "maps": 4,
+  "size": {
+   "w": 5.4,
+   "l": 4.7,
+   "h": 2.6
+  },
+  "where": {
+   "outdoors": 80,
+   "tunnel or underground": 20
+  },
+  "groundMaterial": {
+   "sand": 20
+  },
+  "floorGapM": {
+   "low": 0.6,
+   "mid": 1.07,
+   "high": 72.85
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 3,
+   "high": 6
+  },
+  "wallM": {
+   "low": 2.1,
+   "mid": 5.5,
+   "high": 8.1
+  },
+  "nearestPropM": {
+   "low": 3,
+   "mid": 26.8,
+   "high": 231
+  },
+  "toBaseM": {
+   "low": 112,
+   "mid": 112,
+   "high": 112
+  }
+ },
+ "dsp_noddummy": {
+  "placed": 8,
+  "maps": 3,
+  "size": {
+   "w": 0.9,
+   "l": 1,
+   "h": 3.9
+  },
+  "where": {
+   "outdoors": 63,
+   "tunnel or underground": 38
+  },
+  "groundMaterial": {
+   "dirt": 38
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 1.4,
+   "mid": 1.5,
+   "high": 7.4
+  },
+  "nearestPropM": {
+   "low": 1.1,
+   "mid": 2.4,
+   "high": 2.5
+  },
+  "toBaseM": {
+   "low": 50,
+   "mid": 52,
+   "high": 53
+  }
+ },
+ "dsp_gdidummy": {
+  "placed": 11,
+  "maps": 3,
+  "size": {
+   "w": 0.9,
+   "l": 1,
+   "h": 3.9
+  },
+  "where": {
+   "tunnel or underground": 64,
+   "outdoors": 36
+  },
+  "groundMaterial": {
+   "concrete": 36
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0.01,
+   "high": 136.74
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.4,
+   "mid": 0.6,
+   "high": 1.7
+  },
+  "nearestPropM": {
+   "low": 2,
+   "mid": 2.7,
+   "high": 2.9
+  },
+  "toBaseM": {
+   "low": 43,
+   "mid": 44,
+   "high": 45
+  }
+ },
+ "dsp_mrcrate": {
+  "placed": 13,
+  "maps": 4,
+  "size": {
+   "w": 1.5,
+   "l": 1.5,
+   "h": 1.5
+  },
+  "where": {
+   "outdoors": 69,
+   "tunnel or underground": 31
+  },
+  "groundMaterial": {
+   "grass": 23
+  },
+  "floorGapM": {
+   "low": -0.02,
+   "mid": -0.02,
+   "high": -0.01
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 5
+  },
+  "wallM": {
+   "low": 0.9,
+   "mid": 0.9,
+   "high": 0.9
+  },
+  "nearestPropM": {
+   "low": 1.1,
+   "mid": 1.5,
+   "high": 1.9
+  },
+  "toBaseM": {
+   "low": 45,
+   "mid": 55,
+   "high": 56
+  }
+ },
+ "dsp_commonitor2": {
+  "placed": 8,
+  "maps": 4,
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 0.5
+  },
+  "where": {
+   "indoors": 38,
+   "tunnel or underground": 38,
+   "outdoors": 25
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": -0.01,
+   "mid": 0,
+   "high": 1.01
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.3,
+   "mid": 0.7,
+   "high": 4.5
+  },
+  "nearestPropM": {
+   "low": 0.5,
+   "mid": 1,
+   "high": 1
+  },
+  "toBaseM": {
+   "low": 111,
+   "mid": 134,
+   "high": 134
+  }
+ },
+ "dsp_keyboard": {
+  "placed": 8,
+  "maps": 4,
+  "size": {
+   "w": 0.6,
+   "l": 0.3,
+   "h": 0
+  },
+  "where": {
+   "indoors": 38,
+   "tunnel or underground": 38,
+   "outdoors": 25
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 1.02
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.6,
+   "mid": 1.1,
+   "high": 3.1
+  },
+  "nearestPropM": {
+   "low": 0.2,
+   "mid": 0.6,
+   "high": 1.5
+  },
+  "toBaseM": {
+   "low": 112,
+   "mid": 135,
+   "high": 135
+  }
+ },
+ "dsp_videocam": {
+  "placed": 6,
+  "maps": 3,
+  "size": {
+   "w": 0.6,
+   "l": 1.2,
+   "h": 1.4
+  },
+  "where": {
+   "indoors": 83,
+   "outdoors": 17
+  },
+  "groundMaterial": {
+   "metal": 17
+  },
+  "floorGapM": {
+   "low": -0.02,
+   "mid": 0,
+   "high": 0.01
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 1.8,
+   "mid": 3.7,
+   "high": 5.2
+  },
+  "nearestPropM": {
+   "low": 1.6,
+   "mid": 2.8,
+   "high": 6.2
+  },
+  "toBaseM": {
+   "low": 117,
+   "mid": 139,
+   "high": 139
+  }
+ },
+ "dsp_vase3": {
+  "placed": 8,
+  "maps": 1,
+  "size": {
+   "w": 0.2,
+   "l": 0.2,
+   "h": 0.7
+  },
+  "where": {
+   "indoors": 75,
+   "under cover": 25
+  },
+  "groundMaterial": {
+   "wood": 75,
+   "rock": 25
+  },
+  "floorGapM": {
+   "low": -0.05,
+   "mid": -0.01,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.4,
+   "mid": 3.4,
+   "high": 6.2
+  },
+  "nearestPropM": {
+   "low": 0.2,
+   "mid": 0.9,
+   "high": 2.5
+  },
+  "toBaseM": {
+   "low": 106,
+   "mid": 125,
+   "high": 149
+  }
+ },
+ "dsp_vase2": {
+  "placed": 7,
+  "maps": 2,
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.1
+  },
+  "where": {
+   "indoors": 57,
+   "under cover": 43
+  },
+  "groundMaterial": {
+   "rock": 43,
+   "wood": 43,
+   "concrete": 14
+  },
+  "floorGapM": {
+   "low": -0.05,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.5,
+   "mid": 3.5,
+   "high": 5.9
+  },
+  "nearestPropM": {
+   "low": 1.6,
+   "mid": 3.1,
+   "high": 5
+  },
+  "toBaseM": {
+   "low": 108,
+   "mid": 126,
+   "high": 151
+  }
+ },
+ "dsp_vase1": {
+  "placed": 10,
+  "maps": 2,
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 0.7
+  },
+  "where": {
+   "indoors": 50,
+   "under cover": 40,
+   "tunnel or underground": 10
+  },
+  "groundMaterial": {
+   "rock": 40,
+   "wood": 40
+  },
+  "floorGapM": {
+   "low": -0.04,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.2,
+   "mid": 3.4,
+   "high": 6.4
+  },
+  "nearestPropM": {
+   "low": 0.5,
+   "mid": 2.1,
+   "high": 5
+  },
+  "toBaseM": {
+   "low": 111,
+   "mid": 125,
+   "high": 145
+  }
+ },
+ "dsp_firelog": {
+  "placed": 18,
+  "maps": 3,
+  "size": {
+   "w": 0.3,
+   "l": 0.7,
+   "h": 0.2
+  },
+  "where": {
+   "indoors": 61,
+   "tunnel or underground": 28,
+   "outdoors": 11
+  },
+  "groundMaterial": {
+   "concrete": 78,
+   "rock": 11
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0.05
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.6,
+   "mid": 1.9,
+   "high": 3
+  },
+  "nearestPropM": {
+   "low": 3.5,
+   "mid": 8.3,
+   "high": 26
+  },
+  "toBaseM": {
+   "low": 73,
+   "mid": 102,
+   "high": 134
+  }
+ },
+ "dsp_potplant5": {
+  "placed": 7,
+  "maps": 2,
+  "size": {
+   "w": 1.4,
+   "l": 0.6,
+   "h": 1
+  },
+  "where": {
+   "indoors": 43,
+   "tunnel or underground": 43,
+   "under cover": 14
+  },
+  "groundMaterial": {
+   "wood": 43,
+   "metal": 43
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.4,
+   "mid": 0.6,
+   "high": 3.4
+  },
+  "nearestPropM": {
+   "low": 1.2,
+   "mid": 3.5,
+   "high": 8.5
+  },
+  "toBaseM": {
+   "low": 107,
+   "mid": 132,
+   "high": 148
+  }
+ },
+ "dsp_potplant1": {
+  "placed": 5,
+  "maps": 3,
+  "size": {
+   "w": 1,
+   "l": 0.5,
+   "h": 0.5
+  },
+  "where": {
+   "indoors": 40,
+   "tunnel or underground": 40,
+   "outdoors": 20
+  },
+  "groundMaterial": {
+   "wood": 40
+  },
+  "floorGapM": {
+   "low": -0.01,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.5,
+   "mid": 0.6,
+   "high": 2.8
+  },
+  "nearestPropM": {
+   "low": 0.2,
+   "mid": 0.8,
+   "high": 5.1
+  },
+  "toBaseM": {
+   "low": 111,
+   "mid": 126,
+   "high": 126
+  }
+ },
+ "dsp_plate": {
+  "placed": 8,
+  "maps": 4,
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 0
+  },
+  "where": {
+   "outdoors": 38,
+   "indoors": 25,
+   "tunnel or underground": 25,
+   "under cover": 13
+  },
+  "groundMaterial": {
+   "wood": 13
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0.01,
+   "high": 0.85
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 1.1,
+   "mid": 1.9,
+   "high": 7.7
+  },
+  "nearestPropM": {
+   "low": 0.3,
+   "mid": 0.4,
+   "high": 0.6
+  },
+  "toBaseM": {
+   "low": 144,
+   "mid": 144,
+   "high": 144
+  }
+ },
+ "pine_sno": {
+  "placed": 11,
+  "maps": 2,
+  "size": {
+   "w": 17.1,
+   "l": 17.6,
+   "h": 24
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 6.74,
+   "mid": 20.52,
+   "high": 20.52
+  },
+  "slopeDeg": {
+   "low": 16,
+   "mid": 19,
+   "high": 19
+  },
+  "wallM": {
+   "low": 7.7,
+   "mid": 9,
+   "high": 9.3
+  },
+  "nearestPropM": {
+   "low": 40.5,
+   "mid": 56.4,
+   "high": 156.6
+  },
+  "toBaseM": {
+   "low": 121,
+   "mid": 155,
+   "high": 155
+  }
+ },
+ "dsp_lrcrate": {
+  "placed": 10,
+  "maps": 4,
+  "size": {
+   "w": 2,
+   "l": 2,
+   "h": 2
+  },
+  "where": {
+   "tunnel or underground": 50,
+   "outdoors": 50
+  },
+  "groundMaterial": {
+   "grass": 30
+  },
+  "floorGapM": {
+   "low": -0.03,
+   "mid": 1.65,
+   "high": 1.94
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 3
+  },
+  "wallM": {
+   "low": 1.3,
+   "mid": 1.6,
+   "high": 3.3
+  },
+  "nearestPropM": {
+   "low": 0,
+   "mid": 2.1,
+   "high": 9.2
+  },
+  "toBaseM": {
+   "low": 109,
+   "mid": 111,
+   "high": 115
+  }
+ },
+ "dsp_wall": {
+  "placed": 24,
+  "maps": 3,
+  "size": {
+   "w": 2,
+   "l": 4.7,
+   "h": 2.7
+  },
+  "where": {
+   "outdoors": 75,
+   "tunnel or underground": 21,
+   "under cover": 4
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": 0.6,
+   "mid": 3.4,
+   "high": 6.8
+  },
+  "nearestPropM": {
+   "low": 1.6,
+   "mid": 2.9,
+   "high": 8.4
+  },
+  "toBaseM": {
+   "low": 51,
+   "mid": 62,
+   "high": 74
+  }
+ },
+ "dsp_ptree4": {
+  "placed": 59,
+  "maps": 1,
+  "size": {
+   "w": 6.3,
+   "l": 7.1,
+   "h": 20
+  },
+  "where": {
+   "outdoors": 97,
+   "under cover": 3
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": -0.01,
+   "mid": -0.01,
+   "high": -0.01
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.7,
+   "mid": 5.5,
+   "high": 6.4
+  },
+  "nearestPropM": {
+   "low": 5.5,
+   "mid": 8.1,
+   "high": 11
+  },
+  "toBaseM": {
+   "low": 84,
+   "mid": 101,
+   "high": 182
+  }
+ },
+ "dsp_ptree1": {
+  "placed": 53,
+  "maps": 1,
+  "size": {
+   "w": 10.5,
+   "l": 11,
+   "h": 30
+  },
+  "where": {
+   "outdoors": 98,
+   "under cover": 2
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 1.98,
+   "mid": 1.98,
+   "high": 1.98
+  },
+  "slopeDeg": {
+   "low": 46,
+   "mid": 46,
+   "high": 46
+  },
+  "wallM": {
+   "low": 0,
+   "mid": 0.9,
+   "high": 4.5
+  },
+  "nearestPropM": {
+   "low": 5.9,
+   "mid": 8.7,
+   "high": 10.9
+  },
+  "toBaseM": {
+   "low": 89,
+   "mid": 121,
+   "high": 199
+  }
+ },
+ "dsp_ptree2": {
+  "placed": 67,
+  "maps": 1,
+  "size": {
+   "w": 6.3,
+   "l": 6.4,
+   "h": 23.6
+  },
+  "where": {
+   "outdoors": 97,
+   "under cover": 3
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": 0,
+   "mid": 6.6,
+   "high": 9.8
+  },
+  "nearestPropM": {
+   "low": 5.3,
+   "mid": 7.4,
+   "high": 11.1
+  },
+  "toBaseM": {
+   "low": 84,
+   "mid": 100,
+   "high": 170
+  }
+ },
+ "dsp_ptree3": {
+  "placed": 64,
+  "maps": 1,
+  "size": {
+   "w": 11.6,
+   "l": 11.2,
+   "h": 30
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": 0.1,
+   "mid": 0.5,
+   "high": 6
+  },
+  "nearestPropM": {
+   "low": 6.5,
+   "mid": 9,
+   "high": 11.7
+  },
+  "toBaseM": {
+   "low": 87,
+   "mid": 108,
+   "high": 185
+  }
+ },
+ "dsp_toilet_prc": {
+  "placed": 18,
+  "maps": 3,
+  "size": {
+   "w": 0.6,
+   "l": 1,
+   "h": 0.7
+  },
+  "where": {
+   "tunnel or underground": 67,
+   "outdoors": 33
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "nearestPropM": {
+   "low": 2,
+   "mid": 2,
+   "high": 2.1
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "pine_grn": {
+  "placed": 12,
+  "maps": 1,
+  "size": {
+   "w": 17.1,
+   "l": 17.6,
+   "h": 24
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "nearestPropM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_candlhold": {
+  "placed": 6,
+  "maps": 1,
+  "size": {
+   "w": 0.2,
+   "l": 0.2,
+   "h": 0.3
+  },
+  "where": {
+   "indoors": 67,
+   "tunnel or underground": 33
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": 0.2,
+   "mid": 0.5,
+   "high": 1
+  },
+  "nearestPropM": {
+   "low": 0.4,
+   "mid": 1.7,
+   "high": 5.6
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_coffeemug": {
+  "placed": 7,
+  "maps": 3,
+  "size": {
+   "w": 0.2,
+   "l": 0.1,
+   "h": 0.2
+  },
+  "where": {
+   "tunnel or underground": 57,
+   "outdoors": 29,
+   "indoors": 14
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0.85
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.3,
+   "mid": 1.2,
+   "high": 3.5
+  },
+  "nearestPropM": {
+   "low": 0.3,
+   "mid": 0.5,
+   "high": 1.7
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_compressor": {
+  "placed": 7,
+  "maps": 5,
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 2.2
+  },
+  "where": {
+   "outdoors": 57,
+   "indoors": 14,
+   "tunnel or underground": 14,
+   "under cover": 14
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 1.63,
+   "mid": 135.73,
+   "high": 135.73
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.7,
+   "mid": 3.2,
+   "high": 5.9
+  },
+  "nearestPropM": {
+   "low": 0.8,
+   "mid": 2.3,
+   "high": 14.5
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_shipphone": {
+  "placed": 5,
+  "maps": 2,
+  "size": {
+   "w": 0.4,
+   "l": 0.8,
+   "h": 1.1
+  },
+  "where": {
+   "indoors": 80,
+   "tunnel or underground": 20
+  },
+  "groundMaterial": {
+   "rock": 20
+  },
+  "floorGapM": {
+   "low": 1.54,
+   "mid": 1.54,
+   "high": 1.54
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.2,
+   "mid": 0.3,
+   "high": 0.3
+  },
+  "nearestPropM": {
+   "low": 6.4,
+   "mid": 23.3,
+   "high": 58.7
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_dead_bush": {
+  "placed": 5,
+  "maps": 1,
+  "size": {
+   "w": 2.5,
+   "l": 2.1,
+   "h": 0.2
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {
+   "dirt": 80,
+   "tiberium": 20
+  },
+  "floorGapM": {
+   "low": -0.04,
+   "mid": 0,
+   "high": 0.14
+  },
+  "slopeDeg": {
+   "low": 6,
+   "mid": 9,
+   "high": 13
+  },
+  "wallM": {
+   "low": 1.7,
+   "mid": 4.3,
+   "high": 4.8
+  },
+  "nearestPropM": {
+   "low": 3,
+   "mid": 32.5,
+   "high": 57.3
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_exting2": {
+  "placed": 28,
+  "maps": 4,
+  "size": {
+   "w": 0.3,
+   "l": 0.3,
+   "h": 0.7
+  },
+  "where": {
+   "outdoors": 93,
+   "indoors": 4,
+   "under cover": 4
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 1.62,
+   "mid": 81.07,
+   "high": 146.36
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.3,
+   "mid": 1.5,
+   "high": 1.7
+  },
+  "nearestPropM": {
+   "low": 1,
+   "mid": 3.7,
+   "high": 10.8
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_palletbox2": {
+  "placed": 77,
+  "maps": 1,
+  "size": {
+   "w": 1.6,
+   "l": 1.6,
+   "h": 1.4
+  },
+  "where": {
+   "outdoors": 69,
+   "tunnel or underground": 29,
+   "indoors": 3
+  },
+  "groundMaterial": {
+   "dirt": 70,
+   "rock": 3
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0.06,
+   "high": 0.16
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 2,
+   "high": 6
+  },
+  "wallM": {
+   "low": 1,
+   "mid": 6.9,
+   "high": 8.9
+  },
+  "nearestPropM": {
+   "low": 2,
+   "mid": 2.5,
+   "high": 8.9
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_concretwal": {
+  "placed": 8,
+  "maps": 2,
+  "size": {
+   "w": 2.5,
+   "l": 0.4,
+   "h": 1.2
+  },
+  "where": {
+   "outdoors": 75,
+   "tunnel or underground": 13,
+   "under cover": 13
+  },
+  "groundMaterial": {
+   "rock": 25,
+   "dirt": 13,
+   "concrete": 13
+  },
+  "floorGapM": {
+   "low": -0.05,
+   "mid": 0,
+   "high": 0.01
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 8,
+   "high": 11
+  },
+  "wallM": {
+   "low": 6,
+   "mid": 6.7,
+   "high": 7.1
+  },
+  "nearestPropM": {
+   "low": 1.3,
+   "mid": 2.4,
+   "high": 9
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_l-tank": {
+  "placed": 5,
+  "maps": 2,
+  "size": {
+   "w": 1.6,
+   "l": 2.1,
+   "h": 1.9
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 54.34,
+   "mid": 54.34,
+   "high": 54.34
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "nearestPropM": {
+   "low": 1.3,
+   "mid": 2.2,
+   "high": 6.7
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_sodamachin2": {
+  "placed": 6,
+  "maps": 3,
+  "size": {
+   "w": 1.8,
+   "l": 2.5,
+   "h": 2.6
+  },
+  "where": {
+   "outdoors": 83,
+   "indoors": 17
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.5,
+   "mid": 0.5,
+   "high": 0.5
+  },
+  "nearestPropM": {
+   "low": 1.3,
+   "mid": 1.9,
+   "high": 3.6
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_f-tank": {
+  "placed": 6,
+  "maps": 3,
+  "size": {
+   "w": 1.6,
+   "l": 2.1,
+   "h": 1.9
+  },
+  "where": {
+   "outdoors": 67,
+   "indoors": 33
+  },
+  "groundMaterial": {
+   "concrete": 17
+  },
+  "floorGapM": {
+   "low": -0.03,
+   "mid": 137.48,
+   "high": 144.66
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 1.2,
+   "mid": 1.2,
+   "high": 1.8
+  },
+  "nearestPropM": {
+   "low": 2.3,
+   "mid": 5.6,
+   "high": 6.6
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_big_ac": {
+  "placed": 11,
+  "maps": 3,
+  "size": {
+   "w": 8.5,
+   "l": 3.9,
+   "h": 4.3
+  },
+  "where": {
+   "outdoors": 91,
+   "under cover": 9
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 3.62,
+   "mid": 73.66,
+   "high": 148.34
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 2.3,
+   "mid": 6.4,
+   "high": 7.1
+  },
+  "nearestPropM": {
+   "low": 3,
+   "mid": 3.9,
+   "high": 13.2
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_big_pipes": {
+  "placed": 7,
+  "maps": 3,
+  "size": {
+   "w": 1.3,
+   "l": 2.5,
+   "h": 3.3
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 3.37,
+   "mid": 7.83,
+   "high": 61.47
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 9.5,
+   "mid": 9.5,
+   "high": 9.5
+  },
+  "nearestPropM": {
+   "low": 2.1,
+   "mid": 3.4,
+   "high": 11.1
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_lit_fixt3": {
+  "placed": 101,
+  "maps": 1,
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 0.1
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 3,
+   "mid": 11.99,
+   "high": 17.89
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 28
+  },
+  "wallM": {
+   "low": 3.2,
+   "mid": 4.2,
+   "high": 9.6
+  },
+  "nearestPropM": {
+   "low": 0.3,
+   "mid": 1.4,
+   "high": 3
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_lit_fixt": {
+  "placed": 38,
+  "maps": 1,
+  "size": {
+   "w": 0.6,
+   "l": 0.1,
+   "h": 0.3
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 3.39,
+   "mid": 3.4,
+   "high": 3.4
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "nearestPropM": {
+   "low": 0.4,
+   "mid": 1.9,
+   "high": 2.9
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_lit_fixt2": {
+  "placed": 31,
+  "maps": 1,
+  "size": {
+   "w": 0.6,
+   "l": 0.1,
+   "h": 0.6
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": 0.7,
+   "mid": 3.9,
+   "high": 7.6
+  },
+  "nearestPropM": {
+   "low": 0.4,
+   "mid": 1.2,
+   "high": 4.3
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_lit_fixt1": {
+  "placed": 11,
+  "maps": 1,
+  "size": {
+   "w": 0.6,
+   "l": 0.3,
+   "h": 0.1
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "nearestPropM": {
+   "low": 0,
+   "mid": 0.1,
+   "high": 0.1
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "vdx_nod_ltank": {
+  "placed": 8,
+  "maps": 4,
+  "size": {
+   "w": 6.3,
+   "l": 3.8,
+   "h": 2.2
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 0.06,
+   "mid": 1.81,
+   "high": 1.85
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 5,
+   "high": 9
+  },
+  "wallM": {
+   "low": 2.4,
+   "mid": 5.2,
+   "high": 9.1
+  },
+  "nearestPropM": {
+   "low": 12.9,
+   "mid": 37.2,
+   "high": 62.5
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "vdx_nod_truck": {
+  "placed": 8,
+  "maps": 3,
+  "size": {
+   "w": 6.9,
+   "l": 3.2,
+   "h": 3.1
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 1.39,
+   "mid": 1.71,
+   "high": 61.82
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 3,
+   "high": 10
+  },
+  "wallM": {
+   "low": 4.5,
+   "mid": 5,
+   "high": 5.1
+  },
+  "nearestPropM": {
+   "low": 3.4,
+   "mid": 21.4,
+   "high": 58.5
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_tib_basin": {
+  "placed": 5,
+  "maps": 2,
+  "size": {
+   "w": 2.8,
+   "l": 2.8,
+   "h": 1.8
+  },
+  "where": {
+   "outdoors": 60,
+   "tunnel or underground": 40
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": -0.02,
+   "mid": -0.02,
+   "high": -0.02
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 2.1,
+   "mid": 2.9,
+   "high": 2.9
+  },
+  "nearestPropM": {
+   "low": 6.1,
+   "mid": 6.8,
+   "high": 10.1
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_big_duct2": {
+  "placed": 12,
+  "maps": 2,
+  "size": {
+   "w": 2.2,
+   "l": 2.6,
+   "h": 7.6
+  },
+  "where": {
+   "outdoors": 83,
+   "indoors": 17
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 6.65,
+   "mid": 6.69,
+   "high": 83.84
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 1.3,
+   "mid": 1.5,
+   "high": 1.5
+  },
+  "nearestPropM": {
+   "low": 2,
+   "mid": 9.5,
+   "high": 10.5
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_big_duct4": {
+  "placed": 14,
+  "maps": 2,
+  "size": {
+   "w": 2.7,
+   "l": 2.6,
+   "h": 6.2
+  },
+  "where": {
+   "outdoors": 86,
+   "under cover": 14
+  },
+  "groundMaterial": {
+   "concrete": 14
+  },
+  "floorGapM": {
+   "low": 6.92,
+   "mid": 84.66,
+   "high": 145.64
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 1,
+   "high": 1
+  },
+  "wallM": {
+   "low": 1.2,
+   "mid": 1.8,
+   "high": 1.8
+  },
+  "nearestPropM": {
+   "low": 2.8,
+   "mid": 5.4,
+   "high": 10.8
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_sm_ac": {
+  "placed": 20,
+  "maps": 2,
+  "size": {
+   "w": 1.6,
+   "l": 1.3,
+   "h": 2
+  },
+  "where": {
+   "outdoors": 75,
+   "under cover": 20,
+   "tunnel or underground": 5
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": -0.02,
+   "mid": 0.02,
+   "high": 144.72
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.7,
+   "mid": 1,
+   "high": 3.8
+  },
+  "nearestPropM": {
+   "low": 4.9,
+   "mid": 5.6,
+   "high": 18.1
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_ltrod": {
+  "placed": 12,
+  "maps": 2,
+  "size": {
+   "w": 0.8,
+   "l": 0.8,
+   "h": 2.9
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "slopeDeg": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "wallM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "nearestPropM": {
+   "low": 4.8,
+   "mid": 4.8,
+   "high": 5
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_filecablg": {
+  "placed": 6,
+  "maps": 2,
+  "size": {
+   "w": 0.6,
+   "l": 0.8,
+   "h": 1.7
+  },
+  "where": {
+   "outdoors": 67,
+   "tunnel or underground": 33
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 0,
+   "mid": 0.02,
+   "high": 0.02
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.3,
+   "mid": 0.3,
+   "high": 0.3
+  },
+  "nearestPropM": {
+   "low": 0.9,
+   "mid": 2.2,
+   "high": 4.3
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_chair": {
+  "placed": 7,
+  "maps": 2,
+  "size": {
+   "w": 0.7,
+   "l": 0.7,
+   "h": 0.7
+  },
+  "where": {
+   "outdoors": 71,
+   "tunnel or underground": 29
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 0,
+   "mid": 0.01,
+   "high": 0.01
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.3,
+   "mid": 1.9,
+   "high": 1.9
+  },
+  "nearestPropM": {
+   "low": 1.9,
+   "mid": 2.2,
+   "high": 7.7
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_vending2": {
+  "placed": 5,
+  "maps": 2,
+  "size": {
+   "w": 1.4,
+   "l": 1.8,
+   "h": 2.7
+  },
+  "where": {
+   "outdoors": 80,
+   "indoors": 20
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 0.01,
+   "mid": 0.01,
+   "high": 0.01
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.7,
+   "mid": 0.7,
+   "high": 0.7
+  },
+  "nearestPropM": {
+   "low": 1.6,
+   "mid": 1.9,
+   "high": 3.6
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_rubbleexp": {
+  "placed": 5,
+  "maps": 1,
+  "size": {
+   "w": 1.5,
+   "l": 1.1,
+   "h": 3.7
+  },
+  "where": {
+   "under cover": 60,
+   "tunnel or underground": 40
+  },
+  "groundMaterial": {},
+  "floorGapM": {
+   "low": 1.95,
+   "mid": 3.88,
+   "high": 3.99
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "nearestPropM": {
+   "low": 0.2,
+   "mid": 0.3,
+   "high": 0.5
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_halolamp": {
+  "placed": 5,
+  "maps": 1,
+  "size": {
+   "w": 1.7,
+   "l": 1.5,
+   "h": 2.1
+  },
+  "where": {
+   "tunnel or underground": 60,
+   "indoors": 40
+  },
+  "groundMaterial": {
+   "metal": 80
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.2,
+   "mid": 0.5,
+   "high": 0.6
+  },
+  "nearestPropM": {
+   "low": 2.2,
+   "mid": 3.8,
+   "high": 5.1
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_wineglass": {
+  "placed": 7,
+  "maps": 1,
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.2
+  },
+  "where": {
+   "indoors": 57,
+   "under cover": 43
+  },
+  "groundMaterial": {
+   "concrete": 29
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "wallM": {
+   "low": 0.7,
+   "mid": 4.6,
+   "high": 5.7
+  },
+  "nearestPropM": {
+   "low": 0.3,
+   "mid": 0.6,
+   "high": 0.8
+  },
+  "toBaseM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  }
+ },
+ "dsp_large_bush": {
+  "placed": 12,
+  "maps": 1,
+  "size": {
+   "w": 2.5,
+   "l": 2.1,
+   "h": 0.2
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {
+   "rock": 100
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 1,
+   "high": 8
+  },
+  "wallM": {
+   "low": null,
+   "mid": null,
+   "high": null
+  },
+  "nearestPropM": {
+   "low": 12.8,
+   "mid": 23.1,
+   "high": 57.1
+  },
+  "toBaseM": {
+   "low": 95,
+   "mid": 113,
+   "high": 159
+  }
+ },
+ "dsp_small_bush": {
+  "placed": 16,
+  "maps": 1,
+  "size": {
+   "w": 1.2,
+   "l": 1.1,
+   "h": 0.1
+  },
+  "where": {
+   "outdoors": 100
+  },
+  "groundMaterial": {
+   "rock": 100
+  },
+  "floorGapM": {
+   "low": 0,
+   "mid": 0,
+   "high": 0
+  },
+  "slopeDeg": {
+   "low": 0,
+   "mid": 1,
+   "high": 14
+  },
+  "wallM": {
+   "low": 4.5,
+   "mid": 5.9,
+   "high": 5.9
+  },
+  "nearestPropM": {
+   "low": 12.8,
+   "mid": 27.8,
+   "high": 56.9
+  },
+  "toBaseM": {
+   "low": 76,
+   "mid": 101,
+   "high": 177
+  }
+ }
+}

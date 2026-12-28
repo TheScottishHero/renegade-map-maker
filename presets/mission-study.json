@@ -1,0 +1,875 @@
+{
+ "_about": "How the campaign maps furnish a space. share = how often the two stand within 4 m, metres = the usual distance, per100m2 = the usual number of things around one. Measured, not copied.",
+ "maps": [
+  "M01.mix 58",
+  "M02.mix 6",
+  "M03.mix 101",
+  "M04.mix 269",
+  "M05.mix 9",
+  "M06.mix 4",
+  "M07.mix 2",
+  "M08.mix 112",
+  "M09.mix 94",
+  "M10.mix 12",
+  "M11.mix 70",
+  "M13.mix 4"
+ ],
+ "objects": 741,
+ "things": {
+  "dsp_lit_fixt3": {
+   "count": 101,
+   "missions": 1,
+   "per100m2": 3,
+   "with": {
+    "dsp_lit_fixt3": {
+     "share": 0.26,
+     "metres": 3.4
+    }
+   }
+  },
+  "dsp_palletbox2": {
+   "count": 77,
+   "missions": 1,
+   "per100m2": 2,
+   "with": {
+    "dsp_palletbox2": {
+     "share": 0.69,
+     "metres": 2.4
+    }
+   }
+  },
+  "dsp_lit_fixt": {
+   "count": 38,
+   "missions": 1,
+   "per100m2": 2,
+   "with": {
+    "dsp_exting2": {
+     "share": 0.18,
+     "metres": 1.9
+    },
+    "dsp_lit_fixt": {
+     "share": 0.16,
+     "metres": 2.9
+    }
+   }
+  },
+  "dsp_lit_fixt2": {
+   "count": 31,
+   "missions": 1,
+   "per100m2": 2,
+   "with": {
+    "dsp_lit_fixt2": {
+     "share": 0.32,
+     "metres": 2.6
+    }
+   }
+  },
+  "dsp_exting2": {
+   "count": 28,
+   "missions": 4,
+   "per100m2": 2,
+   "with": {
+    "dsp_lit_fixt": {
+     "share": 0.21,
+     "metres": 1.9
+    }
+   }
+  },
+  "dsp_sm_ac": {
+   "count": 20,
+   "missions": 2,
+   "per100m2": 1,
+   "with": {}
+  },
+  "dsp_toilet_prc": {
+   "count": 18,
+   "missions": 3,
+   "per100m2": 3,
+   "with": {
+    "dsp_toilet_prc": {
+     "share": 1,
+     "metres": 2
+    }
+   }
+  },
+  "dsp_big_duct4": {
+   "count": 14,
+   "missions": 2,
+   "per100m2": 1,
+   "with": {
+    "dsp_big_duct4": {
+     "share": 0.29,
+     "metres": 2.8
+    }
+   }
+  },
+  "dsp_big_duct2": {
+   "count": 12,
+   "missions": 2,
+   "per100m2": 1,
+   "with": {
+    "dsp_big_duct": {
+     "share": 0.17,
+     "metres": 2
+    }
+   }
+  },
+  "dsp_ltrod": {
+   "count": 12,
+   "missions": 2,
+   "per100m2": 3,
+   "with": {}
+  },
+  "dsp_big_ac": {
+   "count": 11,
+   "missions": 3,
+   "per100m2": 1,
+   "with": {
+    "dsp_big_pipes": {
+     "share": 0.18,
+     "metres": 3
+    }
+   }
+  },
+  "dsp_lit_fixt1": {
+   "count": 11,
+   "missions": 1,
+   "per100m2": 1,
+   "with": {}
+  },
+  "dsp_concretwal": {
+   "count": 8,
+   "missions": 2,
+   "per100m2": 3,
+   "with": {
+    "dsp_concretwal": {
+     "share": 0.63,
+     "metres": 2.4
+    }
+   }
+  },
+  "dsp_gdidummy": {
+   "count": 8,
+   "missions": 2,
+   "per100m2": 2,
+   "with": {
+    "dsp_gdidummy": {
+     "share": 1,
+     "metres": 2.9
+    }
+   }
+  },
+  "dsp_plate": {
+   "count": 7,
+   "missions": 3,
+   "per100m2": 7,
+   "with": {
+    "dsp_coffeemug": {
+     "share": 0.71,
+     "metres": 0.4
+    },
+    "dsp_plate": {
+     "share": 0.57,
+     "metres": 3.5
+    },
+    "dsp_lit_fixt3": {
+     "share": 0.43,
+     "metres": 2.4
+    },
+    "dsp_candlhold": {
+     "share": 0.29,
+     "metres": 1.2
+    },
+    "dsp_can2": {
+     "share": 0.29,
+     "metres": 1.8
+    }
+   }
+  },
+  "dsp_coffeemug": {
+   "count": 7,
+   "missions": 3,
+   "per100m2": 7,
+   "with": {
+    "dsp_plate": {
+     "share": 0.71,
+     "metres": 0.4
+    },
+    "dsp_coffeemug": {
+     "share": 0.57,
+     "metres": 3.8
+    },
+    "dsp_candlhold": {
+     "share": 0.29,
+     "metres": 1
+    },
+    "dsp_can2": {
+     "share": 0.29,
+     "metres": 1.5
+    },
+    "dsp_lit_fixt3": {
+     "share": 0.29,
+     "metres": 2.3
+    },
+    "dsp_commonitor2": {
+     "share": 0.29,
+     "metres": 1.7
+    },
+    "dsp_keyboard": {
+     "share": 0.29,
+     "metres": 0.6
+    }
+   }
+  },
+  "dsp_compressor": {
+   "count": 7,
+   "missions": 5,
+   "per100m2": 2,
+   "with": {}
+  },
+  "dsp_mrcrate": {
+   "count": 7,
+   "missions": 2,
+   "per100m2": 3,
+   "with": {
+    "dsp_mrcrate": {
+     "share": 0.57,
+     "metres": 1.9
+    },
+    "dsp_co2tank": {
+     "share": 0.29,
+     "metres": 2.8
+    },
+    "dsp_lrcrate": {
+     "share": 0.29,
+     "metres": 2.2
+    }
+   }
+  },
+  "dsp_metdrum03": {
+   "count": 7,
+   "missions": 3,
+   "per100m2": 3,
+   "with": {
+    "dsp_metdrum02": {
+     "share": 0.29,
+     "metres": 2.7
+    },
+    "dsp_metdrum07": {
+     "share": 0.29,
+     "metres": 1.9
+    },
+    "dsp_metdrum08": {
+     "share": 0.29,
+     "metres": 2.8
+    }
+   }
+  },
+  "dsp_big_pipes": {
+   "count": 7,
+   "missions": 3,
+   "per100m2": 1,
+   "with": {
+    "dsp_big_ac": {
+     "share": 0.29,
+     "metres": 3
+    }
+   }
+  },
+  "dsp_chair": {
+   "count": 7,
+   "missions": 2,
+   "per100m2": 2,
+   "with": {
+    "dsp_filecablg": {
+     "share": 0.57,
+     "metres": 2.9
+    },
+    "dsp_framea": {
+     "share": 0.29,
+     "metres": 2
+    },
+    "dsp_potplant3": {
+     "share": 0.29,
+     "metres": 3.4
+    }
+   }
+  },
+  "dsp_wineglass": {
+   "count": 7,
+   "missions": 1,
+   "per100m2": 3,
+   "with": {
+    "dsp_wineglass": {
+     "share": 1,
+     "metres": 0.6
+    }
+   }
+  },
+  "dsp_candlhold": {
+   "count": 6,
+   "missions": 1,
+   "per100m2": 4,
+   "with": {
+    "dsp_firelog": {
+     "share": 0.33,
+     "metres": 0.7
+    },
+    "dsp_candlhold": {
+     "share": 0.33,
+     "metres": 1.1
+    },
+    "dsp_framec": {
+     "share": 0.17,
+     "metres": 2.7
+    },
+    "dsp_framee": {
+     "share": 0.17,
+     "metres": 1.7
+    },
+    "dsp_coffeemug": {
+     "share": 0.17,
+     "metres": 0.8
+    },
+    "dsp_can2": {
+     "share": 0.17,
+     "metres": 0.7
+    },
+    "dsp_plate": {
+     "share": 0.17,
+     "metres": 0.9
+    }
+   }
+  },
+  "dsp_keyboard": {
+   "count": 6,
+   "missions": 3,
+   "per100m2": 7,
+   "with": {
+    "dsp_commonitor2": {
+     "share": 1,
+     "metres": 1
+    },
+    "dsp_coffeemug": {
+     "share": 0.33,
+     "metres": 0.6
+    },
+    "dsp_desklamp2": {
+     "share": 0.33,
+     "metres": 1.5
+    },
+    "dsp_beaker": {
+     "share": 0.17,
+     "metres": 3.6
+    },
+    "dsp_beakergrn": {
+     "share": 0.17,
+     "metres": 3.3
+    },
+    "dsp_lit_fixt3": {
+     "share": 0.17,
+     "metres": 1.9
+    },
+    "dsp_nodposter3": {
+     "share": 0.17,
+     "metres": 0.6
+    }
+   }
+  },
+  "dsp_commonitor2": {
+   "count": 6,
+   "missions": 3,
+   "per100m2": 8,
+   "with": {
+    "dsp_keyboard": {
+     "share": 1,
+     "metres": 1
+    },
+    "dsp_coffeemug": {
+     "share": 0.33,
+     "metres": 1.7
+    },
+    "dsp_desklamp2": {
+     "share": 0.33,
+     "metres": 1.6
+    },
+    "dsp_beakergrn": {
+     "share": 0.17,
+     "metres": 3.9
+    },
+    "dsp_lit_fixt3": {
+     "share": 0.17,
+     "metres": 2
+    },
+    "dsp_nodposter3": {
+     "share": 0.17,
+     "metres": 1
+    }
+   }
+  },
+  "dsp_sodamachin2": {
+   "count": 6,
+   "missions": 3,
+   "per100m2": 2,
+   "with": {
+    "dsp_vending2": {
+     "share": 0.83,
+     "metres": 1.9
+    },
+    "dsp_cooler": {
+     "share": 0.33,
+     "metres": 1.3
+    }
+   }
+  },
+  "dsp_f-tank": {
+   "count": 6,
+   "missions": 3,
+   "per100m2": 2,
+   "with": {
+    "dsp_compressor": {
+     "share": 0.17,
+     "metres": 2.3
+    }
+   }
+  },
+  "dsp_filecablg": {
+   "count": 6,
+   "missions": 2,
+   "per100m2": 2,
+   "with": {
+    "dsp_chair": {
+     "share": 0.83,
+     "metres": 2.9
+    },
+    "dsp_filecablg": {
+     "share": 0.33,
+     "metres": 0.9
+    }
+   }
+  },
+  "dsp_lrcrate": {
+   "count": 5,
+   "missions": 3,
+   "per100m2": 2,
+   "with": {
+    "dsp_lrcrate": {
+     "share": 0.8,
+     "metres": 3.5
+    },
+    "dsp_mrcrate": {
+     "share": 0.4,
+     "metres": 3.7
+    }
+   }
+  },
+  "dsp_shipphone": {
+   "count": 5,
+   "missions": 2,
+   "per100m2": 1,
+   "with": {}
+  },
+  "dsp_l-tank": {
+   "count": 5,
+   "missions": 2,
+   "per100m2": 1,
+   "with": {
+    "dsp_lit_fixt3": {
+     "share": 0.2,
+     "metres": 2.2
+    }
+   }
+  },
+  "dsp_tib_basin": {
+   "count": 5,
+   "missions": 2,
+   "per100m2": 1,
+   "with": {}
+  },
+  "dsp_vending2": {
+   "count": 5,
+   "missions": 2,
+   "per100m2": 2,
+   "with": {
+    "dsp_sodamachin2": {
+     "share": 1,
+     "metres": 1.9
+    },
+    "dsp_cooler": {
+     "share": 0.4,
+     "metres": 2.9
+    }
+   }
+  },
+  "dsp_rubbleexp": {
+   "count": 5,
+   "missions": 1,
+   "per100m2": 8,
+   "with": {
+    "dsp_rubbleexp": {
+     "share": 1,
+     "metres": 0.6
+    },
+    "dsp_x6rubble2": {
+     "share": 1,
+     "metres": 1.8
+    },
+    "dsp_x6rubble1": {
+     "share": 1,
+     "metres": 1.3
+    },
+    "dsp_rubble5": {
+     "share": 1,
+     "metres": 2
+    }
+   }
+  },
+  "dsp_halolamp": {
+   "count": 5,
+   "missions": 1,
+   "per100m2": 5,
+   "with": {
+    "dsp_nodposter4": {
+     "share": 0.2,
+     "metres": 2.2
+    },
+    "dsp_potplant2": {
+     "share": 0.2,
+     "metres": 3.6
+    },
+    "dsp_keyboard": {
+     "share": 0.2,
+     "metres": 3.8
+    }
+   }
+  },
+  "dsp_ltibquad": {
+   "count": 4,
+   "missions": 1,
+   "per100m2": 4,
+   "with": {
+    "dsp_stibduble": {
+     "share": 0.5,
+     "metres": 1
+    },
+    "dsp_ltibquad": {
+     "share": 0.5,
+     "metres": 0.9
+    },
+    "dsp_mtibtriple": {
+     "share": 0.5,
+     "metres": 1.4
+    }
+   }
+  },
+  "dsp_stealwall": {
+   "count": 4,
+   "missions": 2,
+   "per100m2": 2,
+   "with": {}
+  },
+  "dsp_lrghalogram": {
+   "count": 4,
+   "missions": 4,
+   "per100m2": 1,
+   "with": {}
+  },
+  "dsp_tubemixer2": {
+   "count": 4,
+   "missions": 4,
+   "per100m2": 6,
+   "with": {
+    "dsp_beakerred": {
+     "share": 0.75,
+     "metres": 1.2
+    },
+    "dsp_beakergrn": {
+     "share": 0.5,
+     "metres": 1.6
+    },
+    "dsp_beaker": {
+     "share": 0.25,
+     "metres": 0.7
+    }
+   }
+  },
+  "dsp_beakerred": {
+   "count": 4,
+   "missions": 3,
+   "per100m2": 7,
+   "with": {
+    "dsp_tubemixer2": {
+     "share": 1,
+     "metres": 3.1
+    },
+    "dsp_beakerred": {
+     "share": 0.5,
+     "metres": 0.9
+    },
+    "dsp_lit_fixt3": {
+     "share": 0.5,
+     "metres": 2.1
+    },
+    "dsp_beaker": {
+     "share": 0.25,
+     "metres": 3.8
+    },
+    "dsp_beakergrn": {
+     "share": 0.25,
+     "metres": 0.6
+    }
+   }
+  },
+  "dsp_nodposter3": {
+   "count": 4,
+   "missions": 3,
+   "per100m2": 5,
+   "with": {
+    "dsp_lit_fixt3": {
+     "share": 0.5,
+     "metres": 3.5
+    },
+    "dsp_nodposter4": {
+     "share": 0.5,
+     "metres": 2.8
+    },
+    "dsp_tvmonitor": {
+     "share": 0.25,
+     "metres": 2.3
+    },
+    "dsp_cofeetable": {
+     "share": 0.25,
+     "metres": 2.3
+    },
+    "dsp_potplant1": {
+     "share": 0.25,
+     "metres": 2.7
+    },
+    "dsp_commonitor2": {
+     "share": 0.25,
+     "metres": 1
+    },
+    "dsp_keyboard": {
+     "share": 0.25,
+     "metres": 0.6
+    }
+   }
+  },
+  "dsp_tvmonitor": {
+   "count": 4,
+   "missions": 3,
+   "per100m2": 4,
+   "with": {
+    "dsp_lit_fixt3": {
+     "share": 0.5,
+     "metres": 3.5
+    },
+    "dsp_cofeetable": {
+     "share": 0.5,
+     "metres": 0.2
+    },
+    "dsp_nodposter3": {
+     "share": 0.25,
+     "metres": 2.3
+    },
+    "dsp_potplant5": {
+     "share": 0.25,
+     "metres": 3.5
+    }
+   }
+  },
+  "dsp_potplant2": {
+   "count": 4,
+   "missions": 2,
+   "per100m2": 4,
+   "with": {
+    "dsp_table": {
+     "share": 0.25,
+     "metres": 0.4
+    },
+    "dsp_lit_fixt3": {
+     "share": 0.25,
+     "metres": 1.8
+    },
+    "dsp_desklamp2": {
+     "share": 0.25,
+     "metres": 1.7
+    },
+    "dsp_can4": {
+     "share": 0.25,
+     "metres": 0.7
+    },
+    "dsp_halolamp": {
+     "share": 0.25,
+     "metres": 3.6
+    },
+    "dsp_nodposter4": {
+     "share": 0.25,
+     "metres": 1.7
+    },
+    "dsp_potplant3": {
+     "share": 0.25,
+     "metres": 3
+    }
+   }
+  },
+  "dsp_swg_chn": {
+   "count": 4,
+   "missions": 1,
+   "per100m2": 2,
+   "with": {
+    "dsp_swg_chn": {
+     "share": 1,
+     "metres": 3.1
+    }
+   }
+  },
+  "dsp_big_duct3": {
+   "count": 4,
+   "missions": 2,
+   "per100m2": 1,
+   "with": {}
+  },
+  "dsp_metdrum08": {
+   "count": 4,
+   "missions": 2,
+   "per100m2": 3,
+   "with": {
+    "dsp_metdrum06": {
+     "share": 0.5,
+     "metres": 2.8
+    },
+    "dsp_metdrum07": {
+     "share": 0.5,
+     "metres": 1.3
+    },
+    "dsp_metdrum03": {
+     "share": 0.5,
+     "metres": 2.8
+    }
+   }
+  },
+  "dsp_potplant3": {
+   "count": 4,
+   "missions": 3,
+   "per100m2": 3,
+   "with": {
+    "dsp_chair": {
+     "share": 0.5,
+     "metres": 3.4
+    },
+    "dsp_framea": {
+     "share": 0.5,
+     "metres": 3.4
+    },
+    "dsp_potplant2": {
+     "share": 0.25,
+     "metres": 3
+    },
+    "dsp_wirecoil": {
+     "share": 0.25,
+     "metres": 1.6
+    }
+   }
+  },
+  "dsp_big_duct": {
+   "count": 4,
+   "missions": 2,
+   "per100m2": 2,
+   "with": {
+    "dsp_big_duct2": {
+     "share": 0.5,
+     "metres": 2
+    }
+   }
+  },
+  "dsp_videocam": {
+   "count": 4,
+   "missions": 2,
+   "per100m2": 3,
+   "with": {
+    "dsp_wirecoil": {
+     "share": 0.25,
+     "metres": 1.6
+    },
+    "dsp_wirecoil2": {
+     "share": 0.25,
+     "metres": 1.6
+    },
+    "dsp_wineglass": {
+     "share": 0.25,
+     "metres": 3.7
+    }
+   }
+  },
+  "dsp_desklamp2": {
+   "count": 4,
+   "missions": 1,
+   "per100m2": 6,
+   "with": {
+    "dsp_commonitor2": {
+     "share": 0.5,
+     "metres": 1.6
+    },
+    "dsp_keyboard": {
+     "share": 0.5,
+     "metres": 1.5
+    },
+    "dsp_can4": {
+     "share": 0.25,
+     "metres": 1
+    },
+    "dsp_nodposter4": {
+     "share": 0.25,
+     "metres": 3.3
+    },
+    "dsp_potplant2": {
+     "share": 0.25,
+     "metres": 1.7
+    },
+    "dsp_fieldradi2": {
+     "share": 0.25,
+     "metres": 1.6
+    },
+    "dsp_vase1": {
+     "share": 0.25,
+     "metres": 3.5
+    }
+   }
+  },
+  "dsp_potplant5": {
+   "count": 4,
+   "missions": 1,
+   "per100m2": 2,
+   "with": {
+    "dsp_tvmonitor": {
+     "share": 0.25,
+     "metres": 3.5
+    },
+    "dsp_potplant1": {
+     "share": 0.25,
+     "metres": 1.2
+    },
+    "dsp_officelamp": {
+     "share": 0.25,
+     "metres": 1.9
+    },
+    "dsp_wirecoil": {
+     "share": 0.25,
+     "metres": 3.8
+    }
+   }
+  },
+  "dsp_sandbags": {
+   "count": 4,
+   "missions": 1,
+   "per100m2": 2,
+   "with": {
+    "dsp_sandbags": {
+     "share": 1,
+     "metres": 1.8
+    }
+   }
+  }
+ }
+}

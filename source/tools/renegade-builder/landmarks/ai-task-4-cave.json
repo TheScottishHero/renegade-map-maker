@@ -1,0 +1,10 @@
+{
+ "title": "ai-task-4 cave",
+ "kind": "open cave",
+ "site": "south",
+ "use": "a cave with a timber mouth and a mine track, props and spoil",
+ "numbers": {},
+ "front": "abandoned-digging",
+ "byTask": "ai-task-4",
+ "dress": "mine"
+}

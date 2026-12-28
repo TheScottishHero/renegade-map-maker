@@ -1,0 +1,103 @@
+{
+  "minimumMaps": 10,
+  "seed": 20261202,
+  "attemptLimit": 3,
+  "stagePercent": 95,
+  "gapPercent": 99,
+  "maxHardFailures": 0,
+  "stages": [
+    "brief",
+    "design",
+    "terrain",
+    "bases",
+    "build",
+    "tunnels",
+    "textures",
+    "defences",
+    "objects",
+    "harvester",
+    "balance",
+    "lighting"
+  ],
+  "excludedStages": [
+    "signoff",
+    "playtest-prep",
+    "playtest-clear",
+    "base-fix"
+  ],
+  "templates": [
+    "city-downtown-cut4",
+    "desert-mesa-run-cut4",
+    "grass-rolling-hills-cut4",
+    "jungle-run-vp-mid-cut4",
+    "snow-glacier-pass",
+    "canyon-melt-v10",
+    "wide-snow-valley-crossover",
+    "urban-crossfire",
+    "frozen-gauntlet",
+    "tank-graveyard"
+  ],
+  "reference": "mb-snow-owner",
+  "optionalChecks": {
+    "balance": ["lane-", "tunnel-"],
+    "build": ["all buildings have visible interior floors", "all stock interior components placed"],
+    "objects": ["base yard bare radius", "snow pines have grounded trunks and complete canopies"],
+    "textures": ["no material pass drop at tile boundaries", "lid edge brightness continuity"]
+  },
+  "gapChecks": {
+    "tunnels": [
+      "no surface holes",
+      "no lid steps",
+      "no exported lid-edge",
+      "no unsupported lid",
+      "no barrier or frame",
+      "portal barriers have no open",
+      "no wall, floor or roof leaks",
+      "no covered ramp gaps",
+      "no terrain intrusion",
+      "no terrain plugs",
+      "no overlapping tunnel surface"
+    ]
+  },
+  "hardChecks": {
+    "textures": ["texture seam continuity", "visible ground transitions", "exported lid edge brightness continuity"],
+    "objects": ["street lamps only near buildings or in settlements", "exported street lamps only near buildings or in settlements", "base yard bare radius", "snow pines have grounded trunks and complete canopies"],
+    "build": [
+      "build",
+      "walkable",
+      "all buildings have visible interior floors"
+    ],
+    "tunnels": [
+      "build required",
+      "all exported tunnel faces",
+      "no wall, floor or roof leaks",
+      "no covered ramp gaps",
+      "all ramps walkable"
+    ],
+    "harvester": [
+      "job has a build",
+      "every harvester route",
+      "a route for both refineries",
+      "no harvester or pad route"
+    ]
+  },
+  "fixes": {
+    "harvester/harvesters end at separate spots (20 m or more apart)": [{ "setting": "harvest_offset", "value": 10 }],
+    "textures/texture seam continuity": [{ "setting": "soft_transitions", "value": true }],
+    "textures/visible ground transitions": [{ "setting": "soft_transitions", "value": true }],
+    "tunnels/no terrain intrusion at tunnel floors": [
+      {
+        "setting": "cut_floor_margin",
+        "value": 0.6
+      },
+      {
+        "setting": "cut_floor_margin",
+        "value": 0.8
+      },
+      {
+        "setting": "cut_floor_margin",
+        "value": 1
+      }
+    ]
+  }
+}

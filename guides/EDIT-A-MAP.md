@@ -1,0 +1,56 @@
+# Changing a map of the game
+
+    node map.mjs edit hourglass name=<new name>     (towers=no: without the guard towers)
+
+This makes the game's own Hourglass with both bases wider, a working repair pad in each, and two guard towers for GDI (Nod has its two turrets from the start). All else stays the same. The original is only read.
+
+## Rules
+
+1. **An exact copy but for what was asked.** No extra plants, objects or textures. Count the trees and list the files before and after: only the wanted ones may differ.
+2. **A new name.** Never write over a map of the game.
+3. **Compare with the original, not with taste.** Draw both from the same spot with `map-look.mjs`.
+4. **Nobody has played it** until a person says so.
+
+## The floor must match
+
+This went wrong once and was put right. The game draws the ground in layers: a rock picture, brown gravel faded over it, then the pictures of light and shadow.
+
+- **In the map**: keep every layer, its fading (the colour of each corner) and its light picture. Keep the names of the light pictures to the letter (`mp_hrglas+\28.dds`): start from the `.mix`, or from `unpacked()`, which puts the names back.
+- **Where the ground gets wider**: lay the picture again at the same size, so it is not pulled wide and joins the ground beside it.
+- **In a picture of the map**: use `map-look.mjs`, which draws all layers. With only the first layer, soft brown ground looks like hard grey patches.
+- **Check**: original and new map from the same spot, side by side. Same colour, same pattern, no hard edge, shadows at their buildings, `missing` empty.
+
+## A repair pad that really mends
+
+The plate and its lamps do nothing by themselves. It needs all four:
+
+1. The **controller** (record 0x40145) of the right team.
+2. Its **definition**, `mp_GDI_Repair_Pad` or `mp_Nod_Repair_Pad`. The standard game has neither: a file `<map name>.ddb` in the map must bring it (from Glacier Flying).
+3. A **zone** of the kind `Vehicle_Repair` lying on the pad, about 2 m above it. No zone, no healing.
+4. The **right name inside the level file** (chunk 3c51c460): the game takes the layout `.lsd` and the `.ddb` from there, not from the file's name.
+
+The team number is 1 for GDI and 0 for Nod. It mends about 16 points a second, only vehicles with a driver of its own team. The test "the repair pad mends vehicles" follows the game step by step.
+
+## How to move part of a base
+
+Work in this order. The example is `source/tools/renegade-builder/widen-base.mjs`.
+
+1. **Measure**: where each building, wall, road and door is, and how far each building stands from its wall.
+2. **Write one shift**, `field(x, y)`: how far a point moves. 0 where nothing changes, the full step under the buildings, a slope between. Everything uses this one function.
+3. **Buildings move whole.** Ground and cliffs bend: cut the faces along the lines where the slope changes, put points that lie on a neighbour's edge into it, then move the points.
+4. **Every scenery file**, also the unseen one (`_emis`): it holds the walls players walk against.
+5. **The places in the level files**: objects, doors, terminals, spawn points, zones, lamps, drive points, walking areas, lookup boxes, the harvester's dock, the factory's door, the height table.
+6. **Take out the table of what is seen from where** (chunk 4700). It was made for the old shape, and walls would vanish.
+7. **Textures**: lay flat ground again, spread the widening over a whole cliff, let the light pictures go with their faces, so the shadows stay at their buildings.
+8. **New things** come out of a map of the game where they work (the pad and the towers: Glacier Flying), with fresh numbers and their script.
+9. **Roads**: lead the harvester round the new thing. Keep 3 m between a road and a pad or wall, 6 m between a road and the middle of a tower.
+
+## Checks (`widen-base.test.mjs`)
+
+Distance to walls as before. No new gap. Ground under everything. Roads clear. No number used twice. Same files and textures. No picture pulled wide. The unseen wall stands where the seen one is. Every door moved with its building and its way is free. People still appear inside every building, on its floor. Copy these checks for another map: never leave one out.
+
+## Where things go
+
+- A repair pad: **one in each base**, so the map stays fair. GDI: behind the Advanced Guard Tower, between Barracks and War Factory, clear of the factory's exit. Nod: behind the Obelisk, between the Hand of Nod and the tower of the Airstrip, in front of the runway. The runway, the Refinery and the Power Plant of Nod do not move.
+- Both pads are listed in `PADS` in `widen-base.mjs`: where it lies, and which pad of Glacier Flying it comes from. The bases are not mirror images: each has its own shift (`south`, `north`).
+- Guard towers: one on each side of the main defence, behind the low walls, not in a lane and not at the back.

@@ -1,0 +1,7 @@
+{"at":"2026-12-03T22:07:27.754Z","maps":51,"learnOk":false,"positionMatchPct":100,"turnMatchPct":100,"sentences":387,"supportedPct":45.7,"compareOk":false}
+{"at":"2026-12-03T22:20:46.036Z","maps":52,"learnOk":true,"positionMatchPct":100,"turnMatchPct":100,"sentences":385,"supportedPct":45.7,"compareOk":true}
+{"at":"2026-12-03T22:48:31.117Z","maps":51,"supportedPct":45.7,"sentences":385,"texturesTagged":244,"failed":[]}
+{"at":"2026-12-03T23:09:59.080Z","maps":51,"supportedPct":46.8,"sentences":385,"texturesTagged":344,"failed":["tests kits.test.mjs","object pictures seen by local AI","map pictures seen by local AI"]}
+{"at":"2026-12-03T23:23:25.885Z","maps":51,"supportedPct":46.5,"sentences":385,"texturesTagged":444,"failed":["tests kits.test.mjs"]}
+{"at":"2026-12-04T00:35:48.897Z","maps":51,"supportedPct":46.5,"sentences":385,"texturesTagged":517,"failed":["second AI scores the statements","object pictures seen by local AI","map pictures seen by local AI","texture picture tags"]}
+{"at":"2026-12-04T05:05:34.491Z","maps":53,"supportedPct":86.8,"sentences":220,"texturesTagged":546,"failed":["measurements","object pictures seen by local AI","map pictures seen by local AI","texture picture tags"]}

@@ -1,0 +1,599 @@
+{
+ "id": "ai-ammo-dump",
+ "kind": "buildings",
+ "title": "ammo dump",
+ "tags": [
+  "set-layout"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -16,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    -16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    -16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -16,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -12,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    -12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    -12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -12,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -8,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    -8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    -8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -8,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -4,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    -4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    -4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    0,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    0
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    0
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    4,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    8,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    8,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    12,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    12,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    16,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    16,
+    -18
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -10.4,
+    -6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9,
+    -6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -7.6,
+    -6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9,
+    -4.7
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -10.4,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -7.6,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9,
+    1.3
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -10.4,
+    6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9,
+    6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -7.6,
+    6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9,
+    7.3
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -11.4,
+    -10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -9,
+    -10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -6.6,
+    -10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -11.4,
+    10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -9,
+    10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -6.6,
+    10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    7.6,
+    -6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9,
+    -6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    10.4,
+    -6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9,
+    -4.7
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    7.6,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    10.4,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9,
+    1.3
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    7.6,
+    6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9,
+    6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    10.4,
+    6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9,
+    7.3
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    6.6,
+    -10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    9,
+    -10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    11.4,
+    -10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    6.6,
+    10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    9,
+    10
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    11.4,
+    10
+   ],
+   "deg": 90
+  }
+ ]
+}

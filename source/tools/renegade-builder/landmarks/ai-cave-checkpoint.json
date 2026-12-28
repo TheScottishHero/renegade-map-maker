@@ -1,0 +1,8 @@
+{
+ "title": "ai cave checkpoint",
+ "kind": "open cave",
+ "site": "north",
+ "use": "an open cave like Field with a guarded checkpoint the local AI built",
+ "numbers": {},
+ "inside": "ai-cave-cave-checkpoint"
+}

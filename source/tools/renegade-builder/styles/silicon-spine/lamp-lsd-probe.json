@@ -1,0 +1,86 @@
+[
+  {
+    "name": "STREETLAMP.LAMP_02",
+    "model": "STREETLAMP",
+    "at": [
+      37.31,
+      25.05,
+      3.82
+    ],
+    "rot": [
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "offset": 646141
+  },
+  {
+    "name": "STREETLAMP.LAMP_02",
+    "model": "STREETLAMP",
+    "at": [
+      -37.31,
+      -77.45,
+      3.82
+    ],
+    "rot": [
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "offset": 646364
+  },
+  {
+    "name": "STREETLAMP.LAMP_02",
+    "model": "STREETLAMP",
+    "at": [
+      432.69,
+      -25.05,
+      3.82
+    ],
+    "rot": [
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "offset": 646587
+  },
+  {
+    "name": "STREETLAMP.LAMP_02",
+    "model": "STREETLAMP",
+    "at": [
+      -432.69,
+      77.45,
+      3.82
+    ],
+    "rot": [
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "offset": 646810
+  }
+]

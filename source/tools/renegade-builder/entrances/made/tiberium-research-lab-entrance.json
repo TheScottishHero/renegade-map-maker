@@ -1,0 +1,29 @@
+{
+ "id": "tiberium-research-lab-entrance",
+ "wish": "the way into a Tiberium research laboratory",
+ "by": "Qwen on the Mac",
+ "status": "kept",
+ "made": "2026-12-08",
+ "tries": 1,
+ "title": "Tiberium Research Lab Entrance",
+ "style": "steel",
+ "width": 11,
+ "height": 5.5,
+ "post": 0.7,
+ "lean": 0,
+ "lamps": "both",
+ "dress": [
+  {
+   "thing": "drum",
+   "side": "left",
+   "off": 10,
+   "out": 2.5
+  },
+  {
+   "thing": "container",
+   "side": "right",
+   "off": 11,
+   "out": 3
+  }
+ ]
+}

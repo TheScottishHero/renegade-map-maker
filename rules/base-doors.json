@@ -1,0 +1,13 @@
+{
+ "_about": "every ground floor door of the base buildings, read from finished maps: [x, y from the middle of the building, and the way one walks out]. base-doors.mjs keeps the way to them clear",
+ "GDI_Power_Plant": [[-11.2,-12.2,0,-1],[11.3,-4.3,0,-1]],
+ "GDI_Refinery": [[8.5,4.3,1,0],[-6.9,-14.7,-1,0]],
+ "GDI_Barracks": [[4.2,-10.4,0,-1],[-4.4,-10.4,0,-1]],
+ "GDI_War_Factory": [[-12.9,13.6,0,1],[15.8,6.3,1,0]],
+ "GDI_Advanced_Guard_Tower": [[1.2,-4.3,0,-1]],
+ "Nod_Power_Plant": [[11.2,12.2,0,1],[-11.3,4.3,0,1]],
+ "Nod_Refinery": [[-8.5,-4.2,-1,0],[6.9,14.8,1,0]],
+ "Hand_of_Nod": [[0,-20.9,0,-1]],
+ "Nod_Airstrip": [[13.8,29.4,0.54,0.84]],
+ "Nod_Obelisk": [[4.4,0,1,0]]
+}

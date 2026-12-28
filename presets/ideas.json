@@ -1,0 +1,786 @@
+{
+ "_about": "Ready map ideas. Each wish can be given to: node map.mjs make \"<wish>\" shape=<shape> theme=<theme>. cool = what makes a map worth coming back to, and whether the builder does it today.",
+ "ideas": [
+  {
+   "name": "Frozen Crown",
+   "theme": "alpine-pass",
+   "shape": "o-ring",
+   "interest": "A ring road round a snow peak, with a lab under the summit. Hold the peak and you see both roads; hold the lab and you come up behind whoever holds the peak.",
+   "wish": "a ring round a mountain in the snow at dusk with a research lab, a winding tunnel, a mountain bunker and a high overlook"
+  },
+  {
+   "name": "Copper Canyon",
+   "theme": "desert-canyon",
+   "shape": "w-valley",
+   "interest": "Red cliffs in steps with a mine under them. Tanks take the W below, infantry cut the corners through the mine.",
+   "wish": "W shaped desert canyon with an old mine, a wrecked convoy, sniper cliffs and a bridge"
+  },
+  {
+   "name": "Blackout",
+   "theme": "night-city",
+   "shape": "t-junction",
+   "interest": "Three streets meet under dead street lamps. The lit windows are the only way to see who is crossing.",
+   "wish": "T junction in a ruined city by night with streets, bunkers and a cave"
+  },
+  {
+   "name": "Serpent Hollow",
+   "theme": "jungle-ruins",
+   "shape": "m-ridge",
+   "interest": "Two green shoulders and a pit between them. The quick way is over the top in plain sight; the quiet way is the tunnel.",
+   "wish": "M shaped green jungle valley with caves, a farm and a winding tunnel"
+  },
+  {
+   "name": "Green Death",
+   "theme": "tiberium-waste",
+   "shape": "hourglass",
+   "interest": "Everything squeezes through one Tiberium crater. Stay on the rim and live, or cut across and pay for it.",
+   "wish": "hourglass shaped tiberium waste with a big tiberium crater, a research lab cave and heavy cover"
+  },
+  {
+   "name": "Broken Bridge",
+   "theme": "desert-canyon",
+   "shape": "h-bridge",
+   "interest": "One bridge joins two long lanes. Own the bridge and you choose which lane the enemy has to fight in.",
+   "wish": "H shaped desert canyon with a tower bridge, a supply camp and firing ledges"
+  },
+  {
+   "name": "The Icebreaker",
+   "theme": "frozen-fjord",
+   "shape": "c-bend",
+   "interest": "A long bend round a frozen waterfall with a cave behind it. The bend is slow; the cave is short and dark.",
+   "wish": "C shaped frozen fjord with a waterfall, a smugglers cave and pine woods"
+  },
+  {
+   "name": "Fuel War",
+   "theme": "industrial-zone",
+   "shape": "x-cross",
+   "interest": "Four arms and one pipeline crossing. Barrels everywhere, so nobody should stand still.",
+   "wish": "X shaped industrial zone with pipelines, a fuel depot, a checkpoint cave and bunkers"
+  },
+  {
+   "name": "Sunday Market",
+   "theme": "old-town",
+   "shape": "figure-8",
+   "interest": "A small town with two loops through it: chase someone round one loop and they come out behind you.",
+   "wish": "figure 8 old town with a street, a farm and an open tunnel"
+  },
+  {
+   "name": "Harvest Moon",
+   "theme": "hill-village",
+   "shape": "l-corner",
+   "interest": "Farms under high rocks by night. The corner of the L is a sniper's dream and everybody's shortest way home.",
+   "wish": "L shaped hill village at night with a farm, a raised road and a high overlook"
+  },
+  {
+   "name": "Iron Mountain",
+   "theme": "mountain-fortress",
+   "shape": "trident",
+   "interest": "Three prongs into a mountain. Two are roads, one is steel halls with stores and a power room.",
+   "wish": "trident shaped mountain fortress with a power cave, a base hall tunnel and bunkers"
+  },
+  {
+   "name": "Storm Column",
+   "theme": "desert-storm",
+   "shape": "butterfly",
+   "interest": "A supply column was caught in the open. The wrecks are the only cover between two wide wings.",
+   "wish": "butterfly shaped desert storm at dusk with a wrecked convoy, an army camp and a sunken road"
+  },
+  {
+   "name": "Prison Break",
+   "theme": "industrial-zone",
+   "shape": "c-bend",
+   "interest": "An old prison camp sits on the inside of the bend. Whoever clears it gets the shortest road.",
+   "wish": "C shaped industrial zone with a prison camp, a checkpoint cave and firing ledges"
+  },
+  {
+   "name": "Moonshine Run",
+   "theme": "green-valley",
+   "shape": "figure-8",
+   "interest": "Smugglers dug a road under two farms. Trucks went on top, everything else went below.",
+   "wish": "figure 8 green valley at night with a smugglers cave, a farm and a sunken road"
+  },
+  {
+   "name": "The Long Drop",
+   "theme": "alpine-pass",
+   "shape": "h-bridge",
+   "interest": "A bridge over a snow pass with a road beneath: two fights at once, one above the other.",
+   "wish": "H shaped snowy mountain pass with a tower bridge, a mine and a cliff overlook"
+  },
+  {
+   "name": "Dust Devil",
+   "theme": "desert-storm",
+   "shape": "x-cross",
+   "interest": "One crossing, four ledges looking at it. Take a ledge first, the crossing second.",
+   "wish": "X shaped desert storm with firing ledges, a mine and heavy cover"
+  },
+  {
+   "name": "Lost Patrol",
+   "theme": "jungle-ruins",
+   "shape": "trident",
+   "interest": "A patrol never came back. Its fire, its radio and its tank are still there, on three different paths.",
+   "wish": "trident shaped jungle ruins with an army outpost, a stores cave and a waterfall"
+  },
+  {
+   "name": "Glass Lake",
+   "theme": "tiberium-waste",
+   "shape": "o-ring",
+   "interest": "A ring road round a glowing crater: by night you find your way by the green light.",
+   "wish": "ring shaped tiberium waste at night with a tiberium grove, a lab and a high road"
+  },
+  {
+   "name": "The Drop",
+   "theme": "desert-canyon",
+   "shape": "hourglass",
+   "interest": "A deep red canyon splits the map. Two tunnels open into its walls and one steel bridge crosses the top. Everyone wants the bridge; everyone on it can be shot from below.",
+   "wish": "hourglass desert with an open canyon like volcano, tunnels through its walls, a bridge over the canyon and an old mine"
+  },
+  {
+   "name": "Twin Keeps",
+   "theme": "mountain-fortress",
+   "shape": "twin-forts",
+   "interest": "Two snow forts face each other over a gap. Cross the high bridge and be seen, take the low road and be shot at, or go round and be late.",
+   "wish": "two forts in the snow with a high steel bridge between raised points, a key card bunker and a base inside the mountain"
+  },
+  {
+   "name": "Three Kings",
+   "theme": "jungle-ruins",
+   "shape": "three-lanes",
+   "interest": "Three lanes, a prize on each, and overgrown cuts between them. You can never hold all three.",
+   "wish": "three lanes through jungle ruins with a deep canyon, open tunnels and a high overlook"
+  },
+  {
+   "name": "Dead Horse Bay",
+   "theme": "desert-storm",
+   "shape": "horseshoe",
+   "interest": "Tanks take the long curve in the open. The brave run the short cut under the guns.",
+   "wish": "a horseshoe desert at dusk with a high steel bridge, a wrecked convoy and a hidden tunnel"
+  },
+  {
+   "name": "Long Shadow",
+   "theme": "old-town",
+   "shape": "long-mid-short",
+   "interest": "Long for snipers, middle for the brave, short for the quick. One alley links them all.",
+   "wish": "a long mid short old town at dusk with a street, tunnels and a bunker"
+  },
+  {
+   "name": "Pipeworks",
+   "theme": "industrial-zone",
+   "shape": "claw",
+   "interest": "Steam pipes, steel posts and cold lamps. The factory above, the maze of pipes below.",
+   "wish": "a claw shaped industrial factory zone at night with a high steel bridge, tunnels full of pipes and a laboratory"
+  },
+  {
+   "name": "The Great Dam",
+   "theme": "alpine-pass",
+   "shape": "dam-valley",
+   "interest": "A concrete wall stands across the middle of the valley. Hold the road on top, the tunnel below or the machine room between them, and watch the open snow round its end.",
+   "wish": "a snowy valley with a great dam, a research lab, tunnels and a bunker"
+  },
+  {
+   "name": "Box Canyon",
+   "theme": "desert-canyon",
+   "shape": "box-canyon",
+   "interest": "Two bases, one valley, a hill and a bridge between them. The caves in the walls decide who gets surprised.",
+   "wish": "a box canyon desert with a high steel bridge, an old mine, tunnels and sniper cliffs"
+  },
+  {
+   "name": "Whitehorn",
+   "theme": "frozen-fjord",
+   "shape": "horseshoe",
+   "interest": "Tanks take the long way round the horseshoe while infantry cuts through the pipe tunnels in the middle mountain.",
+   "wish": "a snowy horseshoe with two bases, an open tunnel and a winding tunnel full of pipes through the middle mountain, a research lab and a frozen waterfall"
+  },
+  {
+   "name": "Sunken Kingdom",
+   "theme": "desert-canyon",
+   "shape": "deep-bowl",
+   "interest": "Everything falls towards one huge bowl in the south. The short high road looks down into it; the long low road lets you come up out of it behind them.",
+   "wish": "a desert map in a deep bowl with a research lab, a tunnel full of pipes, a sunken road and an old ruined post"
+  },
+  {
+   "name": "Skybreak",
+   "theme": "alpine-pass",
+   "shape": "high-arch",
+   "interest": "The tank road climbs an arch far to the north while infantry fights it out on the short road below.",
+   "wish": "a snowy high arch with a research lab, a mine tunnel with pipes and a mountain bunker"
+  },
+  {
+   "name": "Crosswind",
+   "theme": "mountain-fortress",
+   "shape": "great-cross",
+   "interest": "One long canyon crosses the road between the bases. Four ways meet in the middle, and the far ends of the canyon hide the best weapons.",
+   "wish": "a great cross in the snowy mountains with a high steel bridge, a pipe tunnel and a research lab"
+  },
+  {
+   "name": "Black Anchor",
+   "theme": "tiberium-waste",
+   "shape": "anchor",
+   "interest": "A straight shaft down the middle, and two hooked roads that curl round far below the bases. Whoever forgets the hooks loses the base from behind.",
+   "wish": "an anchor shaped wasteland with a tiberium cavern, a tunnel with pipes, a spill site and a research lab"
+  },
+  {
+   "name": "Black Gold",
+   "theme": "desert-canyon",
+   "shape": "deep-bowl",
+   "interest": "Pumpjacks and a storage tank in red rock. The well road is short and open; the old railway tunnel is long and dark.",
+   "wish": "deep bowl in a red desert canyon by dusk with an oil well, an old mine, a sniper cliff and a steel bridge, brick tunnel and a supply base"
+  },
+  {
+   "name": "Ice Station",
+   "theme": "alpine-pass",
+   "shape": "great-cross",
+   "interest": "Two arctic airbases with radio masts and helicopter pads. The bunker tunnels are the safe way, the canyon the fast one.",
+   "wish": "cross canyon in a snow pass by night with a research lab, bunkers and a high steel bridge, blast door tunnels and an airbase"
+  },
+  {
+   "name": "Works District",
+   "theme": "night-city",
+   "shape": "h-bridge",
+   "interest": "Two power stations with a street fight between them. Bus stops, lamp posts and half-dug drains are the cover.",
+   "wish": "h shaped ruined city at dusk with streets, a factory, bunkers and a tunnel full of pipes, concrete tunnel, gantry and an industrial base"
+  },
+  {
+   "name": "Miller's Gap",
+   "theme": "green-valley",
+   "shape": "serpent",
+   "interest": "Farm country with wooden lookouts over every bend. Whoever holds the well holds the crossroads.",
+   "wish": "serpent road through a green valley by day with a farm and a cave, a wooden tunnel, a checkpoint and a frontier base"
+  },
+  {
+   "interest": "Stacked containers make a maze round each base, and a tower crane shows you where home is from anywhere.",
+   "name": "Freightline",
+   "theme": "industrial-zone",
+   "shape": "h-bridge",
+   "wish": "h shaped industrial city by dusk with a freight yard, a crane, streets and a factory, concrete tunnel and a gantry"
+  },
+  {
+   "interest": "Rail fences, a grain silo and a wind pump: every bend has a landmark, and the cave is the short way for those on foot.",
+   "name": "Harvest Valley",
+   "theme": "green-valley",
+   "shape": "serpent",
+   "wish": "serpent road through a green valley by day with a farm base, a silo, a wind pump and a cave, brick tunnel"
+  },
+  {
+   "interest": "Dish aerials and a wind turbine on the snow. Whoever holds the bunkers sees every tank coming up the pass.",
+   "name": "Signal Peak",
+   "theme": "alpine-pass",
+   "shape": "hourglass",
+   "wish": "hourglass canyon in a snow pass by day with a research base, a satellite dish, a wind turbine and bunkers, blast door tunnels"
+  },
+  {
+   "interest": "A pipeline crosses the land both sides need. The old mine is the quiet way round.",
+   "name": "Dry Wells",
+   "theme": "desert-canyon",
+   "shape": "w-valley",
+   "wish": "w shaped desert canyon by day with a pipeline, a water tower, an oil well, an old mine and a science base, timber tunnel"
+  },
+  {
+   "name": "Last Train",
+   "theme": "alpine-pass",
+   "shape": "hourglass",
+   "interest": "The line ends in the snow. Goods wagons and loading ramps give cover right up to the War Factory.",
+   "wish": "hourglass canyon in a snow pass by dusk with a railhead, bunkers and a research lab, blast door tunnels"
+  },
+  {
+   "name": "Sawmill Creek",
+   "theme": "green-valley",
+   "shape": "l-corner",
+   "interest": "Log stacks and saw benches in both bases, and one sharp corner where the two sides always meet.",
+   "wish": "l shaped green valley by day with a sawmill, a farm and a cave, timber tunnel"
+  },
+  {
+   "name": "Tank Garage",
+   "theme": "desert-canyon",
+   "shape": "w-valley",
+   "interest": "Open workshops you can drive into. Wide lanes round every building: this one is for tanks.",
+   "wish": "w shaped desert canyon by day with a motor pool, an old mine and sniper cliffs, concrete tunnel and a gantry"
+  },
+  {
+   "name": "Market Square",
+   "theme": "old-town",
+   "shape": "l-corner",
+   "interest": "Market stalls, a bus stop and cobbles inside the walls. The town was here before the war.",
+   "wish": "l shaped old town by day with a town base, streets, a market row and a village green, brick tunnel"
+  },
+  {
+   "name": "Miners Rest",
+   "theme": "desert-canyon",
+   "shape": "w-valley",
+   "interest": "The wheel over the shaft can be seen from both bases. Under it, a camp in the cave.",
+   "wish": "w shaped desert canyon by day with an oil field, a pit head, a hidden camp and a mine, timber tunnel"
+  },
+  {
+   "name": "Cold Camp",
+   "theme": "alpine-pass",
+   "shape": "hourglass",
+   "interest": "Tents, firewood and road markers; the only warm light is in the cave.",
+   "wish": "hourglass canyon in a snow pass by dusk with a winter camp, a snow gate, a cave garage and bunkers, blast door tunnels"
+  },
+  {
+   "name": "Harvest Home",
+   "theme": "green-valley",
+   "shape": "serpent",
+   "interest": "A silo and stacked logs along a winding road, and a kitchen hidden in the hill.",
+   "wish": "serpent road through a green valley by day with a farmyard, a timber landing, a pillared mess and a cave, timber tunnel"
+  },
+  {
+   "name": "Container Quay",
+   "theme": "industrial-zone",
+   "shape": "h-bridge",
+   "interest": "Fight between stacked containers under a tower crane.",
+   "wish": "h shaped industrial zone at night with a container yard, a crane yard, a mouth guard and a high bridge, concrete tunnel and a gantry"
+  },
+  {
+   "name": "Gallery Road",
+   "theme": "desert-canyon",
+   "shape": "w-valley",
+   "interest": "A road cut into the red cliff with one side open: whoever holds it shoots down into the canyon, and a shaft of daylight marks the way up from below.",
+   "wish": "w shaped desert canyon by day with a cliff gallery tunnel, a mine, an oil field and tank traps"
+  },
+  {
+   "name": "Under Town",
+   "theme": "night-city",
+   "shape": "h-bridge",
+   "interest": "The main road dives under the streets and crosses a sunken court open to the sky.",
+   "wish": "h shaped night city with an underpass into the ground, streets, a barricaded street and a memorial square"
+  },
+  {
+   "name": "Deep Junction",
+   "theme": "alpine-pass",
+   "shape": "serpent",
+   "interest": "Three ways into one snow mountain meet in a hall, and passages under the pass tie every tunnel together.",
+   "wish": "serpent road through a snow pass at dusk with a joined tunnel network, a research lab, a sledge camp and a mountain rescue"
+  },
+  {
+   "name": "Fallen Star",
+   "theme": "desert-canyon",
+   "shape": "crash-valley",
+   "interest": "A starship broke in two across the desert: tanks fight through the break, infantry through the laboratory in its nose.",
+   "wish": "crashed spaceship in a desert at dusk with a research lab inside it, a pipe tunnel and sniper cliffs"
+  },
+  {
+   "name": "Last Launch",
+   "theme": "alpine-pass",
+   "shape": "crash-valley",
+   "interest": "A rocket waits in a snow bowl: tanks drive under its engines, infantry fight for the control room inside the pad.",
+   "wish": "rocket launch pad in a snowy mountain bowl at dusk with bunkers and sniper cliffs"
+  },
+  {
+   "name": "Twin Falls",
+   "theme": "green-valley",
+   "shape": "lake-valley",
+   "interest": "Two waterfalls feed a lit lake: fight behind the water, over the bridges, or in the pillared hall under the lake.",
+   "wish": "waterfall lake in a green valley at dusk with bridges and a pillared tunnel under the lake"
+  },
+  {
+   "name": "Frost Falls",
+   "theme": "alpine-pass",
+   "shape": "lake-valley",
+   "interest": "The lake at night in the snow: warm lamps on the bridges, blue water, a fight behind the falls.",
+   "wish": "waterfall lake in a snowy valley at night with bridges"
+  },
+  {
+   "name": "Oasis Falls",
+   "theme": "desert-canyon",
+   "shape": "lake-valley",
+   "interest": "Water in a red canyon: both teams need the two bridges, and infantry goes under the lake.",
+   "wish": "waterfall lake in a desert canyon at dusk with bridges"
+  },
+  {
+   "name": "Lost Temple",
+   "theme": "desert-canyon",
+   "shape": "crash-valley",
+   "interest": "Torches on a stepped temple at dusk: tanks go through its gate, infantry through the crypt.",
+   "wish": "lost temple in a desert mountain bowl at dusk, bunkers"
+  },
+  {
+   "name": "Deep Signal",
+   "theme": "alpine-pass",
+   "shape": "crash-valley",
+   "interest": "A giant radio dish on a snowy mountain at night, with a map room to fight over under it.",
+   "wish": "giant radio dish in a snowy mountain bowl at night, bunkers"
+  },
+  {
+   "name": "Molten Core",
+   "theme": "industrial-zone",
+   "shape": "crash-valley",
+   "interest": "A foundry still at work between the bases: tanks drive beside a river of molten metal.",
+   "wish": "foundry with molten metal in an industrial mountain bowl at dusk, tunnels"
+  },
+  {
+   "name": "Iron Keep",
+   "theme": "green-valley",
+   "shape": "crash-valley",
+   "interest": "Torches at a castle gate at dusk: tanks through the gate, snipers on the battlements.",
+   "wish": "medieval castle in a green mountain bowl at dusk, bunkers, a farm"
+  },
+  {
+   "name": "Green Core",
+   "theme": "tiberium-waste",
+   "shape": "crash-valley",
+   "interest": "A reactor glows green in the dark; every tank that passes under it is lit up.",
+   "wish": "Tiberium reactor in a toxic waste mountain bowl at night, tunnels"
+  },
+  {
+   "name": "Midnight Line",
+   "theme": "night-city",
+   "shape": "crash-valley",
+   "interest": "The last train waits under a glass vault while tanks come down the track.",
+   "wish": "train station in a city mountain bowl at night, tunnels"
+  },
+  {
+   "name": "Lost Village",
+   "theme": "green-valley",
+   "shape": "l-corner",
+   "interest": "Burnt chimneys and a broken farm along a road that goes under the field.",
+   "wish": "l shaped green valley by day with a sunken court tunnel into the ground, a burnt house, a ruined farm, a bee garden and a cave"
+  },
+  {
+   "name": "Avalanche Night",
+   "theme": "alpine-pass",
+   "shape": "diamond",
+   "interest": "An avalanche shut the pass in the night, and the rescue team that came to dig now sits between two armies.",
+   "wish": "a diamond in a snow pass at night with a twin tunnel, a mountain rescue, an avalanche wall and a log cabin"
+  },
+  {
+   "name": "The Last Skiers",
+   "theme": "alpine-pass",
+   "shape": "m-ridge",
+   "interest": "The winter guests left their skis in the rack when the first shells fell, and soldiers sleep in their beds now.",
+   "wish": "M shaped snowy mountain pass by day with a twin tunnel, a ski rack, a snowman and a timber bunkhouse"
+  },
+  {
+   "name": "Star Watchers",
+   "theme": "mountain-fortress",
+   "shape": "high-arch",
+   "interest": "The star watchers on the summit saw the attack coming, but their radio room was already cut off.",
+   "wish": "a high arch in the snowy mountains at night with a twin tunnel, a hill observatory, a signals room and a radar post"
+  },
+  {
+   "name": "White Silence",
+   "theme": "frozen-fjord",
+   "shape": "serpent",
+   "interest": "A sledge patrol went out for one night and never came home, only its camp and its stores are left on the ice road.",
+   "wish": "serpent road through a frozen fjord at dusk with a twin tunnel, a sledge camp, an igloo camp and ice road stores"
+  },
+  {
+   "name": "Frozen Nets",
+   "theme": "frozen-fjord",
+   "shape": "lake-valley",
+   "interest": "The fishermen fled over the bridges when the lake froze, and their catch still hangs on the racks.",
+   "wish": "waterfall lake in a snowy fjord at dusk with bridges, fish racks, a stilt cabin and a lakeside lighthouse"
+  },
+  {
+   "name": "The Cold Forge",
+   "theme": "mountain-fortress",
+   "shape": "w-valley",
+   "interest": "Miners dug too close to the border and the army took their smelter, their carts and their mountain.",
+   "wish": "W shaped snowy mountain fortress by day with a mine, a twin tunnel, a mine smelter and a pit cage"
+  },
+  {
+   "name": "Snowbound Express",
+   "theme": "alpine-pass",
+   "shape": "c-bend",
+   "interest": "The oil train for the front got stuck in the drifts, and both sides want what is in its wagons.",
+   "wish": "C shaped snow pass at dusk with a twin tunnel, an oil train, a small railway halt and an engine water crane"
+  },
+  {
+   "name": "Red Dust Drill",
+   "theme": "desert-canyon",
+   "shape": "claw",
+   "interest": "The drillers struck oil on the day the war began, so nobody ever came to fetch it.",
+   "wish": "a claw shaped desert canyon by day with a cliff gallery, an oil field, a wooden derrick and a cactus group"
+  },
+  {
+   "name": "The Tomb Robbers",
+   "theme": "desert-canyon",
+   "shape": "canyon-maze",
+   "interest": "Diggers opened a king's tomb in the canyon and ran, leaving their pots and the old altar behind.",
+   "wish": "a canyon maze in the desert at dusk with a cliff gallery, an opened tomb, clay pots and an old altar"
+  },
+  {
+   "name": "Bones of the Giant",
+   "theme": "desert-canyon",
+   "shape": "trident",
+   "interest": "A storm blew the sand off the bones of a giant beast, and an old people had already built a shrine to it.",
+   "wish": "trident shaped desert canyon by day with a cliff gallery, beast bones, a horned skull and stone circle"
+  },
+  {
+   "name": "Convoy Nine",
+   "theme": "desert-storm",
+   "shape": "serpent",
+   "interest": "Convoy Nine stopped to rest and was bombed at its cooking pots, and its lorries still stand in the road.",
+   "wish": "serpent road through a desert storm at dusk with a sunken crossing, a convoy halt, a camp cookhouse and a dead tank"
+  },
+  {
+   "name": "Broken Wing",
+   "theme": "desert-storm",
+   "shape": "t-junction",
+   "interest": "A transport helicopter came down at the crossroads, and the search party dug in where it found the wreck.",
+   "wish": "T junction in a desert storm by day with a sunken crossing, a helicopter wreck, an air drop and a first aid post"
+  },
+  {
+   "name": "Moon Over Sand",
+   "theme": "desert-canyon",
+   "shape": "high-arch",
+   "interest": "A moon mission missed its landing by a thousand miles, and its crew walked off into the canyon.",
+   "wish": "a high arch in the desert at night with a cliff gallery, an old lander, a moon car and a living dome"
+  },
+  {
+   "name": "The Stone Eaters",
+   "theme": "desert-canyon",
+   "shape": "h-bridge",
+   "interest": "The quarry fed three cities until the bridge became the front line, and its last load never left.",
+   "wish": "H shaped desert canyon by day with a mine, a bridge, a stone crusher, quarry loading and a camp bunkhouse"
+  },
+  {
+   "name": "Ship of the Desert",
+   "theme": "desert-storm",
+   "shape": "deep-bowl",
+   "interest": "The sea left this bowl long ago and forgot one ship, which the smugglers now use as their mark.",
+   "wish": "a deep bowl in the desert at dusk with a sunken road, a stranded ship, a smugglers cave and palm trees"
+  },
+  {
+   "name": "Radar Ridge",
+   "theme": "desert-storm",
+   "shape": "three-lanes",
+   "interest": "The radar on the ridge gave one last warning before the guns below it fell silent.",
+   "wish": "three lanes in a desert storm at night with a sunken crossing, a radar post, a flak gun and a signals room"
+  },
+  {
+   "name": "Late Harvest",
+   "theme": "green-valley",
+   "shape": "diamond",
+   "interest": "The farmers ran in the middle of the harvest, and the combine still stands where its driver jumped off.",
+   "wish": "a diamond in a green valley at dusk with a twin tunnel, a farm, a combine harvester and round haystacks"
+  },
+  {
+   "name": "The Miller's Son",
+   "theme": "green-valley",
+   "shape": "c-bend",
+   "interest": "The miller's son showed the army a way under the hill, and the whole village paid for it.",
+   "wish": "C shaped green valley by day with a twin tunnel, a farm, an old windmill and a thatched cottage"
+  },
+  {
+   "name": "Ferry Lost",
+   "theme": "green-valley",
+   "shape": "lake-valley",
+   "interest": "The ferryman cut his rope to stop the tanks, so now everybody fights for the bridges.",
+   "wish": "waterfall lake in a green valley by day with bridges, a rope ferry, a boat yard and a lake jetty"
+  },
+  {
+   "name": "The Broken Siege",
+   "theme": "green-valley",
+   "shape": "w-valley",
+   "interest": "An old lord never took this valley, and his siege machines rot beside the tanks of the new war.",
+   "wish": "W shaped green valley at dusk with a twin tunnel, an old catapult, a siege tower and a castle keep"
+  },
+  {
+   "name": "Green Idols",
+   "theme": "jungle-ruins",
+   "shape": "c-bend",
+   "interest": "The jungle hid the old gods for a thousand years until the bombs burnt the trees away.",
+   "wish": "C shaped jungle ruins by day with a twin tunnel, a totem clearing, a stepped pyramid and temple fires"
+  },
+  {
+   "name": "Last Radio Call",
+   "theme": "jungle-ruins",
+   "shape": "canyon-maze",
+   "interest": "A jet crashed in the jungle, its pilot called for help once, and two armies answered.",
+   "wish": "a maze in the green jungle at dusk with a twin tunnel, a jet wreck, a signals room and a hidden bunker"
+  },
+  {
+   "name": "Jungle Fever",
+   "theme": "jungle-ruins",
+   "shape": "horseshoe",
+   "interest": "The field doctors stayed with their patients when the front came through the trees.",
+   "wish": "a horseshoe in the green jungle at night with a twin tunnel, a hospital ward, a first aid post and a forest camp"
+  },
+  {
+   "name": "Gold in the River",
+   "theme": "jungle-ruins",
+   "shape": "h-bridge",
+   "interest": "Somebody found gold below the falls, and a quiet river became a battlefield in a week.",
+   "wish": "H shaped jungle by day with a bridge, a waterfall, a mine and a gold sluice"
+  },
+  {
+   "name": "The Hungry Field",
+   "theme": "tiberium-waste",
+   "shape": "x-cross",
+   "interest": "The harvesters came for one field of Tiberium and woke another under the ground.",
+   "wish": "X shaped tiberium waste at dusk with a sunken crossing, a tiberium crater, a Tiberium drill and a harvester stop"
+  },
+  {
+   "name": "Quarantine",
+   "theme": "tiberium-waste",
+   "shape": "h-bridge",
+   "interest": "The laboratory shut its gates with its people inside, and nobody has answered since.",
+   "wish": "H shaped tiberium waste at night with a bridge, a specimen lab, a Tiberium vat and a Tiberium fence"
+  },
+  {
+   "name": "Glow Worms",
+   "theme": "tiberium-waste",
+   "shape": "claw",
+   "interest": "The pumps ran for ten years without a rest, and now the caves below shine by themselves.",
+   "wish": "a claw shaped tiberium waste at night with a tiberium cavern, a Tiberium pump, giant crystals and a sunken road"
+  },
+  {
+   "name": "Empty Shelters",
+   "theme": "night-city",
+   "shape": "x-cross",
+   "interest": "The sirens sent the city below the ground, and when they stopped only soldiers came up.",
+   "wish": "X shaped ruined city at night with streets, a sunken crossing, a parked bus and a first aid post"
+  },
+  {
+   "name": "The Bread Line",
+   "theme": "night-city",
+   "shape": "serpent",
+   "interest": "The kitchen fed the whole street every evening until the barricades went up on both sides of it.",
+   "wish": "serpent road through a ruined city at dusk with streets, a sunken crossing, a town cookhouse and a barricaded street"
+  },
+  {
+   "name": "Stopped Clock",
+   "theme": "night-city",
+   "shape": "diamond",
+   "interest": "The street clock stopped when the first shell hit the corner, and nobody has wound it again.",
+   "wish": "a diamond in a ruined city at night with streets, a sunken crossing, a street clock and an old tram"
+  },
+  {
+   "name": "General's Exit",
+   "theme": "night-city",
+   "shape": "three-lanes",
+   "interest": "The general ran the war from under the shops until the enemy took the street above his desk.",
+   "wish": "three lanes in a ruined city by day with streets, a sunken crossing, a command office and a briefing room"
+  },
+  {
+   "name": "Night Shift",
+   "theme": "industrial-zone",
+   "shape": "t-junction",
+   "interest": "The night shift was still on the line when the tanks rolled in through the gate.",
+   "wish": "T junction in an industrial zone at night with a sunken crossing, a packing line, a turning shop and cement silos"
+  },
+  {
+   "name": "Dead Pressure",
+   "theme": "industrial-zone",
+   "shape": "serpent",
+   "interest": "Somebody shut the main valve to starve the enemy, and the whole works has been silent since.",
+   "wish": "serpent road through an industrial zone at dusk with a sunken crossing, a main valve, a boiler yard and a pipe yard"
+  },
+  {
+   "name": "Scrap Kings",
+   "theme": "industrial-zone",
+   "shape": "butterfly",
+   "interest": "When the works closed the scrap dealers moved in, and they sell to whoever holds the road.",
+   "wish": "butterfly shaped industrial zone by day with a raised road, a scrap corner, a crane yard and a vehicle garage"
+  },
+  {
+   "name": "Closing Time",
+   "theme": "old-town",
+   "shape": "m-ridge",
+   "interest": "The market was full when the shooting began, and the cups are still on the cafe tables.",
+   "wish": "M shaped old town by day with a street, a sunken crossing, a market hall and cafe tables"
+  },
+  {
+   "name": "The Broken Bell",
+   "theme": "old-town",
+   "shape": "c-bend",
+   "interest": "The chapel rang to warn the town, then the ringing stopped, and the old cannon fired its last shot.",
+   "wish": "C shaped old town at dusk with a street, a stone chapel, an old cannon and a sunken road"
+  },
+  {
+   "name": "Wash Day",
+   "theme": "old-town",
+   "shape": "diamond",
+   "interest": "It was wash day when the soldiers came, and they made the town wash house their quarters.",
+   "wish": "a diamond in an old town by day with a street, a sunken crossing, a town wash house and a fountain square"
+  },
+  {
+   "name": "Shepherd's Warning",
+   "theme": "hill-village",
+   "shape": "horseshoe",
+   "interest": "The shepherd lit a fire on the hill to warn the village, but the tanks were already under it.",
+   "wish": "a horseshoe hill village at dusk with a twin tunnel, a farm, a sheep pen and a round stone tower"
+  },
+  {
+   "name": "The Buried Harvest",
+   "theme": "hill-village",
+   "shape": "trident",
+   "interest": "The village hid its food in the caves for the winter, and the soldiers found the door.",
+   "wish": "trident shaped hill village by day with a twin tunnel, a smugglers cave, a mushroom farm and a farm cookhouse"
+  },
+  {
+   "name": "The Smith's Bargain",
+   "theme": "hill-village",
+   "shape": "figure-8",
+   "interest": "The smith mended guns for both sides and hoped neither would find out.",
+   "wish": "figure 8 hill village at night with a twin tunnel, a farm, a village smithy and a horse stable"
+  }
+ ],
+ "cool": [
+  {
+   "idea": "Give the map one picture people remember",
+   "how": "One big thing you can see from both bases: a summit, a bridge, a glowing crater. It is also how players tell each other where they are.",
+   "state": "works now: the shape and the main landmark"
+  },
+  {
+   "idea": "Fight on three heights at once",
+   "how": "Tunnel below, road in the middle, ledge above, each able to reach the others in a few seconds.",
+   "state": "works now: tunnels, overlooks, bridges"
+  },
+  {
+   "idea": "Every quick way costs something",
+   "how": "The short road is watched, the hidden one is slow, the third needs the lab. No free wins.",
+   "state": "works now: hidden gully, tunnel and main road on every map"
+  },
+  {
+   "idea": "Tell a story without words",
+   "how": "A broken-down truck with its crates out, a cold camp fire, a tank dug in facing the wrong way. Each scene says what happened here.",
+   "state": "works now: nine scenes, picked to suit the theme"
+  },
+  {
+   "idea": "Use light as a signpost",
+   "how": "Dark outside, warm light inside the cave you want people to find. Green glow means danger.",
+   "state": "works now: lamps in caverns, dusk and night"
+  },
+  {
+   "idea": "Rooms worth going into",
+   "how": "A lab, a store or a radio room with something to pick up, and two ways out so nobody is trapped.",
+   "state": "works now: labs, stores and workshops in caverns"
+  },
+  {
+   "idea": "Mountains with a character",
+   "how": "Sharp snowy ridges, stepped red mesas, rounded green shoulders, broken grey crags. Never the same cone.",
+   "state": "works now: chosen by theme"
+  },
+  {
+   "idea": "Something changes when you win a place",
+   "how": "Take the power room and the enemy's gate opens; hold the radio hut and get a warning when the convoy moves.",
+   "state": "next: needs scripts and a test in the game"
+  },
+  {
+   "idea": "Weather that matters",
+   "how": "Snow or dust that closes in for a minute, so snipers lose the ridge and tanks can cross.",
+   "state": "next: needs a test in the game"
+  },
+  {
+   "idea": "Sound that gives you away",
+   "how": "Wind on the ridge, dripping in the cave, a generator hum that covers footsteps near the lab.",
+   "state": "partly: two sounds per map now, more places next"
+  },
+  {
+   "idea": "A truly different half for each side",
+   "how": "Same bases, same distances, different middle: GDI comes from the cliffs, Nod from the caves.",
+   "state": "works now: each side has places of its own, and distances are measured"
+  },
+  {
+   "idea": "A secret worth finding",
+   "how": "One locked vault opened by a key card hidden in the other half.",
+   "state": "partly: key-card bunkers work, a card hidden in the other half is next"
+  },
+  {
+   "idea": "Borrow the bones, never the map",
+   "how": "Three lanes, twin forts, horseshoe, long/middle/short: take why a famous map works and draw new ground for it. Never trace another map or use its files.",
+   "state": "works now: four shapes"
+  }
+ ]
+}

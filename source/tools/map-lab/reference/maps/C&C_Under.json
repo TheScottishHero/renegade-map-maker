@@ -1,0 +1,59 @@
+{
+  "name": "C&C_Under",
+  "source": "base game",
+  "terrain": "other",
+  "terrainFiles": [],
+  "terrainW3d": null,
+  "terrainTextures": {},
+  "textureNames": [],
+  "modelNames": {
+    "MGWEP": 1,
+    "LAMP": 20,
+    "MGREF": 1,
+    "MGPWR": 1,
+    "FOOTBLCK": 9,
+    "BOX": 4,
+    "LIT": 7,
+    "RAMP": 2,
+    "JAM": 7,
+    "MED": 18,
+    "MGBAR": 1,
+    "MGAGD": 1,
+    "MNAGD": 1,
+    "LRG": 15,
+    "SCN": 2,
+    "MNPWR": 1,
+    "MNHND": 1,
+    "MNOBL": 1,
+    "SML": 3,
+    "DADASDA": 1,
+    "CRUD": 2,
+    "BUNK": 2,
+    "OBJECT": 1,
+    "SNOWTIB": 1,
+    "MNATR": 2,
+    "MNREF": 1
+  },
+  "modelCountsByFamily": {
+    "tunnels": null,
+    "buildings": 11,
+    "defences": null,
+    "trees": null,
+    "rocks": null,
+    "props": 95
+  },
+  "spawnAndBasePads": {
+    "status": "not decoded in indexed placement data",
+    "items": []
+  },
+  "harvesterFields": {
+    "status": "not decoded in indexed placement data"
+  },
+  "lighting": {
+    "status": "WLT/light settings not indexed"
+  },
+  "sourceEvidence": {
+    "terrainSlots": "tools/game-data/catalog/terrain-slots.json",
+    "structureKits": "tools/game-data/catalog/structure-kits.json"
+  }
+}

@@ -1,0 +1,164 @@
+{
+ "id": "concrete-base-gdi",
+ "kind": "buildings",
+ "title": "GDI: open-roof tower inside our own concrete walls, with a tank gateway and firing deck",
+ "radius": 28,
+ "minRadius": 28,
+ "parts": [
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -11,
+    -11
+   ],
+   "yaw": 3,
+   "skin": "gdi-logo"
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    -14
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    -14
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    14
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    14
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-post",
+   "offset": [
+    -10,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-post",
+   "offset": [
+    10,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "deck-ramp",
+   "offset": [
+    -1,
+    11
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -7,
+    -22
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    7,
+    -22
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": []
+}

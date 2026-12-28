@@ -1,0 +1,885 @@
+{
+ "id": "ai-yard-star-fort",
+ "kind": "yard",
+ "title": "Star Fort",
+ "tags": [
+  "local-ai"
+ ],
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new",
+ "asked": "a five point star shaped fort with concrete walls and sandbags inside",
+ "sources": [
+  {
+   "title": "Bunkers (Renegade map)",
+   "url": "https://cnc.fandom.com/wiki/Bunkers_(Renegade_map)"
+  },
+  {
+   "title": "Walls (Renegade map)",
+   "url": "https://cnc.fandom.com/wiki/Walls_(Renegade_map)"
+  },
+  {
+   "title": "Dutch Waterline",
+   "url": "https://en.wikipedia.org/wiki/Dutch_Waterline"
+  },
+  {
+   "title": "Power plant (Renegade)",
+   "url": "https://cnc.fandom.com/wiki/Power_plant_(Renegade)"
+  },
+  {
+   "title": "American Airlines Flight 77",
+   "url": "https://en.wikipedia.org/wiki/American_Airlines_Flight_77"
+  }
+ ],
+ "items": [
+  {
+   "use": "wall-short",
+   "sides": 5,
+   "star": true,
+   "x": 0,
+   "y": 0,
+   "radius": 36
+  },
+  {
+   "use": "wall-gate",
+   "x": 0,
+   "y": -34,
+   "turn": 0
+  },
+  {
+   "use": "gdi-tower",
+   "x": -20,
+   "y": -29,
+   "turn": 30
+  },
+  {
+   "use": "gdi-tower",
+   "x": 20,
+   "y": -29,
+   "turn": -30
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -5,
+   "y": 10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 5,
+   "y": 10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -10,
+   "y": 5,
+   "turn": 45
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 10,
+   "y": 5,
+   "turn": -45
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 0,
+   "y": 15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -12,
+   "y": -5,
+   "turn": 30
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 12,
+   "y": -5,
+   "turn": -30
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -6,
+   "y": -10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 6,
+   "y": -10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 0,
+   "y": -15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -15,
+   "y": 0,
+   "turn": 60
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 15,
+   "y": 0,
+   "turn": -60
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 0,
+   "y": 20,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -8,
+   "y": 18,
+   "turn": 30
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 8,
+   "y": 18,
+   "turn": -30
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -18,
+   "y": -8,
+   "turn": 45
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 18,
+   "y": -8,
+   "turn": -45
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 0,
+   "y": 5,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -4,
+   "y": -5,
+   "turn": 90
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 4,
+   "y": -5,
+   "turn": 90
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 0,
+   "y": -20,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -14,
+   "y": 12,
+   "turn": 60
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 14,
+   "y": 12,
+   "turn": -60
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -16,
+   "y": -15,
+   "turn": 30
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 16,
+   "y": -15,
+   "turn": -30
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -3,
+   "y": 25,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 3,
+   "y": 25,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -20,
+   "y": 5,
+   "turn": 75
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 20,
+   "y": 5,
+   "turn": -75
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -10,
+   "y": -18,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 10,
+   "y": -18,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -22,
+   "y": -3,
+   "turn": 45
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 22,
+   "y": -3,
+   "turn": -45
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 0,
+   "y": 28,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -6,
+   "y": 22,
+   "turn": 30
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 6,
+   "y": 22,
+   "turn": -30
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -25,
+   "y": -10,
+   "turn": 60
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 25,
+   "y": -10,
+   "turn": -60
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -12,
+   "y": -22,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 12,
+   "y": -22,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 0,
+   "y": -25,
+   "turn": 0
+  }
+ ],
+ "radius": 44,
+ "minRadius": 44,
+ "parts": [
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -34.24,
+    -11.12
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    34.24,
+    -11.12
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -21.41
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    16.53,
+    -14.96
+   ],
+   "yaw": 0.136
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    25.93,
+    -12.92
+   ],
+   "yaw": 0.136
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    28.58,
+    -4.78
+   ],
+   "yaw": 1.4644444444444447
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    22.16,
+    2.39
+   ],
+   "yaw": 1.4644444444444447
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    19.33,
+    11.09
+   ],
+   "yaw": 0.9357777777777778
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    19.99,
+    17.62
+   ],
+   "yaw": 0.9357777777777778
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    20.65,
+    24.15
+   ],
+   "yaw": 0.9357777777777778
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    16.58,
+    27.1
+   ],
+   "yaw": 0.26411111111111113
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    10.58,
+    24.46
+   ],
+   "yaw": 0.26411111111111113
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    4.58,
+    21.82
+   ],
+   "yaw": 0.26411111111111113
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -4.58,
+    21.82
+   ],
+   "yaw": 1.7358888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -10.58,
+    24.46
+   ],
+   "yaw": 1.7358888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -16.58,
+    27.1
+   ],
+   "yaw": 1.7358888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -20.66,
+    24.15
+   ],
+   "yaw": 1.0642222222222222
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -20,
+    17.62
+   ],
+   "yaw": 1.0642222222222222
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -19.34,
+    11.09
+   ],
+   "yaw": 1.0642222222222222
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -22.16,
+    2.39
+   ],
+   "yaw": 0.5355555555555556
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -28.58,
+    -4.78
+   ],
+   "yaw": 0.5355555555555556
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -25.93,
+    -12.92
+   ],
+   "yaw": 1.8639999999999999
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -16.53,
+    -14.96
+   ],
+   "yaw": 1.8639999999999999
+  },
+  {
+   "from": "M01",
+   "model": "wall-half",
+   "offset": [
+    9.76,
+    -19.25
+   ],
+   "yaw": 0.6642222222222223
+  },
+  {
+   "from": "M01",
+   "model": "wall-half",
+   "offset": [
+    10.38,
+    -18.18
+   ],
+   "yaw": 0.6642222222222223
+  },
+  {
+   "from": "M01",
+   "model": "wall-half",
+   "offset": [
+    -9.76,
+    -19.25
+   ],
+   "yaw": 1.3357777777777777
+  },
+  {
+   "from": "M01",
+   "model": "wall-half",
+   "offset": [
+    -10.38,
+    -18.18
+   ],
+   "yaw": 1.3357777777777777
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -5,
+    10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    5,
+    10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -10,
+    5
+   ],
+   "deg": 45
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    10,
+    5
+   ],
+   "deg": 315
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    0,
+    15
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -12,
+    -5
+   ],
+   "deg": 30
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    12,
+    -5
+   ],
+   "deg": 330
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -6,
+    -10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    6,
+    -10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    2.5,
+    -15
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -15,
+    0
+   ],
+   "deg": 60
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    15,
+    0
+   ],
+   "deg": 300
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    0,
+    22
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -8,
+    18
+   ],
+   "deg": 30
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    8,
+    18
+   ],
+   "deg": 330
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -18,
+    -8
+   ],
+   "deg": 45
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    18,
+    -8
+   ],
+   "deg": 315
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    0,
+    5
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -4,
+    -5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    4,
+    -5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    2.5,
+    -20
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -14,
+    12
+   ],
+   "deg": 60
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    14,
+    12
+   ],
+   "deg": 300
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -15.23,
+    -13.15
+   ],
+   "deg": 30
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    16,
+    -13
+   ],
+   "deg": 330
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -3,
+    25
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    3,
+    25
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -21.85,
+    5.77
+   ],
+   "deg": 75
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    21.85,
+    5.77
+   ],
+   "deg": 285
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -8.94,
+    -16.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    8.94,
+    -16.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -22,
+    -3
+   ],
+   "deg": 45
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    22,
+    -3
+   ],
+   "deg": 315
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    0,
+    28
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -6,
+    19.5
+   ],
+   "deg": 30
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    6,
+    19.5
+   ],
+   "deg": 330
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -25,
+    -10
+   ],
+   "deg": 60
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    25,
+    -10
+   ],
+   "deg": 300
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -12,
+    -22
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    12,
+    -22
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    2.5,
+    -25
+   ],
+   "deg": 0
+  }
+ ]
+}

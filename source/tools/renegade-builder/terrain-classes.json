@@ -1,0 +1,96 @@
+[
+  {
+    "name": "snow",
+    "status": "VERIFIED CURRENT RECIPE BEHAVIOR",
+    "template": "mb-snow-more",
+    "generatorProfile": "snow-network",
+    "textures": [
+      { "name": "l02_snow.tga", "role": "ground", "source": "current map-recipe.mjs terrain.layers" },
+      { "name": "l05_snwmnt01.tga", "role": "rock", "source": "current map-recipe.mjs terrain.layers" }
+    ],
+    "props": [
+      { "name": "pine_sno", "source": "current frost-models.mjs" },
+      { "name": "dsp_dead_bush", "source": "current frost-models.mjs" },
+      { "name": "dsp_rock1", "source": "current frost-models.mjs" },
+      { "name": "dsp_rock2", "source": "current frost-models.mjs" },
+      { "name": "dsp_rock3", "source": "current frost-models.mjs" },
+      { "name": "dsp_rock4", "source": "current frost-models.mjs" }
+    ],
+    "surfaceRules": {
+      "basePads": {
+        "GDI_Refinery": [-320, -4], "GDI_Power_Plant": [-312, 40], "GDI_Barracks": [-272, 50],
+        "GDI_War_Factory": [-310, -60], "GDI_Advanced_Guard_Tower": [-236, 0],
+        "Nod_Refinery": [320, -4], "Nod_Power_Plant": [312, 40], "Hand_of_Nod": [272, 50],
+        "Nod_Airstrip": [320, -68], "Nod_Obelisk": [236, 0]
+      },
+      "corridors": {
+        "clear": [
+          { "path": [[-80, -68], [-420, -68]], "w": 0 },
+          { "path": [[-195, -131], [-120, -88], [-40, -112]], "w": 24 },
+          { "path": [[-262, 10], [-222, 30], [-206, 30]], "w": 14 },
+          { "path": [[-84, 30], [-50, 14], [-36, 0]], "w": 12 },
+          { "path": [[-250, -64], [-190, -94], [-120, -92], [-60, -108], [0, -64]], "w": 12 }
+        ],
+        "rampsAndHalls": "map-recipe.mjs network.tunnels.ramps and halls"
+      },
+      "slopeLimit": 0.62,
+      "source": "current map-recipe.mjs snow pads/clear corridors and locked scoring"
+    },
+    "placementRules": [
+      { "rule": "full-footprint grounding for dsp_rock2/3/4; mirrored relocation for dsp_rock1/2/3/4", "source": "makeGroundRockPairs in map-recipe.mjs" },
+      { "rule": "pine/bush/tree placements grounded and clear of structures, airstrip corridor, ramps, mouths and halls", "source": "placeSnowTrees in map-recipe.mjs" }
+    ]
+  },
+  {
+    "name": "desert",
+    "status": "VERIFIED CURRENT RECIPE BEHAVIOR",
+    "template": "desert-mesa-run",
+    "generatorProfile": "mesa-legacy",
+    "textures": [
+      { "name": "l10_botcliff.tga", "role": "rock", "source": "designs/desert-mesa-run.design.json" },
+      { "name": "l10_sandsmth.tga", "role": "ground", "source": "designs/desert-mesa-run.design.json" },
+      { "name": "l10_sandruff.tga", "role": "accent", "source": "designs/desert-mesa-run.design.json" },
+      { "name": "cc_road3.tga", "role": "road", "source": "designs/desert-mesa-run.design.json" },
+      { "name": "l03_tibgrnd.tga", "role": "tib", "source": "designs/desert-mesa-run.design.json" }
+    ],
+    "props": [
+      { "name": "VDX_NOD_BUGGY", "source": "designs/desert-mesa-run.design.json" },
+      { "name": "VDX_GDI_HUMVEE", "source": "designs/desert-mesa-run.design.json" },
+      { "name": "dsp_rock1", "source": "designs/desert-mesa-run.design.json" },
+      { "name": "dsp_rock2", "source": "designs/desert-mesa-run.design.json" },
+      { "name": "dsp_rock3", "source": "designs/desert-mesa-run.design.json" },
+      { "name": "dsp_rock4", "source": "designs/desert-mesa-run.design.json" }
+    ],
+    "surfaceRules": {
+      "basePads": {
+        "GDI_Refinery": [-190, -20], "GDI_Power_Plant": [-200, 50], "GDI_Barracks": [-150, 60],
+        "GDI_War_Factory": [-160, -70], "GDI_Advanced_Guard_Tower": [-120, 10],
+        "Nod_Refinery": [190, -20], "Nod_Power_Plant": [200, 50], "Hand_of_Nod": [150, 50],
+        "Nod_Airstrip": [190, -90], "Nod_Obelisk": [120, 10]
+      },
+      "corridors": { "sourceTemplate": "designs/desert-mesa-run.design.json", "fields": ["terrain.roads", "terrain.tunnels"] },
+      "slopeLimit": 0.62,
+      "source": "desert-mesa-run template values and locked scoring"
+    },
+    "placementRules": [
+      { "rule": "full-footprint underside height for VDX_NOD_BUGGY; grounded relocation/height for other VDX models", "source": "map-recipe.mjs desert placement postprocessing" }
+    ]
+  },
+  {
+    "name": "grass",
+    "status": "UNVERIFIED — usage evidence only; not supported by generator",
+    "template": null,
+    "textures": [
+      { "name": "l03_bushes.tga", "role": "ground candidate", "source": "tools/game-data/usage/asset-usage.json; measured green affinity (2 maps)" },
+      { "name": "l03_wetdrt.tga", "role": "ground candidate", "source": "tools/game-data/usage/asset-usage.json; measured green affinity (2 maps)" },
+      { "name": "l03_lvrock.tga", "role": "rock candidate", "source": "tools/game-data/usage/asset-usage.json; measured green affinity (1 map)" }
+    ],
+    "props": [
+      { "name": "c_tree", "source": "tools/game-data/usage/asset-usage.json; catalogued tree family, not independently validated for green maps" },
+      { "name": "dsp_dead_bush", "source": "tools/game-data/usage/asset-usage.json; observed in map data, terrain suitability unverified" }
+    ],
+    "surfaceRules": { "basePads": null, "corridors": null, "slopeLimit": null, "source": "UNVERIFIED; measure from a green map before use" },
+    "placementRules": [],
+    "evidenceNote": "The usage file labels measured biome affinity as green; this is not proof that the assets are suitable for a new generated grass terrain."
+  }
+]

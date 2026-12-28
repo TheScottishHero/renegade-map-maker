@@ -1,0 +1,93 @@
+{
+ "_about": "What the model on this computer is taught before it makes something new (node map.mjs workshop ...): how it is done, one good example, and the practice tasks. The marks are in workshop.mjs and are never loosened.",
+ "names": {"dsp_srcrate": "small wooden crate", "dsp_mrcrate": "wooden crate", "dsp_lrcrate": "large wooden crate", "dsp_llongcrate": "long wooden crate", "dsp_woodpallet": "empty wooden pallet", "dsp_palletbox": "pallet with boxes", "dsp_palletbox2": "pallet with stacked boxes", "dsp_palletbrick": "pallet of bricks", "dsp_palletjack": "hand pallet truck", "dsp_sandbags": "row of sandbags", "dsp_metdrum01": "steel drum", "dsp_metdrum02": "steel drum", "dsp_metdrum03": "dented steel drum", "dsp_metdrum04": "steel drum lying down", "dsp_metdrum05": "steel drum", "dsp_metdrum06": "steel drum", "dsp_metdrum07": "steel drum", "dsp_drumstack2": "stack of steel drums", "dsp_plst_drum02": "plastic drum", "dsp_plst_drum04": "plastic drum", "dsp_dead_bush": "dead bush", "dsp_large_bush": "large green bush", "dsp_small_bush": "small green bush", "dsp_ragbox": "box of rags in a workshop", "dsp_h-bag": "kit bag of a soldier", "dsp_sawhorse": "road works barrier", "dsp_cone": "traffic cone", "dsp_f-tank": "small fuel tank", "dsp_wirecoil": "coil of barbed wire", "dsp_wirecoil2": "drum of cable", "dsp_haybail": "hay bale", "dsp_haybail2": "round hay bale", "dsp_compressor": "air compressor", "dsp_harvytire": "big tyre", "dsp_bugtire2": "car tyre", "dsp_lgtoolbox": "large tool box", "dsp_smltoolbox": "small tool box", "dsp_o2tank": "oxygen bottle", "dsp_co2tank": "gas bottle", "dsp_l-pipe": "length of pipe", "dsp_mopbucket": "mop and bucket", "dsp_rubble3": "heap of rubble", "dsp_x6rubble1": "heap of rubble", "dsp_x6rubble3": "heap of rubble", "dsp_sm_ac": "small air conditioner", "dsp_l3biocone": "warning cone for poison", "dsp_tibvat": "Tiberium vat", "dsp_tibvattall": "tall Tiberium vat", "dsp_tibtank": "Tiberium tank", "dsp_tibspill": "Tiberium spill", "dsp_tib_basin": "Tiberium basin", "dsp_tibmachine": "Tiberium machine", "dsp_blu_tib": "blue Tiberium crystal", "dsp_l4missrack": "rack of missiles", "dsp_table": "table", "dsp_stool": "stool", "dsp_bench": "bench", "dsp_lockers": "row of lockers", "dsp_bunkbeds2": "bunk beds", "dsp_ivbagred": "blood bag on a stand", "vdx_gdi_humvee": "wrecked army jeep", "vdx_nod_ltank": "wrecked light tank", "vdx_gdi_apc": "wrecked armoured carrier"},
+ "thing": {
+  "how": [
+   "Think of the real object: what stands on the ground, what stands on that, what is fixed to it.",
+   "Work in metres. A soldier is 1.8 m high, a door 2.2 m, a table 0.75 m, a lorry 6 m long and 2.4 m wide.",
+   "Start with the parts that touch the ground: their z is 0. For a box or a post z is the underside. For a ball or a wheel z is the middle, so a wheel 0.8 high has z 0.4.",
+   "Build upwards. The z of the next part is the z plus the high of the part under it. A part must touch or go a little into the part that carries it.",
+   "Put the middle of the whole thing at x 0, y 0. What comes in pairs stands at plus and minus the same number.",
+   "A long thin part is a bar with two ends: x, y, z and x2, y2, z2.",
+   "Add the two or three details that tell people what it is: a handle, a rope, a lid, a chimney.",
+   "Use two to five materials, each for what it really is made of."
+  ],
+  "good": { "title": "Village well", "use": "the middle of a village or a farm yard", "parts": [
+   { "is": "round stone wall", "shape": "post", "material": "stone", "x": 0, "y": 0, "z": 0, "thick": 1.8, "high": 0.9 },
+   { "is": "water at the top", "shape": "post", "material": "water", "x": 0, "y": 0, "z": 0.86, "thick": 1.4, "high": 0.08 },
+   { "is": "left upright", "shape": "box", "material": "wood", "x": -0.8, "y": 0, "z": 0, "wide": 0.14, "deep": 0.14, "high": 2.2 },
+   { "is": "right upright", "shape": "box", "material": "wood", "x": 0.8, "y": 0, "z": 0, "wide": 0.14, "deep": 0.14, "high": 2.2 },
+   { "is": "winding beam", "shape": "bar", "material": "bark", "x": -0.95, "y": 0, "z": 1.8, "x2": 0.95, "y2": 0, "z2": 1.8, "thick": 0.14 },
+   { "is": "rope", "shape": "bar", "material": "canvas", "x": 0, "y": 0, "z": 1.8, "x2": 0, "y2": 0, "z2": 1.4, "thick": 0.04 },
+   { "is": "bucket", "shape": "post", "material": "steel", "x": 0, "y": 0, "z": 1.1, "thick": 0.24, "high": 0.32, "top": 0.32 },
+   { "is": "crank", "shape": "bar", "material": "dark metal", "x": 0.93, "y": 0, "z": 1.8, "x2": 0.93, "y2": 0, "z2": 1.45, "thick": 0.05 },
+   { "is": "roof", "shape": "roof", "material": "shingle", "x": 0, "y": 0, "z": 2.15, "wide": 2.2, "deep": 1.5, "high": 0.6 } ] }
+ },
+ "scene": {
+  "how": [
+   "A scene is one place where somebody works, lives or fights. Say who, and what they do there.",
+   "Take 4 to 8 objects such people really use. Every object must have to do with the others: a boat, a tent and a fire, not a boat, a gas tank and a sign.",
+   "Take the one big thing first: a hut, a vehicle, a machine. The rest serves it.",
+   "The first row stands at the front, by the road. The next rows stand behind it. Low things go in front, high things at the back.",
+   "Choose at and needs so that it can only come where you would really meet it: boats by water, diggers at a building site, watch posts on height.",
+   "Kitchens, beds and wash rooms belong in houses, never in a tunnel or a cave.",
+   "looks lists only the lands where it is really found. No farm in a city, no snow plough in a desert."
+  ],
+  "good": { "name": "timber landing", "says": "a woodman's boat, his logs, a tent and a fire", "found": "the bank of a lake below a wood", "at": ["road", "bridge"], "needs": ["water"], "by": "", "looks": ["grass", "village"], "rows": [["rl-boat", "rl-logs"], ["rl-campfire", "rl-tent"]] }
+ },
+ "base": {
+  "how": [
+   "The game puts its own five buildings and their defences there. You add only what those buildings use.",
+   "Only buildings and works of their own, floors, lamps and generators stand in a base. No crates, drums, logs, boards or barriers, not even in tidy heaps.",
+   "Start at each building: what does it need to do its work? Power Plant: a generator or a substation. Refinery: a tank or a pipe rack. War Factory: fuel, a bay, a workshop. Barracks: huts or tents, a flag.",
+   "Give every building at least one thing. Give no building more than four.",
+   "At the back go one or two tall or quiet things: a mast, a dish, a turbine.",
+   "Tanks and the harvester must get round every building: small things, and fewer is better.",
+   "The things must tell one story: an air base, a mine, a research post."
+  ],
+  "good": { "name": "signalpost", "says": "an army radio post: huts, a mast, dishes and its own power", "words": ["signal post", "radio post"], "looks": ["snow", "desert", "grass"], "items": [
+   { "object": "rl-genset", "by": "Power_Plant", "because": "standby power for the radios" }, { "object": "rl-substation", "by": "Power_Plant", "because": "sends the power round the base" }, { "object": "rl-nissen", "by": "Barracks", "because": "the signallers sleep there" }, { "object": "rl-flag", "by": "Barracks", "because": "the soldiers line up under it" }, { "object": "rl-tank", "by": "Refinery", "because": "holds the fuel it makes" }, { "object": "rl-fuel", "by": "War_Factory", "because": "tanks fill up there" }, { "object": "rl-flood", "by": "War_Factory", "because": "work goes on at night" }, { "object": "rl-mast", "by": "back", "because": "the radio mast stands clear of the buildings" }, { "object": "rl-lamp", "by": "tunnel", "because": "lights the way out" } ] }
+ },
+ "land": {
+  "how": [
+   "Think of one real landscape and look at its colours: the ground you stand on, the trodden path, the cliffs.",
+   "The path and the cliff must be near the ground in colour but not the same. The number that counts is the distance: 12 to 50.",
+   "look is the family. It decides the plants, the boulders and the houses, so take the one whose boulders match your cliff.",
+   "words are what a person would type to get this land. Use words that no other land has.",
+   "wants is what people did there: a mine in the hills, a farm in the valley. It must fit the land."
+  ],
+  "good": { "name": "chalk hills", "says": "pale stony hills with dry grass and old quarries", "words": ["chalk", "chalky", "downland", "limestone"], "look": "grass", "ground": "l03_bchsnd.tga", "path": "l07_dedgrs.tga", "cliff": "l05_stone01.tga", "time": "day", "wants": { "ground": "rolling", "vantage": "overlook", "tunnels": "gallery", "caves": "mine", "bridges": "plain", "tiberium": "crater", "roads": "sunken", "outposts": "farm", "bunkers": "overlook" } }
+ },
+ "outline": {
+  "how": [
+   "Draw only the west half: x goes from -146 at the base gate to 0 at the middle line. The program mirrors it.",
+   "One road starts at the base gate [-146, -84]. One road starts at the front tunnel [-82, 30]. Both must reach the middle line x 0, or join a road that does.",
+   "Two roads must be two different ways: keep them 50 m or more apart for most of their length.",
+   "Roads bend. A turn every 40 to 60 m means nobody can shoot down the whole road.",
+   "Put one or two arenas where roads meet, radius 18 to 26. Not more, or the map becomes an open field.",
+   "back is the way behind the base for infantry: it starts on a point of a road in the north and ends at [-240, 96].",
+   "Follow the letter or thing you were asked for with the roads, as seen from above."
+  ],
+  "good": { "name": "double hook", "says": "two hooked roads, north and south, that meet in a middle clearing", "words": ["hook", "double hook", "hooks"], "roads": [
+   { "path": [[-146, -84], [-104, -104], [-62, -92], [-30, -124], [0, -120]], "half_width": 10 },
+   { "path": [[-82, 30], [-94, 76], [-60, 116], [-24, 92], [0, 104]], "half_width": 10 },
+   { "path": [[-82, 30], [-44, 14], [0, 0]], "half_width": 9 },
+   { "path": [[0, 104], [0, 0], [0, -120]], "half_width": 8 } ],
+   "arenas": [{ "middle": [0, 0], "radius": 22 }],
+   "back": [[-94, 76], [-140, 130], [-190, 168], [-228, 146], [-240, 96]] }
+ },
+ "drills": [
+  { "id": "thing-1", "kind": "thing", "ask": "a wooden market stall with a canvas roof", "must": ["canvas"] },
+  { "id": "thing-2", "kind": "thing", "ask": "a water tower for a railway", "must": ["water|tank"] },
+  { "id": "thing-3", "kind": "thing", "ask": "a small telescope on a round stone base", "must": ["stone"] },
+  { "id": "scene-1", "kind": "scene", "ask": "a road repair crew at work", "must": [] },
+  { "id": "scene-2", "kind": "scene", "ask": "a fishing spot by a lake", "must": ["boat"] },
+  { "id": "scene-3", "kind": "scene", "ask": "a lookout post of soldiers on a hill", "must": [] },
+  { "id": "base-1", "kind": "base", "ask": "a radar base for the snow", "must": ["dish|mast"] },
+  { "id": "base-2", "kind": "base", "ask": "an oil company's base in the desert", "must": ["tank|fuel"] },
+  { "id": "land-1", "kind": "land", "ask": "a red desert with dark rock", "must": [] },
+  { "id": "land-2", "kind": "land", "ask": "a wet moor with mossy cliffs", "must": ["moss"] },
+  { "id": "outline-1", "kind": "outline", "ask": "a map like a crescent moon", "must": [] },
+  { "id": "outline-2", "kind": "outline", "ask": "a map like the letter Z", "must": [] }
+ ]
+}

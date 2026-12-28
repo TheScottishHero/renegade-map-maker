@@ -1,0 +1,12 @@
+{
+  "id": "farm-yard",
+  "kind": "buildings",
+  "title": "Farm yard: farmhouse, cabin and barn (Mission 1)",
+  "radius": 24,
+  "minRadius": 20,
+  "parts": [
+    { "from": "M01", "model": "l01-f_house", "offset": [-13, 9], "yaw": 0 },
+    { "from": "M01", "model": "cabin001", "offset": [12, 8], "yaw": 1 },
+    { "from": "M01", "model": "barn001", "offset": [0, -13], "yaw": 0 }
+  ]
+}

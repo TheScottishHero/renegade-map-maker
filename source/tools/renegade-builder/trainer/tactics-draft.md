@@ -1,0 +1,13 @@
+Written by Qwen on the Mac from Wikipedia: High ground, Defence in depth, Defensive fighting position, Bunker, Bastion fort, Enfilade and defilade, Flanking maneuver, Choke point, Field of fire (weaponry), Watchtower
+- Place towers on the highest hills so defenders hold elevated sightlines over approach routes.
+- Build bunkers along the defender's base perimeter to anchor the first defensive line.
+- Stack sandbags and rocks in front of walls to create layered cover that slows attackers.
+- Position tunnels behind buildings so defenders can reposition without crossing open ground.
+- Place gates in walls at choke points where terrain narrows, forcing both sides through a single passage.
+- Angle walls so their long faces are not exposed to enfilade fire from adjacent open areas.
+- Put watchtowers at map edges overlooking flanking routes to warn defenders of side attacks.
+- Reserve hills between bases as contested high ground with partial cover rather than full elevation.
+- Place buildings on the defender's side of choke points to give defenders interior firing positions.
+- Leave defilade terrain (dips, rock clusters) near attacker spawn so attackers have cover to advance under.
+- Position bunkers with overlapping fields of fire so no single breach leaves a blind corridor.
+- Keep the area immediately in front of the defender's base lightly defended to yield space and stretch attacker momentum.

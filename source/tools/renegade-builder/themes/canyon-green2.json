@@ -1,0 +1,7 @@
+{
+  "installed": "C:/Program Files/EA Games/Renegade/Data",
+  "maps": [
+    { "map": "C&C_Canyon", "terrain": "mp_canyon.w3d",
+      "swaps": { "L07_dedgrs.tga": "cc_grass1.tga", "L10_sandruff.tga": "l05_grass.tga" } }
+  ]
+}

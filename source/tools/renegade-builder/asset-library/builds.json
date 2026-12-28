@@ -1,0 +1,1486 @@
+{
+ "ai-farm-yard": {
+  "idea": "farm yard",
+  "saw": "This group of objects is meant to represent a farm yard — specifically, a small rural homestead with a barn, hay bales, and trees, as seen in the Command and Conquer Renegade game’s terrain or mission setup.\n\nOne thing that looks wrong or missing: There are no animals (like cows, chickens, or horses) present, which is odd for a farm yard — especially since the game often includes farm animals as part of the environment or as collectible/interactive elements. The absence of any livestock makes the scene feel incomplete or more like a static building set rather than a functioning farm.\n\nSCORE 5/10 — It’s decently detailed for a game asset, but the lack of living elements and the slightly awkward placement of objects make it feel less immersive. It’s functional for gameplay (e.g., as a spawn point or objective), but not particularly engaging to “play around” with.",
+  "score": 5,
+  "preset": {
+   "id": "ai-farm-yard",
+   "kind": "buildings",
+   "title": "farm yard",
+   "tags": [
+    "built-by-local-ai"
+   ],
+   "radius": 59,
+   "minRadius": 59,
+   "parts": [
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -24,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      -29
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      -29
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -24,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -20,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      -25
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      -25
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -20,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -16,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      -21
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      -21
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -16,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -12,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      -17
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      -17
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -12,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -8,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      -13
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      -13
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -8,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -4,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      -9
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      -9
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      0,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      -5
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      -5
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      4,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      -1
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      -1
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      8,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      3
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      3
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      8,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      12,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      7
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      7
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      12,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      16,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      11
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      11
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      16,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      20,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      15
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      15
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      20,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      24,
+      21
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      -26,
+      19
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      26,
+      19
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "fence-wood",
+     "offset": [
+      24,
+      -31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "log-pile",
+     "offset": [
+      -11,
+      14
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "pine_grn",
+     "offset": [
+      -34,
+      29
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "pine_grn",
+     "offset": [
+      -11,
+      31
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "pine_grn",
+     "offset": [
+      13,
+      30
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "pine_grn",
+     "offset": [
+      35,
+      26
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "pine_grn",
+     "offset": [
+      -36,
+      1
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "pine_grn",
+     "offset": [
+      36,
+      -9
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "l01-f_house",
+     "offset": [
+      0,
+      10
+     ],
+     "yaw": 2
+    },
+    {
+     "from": "M01",
+     "model": "barn001",
+     "offset": [
+      -15,
+      -8
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-0522693a",
+     "offset": [
+      15,
+      -8
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-6fd684cd",
+     "offset": [
+      8,
+      5
+     ],
+     "yaw": 0
+    }
+   ],
+   "props": [
+    {
+     "model": "dsp_haybail",
+     "offset": [
+      -21,
+      -19
+     ],
+     "deg": 0
+    },
+    {
+     "model": "dsp_haybail",
+     "offset": [
+      -17,
+      -19
+     ],
+     "deg": 0
+    },
+    {
+     "model": "dsp_haybail2",
+     "offset": [
+      -13,
+      -19
+     ],
+     "deg": 0
+    },
+    {
+     "model": "dsp_haybail2",
+     "offset": [
+      -19,
+      -24
+     ],
+     "deg": 0
+    },
+    {
+     "model": "dsp_metdrum01",
+     "offset": [
+      19,
+      -17
+     ],
+     "deg": 0
+    },
+    {
+     "model": "dsp_metdrum02",
+     "offset": [
+      20.4,
+      -17
+     ],
+     "deg": 0
+    },
+    {
+     "model": "dsp_metdrum01",
+     "offset": [
+      19.7,
+      -18.4
+     ],
+     "deg": 0
+    },
+    {
+     "model": "dsp_srcrate",
+     "offset": [
+      14,
+      -17
+     ],
+     "deg": 0
+    },
+    {
+     "model": "dsp_srcrate",
+     "offset": [
+      14,
+      -18.4
+     ],
+     "deg": 0
+    },
+    {
+     "model": "dsp_woodpallet",
+     "offset": [
+      11,
+      -18
+     ],
+     "deg": 0
+    }
+   ]
+  },
+  "lifted": [
+   {
+    "key": "M01:cut-0522693a",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR1-E_SHACK01",
+     "AR1-E_SHACK06",
+     "AR1-E_SHACK04",
+     "AR1-E_SHACK02",
+     "AR1-E_SHACK00",
+     "AR1-E_SHACK05",
+     "AR1-E_SHACK03"
+    ]
+   },
+   {
+    "key": "M01:cut-6fd684cd",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR4-BENCH01",
+     "AR4-BENCH02"
+    ]
+   }
+  ]
+ },
+ "ai-village-street": {
+  "idea": "village street",
+  "saw": "This group of objects is meant to represent a small village or settlement — likely a civilian village or outpost in the game Command and Conquer: Renegade. The layout includes various buildings like barns, houses, and sheds, arranged on flat ground as if part of a rural or frontier town.\n\nOne thing that looks wrong or missing: There are no visible roads, pathways, or any kind of terrain variation (like trees, fences, or vegetation) to suggest a lived-in, functional village. The buildings are simply placed on a flat, uniform brown surface with no sense of scale, orientation, or environmental context — making it feel more like a static asset for a map rather than a believable settlement.\n\nSCORE 3/10 — It’s barely playable as-is. The lack of detail, environmental context, and functional elements (like roads or terrain) makes it feel like a placeholder or low-fidelity asset. It would be too barren and unrealistic to serve as an immersive or interactive environment in gameplay.",
+  "score": 3,
+  "preset": {
+   "id": "ai-village-street",
+   "kind": "buildings",
+   "title": "village street",
+   "tags": [
+    "built-by-local-ai"
+   ],
+   "radius": 34,
+   "minRadius": 34,
+   "parts": [
+    {
+     "from": "M01",
+     "model": "barn001",
+     "offset": [
+      -13,
+      -18
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "l01-f_house",
+     "offset": [
+      13,
+      -18
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "cut-0522693a",
+     "offset": [
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-8bbbb893",
+     "offset": [
+      13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-6fd684cd",
+     "offset": [
+      -6,
+      9
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-d3b8614f",
+     "offset": [
+      6,
+      -9
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-59003313",
+     "offset": [
+      -13,
+      18
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-c14aa6b9",
+     "offset": [
+      13,
+      18
+     ],
+     "yaw": 1
+    }
+   ]
+  },
+  "lifted": [
+   {
+    "key": "M01:cut-0522693a",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR1-E_SHACK01",
+     "AR1-E_SHACK06",
+     "AR1-E_SHACK04",
+     "AR1-E_SHACK02",
+     "AR1-E_SHACK00",
+     "AR1-E_SHACK05",
+     "AR1-E_SHACK03"
+    ]
+   },
+   {
+    "key": "M01:cut-8bbbb893",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR4-CABIN07",
+     "AR4-CABIN002",
+     "AR4-CABIN08",
+     "AR4-CABIN001",
+     "AR4-CABIN15",
+     "AR4-CABIN14",
+     "AR4-CABIN006",
+     "AR4-CABIN000",
+     "AR4-CABIN13",
+     "AR4-CABIN12",
+     "AR4-CABIN005",
+     "AR4-CABIN003",
+     "AR4-CABIN11",
+     "AR4-CABIN10",
+     "AR4-CABIN004",
+     "AR4-CABIN09"
+    ]
+   },
+   {
+    "key": "M01:cut-6fd684cd",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR4-BENCH01",
+     "AR4-BENCH02"
+    ]
+   },
+   {
+    "key": "M01:cut-d3b8614f",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR2-BENCH04",
+     "AR2-BENCH03"
+    ]
+   },
+   {
+    "key": "M01:cut-59003313",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR2-E_SHACK01",
+     "AR2-E_SHACK02",
+     "AR2-E_SHACK00",
+     "AR2-E_SHACK08",
+     "AR2-E_SHACK04",
+     "AR2-E_SHACK07",
+     "AR2-E_SHACK05",
+     "AR2-E_SHACK03"
+    ]
+   },
+   {
+    "key": "M01:cut-c14aa6b9",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR2-E_FRMHS01",
+     "AR2-E_FRMHS04",
+     "AR2-E_FRMHS05",
+     "AR2-E_FRMHS03",
+     "AR2-E_FRMHS02"
+    ]
+   }
+  ]
+ },
+ "ai-ruins-to-fight-through": {
+  "idea": "ruins to fight through",
+  "saw": "This group of objects looks like a ruined military base or outpost — likely meant to be a destructible environment for players to fight through in Command and Conquer: Renegade. The scene includes a wrecked helicopter, a partially collapsed building structure, and two large rocks, all set on flat ground.\n\nOne thing that looks wrong or missing: The building structure appears to be missing its roof and has no visible windows or doors — it’s just a skeletal frame. This makes it look more like a static, non-functional prop than a realistic ruin that players could realistically interact with or breach. Also, there’s no sign of any enemies, cover, or interactive elements — it’s just scenery.\n\nSCORE 4/10 — It’s serviceable as a backdrop, but lacks the detail and interactivity needed to feel immersive or engaging for gameplay. The lack of dynamic elements and realistic destruction makes it feel more like a placeholder than a fully realized environment.",
+  "score": 4,
+  "preset": {
+   "id": "ai-ruins-to-fight-through",
+   "kind": "buildings",
+   "title": "ruins to fight through",
+   "tags": [
+    "built-by-local-ai"
+   ],
+   "radius": 33,
+   "minRadius": 33,
+   "parts": [
+    {
+     "from": "M01",
+     "model": "cut-237f0ca9",
+     "offset": [
+      -6.5,
+      -17.5
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "cut-c2345e1f",
+     "offset": [
+      5.6,
+      -10.9
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-98bbb0e2",
+     "offset": [
+      -1.5,
+      17.5
+     ],
+     "yaw": 2
+    },
+    {
+     "from": "M01",
+     "model": "cut-d44f0a98",
+     "offset": [
+      6.5,
+      -0.8
+     ],
+     "yaw": 3
+    },
+    {
+     "from": "M01",
+     "model": "cut-dff88324",
+     "offset": [
+      0.5,
+      7.6
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  "lifted": [
+   {
+    "key": "M01:cut-237f0ca9",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "CHINUK"
+    ]
+   },
+   {
+    "key": "M01:cut-c2345e1f",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "BASEWALL-G"
+    ]
+   },
+   {
+    "key": "M01:cut-98bbb0e2",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR2-ROCK002"
+    ]
+   },
+   {
+    "key": "M01:cut-d44f0a98",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "CH-E_WALL13",
+     "CH-E_WALL8",
+     "CH-E_WALL4",
+     "CH-E_WALL5",
+     "CH-E_WALL6",
+     "CH-E_WALL11",
+     "CH-E_WALL12",
+     "CH-E_WALL7",
+     "CH-E_WALL2",
+     "CH-E_WALL9",
+     "CH-E_WALL1",
+     "CH-E_WALL10",
+     "CH-E_WALL3",
+     "CH-E_WALL14"
+    ]
+   },
+   {
+    "key": "M01:cut-dff88324",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "CH-E_DRFRM1"
+    ]
+   }
+  ]
+ },
+ "ai-army-outpost-with-cover": {
+  "idea": "army outpost with cover",
+  "saw": "This group of objects is meant to be an army outpost with cover — likely a base or defensive position for the player’s forces in Command and Conquer: Renegade, featuring buildings, walls, and possibly a gate or barricade.\n\nOne thing that looks wrong or missing is the lack of any visible defensive weaponry or turrets. In a real military outpost, you’d expect at least a few machine guns, anti-aircraft guns, or missile launchers — especially since this is a game where combat and defense are central. The structures look purely static and decorative, which undermines the “defensive” purpose.\n\nSCORE 4/10 — It’s serviceable as a visual placeholder, but it lacks the tactical depth and interactive elements that would make it fun to play around with. The absence of weapons or dynamic elements makes it feel more like a static diorama than a functional game asset.",
+  "score": 4,
+  "preset": {
+   "id": "ai-army-outpost-with-cover",
+   "kind": "buildings",
+   "title": "army outpost with cover",
+   "tags": [
+    "built-by-local-ai"
+   ],
+   "radius": 30,
+   "minRadius": 30,
+   "parts": [
+    {
+     "from": "M01",
+     "model": "cut-db112099",
+     "offset": [
+      6.4,
+      0.3
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-a7b7c690",
+     "offset": [
+      -4.5,
+      -9.3
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "cut-59003313",
+     "offset": [
+      7.3,
+      -10.2
+     ],
+     "yaw": 2
+    },
+    {
+     "from": "M01",
+     "model": "cut-8bbbb893",
+     "offset": [
+      -17.5,
+      3.5
+     ],
+     "yaw": 3
+    },
+    {
+     "from": "M01",
+     "model": "cut-0522693a",
+     "offset": [
+      17.5,
+      3.5
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-0c886326",
+     "offset": [
+      0.8,
+      10.2
+     ],
+     "yaw": 1
+    }
+   ]
+  },
+  "lifted": [
+   {
+    "key": "M01:cut-db112099",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "GD^GDI14",
+     "GD^GDI06",
+     "GD^GDI13"
+    ]
+   },
+   {
+    "key": "M01:cut-a7b7c690",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "GATE02"
+    ]
+   },
+   {
+    "key": "M01:cut-59003313",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR2-E_SHACK01",
+     "AR2-E_SHACK02",
+     "AR2-E_SHACK00",
+     "AR2-E_SHACK08",
+     "AR2-E_SHACK04",
+     "AR2-E_SHACK07",
+     "AR2-E_SHACK05",
+     "AR2-E_SHACK03"
+    ]
+   },
+   {
+    "key": "M01:cut-8bbbb893",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR4-CABIN07",
+     "AR4-CABIN002",
+     "AR4-CABIN08",
+     "AR4-CABIN001",
+     "AR4-CABIN15",
+     "AR4-CABIN14",
+     "AR4-CABIN006",
+     "AR4-CABIN000",
+     "AR4-CABIN13",
+     "AR4-CABIN12",
+     "AR4-CABIN005",
+     "AR4-CABIN003",
+     "AR4-CABIN11",
+     "AR4-CABIN10",
+     "AR4-CABIN004",
+     "AR4-CABIN09"
+    ]
+   },
+   {
+    "key": "M01:cut-0522693a",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR1-E_SHACK01",
+     "AR1-E_SHACK06",
+     "AR1-E_SHACK04",
+     "AR1-E_SHACK02",
+     "AR1-E_SHACK00",
+     "AR1-E_SHACK05",
+     "AR1-E_SHACK03"
+    ]
+   },
+   {
+    "key": "M01:cut-0c886326",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "CH-E_BELTWR4",
+     "CH-E_BELTWR3",
+     "CH-E_BELTWR1",
+     "CH-E_BELTWR2"
+    ]
+   }
+  ]
+ },
+ "ai-army-outpost": {
+  "idea": "army outpost",
+  "saw": "This group of objects appears to be a military outpost or base, consistent with the Command and Conquer Renegade game’s aesthetic — featuring blocky, low-poly structures, stone walls, and small buildings that resemble defensive positions or barracks. The layout suggests a fortified area with watchtowers or command points.\n\nOne thing that looks wrong or missing: There are no visible pathways, gates, or entrances connecting the structures to the outside — making it feel like a sealed-off, unaccessible fortress. Also, the lack of any visible soldiers or vehicles (which are typical for such outposts in the game) makes it feel static and incomplete.\n\nSCORE 4/10 — It’s serviceable as a static base, but without dynamic elements or proper access, it’s more of a decorative ruin than a functional outpost. It would be mildly amusing to play around with, but not very engaging.",
+  "score": 4,
+  "preset": {
+   "id": "ai-army-outpost",
+   "kind": "buildings",
+   "title": "army outpost",
+   "tags": [
+    "built-by-local-ai"
+   ],
+   "radius": 29,
+   "minRadius": 29,
+   "parts": [
+    {
+     "from": "M01",
+     "model": "wall-corner",
+     "offset": [
+      -14,
+      -12
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "wall-corner",
+     "offset": [
+      14,
+      -12
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "wall-corner",
+     "offset": [
+      14,
+      16
+     ],
+     "yaw": 2
+    },
+    {
+     "from": "M01",
+     "model": "wall-corner",
+     "offset": [
+      -14,
+      16
+     ],
+     "yaw": 3
+    },
+    {
+     "from": "M01",
+     "model": "wall-gate",
+     "offset": [
+      0,
+      -15.5
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "wall-post",
+     "offset": [
+      -10,
+      -15.5
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "wall-post",
+     "offset": [
+      10,
+      -15.5
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      -5,
+      19.5
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      5,
+      19.5
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      -17.5,
+      -3
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      -17.5,
+      7
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      17.5,
+      -3
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      17.5,
+      7
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M06",
+     "model": "gdi-tower",
+     "offset": [
+      -11,
+      -9
+     ],
+     "yaw": 3
+    },
+    {
+     "from": "M06",
+     "model": "gdi-tower",
+     "offset": [
+      11,
+      -9
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "cut-db112099",
+     "offset": [
+      -9,
+      11
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "cut-0522693a",
+     "offset": [
+      9,
+      11
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "barrier-low",
+     "offset": [
+      -4,
+      -19.5
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "barrier-low",
+     "offset": [
+      4,
+      -19.5
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  "lifted": [
+   {
+    "key": "M01:cut-db112099",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "GD^GDI14",
+     "GD^GDI06",
+     "GD^GDI13"
+    ]
+   },
+   {
+    "key": "M01:cut-0522693a",
+    "from": "M01",
+    "file": "lvl_01_ext011.w3d",
+    "meshes": [
+     "AR1-E_SHACK01",
+     "AR1-E_SHACK06",
+     "AR1-E_SHACK04",
+     "AR1-E_SHACK02",
+     "AR1-E_SHACK00",
+     "AR1-E_SHACK05",
+     "AR1-E_SHACK03"
+    ]
+   }
+  ]
+ },
+ "ai-prison-outpost": {
+  "idea": "prison outpost",
+  "saw": "This group of objects is meant to be a prison outpost — likely a small, fortified holding area with guard towers and a central cell block, designed for capturing or holding enemy units in the game Command and Conquer: Renegade.\n\nOne thing that looks wrong or missing is the lack of any visible entrance or exit points. The structure is enclosed by walls, but there’s no discernible door, gate, or ramp — making it impossible for units to enter or exit without breaking through walls or using unintended paths. This breaks immersion and gameplay logic.\n\nSCORE: 4/10 — It’s functional as a static obstacle, but its lack of interactive elements (like doors or entry points) makes it feel incomplete and less engaging to play around with.",
+  "score": 4,
+  "preset": {
+   "id": "ai-prison-outpost",
+   "kind": "buildings",
+   "title": "prison outpost",
+   "tags": [
+    "built-by-local-ai"
+   ],
+   "radius": 30,
+   "minRadius": 30,
+   "parts": [
+    {
+     "from": "M01",
+     "model": "wall-corner",
+     "offset": [
+      14,
+      16.8
+     ],
+     "yaw": 2
+    },
+    {
+     "from": "M01",
+     "model": "wall-corner",
+     "offset": [
+      -14,
+      16.8
+     ],
+     "yaw": 3
+    },
+    {
+     "from": "M01",
+     "model": "wall-gate",
+     "offset": [
+      0,
+      -14.8
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      -5,
+      20.3
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      5,
+      20.3
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      -17.5,
+      -2.3
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      -17.5,
+      7.8
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      17.5,
+      -2.3
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      17.5,
+      7.8
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M06",
+     "model": "gdi-tower",
+     "offset": [
+      -13.4,
+      -14.8
+     ],
+     "yaw": 3
+    },
+    {
+     "from": "M06",
+     "model": "gdi-tower",
+     "offset": [
+      13.4,
+      -14.8
+     ],
+     "yaw": 3
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      -17.5,
+      -7.3
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "wall-short",
+     "offset": [
+      17.5,
+      -7.3
+     ],
+     "yaw": 1
+    },
+    {
+     "from": "M01",
+     "model": "prison-cells",
+     "offset": [
+      0,
+      16.4
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "barrier-low",
+     "offset": [
+      -4,
+      -20.3
+     ],
+     "yaw": 0
+    },
+    {
+     "from": "M01",
+     "model": "barrier-low",
+     "offset": [
+      4,
+      -20.3
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  "lifted": []
+ }
+}

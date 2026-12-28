@@ -1,0 +1,356 @@
+{
+ "_about": "Map themes. look = the texture set (snow desert grass city town village). wants = what a map of this kind gets when the prompt does not say. Order matters: first come, first placed. Card and option names are in cards.json.",
+ "themes": {
+  "alpine-pass": {
+   "says": "snowbound mountain pass, two armies and one road",
+   "words": [
+    "snow",
+    "alpine",
+    "ice",
+    "winter",
+    "frozen",
+    "frost",
+    "glacier",
+    "arctic",
+    "blizzard",
+    "snowy",
+    "icy",
+    "snowbound"
+   ],
+   "look": "snow",
+   "time": "day",
+   "wants": {
+    "ground": "hilly",
+    "vantage": "overlook",
+    "tunnels": "joined",
+    "caves": "mine",
+    "bridges": "tower",
+    "tiberium": "crater",
+    "roads": "sunken",
+    "outposts": "camp",
+    "bunkers": "keycard"
+   }
+  },
+  "frozen-fjord": {
+   "says": "wet cliffs, a waterfall and pine woods",
+   "words": [
+    "fjord",
+    "waterfall",
+    "norway",
+    "inlet"
+   ],
+   "look": "snow",
+   "time": "day",
+   "wants": {
+    "ground": "hilly",
+    "water": "waterfall",
+    "vantage": "ledges",
+    "tunnels": "gallery",
+    "caves": "smugglers",
+    "tiberium": "crater",
+    "outposts": "camp",
+    "bunkers": "keycard",
+    "bridges": "high"
+   }
+  },
+  "desert-canyon": {
+   "says": "red rock, dust and a dry crossing",
+   "words": [
+    "desert",
+    "canyon",
+    "sand",
+    "dune",
+    "mesa",
+    "arid",
+    "dust",
+    "dry",
+    "dusty",
+    "sandy"
+   ],
+   "look": "desert",
+   "time": "day",
+   "wants": {
+    "ground": "hilly",
+    "vantage": "overlook",
+    "tunnels": "gallery",
+    "caves": "mine",
+    "bridges": "canyon",
+    "tiberium": "crater",
+    "roads": "sunken",
+    "outposts": "army",
+    "bunkers": "keycard"
+   }
+  },
+  "desert-storm": {
+   "says": "forward army base at dusk, supply roads and fuel",
+   "words": [
+    "oil",
+    "fuel",
+    "convoy",
+    "supply",
+    "airbase",
+    "military base"
+   ],
+   "look": "desert",
+   "time": "dusk",
+   "wants": {
+    "ground": "rolling",
+    "vantage": "high-road",
+    "caves": "stores",
+    "tunnels": "open",
+    "cover": "heavy",
+    "roads": "raised",
+    "outposts": "fuel",
+    "bunkers": "keycard",
+    "bridges": "high"
+   }
+  },
+  "green-valley": {
+   "says": "farmland between wooded hills",
+   "words": [
+    "grass",
+    "valley",
+    "field",
+    "meadow",
+    "green",
+    "farm",
+    "country",
+    "hills",
+    "grassy"
+   ],
+   "look": "grass",
+   "time": "day",
+   "wants": {
+    "ground": "hilly",
+    "vantage": "ledges",
+    "tunnels": "winding",
+    "caves": "smugglers",
+    "roads": "rolling",
+    "tiberium": "grove",
+    "outposts": "farm",
+    "bunkers": "overlook"
+   }
+  },
+  "jungle-ruins": {
+   "says": "overgrown ground round a lost outpost",
+   "words": [
+    "jungle",
+    "forest",
+    "overgrown",
+    "ruin",
+    "temple",
+    "swamp"
+   ],
+   "look": "grass",
+   "time": "dusk",
+   "wants": {
+    "ground": "hilly",
+    "vantage": "overlook",
+    "caves": "lab",
+    "tunnels": "open",
+    "tiberium": "grove",
+    "cover": "heavy",
+    "roads": "sunken",
+    "outposts": "camp",
+    "bunkers": "keycard",
+    "bridges": "canyon"
+   }
+  },
+  "tiberium-waste": {
+   "says": "green craters, spills and a research cave",
+   "words": [
+    "tiberium",
+    "toxic",
+    "mutant",
+    "crater",
+    "meteor",
+    "wasteland",
+    "infected",
+    "glow"
+   ],
+   "look": "desert",
+   "time": "night",
+   "wants": {
+    "ground": "hilly",
+    "tiberium": "many",
+    "caves": "lab",
+    "tunnels": "cavern",
+    "vantage": "ledges",
+    "cover": "heavy",
+    "outposts": "mine",
+    "bunkers": "keycard",
+    "bridges": "canyon"
+   }
+  },
+  "night-city": {
+   "says": "lit streets and rubble after dark",
+   "words": [
+    "city",
+    "urban",
+    "metropolis",
+    "street",
+    "downtown",
+    "skyline"
+   ],
+   "look": "city",
+   "time": "night",
+   "wants": {
+    "ground": "rolling",
+    "streets": "one",
+    "vantage": "high-road",
+    "tunnels": "crossing",
+    "tiberium": "spill",
+    "cover": "heavy",
+    "outposts": "city",
+    "bunkers": "keycard"
+   }
+  },
+  "industrial-zone": {
+   "says": "pipelines, fuel and concrete",
+   "words": [
+    "industrial",
+    "factory",
+    "plant",
+    "refinery",
+    "works",
+    "harbour",
+    "port",
+    "dock",
+    "warehouse"
+   ],
+   "look": "city",
+   "time": "dusk",
+   "wants": {
+    "ground": "rolling",
+    "caves": "power",
+    "vantage": "high-road",
+    "tunnels": "crossing",
+    "tiberium": "spill",
+    "cover": "heavy",
+    "roads": "raised",
+    "outposts": "fuel",
+    "bunkers": "keycard",
+    "bridges": "high"
+   }
+  },
+  "old-town": {
+   "says": "a small town caught between two bases",
+   "words": [
+    "town",
+    "suburb",
+    "market",
+    "square"
+   ],
+   "look": "town",
+   "time": "day",
+   "wants": {
+    "ground": "rolling",
+    "streets": "one",
+    "vantage": "ledges",
+    "tunnels": "winding",
+    "tiberium": "grove",
+    "cover": "normal",
+    "outposts": "city",
+    "bunkers": "overlook"
+   }
+  },
+  "hill-village": {
+   "says": "village farms under high rocks",
+   "words": [
+    "village",
+    "rural",
+    "hamlet",
+    "countryside",
+    "hill village"
+   ],
+   "look": "village",
+   "time": "day",
+   "wants": {
+    "ground": "hilly",
+    "vantage": "overlook",
+    "tunnels": "winding",
+    "caves": "smugglers",
+    "roads": "rolling",
+    "tiberium": "grove",
+    "outposts": "farm",
+    "bunkers": "keycard",
+    "bridges": "high"
+   }
+  },
+  "mountain-fortress": {
+   "says": "steel halls and bunkers cut into the mountain",
+   "words": [
+    "fortress",
+    "mountain",
+    "bunker",
+    "stronghold",
+    "underground",
+    "citadel"
+   ],
+   "look": "snow",
+   "time": "dusk",
+   "wants": {
+    "ground": "hilly",
+    "tunnels": "joined",
+    "vantage": "overlook",
+    "bunkers": "all",
+    "bridges": "tower",
+    "caves": "checkpoint",
+    "outposts": "army"
+   }
+  },
+  "autumn-moor": {
+   "says": "brown moor and bare hills in late autumn, farms and gravel lanes",
+   "words": [
+    "autumn",
+    "autumnal",
+    "moor",
+    "moorland",
+    "heath",
+    "november",
+    "october",
+    "fallen leaves"
+   ],
+   "look": "grass",
+   "ground": "autumn moor",
+   "time": "day",
+   "wants": {
+    "ground": "hilly",
+    "vantage": "ledges",
+    "tunnels": "winding",
+    "caves": "smugglers",
+    "roads": "rolling",
+    "tiberium": "crater",
+    "outposts": "farm",
+    "bunkers": "overlook"
+   }
+  },
+  "ash-land": {
+   "says": "black ash and dark rock under a volcano, a foundry glowing in the middle",
+   "words": [
+    "volcano",
+    "volcanic",
+    "ash",
+    "lava",
+    "magma",
+    "ember",
+    "cinder",
+    "scorched"
+   ],
+   "look": "city",
+   "ground": "ash land",
+   "time": "dusk",
+   "wants": {
+    "ground": "hilly",
+    "vantage": "overlook",
+    "tunnels": "gallery",
+    "caves": "mine",
+    "bridges": "forge",
+    "tiberium": "crater",
+    "roads": "sunken",
+    "outposts": "mine",
+    "bunkers": "keycard"
+   }
+  }
+ }
+}

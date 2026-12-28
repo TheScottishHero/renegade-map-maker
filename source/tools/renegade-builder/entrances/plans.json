@@ -1,0 +1,38 @@
+{
+ "about": "Plans read off the game's own maps with entrance-finder.mjs (8 Dec 2026). Sizes are metres.",
+ "styles": {
+  "timber": {
+   "seen": "M01 cave mouth at 10,141 and the Mesa mine mouths",
+   "measured": { "width": 10, "height": 7.4, "depth": 30 },
+   "plan": "A square wooden frame standing right on the edge of a rock mouth: two posts and one beam. Lamps inside. Nothing blocks the way.",
+   "texture": "l01-woodplanks.tga",
+   "post": [0.5, 0.9],
+   "lean": [0, 1.0],
+   "suits": "mines, diggings, old workings"
+  },
+  "concrete": {
+   "seen": "C&C_Field tunnel mouth at -5,58",
+   "measured": { "width": 7, "height": 5.5, "depth": 15 },
+   "plan": "Thick concrete blocks: wide square jambs and a deep course across the top, set into the hillside. A boulder each side in front. Lamps.",
+   "texture": "l02_drtconc.tga",
+   "post": [1.2, 1.8],
+   "lean": [0, 0.4],
+   "suits": "army positions, bunkers, checkpoints, stores"
+  },
+  "steel": {
+   "seen": "M08 cave doorway at -34,490",
+   "measured": { "width": 8, "height": 7.9, "depth": 22 },
+   "plan": "A flat bolted steel frame let into bare rock, straight and square, with a lamp beside it.",
+   "texture": "hpad_bolt.tga",
+   "post": [0.5, 0.9],
+   "lean": [0, 0],
+   "suits": "laboratories, research, Tiberium works, power"
+  },
+  "bare": {
+   "seen": "C&C_Complex and M03 cave mouths",
+   "measured": { "width": 10, "height": 7.9, "depth": 13 },
+   "plan": "No frame. Rock all round the mouth, fallen boulders beside it.",
+   "suits": "natural caves"
+  }
+ }
+}

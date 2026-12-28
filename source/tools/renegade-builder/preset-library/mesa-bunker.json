@@ -1,0 +1,19 @@
+{
+ "id": "mesa-bunker",
+ "title": "Mesa bunker",
+ "single": true,
+ "radius": 8,
+ "minRadius": 8,
+ "parts": [
+  {
+   "from": "C&C_MESA",
+   "model": "mesa-bunker",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": []
+}

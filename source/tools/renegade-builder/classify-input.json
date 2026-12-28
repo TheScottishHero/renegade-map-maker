@@ -1,0 +1,3338 @@
+[
+ {
+  "id": "dsp_pedistal",
+  "name": "dsp_pedistal",
+  "size": {
+   "w": 2.9,
+   "l": 2.9,
+   "h": 1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": "Nod",
+  "offRouteM": 9
+ },
+ {
+  "id": "dsp_rock5",
+  "name": "dsp_rock5",
+  "size": {
+   "w": 4.1,
+   "l": 3.6,
+   "h": 2.5
+  },
+  "headroomM": null,
+  "wallM": 5.3,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 4,
+  "baseTeam": "Nod",
+  "offRouteM": 56
+ },
+ {
+  "id": "dsp_rock2",
+  "name": "dsp_rock2",
+  "size": {
+   "w": 4.7,
+   "l": 4.6,
+   "h": 4.2
+  },
+  "headroomM": 3.5,
+  "wallM": 2.3,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 4,
+  "baseTeam": "Nod",
+  "offRouteM": 58
+ },
+ {
+  "id": "dsp_gtcrys",
+  "name": "dsp_gtcrys",
+  "size": {
+   "w": 3.7,
+   "l": 3.3,
+   "h": 1.3
+  },
+  "headroomM": 4.7,
+  "wallM": 4.6,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": "Nod",
+  "offRouteM": 84
+ },
+ {
+  "id": "dsp_tibtree2",
+  "name": "dsp_tibtree2",
+  "size": {
+   "w": 4.8,
+   "l": 6.2,
+   "h": 5.6
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 3,
+  "baseTeam": "GDI",
+  "offRouteM": 75
+ },
+ {
+  "id": "dsp_btcrys",
+  "name": "dsp_btcrys",
+  "size": {
+   "w": 3.7,
+   "l": 3.3,
+   "h": 1.3
+  },
+  "headroomM": null,
+  "wallM": 9.8,
+  "floorGapM": 0,
+  "slopeDeg": 26,
+  "propsWithin8m": 2,
+  "baseTeam": "GDI",
+  "offRouteM": 54
+ },
+ {
+  "id": "dsp_gdicapped",
+  "name": "dsp_gdicapped",
+  "size": {
+   "w": 2.9,
+   "l": 2.9,
+   "h": 1
+  },
+  "headroomM": 5.9,
+  "wallM": 6.6,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 59
+ },
+ {
+  "id": "dsp_nodcapped",
+  "name": "dsp_nodcapped",
+  "size": {
+   "w": 2.9,
+   "l": 2.9,
+   "h": 1
+  },
+  "headroomM": 6,
+  "wallM": 2.4,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": "Nod",
+  "offRouteM": 10
+ },
+ {
+  "id": "dsp_rock3",
+  "name": "dsp_rock3",
+  "size": {
+   "w": 2.8,
+   "l": 2.3,
+   "h": 3.4
+  },
+  "headroomM": null,
+  "wallM": 3.8,
+  "floorGapM": -0.03,
+  "slopeDeg": 2,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 52
+ },
+ {
+  "id": "dsp_stibduble",
+  "name": "dsp_stibduble",
+  "size": {
+   "w": 0.2,
+   "l": 0.3,
+   "h": 0.4
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0.02,
+  "slopeDeg": 1,
+  "propsWithin8m": 2,
+  "baseTeam": "Nod",
+  "offRouteM": 183
+ },
+ {
+  "id": "dsp_tibsingle",
+  "name": "dsp_tibsingle",
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.4
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0.04,
+  "slopeDeg": 7,
+  "propsWithin8m": 2,
+  "baseTeam": "Nod",
+  "offRouteM": 174
+ },
+ {
+  "id": "dsp_metdrum03",
+  "name": "dsp_metdrum03",
+  "size": {
+   "w": 1,
+   "l": 0.9,
+   "h": 1.8
+  },
+  "headroomM": 2.9,
+  "wallM": 0.8,
+  "floorGapM": 1.38,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 236
+ },
+ {
+  "id": "dsp_metdrum02",
+  "name": "dsp_metdrum02",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.7
+  },
+  "headroomM": 2.9,
+  "wallM": 0.9,
+  "floorGapM": 1.38,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 236
+ },
+ {
+  "id": "dsp_metdrum01",
+  "name": "dsp_metdrum01",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 2
+  },
+  "headroomM": 4.3,
+  "wallM": 0.6,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 236
+ },
+ {
+  "id": "dsp_metdrum08",
+  "name": "dsp_metdrum08",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.5
+  },
+  "headroomM": 3.3,
+  "wallM": 0.5,
+  "floorGapM": 1.32,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "Nod",
+  "offRouteM": 235
+ },
+ {
+  "id": "dsp_metdrum07",
+  "name": "dsp_metdrum07",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.5
+  },
+  "headroomM": 3.3,
+  "wallM": 0.4,
+  "floorGapM": 1.32,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "Nod",
+  "offRouteM": 235
+ },
+ {
+  "id": "dsp_metdrum06",
+  "name": "dsp_metdrum06",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.7
+  },
+  "headroomM": 4.7,
+  "wallM": 0.7,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "Nod",
+  "offRouteM": 235
+ },
+ {
+  "id": "dsp_rock4",
+  "name": "dsp_rock4",
+  "size": {
+   "w": 4.1,
+   "l": 3.6,
+   "h": 2.5
+  },
+  "headroomM": 4.8,
+  "wallM": 2.1,
+  "floorGapM": 0.19,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": "Nod",
+  "offRouteM": 193
+ },
+ {
+  "id": "dsp_rock1",
+  "name": "dsp_rock1",
+  "size": {
+   "w": 3.1,
+   "l": 5.9,
+   "h": 3.4
+  },
+  "headroomM": 9.3,
+  "wallM": 6.2,
+  "floorGapM": 0.15,
+  "slopeDeg": 0,
+  "propsWithin8m": 2,
+  "baseTeam": "Nod",
+  "offRouteM": 185
+ },
+ {
+  "id": "dsp_tibsingl2",
+  "name": "dsp_tibsingl2",
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 2,
+  "baseTeam": "GDI",
+  "offRouteM": 131
+ },
+ {
+  "id": "dsp_tibtreesm",
+  "name": "dsp_tibtreesm",
+  "size": {
+   "w": 0.6,
+   "l": 0.9,
+   "h": 0.7
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": "GDI",
+  "offRouteM": 158
+ },
+ {
+  "id": "o_barrl_ful_sid",
+  "name": "o_barrl_ful_sid",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.2
+  },
+  "headroomM": 5,
+  "wallM": 1.4,
+  "floorGapM": 0.59,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": "Nod",
+  "offRouteM": 93
+ },
+ {
+  "id": "o_barrl_tox_sid",
+  "name": "o_barrl_tox_sid",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.2
+  },
+  "headroomM": 9.6,
+  "wallM": 0.8,
+  "floorGapM": 0.32,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 81
+ },
+ {
+  "id": "o_barrl_toxic",
+  "name": "o_barrl_toxic",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.2
+  },
+  "headroomM": 8,
+  "wallM": 0.4,
+  "floorGapM": 0.58,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 82
+ },
+ {
+  "id": "dsp_tibspill",
+  "name": "dsp_tibspill",
+  "size": {
+   "w": 1.5,
+   "l": 1.9,
+   "h": 1.5
+  },
+  "headroomM": 6.8,
+  "wallM": 5.1,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": "GDI",
+  "offRouteM": 35
+ },
+ {
+  "id": "o_barrl_bio_sid",
+  "name": "o_barrl_bio_sid",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.2
+  },
+  "headroomM": 6.4,
+  "wallM": 2.6,
+  "floorGapM": 0.32,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 30
+ },
+ {
+  "id": "o_barrl_bio",
+  "name": "o_barrl_bio",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.2
+  },
+  "headroomM": 6.2,
+  "wallM": 2.7,
+  "floorGapM": 0.59,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 30
+ },
+ {
+  "id": "dsp_o2tank",
+  "name": "dsp_o2tank",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 2.2
+  },
+  "headroomM": 2.4,
+  "wallM": 0.3,
+  "floorGapM": 1.08,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": "GDI",
+  "offRouteM": 91
+ },
+ {
+  "id": "dsp_fusebox",
+  "name": "dsp_fusebox",
+  "size": {
+   "w": 0.5,
+   "l": 0.8,
+   "h": 0.9
+  },
+  "headroomM": 3.5,
+  "wallM": 0,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 80
+ },
+ {
+  "id": "dsp_firesign",
+  "name": "dsp_firesign",
+  "size": {
+   "w": 1.2,
+   "l": 1.2,
+   "h": 0
+  },
+  "headroomM": 21.6,
+  "wallM": 0,
+  "floorGapM": 2.61,
+  "slopeDeg": 1,
+  "propsWithin8m": 3,
+  "baseTeam": "Nod",
+  "offRouteM": 138
+ },
+ {
+  "id": "dsp_oxygentank",
+  "name": "dsp_oxygentank",
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 1.9
+  },
+  "headroomM": 2.1,
+  "wallM": 0.4,
+  "floorGapM": 1.8,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": "Nod",
+  "offRouteM": 138
+ },
+ {
+  "id": "dsp_dedbushy",
+  "name": "dsp_dedbushy",
+  "size": {
+   "w": 5.5,
+   "l": 5.5,
+   "h": 3.8
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 161
+ },
+ {
+  "id": "dsp_hedgehog",
+  "name": "dsp_hedgehog",
+  "size": {
+   "w": 3.5,
+   "l": 3.4,
+   "h": 3
+  },
+  "headroomM": null,
+  "wallM": 5.6,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 46
+ },
+ {
+  "id": "dsp_ltibquad",
+  "name": "dsp_ltibquad",
+  "size": {
+   "w": 0.5,
+   "l": 0.6,
+   "h": 1.3
+  },
+  "headroomM": null,
+  "wallM": 7,
+  "floorGapM": -0.03,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": "Nod",
+  "offRouteM": 33
+ },
+ {
+  "id": "dsp_tibgrande",
+  "name": "dsp_tibgrande",
+  "size": {
+   "w": 0.8,
+   "l": 0.7,
+   "h": 1.8
+  },
+  "headroomM": null,
+  "wallM": 7.1,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": "Nod",
+  "offRouteM": 37
+ },
+ {
+  "id": "dsp_mtibtriple",
+  "name": "dsp_mtibtriple",
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 0.7
+  },
+  "headroomM": 3.8,
+  "wallM": 0,
+  "floorGapM": 8.52,
+  "slopeDeg": 20,
+  "propsWithin8m": 2,
+  "baseTeam": "Nod",
+  "offRouteM": 51
+ },
+ {
+  "id": "dsp_ramp",
+  "name": "dsp_ramp",
+  "size": {
+   "w": 5.1,
+   "l": 1.5,
+   "h": 2.3
+  },
+  "headroomM": null,
+  "wallM": 0.8,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": "GDI",
+  "offRouteM": 99
+ },
+ {
+  "id": "vdx_nod_buggy",
+  "name": "vdx_nod_buggy",
+  "size": {
+   "w": 5.4,
+   "l": 4.7,
+   "h": 2.6
+  },
+  "headroomM": null,
+  "wallM": 2.1,
+  "floorGapM": 0.6,
+  "slopeDeg": 6,
+  "propsWithin8m": 0,
+  "baseTeam": "Nod",
+  "offRouteM": 19
+ },
+ {
+  "id": "vdx_gdi_humvee",
+  "name": "vdx_gdi_humvee",
+  "size": {
+   "w": 4.9,
+   "l": 3.3,
+   "h": 2.9
+  },
+  "headroomM": null,
+  "wallM": 0.7,
+  "floorGapM": 0.96,
+  "slopeDeg": 8,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 30
+ },
+ {
+  "id": "dsp_noddummy",
+  "name": "dsp_noddummy",
+  "size": {
+   "w": 0.9,
+   "l": 1,
+   "h": 3.9
+  },
+  "headroomM": 5.9,
+  "wallM": 1.4,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 2,
+  "baseTeam": "GDI",
+  "offRouteM": 53
+ },
+ {
+  "id": "dsp_gdidummy",
+  "name": "dsp_gdidummy",
+  "size": {
+   "w": 0.9,
+   "l": 1,
+   "h": 3.9
+  },
+  "headroomM": 5.9,
+  "wallM": 1.7,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 2,
+  "baseTeam": "Nod",
+  "offRouteM": 44
+ },
+ {
+  "id": "dsp_mrcrate",
+  "name": "dsp_mrcrate",
+  "size": {
+   "w": 1.5,
+   "l": 1.5,
+   "h": 1.5
+  },
+  "headroomM": 6,
+  "wallM": 0.9,
+  "floorGapM": -0.02,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": "Nod",
+  "offRouteM": 45
+ },
+ {
+  "id": "dsp_table",
+  "name": "dsp_table",
+  "size": {
+   "w": 2.6,
+   "l": 1.7,
+   "h": 1.1
+  },
+  "headroomM": 5.2,
+  "wallM": 0.9,
+  "floorGapM": 0.22,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "GDI",
+  "offRouteM": 94
+ },
+ {
+  "id": "dsp_deskchair2",
+  "name": "dsp_deskchair2",
+  "size": {
+   "w": 0.9,
+   "l": 0.8,
+   "h": 0.9
+  },
+  "headroomM": 5.9,
+  "wallM": 1,
+  "floorGapM": -0.04,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "GDI",
+  "offRouteM": 95
+ },
+ {
+  "id": "dsp_officelamp",
+  "name": "dsp_officelamp",
+  "size": {
+   "w": 0.8,
+   "l": 0.7,
+   "h": 0.5
+  },
+  "headroomM": 4.1,
+  "wallM": 0.9,
+  "floorGapM": 1.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "GDI",
+  "offRouteM": 95
+ },
+ {
+  "id": "dsp_commonitor2",
+  "name": "dsp_commonitor2",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 0.5
+  },
+  "headroomM": 4,
+  "wallM": 0.7,
+  "floorGapM": 1.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "GDI",
+  "offRouteM": 94
+ },
+ {
+  "id": "dsp_keyboard",
+  "name": "dsp_keyboard",
+  "size": {
+   "w": 0.6,
+   "l": 0.3,
+   "h": 0
+  },
+  "headroomM": 4.3,
+  "wallM": 0.9,
+  "floorGapM": 1.02,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "GDI",
+  "offRouteM": 94
+ },
+ {
+  "id": "dsp_videocam",
+  "name": "dsp_videocam",
+  "size": {
+   "w": 0.6,
+   "l": 1.2,
+   "h": 1.4
+  },
+  "headroomM": 8.4,
+  "wallM": 1.8,
+  "floorGapM": -0.02,
+  "slopeDeg": 0,
+  "propsWithin8m": 8,
+  "baseTeam": "GDI",
+  "offRouteM": 100
+ },
+ {
+  "id": "dsp_ravashbed",
+  "name": "dsp_ravashbed",
+  "size": {
+   "w": 4.3,
+   "l": 2,
+   "h": 1.9
+  },
+  "headroomM": 9.1,
+  "wallM": 1.1,
+  "floorGapM": -0.02,
+  "slopeDeg": 0,
+  "propsWithin8m": 9,
+  "baseTeam": "GDI",
+  "offRouteM": 100
+ },
+ {
+  "id": "dsp_couch4",
+  "name": "dsp_couch4",
+  "size": {
+   "w": 1.4,
+   "l": 3.3,
+   "h": 1.3
+  },
+  "headroomM": 5.5,
+  "wallM": 0.6,
+  "floorGapM": -0.02,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 104
+ },
+ {
+  "id": "dsp_couch3",
+  "name": "dsp_couch3",
+  "size": {
+   "w": 1.4,
+   "l": 3.3,
+   "h": 1.3
+  },
+  "headroomM": 15.4,
+  "wallM": 0.6,
+  "floorGapM": -0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 6,
+  "baseTeam": "GDI",
+  "offRouteM": 107
+ },
+ {
+  "id": "dsp_rubble3",
+  "name": "dsp_rubble3",
+  "size": {
+   "w": 2.1,
+   "l": 1.6,
+   "h": 1.6
+  },
+  "headroomM": 4.7,
+  "wallM": 2.4,
+  "floorGapM": -0.02,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "GDI",
+  "offRouteM": 110
+ },
+ {
+  "id": "dsp_vase3",
+  "name": "dsp_vase3",
+  "size": {
+   "w": 0.2,
+   "l": 0.2,
+   "h": 0.7
+  },
+  "headroomM": 6.7,
+  "wallM": 6.1,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 5,
+  "baseTeam": "GDI",
+  "offRouteM": 108
+ },
+ {
+  "id": "dsp_vase2",
+  "name": "dsp_vase2",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 1.1
+  },
+  "headroomM": 6.7,
+  "wallM": 5.5,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "GDI",
+  "offRouteM": 106
+ },
+ {
+  "id": "dsp_vase1",
+  "name": "dsp_vase1",
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 0.7
+  },
+  "headroomM": 6.7,
+  "wallM": 6.2,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "GDI",
+  "offRouteM": 106
+ },
+ {
+  "id": "dsp_firelog",
+  "name": "dsp_firelog",
+  "size": {
+   "w": 0.3,
+   "l": 0.7,
+   "h": 0.2
+  },
+  "headroomM": null,
+  "wallM": 1.6,
+  "floorGapM": 0.05,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": "GDI",
+  "offRouteM": 105
+ },
+ {
+  "id": "dsp_ornatepic2",
+  "name": "dsp_ornatepic2",
+  "size": {
+   "w": 2,
+   "l": 2,
+   "h": 1
+  },
+  "headroomM": 7.9,
+  "wallM": 0.1,
+  "floorGapM": 2.53,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": "GDI",
+  "offRouteM": 94
+ },
+ {
+  "id": "dsp_lazychair",
+  "name": "dsp_lazychair",
+  "size": {
+   "w": 1.1,
+   "l": 1.2,
+   "h": 1.3
+  },
+  "headroomM": 8.7,
+  "wallM": 1.3,
+  "floorGapM": -0.03,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 91
+ },
+ {
+  "id": "dsp_potplant4",
+  "name": "dsp_potplant4",
+  "size": {
+   "w": 1.6,
+   "l": 1.4,
+   "h": 0.5
+  },
+  "headroomM": 8.7,
+  "wallM": 0.8,
+  "floorGapM": -0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": "GDI",
+  "offRouteM": 88
+ },
+ {
+  "id": "dsp_potplant5",
+  "name": "dsp_potplant5",
+  "size": {
+   "w": 1.4,
+   "l": 0.6,
+   "h": 1
+  },
+  "headroomM": 4.8,
+  "wallM": 0.5,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 8,
+  "baseTeam": "GDI",
+  "offRouteM": 91
+ },
+ {
+  "id": "dsp_miniconsel",
+  "name": "dsp_miniconsel",
+  "size": {
+   "w": 1,
+   "l": 1.2,
+   "h": 1.1
+  },
+  "headroomM": 4.8,
+  "wallM": 0.9,
+  "floorGapM": -0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 8,
+  "baseTeam": "GDI",
+  "offRouteM": 107
+ },
+ {
+  "id": "dsp_torturseat",
+  "name": "dsp_torturseat",
+  "size": {
+   "w": 0.7,
+   "l": 2,
+   "h": 2
+  },
+  "headroomM": 4.8,
+  "wallM": 4,
+  "floorGapM": -0.03,
+  "slopeDeg": 0,
+  "propsWithin8m": 8,
+  "baseTeam": "GDI",
+  "offRouteM": 110
+ },
+ {
+  "id": "dsp_workstate",
+  "name": "dsp_workstate",
+  "size": {
+   "w": 4.2,
+   "l": 1.5,
+   "h": 2.7
+  },
+  "headroomM": 4.8,
+  "wallM": 0.5,
+  "floorGapM": -0.02,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "GDI",
+  "offRouteM": 106
+ },
+ {
+  "id": "dsp_torturetab",
+  "name": "dsp_torturetab",
+  "size": null,
+  "headroomM": 4.8,
+  "wallM": 1.1,
+  "floorGapM": -0.03,
+  "slopeDeg": 0,
+  "propsWithin8m": 6,
+  "baseTeam": "GDI",
+  "offRouteM": 113
+ },
+ {
+  "id": "dsp_cryobig",
+  "name": "dsp_cryobig",
+  "size": {
+   "w": 1.6,
+   "l": 2.1,
+   "h": 4.6
+  },
+  "headroomM": 4.8,
+  "wallM": 1,
+  "floorGapM": -0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 6,
+  "baseTeam": "GDI",
+  "offRouteM": 109
+ },
+ {
+  "id": "dsp_lrgcandle2",
+  "name": "dsp_lrgcandle2",
+  "size": {
+   "w": 0.3,
+   "l": 0.3,
+   "h": 0.4
+  },
+  "headroomM": 6.1,
+  "wallM": 3.5,
+  "floorGapM": -0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 8,
+  "baseTeam": "Nod",
+  "offRouteM": 92
+ },
+ {
+  "id": "dsp_lrgcandle",
+  "name": "dsp_lrgcandle",
+  "size": {
+   "w": 0.3,
+   "l": 0.3,
+   "h": 0.4
+  },
+  "headroomM": 6.1,
+  "wallM": 2.9,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 5,
+  "baseTeam": "Nod",
+  "offRouteM": 93
+ },
+ {
+  "id": "dsp_couch",
+  "name": "dsp_couch",
+  "size": {
+   "w": 1.4,
+   "l": 3.3,
+   "h": 1.3
+  },
+  "headroomM": 6.7,
+  "wallM": 0.6,
+  "floorGapM": -0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": "Nod",
+  "offRouteM": 95
+ },
+ {
+  "id": "dsp_largetrash",
+  "name": "dsp_largetrash",
+  "size": {
+   "w": 0.7,
+   "l": 0.8,
+   "h": 1.1
+  },
+  "headroomM": 6.7,
+  "wallM": 0.3,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 5,
+  "baseTeam": "Nod",
+  "offRouteM": 86
+ },
+ {
+  "id": "dsp_potplant1",
+  "name": "dsp_potplant1",
+  "size": {
+   "w": 1,
+   "l": 0.5,
+   "h": 0.5
+  },
+  "headroomM": 2.9,
+  "wallM": 0.6,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 6,
+  "baseTeam": "Nod",
+  "offRouteM": 86
+ },
+ {
+  "id": "dsp_metalstool",
+  "name": "dsp_metalstool",
+  "size": {
+   "w": 0.5,
+   "l": 0.5,
+   "h": 0.7
+  },
+  "headroomM": 8.7,
+  "wallM": 1.1,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": "Nod",
+  "offRouteM": 127
+ },
+ {
+  "id": "dsp_x6rubble1",
+  "name": "dsp_x6rubble1",
+  "size": {
+   "w": 3,
+   "l": 1.6,
+   "h": 4.5
+  },
+  "headroomM": 4.7,
+  "wallM": 1.8,
+  "floorGapM": -0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "Nod",
+  "offRouteM": 130
+ },
+ {
+  "id": "dsp_coffeemug2",
+  "name": "dsp_coffeemug2",
+  "size": {
+   "w": 0.2,
+   "l": 0.1,
+   "h": 0.1
+  },
+  "headroomM": 7.1,
+  "wallM": 2.9,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "Nod",
+  "offRouteM": 130
+ },
+ {
+  "id": "dsp_plate",
+  "name": "dsp_plate",
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 0
+  },
+  "headroomM": 6.6,
+  "wallM": 3.1,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 7,
+  "baseTeam": "Nod",
+  "offRouteM": 131
+ },
+ {
+  "id": "pine_sno",
+  "name": "pine_sno",
+  "size": {
+   "w": 17.1,
+   "l": 17.6,
+   "h": 24
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 20.52,
+  "slopeDeg": 19,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 134
+ },
+ {
+  "id": "dsp_lrcrate",
+  "name": "dsp_lrcrate",
+  "size": {
+   "w": 2,
+   "l": 2,
+   "h": 2
+  },
+  "headroomM": 5.1,
+  "wallM": 1.3,
+  "floorGapM": 1.65,
+  "slopeDeg": 0,
+  "propsWithin8m": 2,
+  "baseTeam": "GDI",
+  "offRouteM": 64
+ },
+ {
+  "id": "dsp_wall",
+  "name": "dsp_wall",
+  "size": {
+   "w": 2,
+   "l": 4.7,
+   "h": 2.7
+  },
+  "headroomM": null,
+  "wallM": 0.4,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": "GDI",
+  "offRouteM": 14
+ },
+ {
+  "id": "dsp_torturewal",
+  "name": "dsp_torturewal",
+  "size": null,
+  "headroomM": 13.5,
+  "wallM": 7.2,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": "Nod",
+  "offRouteM": 13
+ },
+ {
+  "id": "dsp_container",
+  "name": "dsp_container",
+  "size": {
+   "w": 3.3,
+   "l": 9.7,
+   "h": 3.2
+  },
+  "headroomM": null,
+  "wallM": 2.3,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": "GDI",
+  "offRouteM": 39
+ },
+ {
+  "id": "dsp_ptree4",
+  "name": "dsp_ptree4",
+  "size": {
+   "w": 6.3,
+   "l": 7.1,
+   "h": 20
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": "GDI",
+  "offRouteM": 146
+ },
+ {
+  "id": "dsp_ptree1",
+  "name": "dsp_ptree1",
+  "size": {
+   "w": 10.5,
+   "l": 11,
+   "h": 30
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 150
+ },
+ {
+  "id": "dsp_ptree2",
+  "name": "dsp_ptree2",
+  "size": {
+   "w": 6.3,
+   "l": 6.4,
+   "h": 23.6
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 137
+ },
+ {
+  "id": "dsp_ptree3",
+  "name": "dsp_ptree3",
+  "size": {
+   "w": 11.6,
+   "l": 11.2,
+   "h": 30
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": "Nod",
+  "offRouteM": 140
+ },
+ {
+  "id": "dsp_toilet_prc",
+  "name": "dsp_toilet_prc",
+  "size": {
+   "w": 0.6,
+   "l": 1,
+   "h": 0.7
+  },
+  "headroomM": 8.5,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "pine_grn",
+  "name": "pine_grn",
+  "size": {
+   "w": 17.1,
+   "l": 17.6,
+   "h": 24
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_speaker3",
+  "name": "dsp_speaker3",
+  "size": {
+   "w": 0.5,
+   "l": 0.3,
+   "h": 4.3
+  },
+  "headroomM": null,
+  "wallM": 1.2,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_candlhold",
+  "name": "dsp_candlhold",
+  "size": {
+   "w": 0.2,
+   "l": 0.2,
+   "h": 0.3
+  },
+  "headroomM": 3.8,
+  "wallM": 0.5,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 5,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_frameg",
+  "name": "dsp_frameg",
+  "size": {
+   "w": 0.1,
+   "l": 1.2,
+   "h": 0.9
+  },
+  "headroomM": 2.8,
+  "wallM": 0.2,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 6,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_framee",
+  "name": "dsp_framee",
+  "size": {
+   "w": 0.1,
+   "l": 1,
+   "h": 1.5
+  },
+  "headroomM": 2.8,
+  "wallM": 0.2,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 6,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_framec",
+  "name": "dsp_framec",
+  "size": {
+   "w": 0.1,
+   "l": 1.5,
+   "h": 1.1
+  },
+  "headroomM": 4.1,
+  "wallM": 0.4,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 6,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_candlebar",
+  "name": "dsp_candlebar",
+  "size": {
+   "w": 1,
+   "l": 2.2,
+   "h": 1
+  },
+  "headroomM": 8.4,
+  "wallM": 3.6,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 6,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_smlcandle2",
+  "name": "dsp_smlcandle2",
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.4
+  },
+  "headroomM": 10.1,
+  "wallM": 5.6,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_medcandle2",
+  "name": "dsp_medcandle2",
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.4
+  },
+  "headroomM": 10.1,
+  "wallM": 5.9,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_can4",
+  "name": "dsp_can4",
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.2
+  },
+  "headroomM": 3.2,
+  "wallM": 1.6,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_coffeemug",
+  "name": "dsp_coffeemug",
+  "size": {
+   "w": 0.2,
+   "l": 0.1,
+   "h": 0.2
+  },
+  "headroomM": 3.1,
+  "wallM": 2.2,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 5,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_lgtoolbox",
+  "name": "dsp_lgtoolbox",
+  "size": {
+   "w": 1.8,
+   "l": 1.4,
+   "h": 1.8
+  },
+  "headroomM": 4.7,
+  "wallM": 1.1,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_compressor",
+  "name": "dsp_compressor",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 2.2
+  },
+  "headroomM": 2.9,
+  "wallM": 0.7,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_gascan",
+  "name": "dsp_gascan",
+  "size": {
+   "w": 0.4,
+   "l": 0.5,
+   "h": 0.5
+  },
+  "headroomM": 4.4,
+  "wallM": 0.6,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_can2",
+  "name": "dsp_can2",
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.3
+  },
+  "headroomM": 3.1,
+  "wallM": 0.7,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 7,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_shipphone",
+  "name": "dsp_shipphone",
+  "size": {
+   "w": 0.4,
+   "l": 0.8,
+   "h": 1.1
+  },
+  "headroomM": 6.7,
+  "wallM": 0.3,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_bell",
+  "name": "dsp_bell",
+  "size": {
+   "w": 1.2,
+   "l": 4.9,
+   "h": 14
+  },
+  "headroomM": 10.9,
+  "wallM": 1.5,
+  "floorGapM": 0.09,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_rubbletall",
+  "name": "dsp_rubbletall",
+  "size": {
+   "w": 1.4,
+   "l": 1.1,
+   "h": 3.4
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_rubblewall",
+  "name": "dsp_rubblewall",
+  "size": {
+   "w": 3,
+   "l": 1.6,
+   "h": 4.5
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_stealwall",
+  "name": "dsp_stealwall",
+  "size": {
+   "w": 0.4,
+   "l": 1.6,
+   "h": 0.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_l1drumstak",
+  "name": "dsp_l1drumstak",
+  "size": {
+   "w": 2,
+   "l": 0.9,
+   "h": 3.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": -0.04,
+  "slopeDeg": 0,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_container2",
+  "name": "dsp_container2",
+  "size": {
+   "w": 3.3,
+   "l": 9.7,
+   "h": 3.2
+  },
+  "headroomM": 4,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_dead_bush",
+  "name": "dsp_dead_bush",
+  "size": {
+   "w": 2.5,
+   "l": 2.1,
+   "h": 0.2
+  },
+  "headroomM": null,
+  "wallM": 2.6,
+  "floorGapM": -0.04,
+  "slopeDeg": 13,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "o_crate_md",
+  "name": "o_crate_md",
+  "size": {
+   "w": 1.5,
+   "l": 1,
+   "h": 1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0.03,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_exting2",
+  "name": "dsp_exting2",
+  "size": {
+   "w": 0.3,
+   "l": 0.3,
+   "h": 0.7
+  },
+  "headroomM": 2.8,
+  "wallM": 0,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_palletbox2",
+  "name": "dsp_palletbox2",
+  "size": {
+   "w": 1.6,
+   "l": 1.6,
+   "h": 1.4
+  },
+  "headroomM": null,
+  "wallM": 8.9,
+  "floorGapM": 0.03,
+  "slopeDeg": 1,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_bench",
+  "name": "dsp_bench",
+  "size": {
+   "w": 0.6,
+   "l": 3.3,
+   "h": 0.8
+  },
+  "headroomM": 7.8,
+  "wallM": 6.1,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 5,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_lockers",
+  "name": "dsp_lockers",
+  "size": {
+   "w": 1.1,
+   "l": 3.1,
+   "h": 2.5
+  },
+  "headroomM": 3.8,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_sockpole",
+  "name": "dsp_sockpole",
+  "size": {
+   "w": 0.8,
+   "l": 0.4,
+   "h": 3.6
+  },
+  "headroomM": null,
+  "wallM": 0.3,
+  "floorGapM": 0.04,
+  "slopeDeg": 2,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_firehose",
+  "name": "dsp_firehose",
+  "size": {
+   "w": 0.8,
+   "l": 1,
+   "h": 1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_nodflag",
+  "name": "dsp_nodflag",
+  "size": {
+   "w": 0.9,
+   "l": 1.4,
+   "h": 4.5
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_lrghalogram",
+  "name": "dsp_lrghalogram",
+  "size": {
+   "w": 3.6,
+   "l": 3.6,
+   "h": 4.1
+  },
+  "headroomM": 9.9,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_concretwal",
+  "name": "dsp_concretwal",
+  "size": {
+   "w": 2.5,
+   "l": 0.4,
+   "h": 1.2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 4,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_l3cavewall2",
+  "name": "dsp_l3cavewall2",
+  "size": {
+   "w": 1.2,
+   "l": 1.4,
+   "h": 4.3
+  },
+  "headroomM": 3.3,
+  "wallM": 4.5,
+  "floorGapM": 0.38,
+  "slopeDeg": 9,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_l3biocone",
+  "name": "dsp_l3biocone",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 2.1
+  },
+  "headroomM": null,
+  "wallM": 3.7,
+  "floorGapM": 0.06,
+  "slopeDeg": 4,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_l-tank",
+  "name": "dsp_l-tank",
+  "size": {
+   "w": 1.6,
+   "l": 2.1,
+   "h": 1.9
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 9,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_beakerblue",
+  "name": "dsp_beakerblue",
+  "size": {
+   "w": 0.2,
+   "l": 0.2,
+   "h": 0.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 27,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_brownjar",
+  "name": "dsp_brownjar",
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 0.6
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 27,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_tubemixer2",
+  "name": "dsp_tubemixer2",
+  "size": {
+   "w": 0.5,
+   "l": 0.5,
+   "h": 0.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 21,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_beaker",
+  "name": "dsp_beaker",
+  "size": {
+   "w": 0.2,
+   "l": 0.2,
+   "h": 0.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 22,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_beakergrn",
+  "name": "dsp_beakergrn",
+  "size": {
+   "w": 0.2,
+   "l": 0.2,
+   "h": 0.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 23,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_beakerred",
+  "name": "dsp_beakerred",
+  "size": {
+   "w": 0.2,
+   "l": 0.2,
+   "h": 0.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 26,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_can3",
+  "name": "dsp_can3",
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 38,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_nodposter4",
+  "name": "dsp_nodposter4",
+  "size": {
+   "w": 0.8,
+   "l": 0,
+   "h": 1.2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 5,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_nodposter3",
+  "name": "dsp_nodposter3",
+  "size": {
+   "w": 0.8,
+   "l": 0,
+   "h": 1.2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 6,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_nodposter1",
+  "name": "dsp_nodposter1",
+  "size": {
+   "w": 0.8,
+   "l": 0,
+   "h": 1.2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 5,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_nodposter2",
+  "name": "dsp_nodposter2",
+  "size": {
+   "w": 0.6,
+   "l": 0,
+   "h": 0.9
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 6,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_dartboard",
+  "name": "dsp_dartboard",
+  "size": {
+   "w": 1.2,
+   "l": 1.8,
+   "h": 0.5
+  },
+  "headroomM": null,
+  "wallM": 0.7,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 36,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_sodamachin2",
+  "name": "dsp_sodamachin2",
+  "size": {
+   "w": 1.8,
+   "l": 2.5,
+   "h": 2.6
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 18,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_tvmonitor",
+  "name": "dsp_tvmonitor",
+  "size": {
+   "w": 1.1,
+   "l": 0.7,
+   "h": 0.9
+  },
+  "headroomM": null,
+  "wallM": 1.4,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 31,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_cofeetable",
+  "name": "dsp_cofeetable",
+  "size": {
+   "w": 1.8,
+   "l": 0.8,
+   "h": 0.4
+  },
+  "headroomM": null,
+  "wallM": 1.5,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 30,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_lgtoolbox2",
+  "name": "dsp_lgtoolbox2",
+  "size": {
+   "w": 1.4,
+   "l": 1.2,
+   "h": 1.5
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_f-tank",
+  "name": "dsp_f-tank",
+  "size": {
+   "w": 1.6,
+   "l": 2.1,
+   "h": 1.9
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_metdrum04",
+  "name": "dsp_metdrum04",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.5
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 5,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_big_ac",
+  "name": "dsp_big_ac",
+  "size": {
+   "w": 8.5,
+   "l": 3.9,
+   "h": 4.3
+  },
+  "headroomM": null,
+  "wallM": 2.3,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 5,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_co2tank",
+  "name": "dsp_co2tank",
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 2.1
+  },
+  "headroomM": null,
+  "wallM": 9.9,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 7,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_pingpong",
+  "name": "dsp_pingpong",
+  "size": {
+   "w": 4.8,
+   "l": 2.4,
+   "h": 1.9
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 21,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_potplant2",
+  "name": "dsp_potplant2",
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 0.8
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 27,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_big_pipes",
+  "name": "dsp_big_pipes",
+  "size": {
+   "w": 1.3,
+   "l": 2.5,
+   "h": 3.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 10,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_firealarm",
+  "name": "dsp_firealarm",
+  "size": {
+   "w": 0.5,
+   "l": 0.4,
+   "h": 0.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 7,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_lit_fixt3",
+  "name": "dsp_lit_fixt3",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 0.1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 18,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_lit_fixt",
+  "name": "dsp_lit_fixt",
+  "size": {
+   "w": 0.6,
+   "l": 0.1,
+   "h": 0.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 3.39,
+  "slopeDeg": 0,
+  "propsWithin8m": 36,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_lit_fixt2",
+  "name": "dsp_lit_fixt2",
+  "size": {
+   "w": 0.6,
+   "l": 0.1,
+   "h": 0.6
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 4,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_lit_fixt1",
+  "name": "dsp_lit_fixt1",
+  "size": {
+   "w": 0.6,
+   "l": 0.3,
+   "h": 0.1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 8,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_swg_chn",
+  "name": "dsp_swg_chn",
+  "size": {
+   "w": 0.5,
+   "l": 0.3,
+   "h": 7.2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_wallradio",
+  "name": "dsp_wallradio",
+  "size": {
+   "w": 0.6,
+   "l": 0.8,
+   "h": 1.1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_rave01",
+  "name": "dsp_rave01",
+  "size": {
+   "w": 1.1,
+   "l": 1.8,
+   "h": 4
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_smlhalogram",
+  "name": "dsp_smlhalogram",
+  "size": {
+   "w": 1,
+   "l": 1,
+   "h": 1.2
+  },
+  "headroomM": 4.7,
+  "wallM": 2.5,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "vdx_nod_ltank",
+  "name": "vdx_nod_ltank",
+  "size": {
+   "w": 6.3,
+   "l": 3.8,
+   "h": 2.2
+  },
+  "headroomM": null,
+  "wallM": 6.2,
+  "floorGapM": 1.81,
+  "slopeDeg": 9,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "vdx_nod_truck",
+  "name": "vdx_nod_truck",
+  "size": {
+   "w": 6.9,
+   "l": 3.2,
+   "h": 3.1
+  },
+  "headroomM": null,
+  "wallM": 4.5,
+  "floorGapM": 1.41,
+  "slopeDeg": 10,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "vdx_nod_apache",
+  "name": "vdx_nod_apache",
+  "size": {
+   "w": 14,
+   "l": 9.4,
+   "h": 3.6
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 1.16,
+  "slopeDeg": 1,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_palletjack2",
+  "name": "dsp_palletjack2",
+  "size": {
+   "w": 2.1,
+   "l": 1.6,
+   "h": 1.6
+  },
+  "headroomM": null,
+  "wallM": 1.2,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_tib_basin",
+  "name": "dsp_tib_basin",
+  "size": {
+   "w": 2.8,
+   "l": 2.8,
+   "h": 1.8
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_big_duct2",
+  "name": "dsp_big_duct2",
+  "size": {
+   "w": 2.2,
+   "l": 2.6,
+   "h": 7.6
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_big_duct4",
+  "name": "dsp_big_duct4",
+  "size": {
+   "w": 2.7,
+   "l": 2.6,
+   "h": 6.2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_sm_ac",
+  "name": "dsp_sm_ac",
+  "size": {
+   "w": 1.6,
+   "l": 1.3,
+   "h": 2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_ltrod",
+  "name": "dsp_ltrod",
+  "size": {
+   "w": 0.8,
+   "l": 0.8,
+   "h": 2.9
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_blu_tib",
+  "name": "dsp_blu_tib",
+  "size": {
+   "w": 0.9,
+   "l": 1,
+   "h": 2.5
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_footlocker",
+  "name": "dsp_footlocker",
+  "size": {
+   "w": 0.9,
+   "l": 1.4,
+   "h": 0.8
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_h-bag",
+  "name": "dsp_h-bag",
+  "size": {
+   "w": 1.4,
+   "l": 0.7,
+   "h": 4
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_big_duct3",
+  "name": "dsp_big_duct3",
+  "size": {
+   "w": 2.7,
+   "l": 10.3,
+   "h": 9.7
+  },
+  "headroomM": 1.8,
+  "wallM": 1.2,
+  "floorGapM": 2.24,
+  "slopeDeg": 0,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_filecablg",
+  "name": "dsp_filecablg",
+  "size": {
+   "w": 0.6,
+   "l": 0.8,
+   "h": 1.7
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_chair",
+  "name": "dsp_chair",
+  "size": {
+   "w": 0.7,
+   "l": 0.7,
+   "h": 0.7
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_framea",
+  "name": "dsp_framea",
+  "size": {
+   "w": 0.1,
+   "l": 0.8,
+   "h": 1.1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_potplant3",
+  "name": "dsp_potplant3",
+  "size": {
+   "w": 0.7,
+   "l": 0.7,
+   "h": 0.4
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_big_duct",
+  "name": "dsp_big_duct",
+  "size": {
+   "w": 3.8,
+   "l": 3.2,
+   "h": 8.8
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_plst_drum04",
+  "name": "dsp_plst_drum04",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_plst_drum07",
+  "name": "dsp_plst_drum07",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_genrtr",
+  "name": "dsp_genrtr",
+  "size": {
+   "w": 1,
+   "l": 1,
+   "h": 0.7
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_cooler",
+  "name": "dsp_cooler",
+  "size": {
+   "w": 0.8,
+   "l": 0.7,
+   "h": 1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 4,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_nodmobil",
+  "name": "dsp_nodmobil",
+  "size": {
+   "w": 0.6,
+   "l": 0.5,
+   "h": 1.8
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_vending2",
+  "name": "dsp_vending2",
+  "size": {
+   "w": 1.4,
+   "l": 1.8,
+   "h": 2.7
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 4,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_cone",
+  "name": "dsp_cone",
+  "size": {
+   "w": 0.5,
+   "l": 0.5,
+   "h": 0.7
+  },
+  "headroomM": 4,
+  "wallM": 4.8,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 4,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_mopbucket",
+  "name": "dsp_mopbucket",
+  "size": {
+   "w": 0.4,
+   "l": 0.4,
+   "h": 0.4
+  },
+  "headroomM": 4,
+  "wallM": 8.7,
+  "floorGapM": 0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_drumstack1",
+  "name": "dsp_drumstack1",
+  "size": {
+   "w": 2,
+   "l": 0.9,
+   "h": 3.3
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 54.4,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_rubbleexp",
+  "name": "dsp_rubbleexp",
+  "size": {
+   "w": 1.5,
+   "l": 1.1,
+   "h": 3.7
+  },
+  "headroomM": 3.8,
+  "wallM": null,
+  "floorGapM": 1.95,
+  "slopeDeg": 0,
+  "propsWithin8m": 8,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_x6rubble2",
+  "name": "dsp_x6rubble2",
+  "size": {
+   "w": 3,
+   "l": 1.5,
+   "h": 4.5
+  },
+  "headroomM": 3.8,
+  "wallM": null,
+  "floorGapM": 1.95,
+  "slopeDeg": 0,
+  "propsWithin8m": 8,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_rubble5",
+  "name": "dsp_rubble5",
+  "size": {
+   "w": 2.2,
+   "l": 1.5,
+   "h": 2.3
+  },
+  "headroomM": 3.3,
+  "wallM": null,
+  "floorGapM": 2.48,
+  "slopeDeg": 0,
+  "propsWithin8m": 8,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_plst_drum01",
+  "name": "dsp_plst_drum01",
+  "size": {
+   "w": 0.9,
+   "l": 0.9,
+   "h": 1.3
+  },
+  "headroomM": 4.9,
+  "wallM": 0.8,
+  "floorGapM": 0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_halolamp",
+  "name": "dsp_halolamp",
+  "size": {
+   "w": 1.7,
+   "l": 1.5,
+   "h": 2.1
+  },
+  "headroomM": 3.5,
+  "wallM": 0.6,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 5,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_desklamp2",
+  "name": "dsp_desklamp2",
+  "size": {
+   "w": 0.8,
+   "l": 0.6,
+   "h": 0.3
+  },
+  "headroomM": 2.6,
+  "wallM": 0.8,
+  "floorGapM": 0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 5,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_toilet",
+  "name": "dsp_toilet",
+  "size": {
+   "w": 1.1,
+   "l": 0.6,
+   "h": 0.7
+  },
+  "headroomM": 3.1,
+  "wallM": 0.4,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_sink",
+  "name": "dsp_sink",
+  "size": {
+   "w": 0.6,
+   "l": 0.6,
+   "h": 0.3
+  },
+  "headroomM": 2.1,
+  "wallM": 0,
+  "floorGapM": 0.94,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_ivbagclear",
+  "name": "dsp_ivbagclear",
+  "size": {
+   "w": 0.8,
+   "l": 0.3,
+   "h": 2.3
+  },
+  "headroomM": 9.1,
+  "wallM": 3.8,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_ivbagred",
+  "name": "dsp_ivbagred",
+  "size": {
+   "w": 0.8,
+   "l": 0.3,
+   "h": 2.3
+  },
+  "headroomM": 9.1,
+  "wallM": 4.1,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_beakerbrn",
+  "name": "dsp_beakerbrn",
+  "size": {
+   "w": 0.3,
+   "l": 0.3,
+   "h": 0.4
+  },
+  "headroomM": 3.2,
+  "wallM": 0.3,
+  "floorGapM": 0.1,
+  "slopeDeg": 14,
+  "propsWithin8m": 7,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_beakerwht",
+  "name": "dsp_beakerwht",
+  "size": {
+   "w": 0.3,
+   "l": 0.3,
+   "h": 0.4
+  },
+  "headroomM": 3.2,
+  "wallM": 0.6,
+  "floorGapM": 0.17,
+  "slopeDeg": 14,
+  "propsWithin8m": 7,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_fieldradi2",
+  "name": "dsp_fieldradi2",
+  "size": {
+   "w": 0.2,
+   "l": 0.5,
+   "h": 0.4
+  },
+  "headroomM": 2.7,
+  "wallM": 0.4,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 2,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_wirecoil",
+  "name": "dsp_wirecoil",
+  "size": {
+   "w": 0.6,
+   "l": 0.2,
+   "h": 0.6
+  },
+  "headroomM": 3.1,
+  "wallM": 3,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 12,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_wineglass",
+  "name": "dsp_wineglass",
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.2
+  },
+  "headroomM": 2.9,
+  "wallM": 4.6,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_glasscup",
+  "name": "dsp_glasscup",
+  "size": {
+   "w": 0.1,
+   "l": 0.1,
+   "h": 0.2
+  },
+  "headroomM": 9.2,
+  "wallM": 8,
+  "floorGapM": 0.01,
+  "slopeDeg": 0,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_sandbags",
+  "name": "dsp_sandbags",
+  "size": {
+   "w": 0.9,
+   "l": 2.3,
+   "h": 1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_large_bush",
+  "name": "dsp_large_bush",
+  "size": {
+   "w": 2.5,
+   "l": 2.1,
+   "h": 0.2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0,
+  "slopeDeg": 3,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 6
+ },
+ {
+  "id": "dsp_small_bush",
+  "name": "dsp_small_bush",
+  "size": {
+   "w": 1.2,
+   "l": 1.1,
+   "h": 0.1
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0,
+  "slopeDeg": 0,
+  "propsWithin8m": 0,
+  "baseTeam": "GDI",
+  "offRouteM": 55
+ },
+ {
+  "id": "pine_dsno",
+  "name": "pine_dsno",
+  "size": {
+   "w": 16.6,
+   "l": 16.3,
+   "h": 22.9
+  },
+  "headroomM": null,
+  "wallM": 1.2,
+  "floorGapM": 2.68,
+  "slopeDeg": 41,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "o_crate_sm",
+  "name": "o_crate_sm",
+  "size": {
+   "w": 0.8,
+   "l": 0.8,
+   "h": 0.8
+  },
+  "headroomM": 3.9,
+  "wallM": 2.6,
+  "floorGapM": 2.61,
+  "slopeDeg": 0,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_llongcrate",
+  "name": "dsp_llongcrate",
+  "size": {
+   "w": 4.5,
+   "l": 1.4,
+   "h": 0.8
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": -0.01,
+  "slopeDeg": 2,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "vdx_nod_trnspt",
+  "name": "vdx_nod_trnspt",
+  "size": {
+   "w": 27.5,
+   "l": 11.9,
+   "h": 7.2
+  },
+  "headroomM": null,
+  "wallM": 7,
+  "floorGapM": 0.25,
+  "slopeDeg": 2,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_rubblemid",
+  "name": "dsp_rubblemid",
+  "size": {
+   "w": 3,
+   "l": 1.5,
+   "h": 4.5
+  },
+  "headroomM": null,
+  "wallM": 4.7,
+  "floorGapM": 0.09,
+  "slopeDeg": 5,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_rubblelft",
+  "name": "dsp_rubblelft",
+  "size": {
+   "w": 1.2,
+   "l": 1.1,
+   "h": 3.4
+  },
+  "headroomM": null,
+  "wallM": 1.9,
+  "floorGapM": 0.12,
+  "slopeDeg": 7,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_rubblerht",
+  "name": "dsp_rubblerht",
+  "size": {
+   "w": 1.4,
+   "l": 1.5,
+   "h": 3.7
+  },
+  "headroomM": null,
+  "wallM": 5.7,
+  "floorGapM": -0.02,
+  "slopeDeg": 2,
+  "propsWithin8m": 1,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "dsp_wirecoil2",
+  "name": "dsp_wirecoil2",
+  "size": {
+   "w": 0.7,
+   "l": 0.2,
+   "h": 0.6
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 3,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "vdx_gdi_medtnk",
+  "name": "vdx_gdi_medtnk",
+  "size": {
+   "w": 8.2,
+   "l": 6.4,
+   "h": 2.6
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0.96,
+  "slopeDeg": 2,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "vdx_gdi_orca",
+  "name": "vdx_gdi_orca",
+  "size": {
+   "w": 7.7,
+   "l": 3.9,
+   "h": 2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": 0.55,
+  "slopeDeg": 5,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ },
+ {
+  "id": "vdx_gdi_trnspt",
+  "name": "vdx_gdi_trnspt",
+  "size": {
+   "w": 27.5,
+   "l": 11.9,
+   "h": 7.2
+  },
+  "headroomM": null,
+  "wallM": null,
+  "floorGapM": null,
+  "slopeDeg": null,
+  "propsWithin8m": 0,
+  "baseTeam": null,
+  "offRouteM": null
+ }
+]

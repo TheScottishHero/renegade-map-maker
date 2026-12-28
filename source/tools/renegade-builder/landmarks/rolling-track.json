@@ -1,0 +1,11 @@
+{
+ "title": "rolling track",
+ "kind": "rolling road",
+ "site": "north",
+ "use": "A bending dirt road over a rise, a dip and a rise",
+ "numbers": {
+  "length": 90,
+  "height": 3,
+  "bend": 12
+ }
+}

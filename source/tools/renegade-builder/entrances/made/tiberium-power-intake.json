@@ -1,0 +1,23 @@
+{
+ "id": "tiberium-power-intake",
+ "wish": "the entrance to an underground power plant",
+ "by": "Qwen on the Mac",
+ "status": "new",
+ "made": "2026-12-08",
+ "tries": 1,
+ "title": "Tiberium Power Intake",
+ "style": "steel",
+ "width": 11,
+ "height": 5.5,
+ "post": 0.7,
+ "lean": 0,
+ "lamps": "both",
+ "dress": [
+  {
+   "thing": "container",
+   "side": "left",
+   "off": 10,
+   "out": 4
+  }
+ ]
+}

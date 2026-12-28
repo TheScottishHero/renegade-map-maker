@@ -1,0 +1,183 @@
+{
+ "id": "ai-army-outpost",
+ "kind": "buildings",
+ "title": "army outpost",
+ "tags": [
+  "built-by-local-ai"
+ ],
+ "radius": 29,
+ "minRadius": 29,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    -12
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    -12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    16
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    16
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -15.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-post",
+   "offset": [
+    -10,
+    -15.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-post",
+   "offset": [
+    10,
+    -15.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -5,
+    19.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    5,
+    19.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -3
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    7
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -3
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    7
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -11,
+    -9
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    11,
+    -9
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "cut-db112099",
+   "offset": [
+    -9,
+    11
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "cut-0522693a",
+   "offset": [
+    9,
+    11
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -4,
+    -19.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    4,
+    -19.5
+   ],
+   "yaw": 0
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+  "_about": "2 Dec 2026 (the owner: better blending tool, make presets). Named ground-blend recipes per theme. Each preset sets terrain.layers entries (accent2 / accent3 ...) and terrain blend settings. Score them with: node blend-presets.mjs <design> ; apply one with: node blend-presets.mjs <design> --apply <preset>. Textures only from texture-meta.json allowed for the theme.",
+  "snow": {
+    "snow-plain": {
+      "layers": {
+        "accent2": null,
+        "accent3": null
+      },
+      "terrain": {
+        "rock_noise": 10,
+        "accent_max": 0.95,
+        "ground_min": 0.35,
+        "accent2_mode": null
+      }
+    },
+    "snow-blue-drifts": {
+      "layers": {
+        "accent2": "cht_cornsnow2.tga",
+        "accent3": null
+      },
+      "terrain": {
+        "rock_noise": 12,
+        "accent_max": 0.95,
+        "ground_min": 0.35,
+        "accent2_mode": null
+      }
+    },
+    "snow-dusted-a": {
+      "layers": {
+        "accent2": "cht_cornsnow2.tga",
+        "accent3": null
+      },
+      "terrain": {
+        "rock_noise": 12,
+        "ground_min": 0.55,
+        "accent_max": 0.6,
+        "accent2_mode": null
+      }
+    },
+    "snow-dusted-b": {
+      "layers": {
+        "accent2": "cht_cornsnow2.tga",
+        "accent3": null
+      },
+      "terrain": {
+        "rock_noise": 12,
+        "ground_min": 0.7,
+        "accent_max": 0.5,
+        "rock_blend": [
+          24,
+          60
+        ],
+        "accent2_mode": null
+      }
+    },
+    "snow-dusted-c": {
+      "layers": {
+        "accent2": "cht_cornsnow2.tga",
+        "accent3": null
+      },
+      "terrain": {
+        "rock_noise": 14,
+        "ground_min": 0.6,
+        "accent_max": 0.45,
+        "accent_slope": [
+          4,
+          55
+        ],
+        "accent2_mode": null
+      }
+    },
+    "snow-dusted-d": {
+      "layers": {
+        "accent2": "cht_cornsnow2.tga",
+        "accent3": null
+      },
+      "terrain": {
+        "rock_noise": 12,
+        "ground_min": 0.8,
+        "accent_max": 0.4,
+        "rock_blend": [
+          24,
+          60
+        ],
+        "accent2_mode": null
+      }
+    },
+    "snow-worn-dirt": {
+      "layers": {
+        "accent2": "l01-harddirt.tga",
+        "accent3": null
+      },
+      "terrain": {
+        "rock_noise": 12,
+        "ground_min": 0.8,
+        "accent_max": 0.4,
+        "rock_blend": [
+          24,
+          60
+        ],
+        "accent2_mode": "worn"
+      }
+    },
+    "snow-worn-gravel": {
+      "layers": {
+        "accent2": "l05_gravel.tga",
+        "accent3": null
+      },
+      "terrain": {
+        "rock_noise": 12,
+        "ground_min": 0.8,
+        "accent_max": 0.4,
+        "rock_blend": [
+          24,
+          60
+        ],
+        "accent2_mode": "worn"
+      }
+    },
+    "snow-worn-dirt-light": {
+      "layers": {
+        "accent2": "l01-harddirt.tga",
+        "accent3": null
+      },
+      "terrain": {
+        "rock_noise": 12,
+        "ground_min": 0.8,
+        "accent_max": 0.4,
+        "rock_blend": [
+          24,
+          60
+        ],
+        "accent2_mode": "worn",
+        "worn": {
+          "max": 0.7,
+          "slope_max": 0.45,
+          "patch": 0.3
+        }
+      }
+    }
+  },
+  "desert": {
+    "desert-canyon-ref": {
+      "layers": {
+        "ground": "l07_dedgrs.tga",
+        "accent": "l10_sandsmth.tga",
+        "accent2": "lv8_sand3.tga",
+        "accent3": "lv8_stone-flr2.tga"
+      },
+      "terrain": {
+        "rock_blend": [
+          26,
+          44
+        ]
+      }
+    }
+  }
+}

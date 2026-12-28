@@ -1,0 +1,248 @@
+group,type,kits,portable_kits,maps,median_tris,median_footprint_m,textures
+LAMP,prop,89,89,4,56,3,ref_cemnt hnd_cndt
+LRG,prop,52,52,5,12,9,l01-rock2 l02_snow l03_lvrock cc_mnt1 l10_cliff1 l10_botcliff
+MED,prop,42,42,4,12,6,l01-rock2 l02_snow l03_lvrock cc_mnt1 l10_botcliff
+FOOTBLCK,prop,28,28,4,25,13,hpad_bolt gdi_base con_01 gd_top2
+OBJECT,prop,28,27,5,4,41,l02_snow ref_cemnt gd_top2 grill_128 cc_mnt1 l01-cavetx
+MNT,prop,26,26,3,24,128,l11_gravel l03_mossrock l03_bushes cc_mnt1 cc_lavarck l03_wetdrt
+?,prop,22,22,4,12,79,l10_sandruff l07_dedgrs cc_mnt1 l03_wetdrt l05_gravel cc_lavarck
+VECOL,prop,21,21,1,6,10,
+POST,prop,20,20,3,80,12,hpad_floor1 hpad_bolt ref_oven
+SKYSCRAP,prop,19,0,1,6,40,cc_bldg4 cc_bldg3
+POO,prop,15,15,2,14,116,l11_gravel l03_bushes l03_mossrock l03_wetdrt l02_drtconc cc_mnt1
+MNATR,building,14,14,10,287,104,ref_reflect2 ref_nodlogo ref_cemnt pwr_red atr_metal stp_arrow
+BR,prop,14,8,1,16,6,l03_cann02 bunkr
+JAM,prop,12,12,2,24,7,hpad_bolt l02_drtconc
+SML,prop,12,12,2,24,8,l01-rock2 l02_snow cc_mnt1
+HOG,prop,12,12,2,120,10,l03_cann02
+HEDGHOG,prop,11,11,2,96,7,l03_cann02
+MGWEP,building,10,10,10,334,37,ref_gdilogo gd_metl gdi_con ref_pipe ob_ribs hnd_cndt
+MGREF,building,10,10,10,495,40,gdi_cmnt ref_gdilogo ref_corg ref_pipe ref_reflect2 gdi_slt
+MGBAR,building,10,10,10,456,38,ref_corg ref_gdilogo ref_cemnt gdi_trim hpad_bolt emp_bags
+MNHND,building,10,10,10,626,44,hnd_window tpl_front rep_glow ref_cemnt ref_nodlogo ref_side
+MNREF,building,10,10,10,495,40,ref_side ref_win4 ref_red tpl_side ref_cemnt ref_corg
+GDIBANK,prop,10,10,1,26,5,gdi_wall
+ROAD,prop,10,0,1,64,93,cc_road2 cc_conc1 cc_conc2 cc_conc3
+SANDBAG,prop,9,9,1,16,11,emp_bags
+FIXT,prop,9,9,1,8,1,l05_wood03
+BK,prop,8,0,1,41,43,mtn grn2 grn_rck2 nod_mnt05
+BP,prop,8,0,1,20,9,bunkr
+LIT,prop,7,7,1,8,1,hpad_bolt
+BUSH,prop,7,0,1,12,2,bush2 bush4a bush4b bush1 bush3
+UNDLITE,prop,7,7,1,8,2,hnd_cndt
+MAIN,prop,7,0,1,14,108,snd
+BUTT,prop,7,7,1,10,4,gd_top2 gd_metl
+MGPWR,building,6,6,6,358,34,gdi_trim ref_cemnt ref_gdilogo con_windw gdi_gold gd_metl
+BOX,prop,6,6,3,16,12,l03_crtside ref_cemnt gdi_wall l11_tmb2 l10_wall1
+MNPWR,building,6,6,6,358,34,pwr_base ref_cemnt ref_nodlogo con_windw pwr_red gd_metl
+BUNK,prop,6,6,3,111,10,stp_tarmak con_01 gdi_base
+DESERGRASS,prop,6,2,1,139,7,desergrass1 desergrass2
+CACTUS,prop,6,6,1,180,2,cactus
+NODWALLLIGHT,prop,6,6,1,37,2,stp_tarmak com_pipeing qht-flr_lites01
+GIRDER,prop,6,0,1,32,21,cc_conc1 cc_conc2
+TIBER,prop,6,6,3,16,94,l03_tibgrnd cc_grass1 l07_dedgrs l03_wetdrt
+TB,prop,6,6,2,7,37,l03_tibgrnd
+SAND,prop,6,6,1,27,97,l10_sandruff l07_dedgrs
+LINE,prop,6,0,1,128,12,17_ramp_floor
+COLL,prop,6,6,2,36,10,
+GATEWAY,prop,6,6,1,24,18,l02_hauswd02
+WALL,prop,6,4,1,62,59,stp_tarmak gdirender gdi_base hpad_floor1 ref_cemnt cc_road3
+MGAGD,building,5,5,5,236,17,gd_top2 ref_cemnt gdi_cmnt gdi_slt
+MNAGD,prop,5,5,5,4,7,ref_gdilogo
+MNOBL,building,5,5,5,226,12,ref_reflect2 ob_tile3 ob_crystal2 ob_tube ref_nodlogo
+GDIWALLLIGHT,prop,5,0,1,14,2,gdi_con gate1 qht-flr_lites01
+GDIWALL,prop,5,0,1,25,30,20_gdi_concrt01
+BARR,prop,5,5,2,64,9,ref_barrel
+NODFLR,prop,5,5,1,51,101,cc_grass1 ref_grate cc_road3
+BRIDGE,prop,5,5,2,10,27,l07_dedgrs cc_mnt1 ref_ramp
+TIB,prop,5,5,3,11,51,l03_tibgrnd l11_gravel
+CRYSTAL,prop,5,5,2,108,17,l03_tibcrys
+COLLAR,prop,5,5,1,24,7,gd_metl cht_steel_5
+MT,prop,4,0,1,167,71,l01-harddirt gd_top2 ref_nodlogo pwr_base church_rck l10_sandruff
+GDIWALLWIRE,prop,4,0,1,2,48,grill_128
+JOSHUAS,prop,4,4,1,187,2,joshua3 joshua2
+NODWALLTOP,prop,4,4,1,104,28,razorw
+NODWALLTOPB,prop,4,4,1,8,48,razorw
+NODWALL,prop,4,4,1,13,50,stp_tarmak ob_n-wall01
+BRDGE,prop,4,4,2,8,20,l05_wood03 l02_road01 l02_hauswd02
+TUNS,prop,4,4,1,30,41,l03_wetdrt l03_lvrock gd_top2 l02_drtconc
+INNERHALL,prop,4,4,1,48,69,l03_rock02 l02_hauswd02 hnd_cndt ref_oven
+SMRCK,prop,4,4,1,28,6,l03_lvrock l03_lvtree
+NI,prop,4,1,1,55,26,l03_lvrock l03_lvtree l03_bushes grn_rck2 nod_mnt05 mtn
+SI,prop,4,0,1,54,30,nod_mnt05 grn_rck2 l03_lvrock l03_bushes snd mtn
+TUN,prop,4,4,2,67,59,l10_botcliff l11_gravel l11_tmb2 l10_wall1
+EMIS,prop,4,4,1,6,1,l11_gravel
+CONE,prop,4,4,1,30,1,l02_road01
+STILAG,prop,4,4,1,30,7,l10_botcliff l11_gravel
+NEST,prop,4,4,1,64,8,gd_top2 gd_metl hpad_floor1 cht_steel_5
+SUPPORTS,prop,4,4,1,16,4,cht_steel_5
+NODBANK,prop,3,3,1,10,5,con_01
+NOD,prop,3,2,2,136,12,atr_metal stp_tarmak ob_n-wall01 lv8_nodlab deadtree1 ug_nod
+MTSUPDOORN,prop,3,2,1,30,4,atr_metal 0204stnewall
+GDIWALLTOP,prop,3,3,1,48,79,ref_barrel
+ROCK,prop,3,3,2,27,12,l10_sandsmth l10_botcliff cc_mnt1 l01-cavetx
+B,prop,3,3,3,92,21,razorw
+GDIFLR,prop,3,3,1,20,113,cc_road3 cc_grass1 ref_grate
+UNNER,prop,3,0,1,104,38,cc_conc2 cc_conc3 pwr_mtl_beam01
+INNER,prop,3,0,1,104,38,cc_conc2 cc_conc3 pwr_mtl_beam01
+TYBERIAN,prop,3,3,1,7,77,l03_tibgrnd
+BRDGPOST,prop,3,3,1,108,17,l05_wood03 l02_drtconc
+OCRCK,prop,3,0,1,56,24,grn_rck2 nod_mnt05
+BLEND,prop,3,0,1,48,90,grnd1 snd grn2 mtn
+COL,prop,3,3,1,23,21,ref_cemnt
+SNW,prop,3,3,1,3,5,l02_snow l11_gravel
+VEHIC,prop,3,3,1,10,26,
+VOLTUN,prop,3,3,1,32,42,gd_top2 gd_metl hpad_floor1
+RAMP,prop,2,2,1,43,27,pwr_mtl_beam01 l03_wetdrt ref_bul_glass
+SCN,prop,2,2,1,24,45,pwr_mtl_beam01 l03_wetdrt ref_grate l01-rock2 ref_bul_glass
+CRUD,prop,2,2,1,11,60,l02_snow l01-rock2
+MTLIGHTNT,prop,2,2,1,243,26,ref_wall
+MTSUP,prop,2,0,1,264,67,gate1
+MTDOORNOD,prop,2,2,1,32,9,ref_side
+MTLIGHTG,prop,2,2,1,1092,95,wp_wall01 ref_barrel
+MTDOORGDI,prop,2,2,1,30,10,gdi_cmnt
+OVERLITE,prop,2,2,1,30,8,hnd_cndt
+TYBERIUM,prop,2,2,1,14,89,l07_dedgrs l03_tibgrnd
+SNIP,prop,2,2,1,11,107,l03_bushes l03_wetdrt
+EXIT,prop,2,2,1,38,15,hpad_bolt gdi_base con_01
+FALLS,prop,2,2,1,23,55,l03_wtrfall
+ENTER,prop,2,2,1,24,6,ref_oven
+WERW,prop,2,2,2,27,97,cc_mnt1 l03_wetdrt
+FRNTBLCK,prop,2,2,1,69,31,hpad_bolt con_01
+TW,prop,2,2,2,23,82,cc_mnt1 l07_dedgrs cc_lavarck
+SMWALL,prop,2,2,1,40,47,l03_cann02
+ND,prop,2,1,1,585,91,l03_lvrock l03_cann02 ref_ramp nod_mnt05 grn_rck2 l03_lvtree
+GDI,prop,2,2,1,225,56,l03_cann02 ref_ramp l03_lvrock
+INF,prop,2,2,1,107,12,l03_cann02 ref_ramp stp_tarmak
+BNKR,prop,2,0,1,33,10,bunkr
+CAVE,prop,2,2,1,71,84,l10_botcliff l11_gravel
+SNOW,prop,2,2,1,10,86,l02_snow l11_gravel
+SANDY,prop,2,2,1,12,12,emp_bags
+TUNNEL,prop,2,2,1,184,76,gd_top2 gd_metl hpad_floor1
+GS,prop,2,2,1,14,85,cc_mnt1 cc_lavarck cc_grass1
+BRDG,prop,2,2,1,68,17,cc_grass1 gd_metl hpad_floor1 cht_steel_5
+SNIPE,prop,2,2,1,10,25,l10_sandruff l11_tmb2
+DADASDA,prop,1,1,1,60,42,l01-rock2
+SNOWTIB,prop,1,1,1,6,38,l02_snow l03_tibgrnd
+MTLIGHTNB,prop,1,1,1,340,74,
+MTLIGHTN,prop,1,1,1,816,74,ob_wall01 stp_tarmak ref_wall ob_n-wall01
+MTLIGHTGB,prop,1,1,1,266,81,
+MTHALL,prop,1,1,1,135,29,hpad_bolt
+MTSUPDOORG,prop,1,1,1,24,4,gd_top2
+MTLIGHTGT,prop,1,1,1,70,33,pwr_base qht-flr_lites01
+GTSUP,prop,1,0,1,80,51,20_gdi_concrt01
+GDIBUNKER,prop,1,0,1,284,40,stp_tarmak 20_gdi_concrt01 ref_cemnt
+GHIUPSUP,prop,1,1,1,208,30,wp_wall01
+GDIBUNKERLIGHT,prop,1,1,1,10,1,stp_tarmak qht-flr_lites01
+GDIRAMPUP,prop,1,0,1,476,67,ref_cemnt gdi_con stp_tarmak 20_gdi_runway1 grill_128 gdflor-gdi
+DTREETRNK,prop,1,0,1,60,3,deadtree
+DTREEBRNCH,prop,1,0,1,40,9,deadtree
+COLLOSION,prop,1,1,1,8,7,
+ABATIS,prop,1,1,1,182,6,razorw
+DEADTREE,prop,1,1,1,24,5,deadtree1
+FOXTAIL,prop,1,0,1,104,1,joshua2 1 foxtail
+GDICARGO,prop,1,1,1,158,31,ref_gdilogo l03_cargo
+CACTUSD,prop,1,0,1,210,3,cactusd
+GDIRAMPLOW,prop,1,1,1,31,27,ref_cemnt
+GDIBASEWALL,prop,1,0,1,217,36,l01-harddirt gdi_wall gdi_con lv8_djam 18_console gate1
+NODTUNLIG,prop,1,1,1,130,46,atr_metal qht-flr_lites01
+NODTUNNEL,prop,1,0,1,902,89,ref_wall com_pipeing ob_wall01 l01-harddirt stp_tarmak 18_console
+NODTUNHOLL,prop,1,0,1,72,22,grill_128 ob_wall01 atr_metal stp_tarmak ref_nodlogo
+STAND,prop,1,1,1,82,12,hpad_floor1 hpad_bolt ref_oven
+NODCARGO,prop,1,1,1,136,32,ref_nodlogo l03_cargo
+NODBUNKER,prop,1,1,1,119,10,stp_tarmak ob_n-wall01
+SIGNMETAL,prop,1,0,1,96,49,atr_metal02 cc_conc4 cc_rdsign
+METEOR,prop,1,0,1,40,23,l01-tibgrnd l01-tib-water1
+CRATER,prop,1,0,1,52,71,l01-cavetx l01-tibgrnd
+TIBCEILING,prop,1,1,1,27,36,l01-tib-water1 stp_tarmak
+LOP,prop,1,1,1,584,159,0201tarmak
+YELLOW,prop,1,0,1,52,44,ug_gdi
+HILLS,prop,1,1,1,29,37,cc_mnt1
+STAIR,prop,1,0,1,22,18,17_ramp_floor ug_nod
+RED,prop,1,0,1,4,6,ug_nod
+Y,prop,1,1,1,12,63,l10_sandruff l07_dedgrs
+M,prop,1,1,1,8,46,cc_mnt1 l01-cavetx
+STAIRS,prop,1,0,1,52,21,17_ramp_floor
+GREYWALLS,prop,1,1,1,253,78,gd_top2
+MOUNTAINS,prop,1,1,1,22,45,cc_mnt1 l01-cavetx
+TYBER,prop,1,1,1,15,59,l07_dedgrs l03_tibgrnd
+TIBERIUM,prop,1,1,1,31,103,l11_gravel l03_tibgrnd
+RIVER,prop,1,1,1,57,125,l05_creek
+RVRBED,prop,1,1,1,27,124,l11_gravel
+AR,prop,1,1,1,70,4,l01-bail_cap l01-bail5
+BARN,prop,1,1,1,436,15,l01-woodplanks l01-redbarn l01-shingle02 l05_wood01 l01-bail_cap
+BARNGRND,prop,1,1,1,15,33,l03_bushes l11_gravel
+WTRPATH,prop,1,1,1,10,77,l03_wetdrt
+WATERFALL,prop,1,1,1,84,29,l03_wtrfall
+BEAM,prop,1,1,1,56,47,l02_hauswd02
+TIBERBLND,prop,1,1,1,50,123,l03_wetdrt l03_tibgrnd
+INNERROOM,prop,1,1,1,64,51,hpad_bolt ref_oven l02_hauswd02
+INNERBLND,prop,1,1,1,16,51,l03_rock02 l03_wetdrt
+FALL,prop,1,1,1,18,50,cc_mnt1 l05_gravel
+FG,prop,1,1,1,6,57,l03_rock02 l03_wetdrt
+TII,prop,1,1,1,16,65,cc_mnt1 l07_dedgrs
+JDDE,prop,1,1,1,22,89,cc_mnt1 l07_dedgrs
+BLNDY,prop,1,1,1,70,148,cc_mnt1 l03_wetdrt
+IJ,prop,1,1,1,6,57,l03_rock02 l03_wetdrt
+YO,prop,1,1,1,13,70,cc_mnt1 l07_dedgrs
+JHTJEH,prop,1,1,1,10,102,cc_mnt1 l07_dedgrs
+GNNNM,prop,1,1,1,12,107,cc_mnt1 l07_dedgrs
+U,prop,1,1,1,4,34,ref_ramp
+COVRCK,prop,1,0,1,271,113,nod_mnt05 grn_rck2
+BLENDEND,prop,1,0,1,8,85,grnd1 snd
+BLND,prop,1,0,1,15,57,grnd1 l03_tibgrnd
+MNSND,prop,1,0,1,15,84,snd
+GDISL,prop,1,0,1,124,118,snd grnd1
+COLMSH,prop,1,1,1,6,2,
+NDILD,prop,1,0,1,100,116,snd grnd1
+ITB,prop,1,0,1,16,58,grnd1 l03_tibgrnd
+BARBCOLL,prop,1,1,1,32,21,ref_cemnt
+ROOF,prop,1,1,1,18,54,l10_botcliff
+UWNBS,prop,1,1,1,9,75,cc_grass1 cc_mnt1
+UWUTU,prop,1,1,1,7,77,cc_mnt1 cc_lavarck
+GRSSPASS,prop,1,1,1,12,51,cc_lavarck l03_wetdrt
+JWVB,prop,1,1,1,7,86,cc_grass1 cc_mnt1
+YTRYR,prop,1,1,1,9,57,cc_grass1 l03_wetdrt
+TETE,prop,1,1,1,11,56,cc_grass1 l03_wetdrt
+GGFD,prop,1,1,1,7,39,cc_grass1 l03_wetdrt
+POIHJG,prop,1,1,1,16,132,cc_grass1 cc_mnt1
+YTUT,prop,1,1,1,5,40,cc_grass1 l03_wetdrt
+ETE,prop,1,1,1,2,20,cc_grass1 l03_wetdrt
+HKF,prop,1,1,1,23,43,cc_mnt1 cc_lavarck
+BDRGBIT,prop,1,1,1,176,31,gd_metl cht_steel_5
+RTRE,prop,1,1,1,4,26,l03_tibgrnd l03_wetdrt
+GH,prop,1,1,1,10,40,cc_mnt1 cc_lavarck
+FDNN,prop,1,1,1,6,47,cc_mnt1 cc_lavarck
+GDF,prop,1,1,1,11,71,cc_grass1 cc_mnt1
+YYTREE,prop,1,1,1,14,53,cc_grass1 l03_wetdrt
+LKLJ,prop,1,1,1,12,40,cc_grass1 l03_wetdrt
+VCTE,prop,1,1,1,7,56,cc_grass1 l03_wetdrt
+GSDG,prop,1,1,1,8,63,cc_grass1 cc_mnt1
+HH,prop,1,1,1,32,50,cc_mnt1 cc_lavarck
+GRV,prop,1,1,1,8,87,cc_lavarck l03_wetdrt
+SDFSHJ,prop,1,1,1,6,71,cc_lavarck l03_wetdrt
+DFGVX,prop,1,1,1,4,28,cc_lavarck l03_wetdrt
+YRNC,prop,1,1,1,9,68,cc_mnt1 l03_wetdrt
+FORT,prop,1,1,1,143,38,gd_top2 gd_metl hpad_floor1 cht_steel_5
+MWMRT,prop,1,1,1,9,70,cc_mnt1 cc_lavarck
+JASS,prop,1,1,1,11,59,cc_grass1 cc_mnt1
+DFGYE,prop,1,1,1,11,64,cc_grass1 l03_wetdrt
+ERTBBV,prop,1,1,1,8,60,cc_grass1 l03_wetdrt
+KJDAS,prop,1,1,1,5,56,cc_grass1 l03_wetdrt
+BCDSS,prop,1,1,1,13,59,cc_grass1 l03_wetdrt
+OYUI,prop,1,1,1,5,34,cc_grass1 l03_wetdrt
+KH,prop,1,1,1,16,51,cc_lavarck
+YYTRE,prop,1,1,1,5,22,l03_tibgrnd l03_wetdrt
+JFGJ,prop,1,1,1,4,39,cc_mnt1 cc_lavarck
+HGBVC,prop,1,1,1,6,67,cc_mnt1 cc_lavarck
+RWEDFS,prop,1,1,1,10,89,cc_mnt1 cc_lavarck
+GRTT,prop,1,1,1,17,31,l03_lav001
+YRTHF,prop,1,1,1,4,48,cc_mnt1 cc_lavarck
+SSS,prop,1,1,1,10,64,cc_grass1 l03_wetdrt
+MNBF,prop,1,1,1,3,32,cc_grass1 cc_mnt1
+HSZXV,prop,1,1,1,14,82,cc_grass1 cc_mnt1
+KS,prop,1,1,1,20,110,cc_grass1 cc_mnt1
+SDFS,prop,1,1,1,11,48,cc_mnt1 cc_lavarck
+WALKS,prop,1,1,1,52,49,l10_wall1
+CNTR,prop,1,1,1,133,136,l10_botcliff l11_tmb2 l11_tmb1 l10_cliff1
+GRNF,prop,1,1,1,22,118,l10_sandruff

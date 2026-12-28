@@ -1,0 +1,16 @@
+{
+  "workflowVersion": 1,
+  "ruleFile": "bible/core/MAP-DESIGN-RULES.md",
+  "ruleSha256": "07d5c5c20097f1acfba2cf4a3a6f47da1c6bd593c2af79280fef6d86069a7e53",
+  "installName": "C&C_Peniswar.mix",
+  "paths": {
+    "builder": "tools/renegade-builder",
+    "output": "tools/map-system/out",
+    "results": "tools/renegade-builder/results"
+  },
+  "hosts": {
+    "dispatcher": "the-server",
+    "windowsBuilder": "the-pc"
+  },
+  "steps": ["recipe", "make", "check", "redo", "build", "tests", "results"]
+}

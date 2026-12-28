@@ -1,0 +1,554 @@
+# Kit reviews by the chat bridge
+
+AI opinions, not your sign-off and not play-tested. 275 reviewed: 86 keep, 130 change, 59 ignore, 4 disputed.
+
+- **keep 5/5** kit-dsp-lrcrate-dsp-mrcrate-833f4424eb: Mixed crate sizes form a believable supply stack with cover
+  - STOCK; 2 x dsp_mrcrate (1.5x1.5x1.5 m) "Wooden crate with metal corners and red symbols, 1.5m x 1.5m x 1.5m." + 2 x dsp_lrcrate (2x2x2 m) "A wooden crate with metal corners and a red symbol, 2x2x2 m."; spread 4.1 x 2 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: city
+- **keep 5/5** kit-dsp-rock1-dsp-rock2-19a5ea48f0: Largest spread offers cover and landmark value.
+  - STOCK; 1 x dsp_rock1 (3.1x5.9x3.4 m) "A large, textured, triangular rock formation." + 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder."; spread 5.8 x 5.1 m, height difference 0.2 m; seen on 1 map(s), outdoors; themes of those maps: rock
+- **keep 5/5** kit-dsp-rock2-dsp-rock3-pine-sno-60dcb56974: Snow pines with rocks give strong cover and landmark value.
+  - STOCK; 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder." + 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 5.5 x 3 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 5/5** kit-dsp-rock2-dsp-rock3-pine-sno-667990b69e: Snow pine and rock mix reads well and aids gameplay cover.
+  - STOCK; 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder." + 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 5.5 x 3 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 5/5** kit-dsp-rock4-pine-sno-8b0a3378dc: Three snowy pines with rock give strong natural cover and landmark.
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock4 (4.1x3.6x2.5 m) "A large, rugged, earthy-colored rock formation."; spread 8.5 x 7 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 5/5** kit-dsp-rock4-pine-sno-d1de9ecca8: Large pine cluster with rock reads as dense snowy forest edge.
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock4 (4.1x3.6x2.5 m) "A large, rugged, earthy-colored rock formation."; spread 8.5 x 7 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 5/5** kit-pine-sno-6308f2d386: Three varied trees form a natural small stand with gameplay cover
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 7.5 x 4.5 m, height difference 2.3 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 5/5** kit-pine-sno-8ce552e5b3: Three varied trees make convincing forest edge with cover
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 4.5 x 6 m, height difference 1 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 5/5** kit-dsp-gtcrys-dsp-tibtree2-3c324ae91d: Crystal patch with tiberium tree feels natural and useful
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m) + 1 x dsp_tibtree2 (4.8x6.2x5.6 m); spread 7.7 x 4.9 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 5/5** kit-dsp-gtcrys-dsp-tibtree2-6d376341ae: Balanced patch with tree works as desert tiberium landmark
+  - THEIRS; 1 x dsp_tibtree2 (4.8x6.2x5.6 m) + 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 8.9 x 10.8 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **keep 5/5** kit-dsp-ptree1-dsp-ptree3-dsp-ptree4-533fd26fb7: Three varied trees make excellent small stand
+  - THEIRS; 1 x dsp_ptree1 (10.5x11x30 m) + 1 x dsp_ptree3 (11.6x11.2x30 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 5.8 x 7.1 m, height difference 2.6 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 5/5** kit-dsp-ptree1-dsp-ptree3-dsp-ptree4-56d4274571: Good spread and mix for natural forest feel
+  - THEIRS; 1 x dsp_ptree4 (6.3x7.1x20 m) + 1 x dsp_ptree3 (11.6x11.2x30 m) + 1 x dsp_ptree1 (10.5x11x30 m); spread 7 x 5.8 m, height difference 3.5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-container2-dsp-l3cavewall2-92e2c7dbbb: Wood barrier with cave wall feels natural for tunnel cover
+  - STOCK; 1 x dsp_container2 (3.3x9.7x3.2 m) "A large, rectangular, wooden structure resembling a fortified wall or barrier." + 1 x dsp_l3cavewall2 (1.2x1.4x4.3 m); spread 2.6 x 3.3 m, height difference 3.8 m; seen on 1 map(s), tunnel or underground; themes of those maps: green
+- **keep 4/5** kit-dsp-container2-dsp-llongcrate-bdf60ec616: Container with long crate makes believable storage landmark
+  - STOCK; 1 x dsp_container2 (3.3x9.7x3.2 m) "A large, rectangular, wooden structure resembling a fortified wall or barrier." + 1 x dsp_llongcrate (4.5x1.4x0.8 m); spread 6.2 x 4 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: rock
+- **keep 4/5** kit-dsp-lrcrate-14b0bb7180: Three large crates make believable storage and cover
+  - STOCK; 3 x dsp_lrcrate (2x2x2 m) "A wooden crate with metal corners and a red symbol, 2x2x2 m."; spread 2 x 2 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: desert
+- **keep 4/5** kit-dsp-rock1-dsp-rock2-07fb4621f2: Natural rock pairing gives solid cover and landmark.
+  - STOCK; 1 x dsp_rock1 (3.1x5.9x3.4 m) "A large, textured, triangular rock formation." + 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder."; spread 3.6 x 5 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: rock
+- **keep 4/5** kit-dsp-rock1-dsp-rock2-124a15665d: Good height variation; plausible natural rock cluster.
+  - STOCK; 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder." + 1 x dsp_rock1 (3.1x5.9x3.4 m) "A large, textured, triangular rock formation."; spread 2.8 x 5 m, height difference 0.8 m; seen on 1 map(s), outdoors; themes of those maps: rock
+- **keep 4/5** kit-dsp-rock1-dsp-rock2-52f3ef0230: Works well in desert routes; natural safe placement.
+  - STOCK; 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder." + 1 x dsp_rock1 (3.1x5.9x3.4 m) "A large, textured, triangular rock formation."; spread 3.6 x 5 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **keep 4/5** kit-dsp-rock1-dsp-rock2-8d52952de4: Compact natural pair with some cover potential.
+  - STOCK; 1 x dsp_rock1 (3.1x5.9x3.4 m) "A large, textured, triangular rock formation." + 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder."; spread 2.7 x 6 m, height difference 0.4 m; seen on 1 map(s), outdoors; themes of those maps: rock
+- **keep 4/5** kit-dsp-rock1-dsp-rock2-9bfce95feb: Natural boulder cluster, gives cover and landmark value.
+  - STOCK; 2 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder." + 1 x dsp_rock1 (3.1x5.9x3.4 m) "A large, textured, triangular rock formation."; spread 5.8 x 11.7 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **keep 4/5** kit-dsp-rock2-pine-sno-5dec20702d: Single snow pine with rock, plausible scenic and light cover.
+  - STOCK; 1 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder."; spread 5 x 5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-rock3-pine-sno-41a97e72d8: Two pines and rock form a realistic snowy forest patch.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 5.5 x 6.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-rock3-pine-sno-431a36c412: Natural snowy tree pairing with rock, decent infantry cover.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 4.5 x 7 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-rock3-pine-sno-9370220083: Two pines with rock give natural winter cover.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 5.5 x 6.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-rock3-pine-sno-b18b7ffc7c: Snowy forest element blends naturally and offers infantry cover.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 4.5 x 7 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-rock3-pine-sno-ca9e35e08e: Good snow tree and rock pair, natural landmark and cover.
+  - STOCK; 1 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 4.5 x 5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-rock4-pine-sno-41baf3d1ea: Two snowy pines with rock, realistic snowy forest edge cover.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock4 (4.1x3.6x2.5 m) "A large, rugged, earthy-colored rock formation."; spread 6.5 x 4 m, height difference 0.4 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-rock4-pine-sno-83c59bbfbf: Balanced small snowy forest-rock cluster, safe to place.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock4 (4.1x3.6x2.5 m) "A large, rugged, earthy-colored rock formation."; spread 2.5 x 6.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-rock4-pine-sno-84ac10593e: Duplicate of prior cluster, still effective forest dressing.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock4 (4.1x3.6x2.5 m) "A large, rugged, earthy-colored rock formation."; spread 2.5 x 6.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-rock4-pine-sno-e4642a33fe: Good natural cluster for snow forest with cover and landmark value.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock4 (4.1x3.6x2.5 m) "A large, rugged, earthy-colored rock formation."; spread 6.5 x 4 m, height difference 0.4 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-01a05d99e1: Small pine pair reads as natural snowy forest cover
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 4 x 3.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-0cc9df65ac: Slight spread works for natural forest edge or cover
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 5.5 x 2 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-0d73211856: Duplicate of first pine kit; suitable snowy foliage cluster
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 4 x 3.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-144c62d715: Three pines give good forest patch and infantry cover.
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 4.5 x 6 m, height difference 1 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-38a9e4f688: Well-spaced three-tree cluster makes a natural landmark and cover.
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 7.5 x 4.5 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-3941c7adc5: Identical to 38a9e4f688; fits as small forest patch for cover.
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 7.5 x 4.5 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-4fad459d4d: Two trees close together make a believable small forest patch
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 2.4 x 7.4 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-a980988e1a: Three trees spread well, makes a believable snowy stand.
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 6.5 x 5.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-bf328c429c: Cluster of three trees works as cover and landmark.
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 6.5 x 5.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-pine-sno-ea03ad52cf: Three trees with height difference make a natural forest patch.
+  - STOCK; 3 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 7.5 x 4.5 m, height difference 2.3 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 4/5** kit-dsp-btcrys-3ea0feaf78: Large cluster works as strong landmark and light cover Change: Use four stock blue tiberium crystals in stepped cluster
+  - THEIRS; 4 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 9.9 x 9.3 m, height difference 7.3 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 4/5** kit-dsp-btcrys-9090e59894: Large crystal patch; good landmark, minor cover Change: Replace with 4 stock blue tiberium crystals in same elongated layout
+  - THEIRS; 4 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 5.7 x 11.4 m, height difference 11 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 4/5** kit-dsp-btcrys-959cfa4002: Tall cluster gives landmark and partial cover Change: Use 3 stock blue tiberium crystals in loose triangle
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 4.9 x 10 m, height difference 14.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 4/5** kit-dsp-btcrys-9cff30e7c9: Balanced patch; functional for cover and sight break Change: Arrange 4 stock blue tiberium crystals in 8x6m spread
+  - THEIRS; 4 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 8.4 x 6.1 m, height difference 11.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 4/5** kit-dsp-btcrys-dsp-rock2-dsp-rock5-50c8c7774f: Rock cluster with crystals provides cover and landmark Change: Replace crystals with stock tiberium; keep rocks placed touching ground
+  - THEIRS; 1 x dsp_rock5 (4.1x3.6x2.5 m) "A large, dark, textured object resembling a dome or tent, possibly a military st" + 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder." + 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 3.8 x 8.8 m, height difference 5.1 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 4/5** kit-dsp-gtcrys-40a491fdc7: Good desert cluster; useful for light cover Change: Use stock desert cactus cluster
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 6.8 x 6.7 m, height difference 1 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **keep 4/5** kit-dsp-gtcrys-4fa3b723b8: Three-crystal cluster reads as natural patch and good cover
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.4 x 7 m, height difference 0.5 m; seen on 1 map(s), mixed; themes of those maps: snow
+- **keep 4/5** kit-dsp-gtcrys-51e57c6fde: Balanced three-crystal spread gives landmark and cover value
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.5 x 4.9 m, height difference 0.2 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 4/5** kit-dsp-gtcrys-58058eccb4: Three-crystal cluster feels real and provides cover and landmark
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.8 x 7.2 m, height difference 0.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-gtcrys-6f936ba364: Four-piece cluster forms a decent crystal patch and usable cover
+  - THEIRS; 4 x dsp_gtcrys (3.7x3.3x1.3 m); spread 11.9 x 4.3 m, height difference 0.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-gtcrys-7593f90f31: Wide three-crystal spread makes a readable patch and cover spot
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 6.6 x 8.6 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 4/5** kit-dsp-gtcrys-901ab5be1d: Tall spread makes a good small landmark cluster Change: Use 3–4 stock tiberium crystals on varied terrain
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.7 x 9.6 m, height difference 6.8 m; seen on 1 map(s), mixed; themes of those maps: green
+- **keep 4/5** kit-dsp-gtcrys-99b1e3ee6e: Five-crystal cluster makes a clear patch and light cover
+  - THEIRS; 5 x dsp_gtcrys (3.7x3.3x1.3 m); spread 7.6 x 10.6 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 4/5** kit-dsp-gtcrys-d9bd47f683: Good spread for landmark crystal patch Change: Replace with large stock tiberium cluster
+  - THEIRS; 4 x dsp_gtcrys (3.7x3.3x1.3 m); spread 11.1 x 7.9 m, height difference 1.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 4/5** kit-dsp-gtcrys-dc30bbeaf1: Large cluster useful but under-cover placement may float Change: Use stock cluster mix; ensure no ceiling clip
+  - THEIRS; 6 x dsp_gtcrys (3.7x3.3x1.3 m); spread 13.2 x 6.5 m, height difference 1.5 m; seen on 1 map(s), under cover; themes of those maps: green
+- **keep 4/5** kit-dsp-gtcrys-dsp-tibtree2-85c9228fb3: Good small tiberium patch, clear landmark and slight cover
+  - THEIRS; 1 x dsp_tibtree2 (4.8x6.2x5.6 m) + 4 x dsp_gtcrys (3.7x3.3x1.3 m); spread 11.2 x 9.6 m, height difference 0.5 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **keep 4/5** kit-dsp-gtcrys-eead1c0612: Six crystal cluster is convincing and useful for cover
+  - THEIRS; 6 x dsp_gtcrys (3.7x3.3x1.3 m); spread 9.2 x 8.5 m, height difference 0.8 m; seen on 1 map(s), mixed; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree1-dsp-ptree2-289e1b3dde: Mixed tree heights give natural small forest stand
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree1 (10.5x11x30 m); spread 5.1 x 4.6 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree1-dsp-ptree2-70396a0900: Natural mixed tree pair, moderate height offset looks plausible
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree1 (10.5x11x30 m); spread 4.8 x 6.3 m, height difference 2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree1-dsp-ptree2-75d1bcb392: Two varied trees form natural cover and landmark
+  - THEIRS; 1 x dsp_ptree1 (10.5x11x30 m) + 1 x dsp_ptree2 (6.3x6.4x23.6 m); spread 7.2 x 1.8 m, height difference 4.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree1-dsp-ptree2-d42040ce10: Three-tree cluster reads as small forest patch
+  - THEIRS; 2 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree1 (10.5x11x30 m); spread 4 x 5 m, height difference 8.6 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree1-dsp-ptree3-4c04d3230f: Two tall trees give clear cover and landmark
+  - THEIRS; 1 x dsp_ptree3 (11.6x11.2x30 m) + 1 x dsp_ptree1 (10.5x11x30 m); spread 3.3 x 7.1 m, height difference 3.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree1-dsp-ptree4-0dfd8b7ea2: Two varied trees read as natural small stand
+  - THEIRS; 1 x dsp_ptree4 (6.3x7.1x20 m) + 1 x dsp_ptree1 (10.5x11x30 m); spread 6.8 x 3.6 m, height difference 5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree1-dsp-ptree4-ad56aad70b: Close pair of mixed tree sizes gives light forest feel
+  - THEIRS; 1 x dsp_ptree1 (10.5x11x30 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 6.1 x 2.7 m, height difference 0.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree2-c4aa8fb5e7: Three trees in staggered line can form light forest edge
+  - THEIRS; 3 x dsp_ptree2 (6.3x6.4x23.6 m); spread 2.7 x 11.8 m, height difference 1.6 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree2-dsp-ptree3-aad90ad548: Mixed tall and mid tree pair makes believable small grove
+  - THEIRS; 1 x dsp_ptree3 (11.6x11.2x30 m) + 1 x dsp_ptree2 (6.3x6.4x23.6 m); spread 7.5 x 1.4 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree2-dsp-ptree4-6df9ce9d7a: Compact three-tree cluster reads as natural forest edge
+  - THEIRS; 2 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 4.7 x 4.4 m, height difference 9.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree2-dsp-ptree4-f035258024: Three trees in a small copse give gameplay cover
+  - THEIRS; 2 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 4.9 x 12.4 m, height difference 7.7 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-dsp-ptree3-a40f8558d6: Large trees, small copse gives good cover and landmark
+  - THEIRS; 2 x dsp_ptree3 (11.6x11.2x30 m); spread 5.7 x 3.3 m, height difference 2.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 4/5** kit-o-barrl-bio-o-barrl-bio-sid-79701a4be1: Cluster of bio barrels works as cover and detail
+  - THEIRS; 3 x o_barrl_bio (0.6x0.6x1.2 m) + 1 x o_barrl_bio_sid; spread 2 x 1.1 m, height difference 0.3 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **keep 4/5** kit-o-barrl-bio-o-barrl-bio-sid-8c5cffd9bb: Similar useful bio barrel cluster for tunnels
+  - THEIRS; 1 x o_barrl_bio_sid (0.6x0.6x1.2 m) + 3 x o_barrl_bio (0.6x0.6x1.2 m); spread 2 x 1.1 m, height difference 0.3 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **keep 4/5** kit-o-barrl-tox-sid-o-barrl-toxic-826175ad68: Line of toxic barrels gives cover and environmental storytelling
+  - THEIRS; 4 x o_barrl_toxic (0.6x0.6x1.2 m) + 1 x o_barrl_tox_sid (0.6x0.6x1.2 m); spread 0.7 x 7.3 m, height difference 0.3 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **change 3/5** kit-dsp-container-dsp-wall-657a6912e4: Good supply stack idea, extreme vertical mismatch looks unsafe Change: Reduce 9m height gap; align wall with containers for realistic stack
+  - STOCK; 2 x dsp_container (3.3x9.7x3.2 m) + 1 x dsp_wall (2x4.7x2.7 m) "A large, stone sarcophagus with intricate carvings, resting on a pedestal."; spread 2.9 x 1.3 m, height difference 9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-lrcrate-3585d7c97d: Two large crates spaced well give light cover and landmark
+  - STOCK; 2 x dsp_lrcrate (2x2x2 m) "A wooden crate with metal corners and a red symbol, 2x2x2 m."; spread 3.2 x 1.4 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-noddummy-5afe8b68fa: Three in line could give landmark but looks artificial. Change: Stagger or cluster dummies for believable guard post
+  - STOCK; 3 x dsp_noddummy (0.9x1x3.9 m) "A futuristic soldier with a tall antenna, red and black armor, and a square base"; spread 4.8 x 0.1 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-rock1-dsp-rock2-a578430db6: Tight two-rock set, minimal spread but plausible for cover.
+  - STOCK; 1 x dsp_rock1 (3.1x5.9x3.4 m) "A large, textured, triangular rock formation." + 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder."; spread 5.5 x 2.8 m, height difference 0.1 m; seen on 1 map(s), unknown; themes of those maps: unknown
+- **keep 3/5** kit-dsp-rock1-dsp-rock2-aa1666a360: Small linear rock pair, works as light cover and dressing.
+  - STOCK; 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder." + 1 x dsp_rock1 (3.1x5.9x3.4 m) "A large, textured, triangular rock formation."; spread 2 x 6 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **keep 3/5** kit-dsp-rock2-26ae753b82: Pair of boulders forms decent low cover or dressing.
+  - STOCK; 2 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder."; spread 1.6 x 6.2 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **keep 3/5** kit-dsp-rock2-pine-sno-9b5b9a6fee: Single pine with nearby rock reads natural, modest cover.
+  - STOCK; 1 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock2 (4.7x4.6x4.2 m) "A large, dark, textured object resembling a rock or boulder."; spread 5 x 5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-rock3-pine-sno-49b0a35aec: Very tight cluster risks looking artificial. Change: Spread trees slightly further to avoid cramped look
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 4.5 x 3 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-rock3-pine-sno-9ad3cae516: Cluster feels small and forced for its footprint. Change: Increase spacing or add another rock for realism
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 4.5 x 3 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 3/5** kit-dsp-rock3-pine-sno-9fc0c73eb9: Single pine and rock works as minor roadside dressing.
+  - STOCK; 1 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument."; spread 4.5 x 5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 3/5** kit-dsp-rock4-dsp-rock5-6f398812f4: Two rocks side by side, plausible tunnel dressing and infantry cover.
+  - STOCK; 1 x dsp_rock5 (4.1x3.6x2.5 m) "A large, dark, textured object resembling a dome or tent, possibly a military st" + 1 x dsp_rock4 (4.1x3.6x2.5 m) "A large, rugged, earthy-colored rock formation."; spread 0.2 x 7.7 m, height difference 0.5 m; seen on 1 map(s), tunnel or underground; themes of those maps: desert
+- **change 3/5** kit-dsp-rock4-pine-sno-4cdfca7589: Single tree and rock feels sparse, weak as landmark. Change: Add another tree or widen spacing for better forest feel
+  - STOCK; 1 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock4 (4.1x3.6x2.5 m) "A large, rugged, earthy-colored rock formation."; spread 2 x 6 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-rock4-pine-sno-ecd43be383: Too sparse for believable forest or landmark. Change: Add at least one more tree or rock for better realism and cover.
+  - STOCK; 1 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt" + 1 x dsp_rock4 (4.1x3.6x2.5 m) "A large, rugged, earthy-colored rock formation."; spread 2 x 6 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 3/5** kit-dsp-sandbags-67eb22caa1: Functional small cover, plausible as light barricade.
+  - STOCK; 2 x dsp_sandbags (0.9x2.3x1 m) "A stone wall with a triangular top, resembling a fortification."; spread 1.7 x 0.6 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 3/5** kit-dsp-stealwall-4e5b130e8d: Could work as base dressing if oriented correctly. Change: Align walls to form clear barrier; current scatter reads weak.
+  - STOCK; 3 x dsp_stealwall (0.4x1.6x0.3 m) "A curved, stone-like structure with a grid pattern, resembling a bridge or barri"; spread 6.6 x 4.7 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-tibtree2-dsp-tibtreesm-011c17c3ac: Small tiberium stand; plausible patch and visual cue for gameplay.
+  - STOCK; 1 x dsp_tibtree2 (4.8x6.2x5.6 m) "A wooden, rustic, weathered structure with a pointed roof and a small door, rese" + 1 x dsp_tibtreesm (0.6x0.9x0.7 m) "A weathered wooden post with moss, accompanied by a bare branch."; spread 1.7 x 2.3 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **keep 3/5** kit-dsp-wall-fb20dfd8b8: Three aligned walls can decorate tunnels as cover or divider
+  - STOCK; 3 x dsp_wall (2x4.7x2.7 m) "A large, stone sarcophagus with intricate carvings, resting on a pedestal."; spread 6.6 x 0.3 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: green
+- **change 3/5** kit-pine-sno-18b8650cf5: Two trees in line are too tight; minor adjustment improves realism. Change: Spread trees slightly for a natural look
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 3.8 x 0 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-pine-sno-4406d30111: Two-tree patch usable if spaced to look organic. Change: Offset trees slightly for natural spacing
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 2.9 x 2.9 m, height difference 0.4 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-pine-sno-46eaf2f353: Linear two-tree setup looks artificial; minor offset helps realism. Change: Stagger trees rather than perfect line
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 7.6 x 2 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-pine-sno-76b7dfddf1: Two trees in a line with big gap look artificial Change: Increase spacing or add third tree for natural look
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 7.5 x 0.5 m, height difference 2.7 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-pine-sno-8bf6ce7b60: Small cluster works but feels too tight for realism Change: Space trees slightly more for natural look
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 3 x 3.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-pine-sno-9bfdddc6f2: Linear placement with two trees looks man-made, reduces realism Change: Angle or stagger trees to avoid straight unnatural line
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 7.5 x 0.5 m, height difference 2.7 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 3/5** kit-pine-sno-a0f35c6361: Small tree pair, offers light cover and landmark use.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 3 x 3.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 3/5** kit-pine-sno-bd2e7a7ff0: Two trees in a line give light cover, realistic roadside use.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 7.6 x 2 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-btcrys-106ccca8af: Tall uneven spread could serve as crystal patch landmark Change: Replace dsp_btcrys with stock blue tiberium crystals
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 7.1 x 2.5 m, height difference 9.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-btcrys-2220f9bed6: Moderate cluster, offers light cover and visual interest Change: Use stock blue tiberium crystals in similar 2-piece layout
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 6 x 4.3 m, height difference 5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-btcrys-2384b86220: Linear cluster suits frozen field as resource patch Change: Replace with three stock blue tiberium crystals in row
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 5.7 x 1.1 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-btcrys-2458432638: Compact arrangement plausible as crystal growth Change: Swap to three stock blue tiberium crystals in compact triangle
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 3.4 x 5.8 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-btcrys-37dd5a9bc6: Small cluster adds minor cover and landmark Change: Two standard blue tiberium crystals aligned similarly
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 2.6 x 6.5 m, height difference 0.5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-btcrys-670d5fb270: Larger cluster fits tunnel tiberium deposit Change: Use 3-4 stock blue tiberium crystals spread in cluster
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 7.8 x 7.4 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **change 3/5** kit-dsp-btcrys-72ed493615: Elongated cluster could be a surface tiberium line Change: Arrange 3 stock blue tiberium crystals along 13 m patch
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 4.6 x 13.3 m, height difference 1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-btcrys-7a751c6bcc: Small outdoor cluster is plausible and safe Change: Cluster 3 stock blue tiberium crystals with minor offset
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 5.7 x 6.4 m, height difference 0.7 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-btcrys-87aff96348: Reads as small crystal pair; low gameplay cover Change: Use stock blue tiberium crystals in similar 2-piece spread
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 6.9 x 3.1 m, height difference 3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-btcrys-cf3d51190e: Reads as tiberium patch; needs stock crystal models Change: Replace with stock blue tiberium crystal clusters
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 5.7 x 4 m, height difference 0 m; seen on 1 map(s), mixed; themes of those maps: snow
+- **change 3/5** kit-dsp-btcrys-dbf3a884fe: Good patch idea; must use standard tiberium assets Change: Swap to stock blue tiberium crystals; ensure ground contact
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 3.7 x 6.5 m, height difference 1.8 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-btcrys-fd81cf6911: Linear crystal strip feels artificial; stock swap fixes Change: Use stock crystal cluster and break the line into a scatter
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 1 x 10.5 m, height difference 2.8 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-btcrys-fec50490c0: Reads as a tiberium patch; needs stock crystals Change: Replace with stock blue tiberium crystal clusters
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 3.4 x 14.3 m, height difference 1.5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-045d4ec016: Nice spread for cover but uses non-stock objects Change: Use five stock cacti mixed with shrubs
+  - THEIRS; 5 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 12.9 x 11.1 m, height difference 2.6 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-1a02af514e: Five spread cacti can hint at a desert patch but need stock swap Change: Replace with stock small cactus cluster or desert shrub group
+  - THEIRS; 5 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 10.4 x 7.3 m, height difference 0.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-1fd78df076: Three cacti give minor cover; replace for stock use Change: Use stock small cactus or dry bush cluster
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 6.3 x 8.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-253ead9190: Placement suits desert maps but needs stock asset substitution Change: Swap with stock desert cacti or scrub patches
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 5.3 x 5.4 m, height difference 1.1 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 3/5** kit-dsp-gtcrys-28d0c8959b: Sparse but usable as minor desert dressing if swapped to stock Change: Replace with stock desert cacti group
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 4.8 x 4.1 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 3/5** kit-dsp-gtcrys-331ebed9ae: Better spread; could give light cover Change: Replace with stock desert vegetation cluster
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 5.3 x 4.8 m, height difference 0.8 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-476bfa46ff: Usable cluster but relies on non-stock object Change: Swap to stock desert cacti or rocks
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 4.6 x 5.8 m, height difference 0.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-4a4b81db5f: Flat pair is believable but sparse for landmark use Change: Add a third crystal or small rock for realism
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 1.2 x 3 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-gtcrys-4cf91f1c56: Long thin layout looks placed, not natural Change: Cluster tighter; 6.5m linear spread feels artificial
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 6.5 x 1.4 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-55cbfdfd77: Pair is plausible but lacks visual interest or strong cover Change: Rotate or stagger crystals to avoid straight-line feel
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.6 x 3 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **keep 3/5** kit-dsp-gtcrys-691a10abf3: Three-crystal group gives decent landmark and cover
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.2 x 8.3 m, height difference 0.5 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **keep 3/5** kit-dsp-gtcrys-73e024bdb0: Linear three-crystal kit gives some cover and landmark utility
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 7 x 1.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-gtcrys-77027b7c6f: Reads as a small crystal patch; usable landmark Change: Use stock tiberium crystal clusters in a natural triangle arrangement
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 3.3 x 3.7 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-gtcrys-7c3938ef29: Small uneven crystal pair, minor cover value Change: Replace with two stock crystal props slightly staggered
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 2.8 x 5.5 m, height difference 0.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-819776304b: Natural spacing gives small patch feeling for cover Change: Use 2–3 stock tiberium crystals in slight cluster
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.8 x 3 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-8439c8ca31: Uneven height line could work if grouped better Change: Cluster with three stock crystals in a shallow arc
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 0.8 x 7.9 m, height difference 0.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-90713d3baa: Reads as crystal patch, decent spacing, minor gameplay cover Change: Use stock small crystal clumps and scatter them wider
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 12.8 x 4 m, height difference 0.8 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-gtcrys-972efcff28: Small snow crystal patch, safe placement, light cover
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5 x 5.3 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-gtcrys-9c116b8465: Two-crystal desert patch plausible but sparse for gameplay Change: Use stock desert crystal models with small spread
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 6.3 x 4.5 m, height difference 0.6 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 3/5** kit-dsp-gtcrys-9eefcda684: Linear spread can guide movement but needs stock objects Change: Swap for 3 stock crystals in staggered line
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 7.4 x 2.4 m, height difference 0.9 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-9fd6c2161c: Cluster is plausible crystal patch; gives cover and landmark value Change: Use stock tiberium crystal clusters in similar 4-piece loose grouping
+  - THEIRS; 4 x dsp_gtcrys (3.7x3.3x1.3 m); spread 7.8 x 5.8 m, height difference 0.6 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-gtcrys-a344b5e8df: Wide flat group gives some landmark use but little cover Change: Swap to 4-stock crystals in wide rectangular spread
+  - THEIRS; 4 x dsp_gtcrys (3.7x3.3x1.3 m); spread 7.5 x 11.2 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-a61a150227: Triangle crystal cluster is believable and offers light cover Change: Use 3-stock crystals in triangular cluster
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 7.1 x 5.7 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 3/5** kit-dsp-gtcrys-ac16516873: Moderate spread works as resource patch but needs stock swap Change: Replace with 3-stock crystal patch with irregular spacing
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 7.5 x 6.7 m, height difference 0 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-c7acf57117: Works as tunnel landmark if stock crystals used Change: Substitute three stock snow crystal props for this cluster
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 7.2 x 5.4 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **change 3/5** kit-dsp-gtcrys-ce0e299571: Large flat spread can serve as landmark if replaced with stock props Change: Use three stock crystal clusters in a loose triangle formation
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 10.6 x 7.8 m, height difference 0.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-c7acf57117: Three crystals could mark tunnel hazard Change: Use snow tiberium cluster kit of 3-4 rocks
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 7.2 x 5.4 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **change 3/5** kit-dsp-gtcrys-ce0e299571: Three crystal spread can add cover Change: Use larger clustered tiberium stock kit
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 10.6 x 7.8 m, height difference 0.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-d4a233de5c: Reads as small crystal patch; low height variation is fine Change: Use stock tiberium crystal clusters
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.6 x 7.5 m, height difference 0.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-gtcrys-e76b39c999: Four crystal cluster reads as small tiberium patch
+  - THEIRS; 4 x dsp_gtcrys (3.7x3.3x1.3 m); spread 6.4 x 6.7 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-f09b83faaf: Decent crystal patch but height difference may look floaty Change: Use stock tiberium crystal clusters, ensure uneven height fits terrain
+  - THEIRS; 5 x dsp_gtcrys (3.7x3.3x1.3 m); spread 11.8 x 7.8 m, height difference 4 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-fae10f508e: Smaller crystal trio, gives cover and landmark use Change: Replace with standard small tiberium cluster
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.1 x 7.1 m, height difference 0.8 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-gtcrys-fdeb5ac623: Flat crystal group suits desert tiberium field Change: Swap to stock desert tiberium crystals
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 9.1 x 9.2 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 3/5** kit-dsp-ptree1-4a1a4e54f8: Two huge trees too tight; spacing looks unnatural Change: Use stock tall tree pair spaced naturally
+  - THEIRS; 2 x dsp_ptree1 (10.5x11x30 m); spread 5.3 x 0.2 m, height difference 4.3 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 3/5** kit-dsp-ptree1-dsp-ptree2-ee01d6c1cc: Pair too tight, feels artificial Change: Increase spacing or add a third tree for realism
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree1 (10.5x11x30 m); spread 2.3 x 6 m, height difference 1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-ptree1-dsp-ptree3-d62713e4d8: Very narrow spacing breaks natural look Change: Spread trees wider to appear natural
+  - THEIRS; 1 x dsp_ptree1 (10.5x11x30 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 4 x 2.1 m, height difference 4.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-ptree1-dsp-ptree4-08dde824b2: Sparse pair feels planted, not natural Change: Add a third tree or more spread for realism
+  - THEIRS; 1 x dsp_ptree1 (10.5x11x30 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 2.1 x 6.9 m, height difference 1.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-ptree2-41746ac040: Two mid trees with small distance read as woodland edge
+  - THEIRS; 2 x dsp_ptree2 (6.3x6.4x23.6 m); spread 4.1 x 6.3 m, height difference 2.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-ptree2-dsp-ptree3-c68bcc22c2: Compact two-tree cluster is plausible and safe
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 4.4 x 5 m, height difference 3.6 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-ptree2-dsp-ptree3-d9094e7fe0: Small two-tree set gives minor cover and landmark
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 4.5 x 5.1 m, height difference 4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-ptree2-dsp-ptree3-e7c92225ad: Tight pair of trees reads naturally as a mini grove
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 2.8 x 5.9 m, height difference 4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-ptree2-dsp-ptree4-313bf3a52d: Three-tree cluster okay but very tall height gap looks odd Change: Spread trees slightly to avoid artificial alignment
+  - THEIRS; 2 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 9.6 x 4.8 m, height difference 17.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-ptree2-dsp-ptree4-760f9ee605: Two trees of mixed height form a believable forest edge
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 6.4 x 3.6 m, height difference 3.5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-ptree2-dsp-ptree4-907d1e30df: Two trees, reads as thin cover only Change: Use 3-4 trees for a fuller copse; current pair is sparse
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 5.9 x 1.9 m, height difference 0.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-ptree2-dsp-ptree4-cfbeccf76f: Moderate spread, could aid cover Change: Add 1-2 trees for believable cluster
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 5.8 x 4.2 m, height difference 4.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-ptree2-dsp-ptree4-fedcb08745: Pair is plausible but thin cover Change: Make spacing wider or add third tree
+  - THEIRS; 1 x dsp_ptree4 (6.3x7.1x20 m) + 1 x dsp_ptree2 (6.3x6.4x23.6 m); spread 4.4 x 2.6 m, height difference 0.5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-ptree3-dsp-ptree4-b1f44f4a5b: Better spacing but still light for forest use Change: Add extra stock tree for thicker cluster
+  - THEIRS; 1 x dsp_ptree4 (6.3x7.1x20 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 5.5 x 4.9 m, height difference 2.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-dsp-ptree3-dsp-ptree4-b39be4d360: Three-tree cluster gives minimal forest feel, usable as filler
+  - THEIRS; 2 x dsp_ptree4 (6.3x7.1x20 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 5 x 9.4 m, height difference 1.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 3/5** kit-dsp-ptree4-9509970939: Two trees give light cover; spread seems narrow Change: Replace with two standard tall pine trees spaced realistically
+  - THEIRS; 2 x dsp_ptree4 (6.3x7.1x20 m); spread 6 x 2.2 m, height difference 5.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **keep 3/5** kit-o-barrl-tox-sid-o-barrl-toxic-a714d4355a: Small toxic barrel set adds indoor dressing
+  - THEIRS; 2 x o_barrl_toxic (0.6x0.6x1.2 m) + 1 x o_barrl_tox_sid (0.6x0.6x1.2 m); spread 0.6 x 1.8 m, height difference 0.3 m; seen on 1 map(s), indoors; themes of those maps: snow
+- **change 3/5** kit-o-barrl-tox-sid-o-barrl-toxic-af4ac8e254: Clustered toxic barrels work as dressing and minor cover in tunnels Change: Use stock toxic barrel props in a tighter cluster; 7m line is too stretched
+  - THEIRS; 1 x o_barrl_tox_sid (0.6x0.6x1.2 m) + 4 x o_barrl_toxic (0.6x0.6x1.2 m); spread 0.7 x 7.3 m, height difference 0.3 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **change 3/5** kit-o-barrl-tox-sid-o-barrl-toxic-b6a445b761: Small toxic barrel cluster is plausible and safe for indoor clutter Change: Swap to stock toxic barrels; consider 3-4 barrels for a fuller corner cluster
+  - THEIRS; 1 x o_barrl_tox_sid (0.6x0.6x1.2 m) + 2 x o_barrl_toxic (0.6x0.6x1.2 m); spread 0.6 x 1.8 m, height difference 0.3 m; seen on 1 map(s), indoors; themes of those maps: snow
+- **change 3/5** kit-o-barrl-tox-sid-o-barrl-toxic-c2d05a515e: Duplicate of previous small toxic barrel corner cluster Change: Replace with nearest stock toxic barrels; cluster for visual interest
+  - THEIRS; 1 x o_barrl_tox_sid (0.6x0.6x1.2 m) + 2 x o_barrl_toxic (0.6x0.6x1.2 m); spread 0.6 x 1.8 m, height difference 0.3 m; seen on 1 map(s), indoors; themes of those maps: snow
+- **change 3/5** kit-o-barrl-tox-sid-o-barrl-toxic-f9144a38ff: Long line of toxic barrels less plausible; better as clustered hazard Change: Use stock barrel kit; shorten spread for compact realism
+  - THEIRS; 1 x o_barrl_tox_sid (0.6x0.6x1.2 m) + 4 x o_barrl_toxic (0.6x0.6x1.2 m); spread 0.7 x 7.3 m, height difference 0.3 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **ignore 2/5** kit-dsp-gdidummy-2023cf202a: Two flag dummies add little cover or gameplay value
+  - STOCK; 2 x dsp_gdidummy (0.9x1x3.9 m) "A tall, narrow structure with a square base and a pointed top, resembling a flag"; spread 2.1 x 2 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 2/5** kit-dsp-f-tank-dsp-l-tank-cccb0995cf: Twin tanks could work if not separated by extreme vertical gap Change: Lower second tank to remove 90m vertical offset; align tanks level for gameplay safety
+  - STOCK; 1 x dsp_l-tank (1.6x2.1x1.9 m) "A futuristic, angular structure with a dome and a ladder leading up to it." + 1 x dsp_f-tank (1.6x2.1x1.9 m) "A futuristic, angular structure with a dome and a ladder leading up to it."; spread 2.6 x 6.2 m, height difference 90.3 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 2/5** kit-dsp-gdidummy-e02ed3c633: Two flagpoles together lack gameplay or cover Change: Add sandbags or crates for context; flagpoles alone seem bare
+  - STOCK; 2 x dsp_gdidummy (0.9x1x3.9 m) "A tall, narrow structure with a square base and a pointed top, resembling a flag"; spread 1.9 x 1.9 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 2/5** kit-dsp-lrcrate-26326e408b: Two crates stacked straight seem unsafe and dull Change: Offset crates for realistic stacking; avoid perfect vertical stack
+  - STOCK; 2 x dsp_lrcrate (2x2x2 m) "A wooden crate with metal corners and a red symbol, 2x2x2 m."; spread 0 x 0 m, height difference 2 m; seen on 1 map(s), tunnel or underground; themes of those maps: desert
+- **change 2/5** kit-dsp-mrcrate-930057815f: Two small crates slightly offset are weak for gameplay Change: Add a third crate or barrel for stronger landmark and cover
+  - STOCK; 2 x dsp_mrcrate (1.5x1.5x1.5 m) "Wooden crate with metal corners and red symbols, 1.5m x 1.5m x 1.5m."; spread 1.6 x 0.6 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: city
+- **ignore 2/5** kit-dsp-noddummy-01c728b85b: Two dummies feel decorative only; weak gameplay value.
+  - STOCK; 2 x dsp_noddummy (0.9x1x3.9 m) "A futuristic soldier with a tall antenna, red and black armor, and a square base"; spread 0 x 1.1 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: city
+- **change 2/5** kit-dsp-rock1-dsp-rock3-459f1ac9c2: Tiny two-rock kit looks sparse; adjust for gameplay cover. Change: Increase spacing or add a third rock for better readability.
+  - STOCK; 1 x dsp_rock3 (2.8x2.3x3.4 m) "A large, dark, textured stone structure resembling a boulder or monument." + 1 x dsp_rock1 (3.1x5.9x3.4 m) "A large, textured, triangular rock formation."; spread 0 x 5.5 m, height difference 0.1 m; seen on 1 map(s), tunnel or underground; themes of those maps: desert
+- **change 2/5** kit-dsp-sandbags-986ead24d7: Too tight, offers little cover or landmark value. Change: Spread pieces wider or add more sandbags for meaningful cover.
+  - STOCK; 2 x dsp_sandbags (0.9x2.3x1 m) "A stone wall with a triangular top, resembling a fortification."; spread 1.4 x 0.2 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 2/5** kit-dsp-wall-3bf1a5d106: Three walls in line lack context; needs purpose as cover Change: Rotate walls to form a continuous barricade or partial cover
+  - STOCK; 3 x dsp_wall (2x4.7x2.7 m) "A large, stone sarcophagus with intricate carvings, resting on a pedestal."; spread 0 x 4.7 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-wall-7a5b4c4e16: Parallel wall layout could be weak cover without context Change: Add debris or vegetation to make it a real barrier
+  - STOCK; 2 x dsp_wall (2x4.7x2.7 m) "A large, stone sarcophagus with intricate carvings, resting on a pedestal."; spread 4.6 x 0 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-wall-ca607fb7c8: Volcanic theme is niche; layout is bare Change: Position to face likely combat approach and add scenic rubble
+  - STOCK; 2 x dsp_wall (2x4.7x2.7 m) "A large, stone sarcophagus with intricate carvings, resting on a pedestal."; spread 4.3 x 0 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: volcanic
+- **ignore 2/5** kit-pine-sno-226203bf4a: Two trees almost stacked; looks artificial and gives minimal cover.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 1.5 x 1 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **ignore 2/5** kit-pine-sno-39c9be4929: Two trees too close; poor visual and gameplay value.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 1.5 x 1 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **ignore 2/5** kit-pine-sno-50e956b02d: Trees are too close together to add cover or landmark use
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 2 x 4.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **ignore 2/5** kit-pine-sno-7972e209c3: Identical to another small two-tree kit; limited gameplay value
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 2 x 4.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 2/5** kit-pine-sno-f6e12ac404: Tight pair feels unnatural, minor cover only. Change: Increase spacing or add a third tree for realism
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 2.9 x 2.9 m, height difference 0.4 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **change 2/5** kit-dsp-btcrys-0e51e5a7fb: Good idea for crystal patch, but height is unrealistic. Change: Use stock blue tiberium crystals or small crystal clusters
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 8.3 x 4.8 m, height difference 8.4 m; seen on 1 map(s), mixed; themes of those maps: green
+- **ignore 2/5** kit-dsp-btcrys-2308681835: Thin line, little cover, awkward spacing
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 0.1 x 7.3 m, height difference 1.2 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 2/5** kit-dsp-btcrys-3bcf1cacc2: Tunnel placement works as resource flair but low cover Change: Replace with three stock blue tiberium crystals spaced for tunnel
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 3.3 x 9.2 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **change 2/5** kit-dsp-btcrys-6687ad24c3: Tiny cluster, plausible as tunnel tiberium patch Change: Replace with small stock blue tiberium crystal cluster
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 0.8 x 4.8 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **change 2/5** kit-dsp-btcrys-720b893c3d: Height jump 6 m suggests slope placement, needs stock crystals Change: Use 3 stock blue tiberium crystals with 6 m spacing
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 6.1 x 8.8 m, height difference 6 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-btcrys-8033b09f28: 7 m height spread risky, check slope for float Change: Spread 3 stock blue tiberium crystals over slope
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 9.1 x 4.3 m, height difference 7.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-btcrys-86348649ac: Huge height span 20 m needs slope-safe placement Change: Use 5-6 stock blue tiberium crystals staggered across slope
+  - THEIRS; 6 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 9.1 x 13.4 m, height difference 19.9 m; seen on 1 map(s), mixed; themes of those maps: green
+- **ignore 2/5** kit-dsp-btcrys-9339c7210a: Tiny steep pair; unlikely to give cover or read well
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 2.8 x 2 m, height difference 6.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-btcrys-a9aeed59c8: Flat pair gives poor gameplay value and weak visual interest
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 4.9 x 1.8 m, height difference 0.5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-btcrys-cf004098f7: Small vertical pair; limited cover and odd height
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 3.7 x 0.9 m, height difference 5.5 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 2/5** kit-dsp-btcrys-d3f87d8b96: Too few crystals; feels sparse and unsafe without stock swap Change: Use stock crystals; space them naturally
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 1.2 x 5.3 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **change 2/5** kit-dsp-btcrys-fddec0c127: Tiny patch of two crystals gives low gameplay value Change: Replace with small stock tiberium cluster
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 1.8 x 3.9 m, height difference 1.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-03684e150f: Sparse cluster, gameplay light, needs stock plants Change: Use small stock cacti or desert shrubs
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 7.6 x 6.8 m, height difference 1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-132511b5c7: Compact cluster, could give light cover Change: Swap for three stock cacti or shrubs
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 6.2 x 6.8 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-gtcrys-1553be997e: Two tiny cacti feel sparse and add little cover
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 4.3 x 4.6 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-gtcrys-23c9125603: Two cacti far apart add almost no cover or landmarking
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 2 x 7.3 m, height difference 1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-gtcrys-26bd22bbc8: Two cacti on small spread give little gameplay benefit
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 3.1 x 5.2 m, height difference 0.7 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-2ef76a3c59: Sparse cacti; plausible but weak as landmark Change: Replace with stock small cacti or desert shrubs
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 7.3 x 0.8 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-410de27364: Cacti under cover feel off but idea of small cluster is fine Change: Replace with desert shrubs or rocks to fit green under-cover use
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 3.7 x 10 m, height difference 0.8 m; seen on 1 map(s), under cover; themes of those maps: green
+- **ignore 2/5** kit-dsp-gtcrys-4133eb2e4c: Steep height difference makes pair look unnatural and unsafe to place
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 2.3 x 3.5 m, height difference 6.8 m; seen on 1 map(s), mixed; themes of those maps: green
+- **ignore 2/5** kit-dsp-gtcrys-568070ea64: Two crystals in a line feel artificial and sparse
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 6.4 x 1 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-63652bfe19: Small pair, minimal cover, reads as tiny crystal patch Change: Use stock tiberium crystal clusters instead of THEIRS objects
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 0.3 x 5.6 m, height difference 0.5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-6b7f422e33: Two close crystals, minor landmark value Change: Replace with 3-crystal cluster for better gameplay cover
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.3 x 3.7 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-6c59171bae: Flat pair in snow, low landmark quality Change: Use three-stock crystal cluster to improve visual and cover
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 2.5 x 5.7 m, height difference 0 m; seen on 1 map(s), mixed; themes of those maps: snow
+- **ignore 2/5** kit-dsp-gtcrys-7d5b102bb7: Two crystals in a straight line look artificial
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.7 x 0 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-gtcrys-81aae494e9: Long thin line feels hand placed and unsafe
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 1.2 x 7.6 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-gtcrys-842da29166: Two crystals in a near-line read as artificial
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 6.5 x 0.3 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-967992a479: Tall height difference seems unsafe for vehicles Change: Replace with 3 stock crystal rocks on uneven heights
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.5 x 6.2 m, height difference 2.5 m; seen on 1 map(s), mixed; themes of those maps: green
+- **ignore 2/5** kit-dsp-gtcrys-9db604235b: Two crystals in narrow line offer little gameplay value
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 1.5 x 5.9 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-a06a3a202a: Sparse pair offers minimal gameplay and reads weak as natural patch Change: Replace with 2-stock crystals in linear alignment
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 2.2 x 6 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-b1f0cd885a: Small pair is weak landmark and gives limited gameplay cover Change: Use 2-stock crystal pair with slight offset for realism
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.5 x 4.5 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-b6303efbc5: Very narrow pair is low impact for landmark or cover Change: Swap to 2-stock crystals in thin linear pattern
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 1.5 x 7.8 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-ba488c687a: Sparse crystals give little gameplay or cover Change: Use stock desert tiberium crystals arranged in a small cluster
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.7 x 2.9 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 2/5** kit-dsp-gtcrys-c8128c8a0a: Wide spread but minimal gameplay impact Change: Replace with two stock crystal clumps spaced wider
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.3 x 6.7 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-cbf948c2d6: Tiny patch unlikely to be noticed Change: Switch to pair of stock desert crystal objects for patch effect
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 3.1 x 4.8 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 2/5** kit-dsp-gtcrys-b8e5d11c8d: Too small, needs proper crystal patch Change: Replace with small tiberium crystal patch using stock crystal clusters (disputed)
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 2.4 x 2.8 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-b8e5d11c8d: Pair of crystals plausible but sparse Change: Replace with small tiberium rock cluster stock kit
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 2.4 x 2.8 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-ba488c687a: Wide pair offers little cover Change: Use desert rock+tiberium patch stock kit
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.7 x 2.9 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 2/5** kit-dsp-gtcrys-c8128c8a0a: Spread pair lacks stacking interest Change: Replace with green tiberium cluster kit
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.3 x 6.7 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-cbf948c2d6: Two spread crystals give minimal gameplay use Change: Use desert tiberium patch kit with 2-3 rocks
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 3.1 x 4.8 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **change 2/5** kit-dsp-gtcrys-d4385c214c: Height difference may read as unstable stack Change: Adjust to stock 2-piece tiberium cluster
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 3.6 x 3 m, height difference 1.4 m; seen on 1 map(s), mixed; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-cc9a6de2ef: Tall vertical spread may obstruct tunnel movement; needs grounded layout Change: Reduce vertical offset; arrange crystals closer to floor for safe tunnel placement
+  - THEIRS; 6 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.1 x 4.3 m, height difference 4.6 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **ignore 2/5** kit-dsp-gtcrys-d4ac5183ff: Sharp 4.2 m height gap unsafe for vehicles (disputed)
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.4 x 4.4 m, height difference 4.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-gtcrys-da350fece8: Tiny 2-crystal set gives little gameplay value
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 6.9 x 3.7 m, height difference 0.7 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-dsp-tibtree2-7cc82a5c36: Single tree and crystal plausible but too sparse for gameplay Change: Replace with STOCK tiberium tree and crystal cluster nearby
+  - THEIRS; 1 x dsp_gtcrys (3.7x3.3x1.3 m) + 1 x dsp_tibtree2 (4.8x6.2x5.6 m); spread 1.7 x 5.9 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-dsp-tibtree2-a2d697dbe6: Sparse pair gives little cover or landmark value Change: Cluster crystals closer or add more for clear patch
+  - THEIRS; 1 x dsp_gtcrys (3.7x3.3x1.3 m) + 1 x dsp_tibtree2 (4.8x6.2x5.6 m); spread 4.7 x 1.5 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-ee1798f975: Three crystals give slight cover but look scattered Change: Tighten cluster to look like a convincing patch
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m); spread 6 x 7 m, height difference 0.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-gtcrys-o-barrl-bio-o-barrl-bio-sid-c4d1de50e3: Crystal cluster plausible; barrels on top need repositioning Change: Move barrels to ground; replace with stock tiberium crystals and standard barrels
+  - THEIRS; 6 x dsp_gtcrys (3.7x3.3x1.3 m) + 1 x o_barrl_bio_sid + 3 x o_barrl_bio (0.6x0.6x1.2 m); spread 5.6 x 7.2 m, height difference 6.3 m; seen on 1 map(s), mixed; themes of those maps: snow
+- **change 2/5** kit-dsp-ptree1-dsp-ptree2-5fbac183d2: Two tall trees alone look sparse and may float Change: Space trees wider or add ground clutter to avoid floating look
+  - THEIRS; 1 x dsp_ptree1 (10.5x11x30 m) + 1 x dsp_ptree2 (6.3x6.4x23.6 m); spread 4.8 x 3.5 m, height difference 9.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-ptree1-fd50a4482f: Two identical large trees very close looks unnatural Change: Offset trees further apart for realistic spacing
+  - THEIRS; 2 x dsp_ptree1 (10.5x11x30 m); spread 0.1 x 6.2 m, height difference 3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-ptree2-490ea3ac0b: Extreme 11m height difference feels off for paired trees Change: Reduce large height gap or add third tree for realism
+  - THEIRS; 2 x dsp_ptree2 (6.3x6.4x23.6 m); spread 6.8 x 3.4 m, height difference 11.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-ptree2-dsp-ptree3-b1e4eb07f6: Two trees on narrow line look sparse and artificial Change: Add 1-2 more trees for believable cluster
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 7.6 x 0.1 m, height difference 2.5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-ptree2-dsp-ptree4-83e361b897: Very narrow pair looks placed, lacks forest depth Change: Widen spacing or add a third tree for realism
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 5.3 x 0.1 m, height difference 3.8 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-ptree2-dsp-ptree4-9a2d953846: Tiny spread, reads as random tree pair
+  - THEIRS; 1 x dsp_ptree4 (6.3x7.1x20 m) + 1 x dsp_ptree2 (6.3x6.4x23.6 m); spread 2.9 x 1 m, height difference 7.2 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-ptree2-dsp-ptree4-c6b16a5665: Narrow, unlikely natural tree layout
+  - THEIRS; 1 x dsp_ptree2 (6.3x6.4x23.6 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 0.9 x 6.3 m, height difference 1.5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-dsp-ptree2-f44c7611a2: Two identical trees, weak landmark or cover
+  - THEIRS; 2 x dsp_ptree2 (6.3x6.4x23.6 m); spread 4.6 x 3.5 m, height difference 5 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-ptree3-b82f59923d: Sparse tree trio, weak landmark, limited cover Change: Use standard small tree cluster stock kit; 3 trees alone feel sparse
+  - THEIRS; 3 x dsp_ptree3 (11.6x11.2x30 m); spread 13.2 x 4.5 m, height difference 6.4 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-ptree3-dsp-ptree4-415b12c351: Two-tree kit offers minimal landmarking or cover Change: Replace with 3-4 tree stock cluster for better density
+  - THEIRS; 1 x dsp_ptree3 (11.6x11.2x30 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 5.3 x 2.3 m, height difference 2.9 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-ptree3-dsp-ptree4-4d9551d49c: Low variation and sparse spacing reduce gameplay value Change: Use stock mixed tree cluster; add at least one more tree
+  - THEIRS; 1 x dsp_ptree4 (6.3x7.1x20 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 5.2 x 4 m, height difference 1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **change 2/5** kit-dsp-ptree3-dsp-ptree4-9b69d29c76: Two-tree kit looks incidental, little gameplay impact Change: Convert to small stock forest patch for realism
+  - THEIRS; 1 x dsp_ptree4 (6.3x7.1x20 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 1.9 x 7.4 m, height difference 1.8 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-o-barrl-ful-sid-7cdd631129: Only two fuel barrels; minimal impact
+  - THEIRS; 2 x o_barrl_ful_sid (0.6x0.6x1.2 m); spread 0.6 x 0.8 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **ignore 2/5** kit-o-barrl-ful-sid-7f1beb8bb4: Duplicate two-barrel kit; too plain
+  - THEIRS; 2 x o_barrl_ful_sid (0.6x0.6x1.2 m); spread 0.6 x 0.8 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **ignore 2/5** kit-o-barrl-ful-sid-9e9f91d138: Very small cluster; little gameplay value
+  - THEIRS; 2 x o_barrl_ful_sid (0.6x0.6x1.2 m); spread 0.6 x 0.8 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **ignore 2/5** kit-pine-grn-3bd7321948: Two identical pines in exact overlap looks unnatural and low gameplay value
+  - THEIRS; 2 x pine_grn (17.1x17.6x24 m); spread 0 x 0 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 2/5** kit-pine-grn-49db8c7d3e: Duplicate of two overlapping pines; lacks variation or cover value
+  - THEIRS; 2 x pine_grn (17.1x17.6x24 m); spread 0 x 0 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-gdidummy-3baa76e34f: Three flags in a line give no cover, weak visual interest
+  - STOCK; 3 x dsp_gdidummy (0.9x1x3.9 m) "A tall, narrow structure with a square base and a pointed top, resembling a flag"; spread 4.2 x 0 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: green
+- **ignore 1/5** kit-dsp-gdidummy-b7dfd646bf: Flags duplicated without functional or decorative impact
+  - STOCK; 2 x dsp_gdidummy (0.9x1x3.9 m) "A tall, narrow structure with a square base and a pointed top, resembling a flag"; spread 2.1 x 2 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **ignore 1/5** kit-dsp-gdidummy-594d7c3b8d: Two flag dummies underground give no cover or meaningful landmark
+  - STOCK; 2 x dsp_gdidummy (0.9x1x3.9 m) "A tall, narrow structure with a square base and a pointed top, resembling a flag"; spread 1.9 x 1.9 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **ignore 1/5** kit-dsp-mrcrate-35bf605a37: Two small crates in a line add little gameplay or realism
+  - STOCK; 2 x dsp_mrcrate (1.5x1.5x1.5 m) "Wooden crate with metal corners and red symbols, 1.5m x 1.5m x 1.5m."; spread 1.5 x 0 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: green
+- **ignore 1/5** kit-dsp-mrcrate-53f6cb7ebb: Sparse small crate pairing gives minimal value outdoors
+  - STOCK; 2 x dsp_mrcrate (1.5x1.5x1.5 m) "Wooden crate with metal corners and red symbols, 1.5m x 1.5m x 1.5m."; spread 1.5 x 0 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-noddummy-f50d4fd544: Three dummies underground seem unrealistic and give no cover.
+  - STOCK; 3 x dsp_noddummy (0.9x1x3.9 m) "A futuristic soldier with a tall antenna, red and black armor, and a square base"; spread 4.8 x 0 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: green
+- **ignore 1/5** kit-dsp-tibtree2-b168fd7233: Zero spread; likely overlapping trees, unrealistic and useless.
+  - STOCK; 2 x dsp_tibtree2 (4.8x6.2x5.6 m) "A wooden, rustic, weathered structure with a pointed roof and a small door, rese"; spread 0 x 0 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-wall-1253b16c03: Two sarcophagi walls read nonsensical; poor cover and landmark value.
+  - STOCK; 2 x dsp_wall (2x4.7x2.7 m) "A large, stone sarcophagus with intricate carvings, resting on a pedestal."; spread 0 x 4.7 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: volcanic
+- **ignore 1/5** kit-dsp-wall-4e944eb2de: Two walls with minimal spread feel random and unused
+  - STOCK; 2 x dsp_wall (2x4.7x2.7 m) "A large, stone sarcophagus with intricate carvings, resting on a pedestal."; spread 0 x 4.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-pine-sno-f41c241e9b: Two huge trees almost overlapping, looks artificial.
+  - STOCK; 2 x pine_sno (17.1x17.6x24 m) "A large, dark, triangular structure with a snowy top, resembling a tent or shelt"; spread 1.8 x 0 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **ignore 1/5** kit-dsp-btcrys-81a50605a9: Two crystals almost stacked, not interesting or useful
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 0.6 x 0.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-btcrys-ca5def18ad: Spread is 6.4x0 m; flat line, poor realism and gameplay value
+  - THEIRS; 2 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 6.4 x 0 m, height difference 2.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-btcrys-daca4c2089: 7.8m height change seems floating; unclear placement
+  - THEIRS; 3 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style."; spread 3.8 x 7.9 m, height difference 7.8 m; seen on 1 map(s), mixed; themes of those maps: green
+- **ignore 1/5** kit-dsp-btcrys-dsp-gtcrys-cef56216d2: Mixing blue crystal and cactus looks nonsensical
+  - THEIRS; 1 x dsp_btcrys (3.7x3.3x1.3 m) "Blue crystal formations on brown bases, pixel art style." + 1 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 0 x 4.7 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: snow
+- **ignore 1/5** kit-dsp-gtcrys-0ea9cd6702: Too small and linear, minimal gameplay value
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 6.8 x 0.9 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-gtcrys-14731021af: Thin line gives almost no cover or landmark
+  - THEIRS; 3 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 1.9 x 11.2 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-gtcrys-1491b12596: Two objects add little gameplay or visual interest
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 6.7 x 2.7 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-gtcrys-14a4580ea6: Two objects in a line, no real use or cover
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 6.6 x 0.1 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-gtcrys-1555d908c8: Two cacti in a line give no gameplay or landmark value
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 0.1 x 7 m, height difference 0.1 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-gtcrys-38d7073e8a: Cacti kit does not belong in snow tunnels (disputed)
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m) "Small, green, pixelated cacti on soil patches."; spread 4.7 x 1 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **ignore 1/5** kit-dsp-gtcrys-6942b610f7: Two crystals in a line offer little gameplay or realism
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.9 x 0.5 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **ignore 1/5** kit-dsp-gtcrys-97bdcf4a40: Nine metre height difference makes placement unsafe for gameplay and unrealistic for crystal clusters (disputed)
+  - THEIRS; 6 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.5 x 9 m, height difference 9 m; seen on 1 map(s), mixed; themes of those maps: green
+- **ignore 1/5** kit-dsp-gtcrys-b78f23256e: Tiny tunnel pair unlikely to offer value or safe placement
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 0.6 x 4.2 m, height difference 0 m; seen on 1 map(s), tunnel or underground; themes of those maps: snow
+- **ignore 1/5** kit-dsp-gtcrys-d4385c214c: Two crystals stacked 1.4m high feel random and unsafe
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 3.6 x 3 m, height difference 1.4 m; seen on 1 map(s), mixed; themes of those maps: green
+- **ignore 1/5** kit-dsp-gtcrys-db45d02ba3: Flat 2-crystal line looks artificial and unhelpful
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 5.8 x 1.1 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-gtcrys-e15355802d: Two crystals alone lack impact or gameplay use
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 4.7 x 3.1 m, height difference 0.3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-gtcrys-e83061d8a7: Two spread crystals too linear and unconvincing
+  - THEIRS; 2 x dsp_gtcrys (3.7x3.3x1.3 m); spread 6.6 x 1.9 m, height difference 0 m; seen on 1 map(s), outdoors; themes of those maps: desert
+- **ignore 1/5** kit-dsp-ptree2-a01f962ffb: Two trees in a 6x1 line give little cover or landmark
+  - THEIRS; 2 x dsp_ptree2 (6.3x6.4x23.6 m); spread 6.4 x 1.1 m, height difference 1.6 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-ptree3-dsp-ptree4-2d8d8edc2c: Tiny two-tree cluster, reads as random clutter
+  - THEIRS; 1 x dsp_ptree4 (6.3x7.1x20 m) + 1 x dsp_ptree3 (11.6x11.2x30 m); spread 0.6 x 5.4 m, height difference 1.3 m; seen on 1 map(s), outdoors; themes of those maps: green
+- **ignore 1/5** kit-dsp-ptree3-dsp-ptree4-7fc2b6b46b: Extreme height gap makes pair look odd and unsafe
+  - THEIRS; 1 x dsp_ptree3 (11.6x11.2x30 m) + 1 x dsp_ptree4 (6.3x7.1x20 m); spread 5.5 x 2.1 m, height difference 8 m; seen on 1 map(s), outdoors; themes of those maps: green

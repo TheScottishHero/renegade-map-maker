@@ -1,0 +1,336 @@
+{
+ "map": "islands",
+ "ground": "mp_islands_sun.w3d",
+ "kinds": {
+  "OUTSAND": {
+   "count": 4,
+   "wide": 355.6,
+   "deep": 312.8,
+   "high": 52,
+   "apart": 291.4
+  },
+  "MAIN_SND": {
+   "count": 9,
+   "wide": 120.5,
+   "deep": 98.3,
+   "high": 13,
+   "apart": 99.2
+  },
+  "VECOL": {
+   "count": 22,
+   "wide": 10.2,
+   "deep": 5.1,
+   "high": 11.3,
+   "apart": 31
+  },
+  "SMWALL": {
+   "count": 8,
+   "wide": 10.6,
+   "deep": 0.8,
+   "high": 1.8,
+   "apart": 12.3
+  },
+  "ND_PRPT": {
+   "count": 1,
+   "wide": 62.7,
+   "deep": 13.9,
+   "high": 9.7,
+   "apart": null
+  },
+  "COLMESH": {
+   "count": 1,
+   "wide": 377.1,
+   "deep": 260.8,
+   "high": 25.2,
+   "apart": null
+  },
+  "OCRCK": {
+   "count": 3,
+   "wide": 24.1,
+   "deep": 17.7,
+   "high": 33.4,
+   "apart": 77.1
+  },
+  "U_CATWLK_G": {
+   "count": 1,
+   "wide": 34.4,
+   "deep": 4,
+   "high": 0.1,
+   "apart": null
+  },
+  "GDI_PRPT": {
+   "count": 1,
+   "wide": 56.3,
+   "deep": 15.2,
+   "high": 9.8,
+   "apart": null
+  },
+  "SMRCK": {
+   "count": 4,
+   "wide": 5.6,
+   "deep": 5.2,
+   "high": 4.6,
+   "apart": 67.7
+  },
+  "INF_BKR": {
+   "count": 2,
+   "wide": 12,
+   "deep": 11.3,
+   "high": 5.7,
+   "apart": 170.5
+  },
+  "COVRCK": {
+   "count": 1,
+   "wide": 112.8,
+   "deep": 45.3,
+   "high": 49,
+   "apart": null
+  },
+  "BLEND": {
+   "count": 6,
+   "wide": 90.3,
+   "deep": 69.3,
+   "high": 1.2,
+   "apart": 31.7
+  },
+  "GDI_ISL": {
+   "count": 1,
+   "wide": 161,
+   "deep": 158.9,
+   "high": 6.7,
+   "apart": null
+  },
+  "HIDE_MGREF_BLK": {
+   "count": 1,
+   "wide": 34.9,
+   "deep": 11.5,
+   "high": 2.6,
+   "apart": null
+  },
+  "BLENDEND": {
+   "count": 1,
+   "wide": 85.2,
+   "deep": 51.1,
+   "high": 1.1,
+   "apart": null
+  },
+  "CRYSTAL": {
+   "count": 8,
+   "wide": 0.3,
+   "deep": 0.3,
+   "high": 0.5,
+   "apart": 5.1
+  },
+  "TIB_FLD": {
+   "count": 2,
+   "wide": 51,
+   "deep": 31.6,
+   "high": 0.5,
+   "apart": 343.6
+  },
+  "BLND": {
+   "count": 1,
+   "wide": 56.7,
+   "deep": 30,
+   "high": 0,
+   "apart": null
+  },
+  "BK_MTN": {
+   "count": 10,
+   "wide": 42.6,
+   "deep": 29.6,
+   "high": 34.6,
+   "apart": 50.5
+  },
+  "MNSND": {
+   "count": 1,
+   "wide": 84.4,
+   "deep": 51.7,
+   "high": 7.2,
+   "apart": null
+  },
+  "BR": {
+   "count": 16,
+   "wide": 26.7,
+   "deep": 5.9,
+   "high": 0.2,
+   "apart": 0
+  },
+  "BP": {
+   "count": 14,
+   "wide": 0.4,
+   "deep": 0.4,
+   "high": 2,
+   "apart": 9
+  },
+  "BRIDGE": {
+   "count": 4,
+   "wide": 27.4,
+   "deep": 22.5,
+   "high": 1.1,
+   "apart": 84.1
+  },
+  "BR_POST": {
+   "count": 16,
+   "wide": 6.2,
+   "deep": 2.1,
+   "high": 3.1,
+   "apart": 20.7
+  },
+  "NI_RCK": {
+   "count": 4,
+   "wide": 25.6,
+   "deep": 21.4,
+   "high": 14.6,
+   "apart": 38.4
+  },
+  "GDISL": {
+   "count": 1,
+   "wide": 117.9,
+   "deep": 111.3,
+   "high": 5.9,
+   "apart": null
+  },
+  "BNKR": {
+   "count": 2,
+   "wide": 9.5,
+   "deep": 9.5,
+   "high": 3.9,
+   "apart": 51.4
+  },
+  "ND_RCKS": {
+   "count": 1,
+   "wide": 56.1,
+   "deep": 51,
+   "high": 9.2,
+   "apart": null
+  },
+  "SI_RCK": {
+   "count": 3,
+   "wide": 25.6,
+   "deep": 21,
+   "high": 13.7,
+   "apart": 63.4
+  },
+  "ND_RCK": {
+   "count": 1,
+   "wide": 55.1,
+   "deep": 46.7,
+   "high": 40.4,
+   "apart": null
+  },
+  "ND_TUNELS": {
+   "count": 1,
+   "wide": 16.8,
+   "deep": 11,
+   "high": 6.4,
+   "apart": null
+  },
+  "COLMSH": {
+   "count": 1,
+   "wide": 1.7,
+   "deep": 1.4,
+   "high": 1.5,
+   "apart": null
+  },
+  "COL_RCK": {
+   "count": 1,
+   "wide": 4.1,
+   "deep": 3.9,
+   "high": 4.9,
+   "apart": null
+  },
+  "ND_SMRCK": {
+   "count": 1,
+   "wide": 5.8,
+   "deep": 4.7,
+   "high": 4.6,
+   "apart": null
+  },
+  "WATER": {
+   "count": 2,
+   "wide": 615.2,
+   "deep": 615.2,
+   "high": 0,
+   "apart": 0
+  },
+  "OCNOUTWAL": {
+   "count": 1,
+   "wide": 579.2,
+   "deep": 575.8,
+   "high": 50.5,
+   "apart": null
+  },
+  "GDI_RCKS": {
+   "count": 1,
+   "wide": 36.4,
+   "deep": 30,
+   "high": 10.3,
+   "apart": null
+  },
+  "SI_ROCK": {
+   "count": 1,
+   "wide": 34.4,
+   "deep": 28.1,
+   "high": 14.1,
+   "apart": null
+  },
+  "COL": {
+   "count": 1,
+   "wide": 34.9,
+   "deep": 31.9,
+   "high": 20,
+   "apart": null
+  },
+  "NDILD": {
+   "count": 2,
+   "wide": 164.5,
+   "deep": 149.3,
+   "high": 12.1,
+   "apart": 140.9
+  },
+  " ND_RCKS": {
+   "count": 1,
+   "wide": 181.6,
+   "deep": 125.4,
+   "high": 13,
+   "apart": null
+  },
+  "HIDE_MNREF_BLK": {
+   "count": 1,
+   "wide": 34.9,
+   "deep": 11.5,
+   "high": 2.6,
+   "apart": null
+  },
+  "ITB_BLND": {
+   "count": 1,
+   "wide": 57.5,
+   "deep": 36.3,
+   "high": 0.6,
+   "apart": null
+  },
+  "B_WIRE": {
+   "count": 1,
+   "wide": 21.4,
+   "deep": 8.1,
+   "high": 1.9,
+   "apart": null
+  },
+  "COL_BARB": {
+   "count": 1,
+   "wide": 20.6,
+   "deep": 7.5,
+   "high": 2.5,
+   "apart": null
+  },
+  "SAND": {
+   "count": 1,
+   "wide": 198,
+   "deep": 162,
+   "high": 22.3,
+   "apart": null
+  }
+ },
+ "buildings": null
+}

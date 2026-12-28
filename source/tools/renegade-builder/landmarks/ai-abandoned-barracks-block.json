@@ -1,0 +1,11 @@
+{
+ "title": "ai abandoned barracks block",
+ "kind": "shape ai-abandoned-barracks-block",
+ "site": "north",
+ "use": "infantry fight through ruined barracks rooms and a raised officer's floor",
+ "numbers": {},
+ "idea": true,
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new"
+}

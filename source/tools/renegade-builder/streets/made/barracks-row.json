@@ -1,0 +1,48 @@
+{
+ "id": "barracks-row",
+ "wish": "a back street with army huts",
+ "by": "Qwen on the Mac",
+ "status": "kept",
+ "made": "2026-12-08",
+ "tries": 4,
+ "title": "Barracks Row",
+ "north": [
+  {
+   "kind": "office",
+   "width": 12,
+   "height": 12
+  },
+  {
+   "kind": "tower",
+   "width": 10,
+   "height": 28,
+   "gap": 6
+  },
+  {
+   "kind": "hut",
+   "gap": 6
+  },
+  {
+   "kind": "hut",
+   "gap": 6
+  }
+ ],
+ "south": [
+  {
+   "kind": "hut"
+  },
+  {
+   "kind": "office",
+   "width": 16,
+   "height": 15,
+   "gap": 6
+  },
+  {
+   "kind": "tower",
+   "width": 10,
+   "height": 22,
+   "gap": 8
+  }
+ ],
+ "lampsApart": 28
+}

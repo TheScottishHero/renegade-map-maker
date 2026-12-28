@@ -1,0 +1,138 @@
+// ask-agent.mjs (26 Dec 2026): node map.mjs ask "<what you want>"  -> a model on THIS computer does the job from start to finish.
+// It gets six tools and nothing else: it cannot edit a file, overwrite a map, loosen a check or write into the game. The report at the end is made
+// from what the program measured, not from what the model says, so a small model cannot claim a pass that did not happen.
+import { readConfig } from './config.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import { themeOf, refused, THEMES } from './expand.mjs';
+const REAL = JSON.parse(fs.readFileSync(new URL('../../../presets/real-life.json', import.meta.url), 'utf8'));   // not through realism.mjs: that needs the game data, and setup runs before it is there
+export const HOST = process.env.MAP_AI_HOST_11434 ?? readConfig().localAi.address;
+export async function localModel(want = process.env.MAP_LOCAL_MODEL || readConfig().localAi.model) {
+  const all = (await (await fetch(HOST + '/api/tags', { signal: AbortSignal.timeout(5000) })).json()).models.filter((m) => !m.remote_host && !/cloud/i.test(m.name));
+  const able = all.filter((m) => !m.capabilities || m.capabilities.includes('tools'));
+  return want ? all.find((m) => m.name === want)?.name : (able.find((m) => /qwen/i.test(m.name)) ?? able[0])?.name;
+}
+// 26 Dec: answers were cut at 6000 letters and the newest ideas were never seen. A list the model reads must fit (studio.test.mjs)
+export const ROOM = 9900;
+const T = (name, description, properties = {}, required = []) => ({ type: 'function', function: { name, description, parameters: { type: 'object', properties, required } } });
+const str = (description, list) => ({ type: 'string', description, ...(list && { enum: list }) });
+// 27 Dec: asked for a winter camp, the model passed on a ready idea word for word (a sledge camp). What the person named must be in the wish
+const PLAIN = new Set('make made build want need please some good cool nice great best different with that this them they have from into like more maps play game thing things type kind which would could should very really also just look looks looking around about both each every renegade command conquer something anything whatever'.split(' '));
+export const named = (text) => [...new Set((String(text).toLowerCase().match(/[a-z]{4,}/g) ?? []).filter((w) => !PLAIN.has(w)))];
+export const lost = (request, wish) => { const has = named(wish); return named(request).filter((w) => !has.some((h) => h.slice(0, 4) === w.slice(0, 4))); };
+// 28 Dec: asked for three maps "each with an army hospital", the model built three without one, ten minutes each. A thing the program knows by name or by a
+// plain word (`called` in structures.json, the places of cards.json) and that the person said is looked for in the wish before anything is built
+const FILE = (n) => JSON.parse(fs.readFileSync(new URL('../../../presets/' + n, import.meta.url), 'utf8')), LIB = FILE('structures.json'), CARDS = FILE('cards.json').cards, PLACES = FILE('places.json').places;
+const whole = (n) => n.replace(/[-\s]+/g, '[-\\s]+').replace(/y$/, '(?:y|ie)') + '(?:s|es)?', any = (list) => [...list].sort((a, b) => b.length - a.length).map(whole).join('|');
+// words for the land, or for too many things, do not name a big place by themselves
+const VAGUE = new Set('canyon gorge ravine volcano space crash crashed raised platform molten lava medieval truss crossing overpass bridge'.split(' '));
+// 28 Dec: "keep it simple", "a mess of ruins" and "like the ones in Generals" are everyday words, not a castle keep, a mess hall and an office
+const EVERYDAY = /^(keeps?|mess|eat(s|ing)?|generals?|cells?|signals?)$/i;
+const bigPlaces = Object.entries(CARDS).flatMap(([card, c]) => Object.entries(c.options).flatMap(([id, o]) => {
+  const kinds = o.kinds ?? [], says = card === 'bridges' ? (o.words ?? []).filter((w) => !VAGUE.has(w)) : [];
+  if (card === 'bridges' && !['none', 'plain'].includes(id)) return [{ answers: kinds, words: any(new Set([...kinds, ...says])) }];   // a train station is a railway station, a spaceship is a crashed ship
+  return kinds.filter((k) => k.includes(' ')).map((k) => ({ answers: [k], words: any([k]) }));
+}));
+const THINGS = [...Object.entries(LIB.called).map(([n, words]) => ({ answers: [n], words: whole(n) + '|' + words })), ...Object.keys(LIB.structures).filter((n) => /[ -]/.test(n) && !LIB.called[n]).map((n) => ({ answers: [n], words: whole(n) })), ...bigPlaces].map((t) => ({ ...t, find: new RegExp('\\b(?:' + t.words + ')\\b', 'gi') }));
+const stem = (w) => w.toLowerCase().replace(/ies$/, 'y').replace(/(x|ch|sh)es$/, '$1').replace(/s$/, ''), stems = (t) => (String(t).match(/[a-z]+/gi) ?? []).map(stem);
+// "a lake and waterfall" is the waterfall lake: the same words close together, in any order, one or more of them
+const near = (thing, text) => { const want = stems(thing), all = stems(text); return all.some((_, i) => { const part = all.slice(i, i + want.length + 2); return want.every((w) => part.includes(w)); }); };
+// every thing of the program that a text names and does not refuse: the words used, and what would answer them
+const saidIn = (text) => { const out = new Map(); for (const t of THINGS) for (const [m] of String(text).matchAll(t.find)) { const w = m.toLowerCase(); if (EVERYDAY.test(w) || refused(text, w)) continue; out.set(w, new Set([...(out.get(w) ?? []), ...t.answers])); } return out; };
+const longest = (list) => list.filter((w) => !list.some((q) => q !== w && new RegExp('\\b' + w + '\\b').test(q)));
+export const forgotten = (request, wish) => { const has = new Set([...saidIn(wish).values()].flatMap((s) => [...s])); return longest([...saidIn(request)].filter(([w, answers]) => ![...answers].some((a) => has.has(a)) && !near(w, wish)).map(([w]) => w)); };
+// what the person named that the finished design does not have. Things both bases get by a word ("an oil well") are not scenes and are not counted as missing
+export function notIn(request, d = {}) {
+  const built = [...(d.placed ?? []).map((p) => { const n = p.split(' @ ')[0]; return PLACES[n]?.kind ?? n.replace(/-usual$/, '').replace(/-/g, ' '); }), ...(d.beside_the_roads ?? []), ...(d.structures?.caves_and_tunnels ?? []), ...(d.structures?.base ?? [])].map((n) => n.toLowerCase());
+  const yard = (w) => REAL.wished.some(([words]) => new RegExp('\\b' + words + 's?\\b', 'i').test(w));
+  return longest([...saidIn(request)].filter(([w, answers]) => !yard(w) && ![...answers].some((a) => built.includes(a.toLowerCase()))).map(([w]) => w));
+}
+// the part of LOCAL-AI.md about typed commands is not for a model that has tools and no command line
+export const toolGuide = (text) => text.replace(/\n## 2\. With commands[\s\S]*?(?=\n## |$)/, '\n').replace(/\n## 6\. Only when asked[\s\S]*?(?=\n## |$)/, '\n');
+const LANDS = [...new Set(Object.values(THEMES).map((t) => t.look))], landOf = (i) => THEMES[i.theme]?.look ?? THEMES[themeOf(i.wish ?? '')]?.look ?? 'any';
+// "use the original Field and add a tower": a change to a map of the game. A new map with the same words in it is the wrong answer
+const STOCK = 'under|field|mesa|city|islands|complex|canyon|volcano|walls|hourglass|glacier';
+export const wantsOriginal = (t) => { const s = String(t).toLowerCase(), near = new RegExp('\\b(?:original|stock|exact copy|game.?s own|existing|standard)\\b(?:\\W+\\w+){0,4}?\\W+(' + STOCK + ')\\b').exec(s) ?? new RegExp('\\b(?:edit|change|copy|widen|alter)\\W+(?:the\\W+)?(?:map\\W+)?(' + STOCK + ')\\b').exec(s) ?? new RegExp('\\bc&c[_ ](' + STOCK + ')').exec(s); return near?.[1] ?? inPassing(String(t)); };
+// "add a repair pad to Field", "same as Mesa but at night": most of these names are plain words too, so the name has to stand there as a name (a capital inside the sentence, "map" before it;
+// Hourglass and Mesa: no "a" before them), and the words round it have to speak of a change
+function inPassing(t) {
+  if (/\b(?:new map|my own|inspired|in the style|shaped)\b/i.test(t)) return null;
+  for (const m of t.matchAll(new RegExp('(\\S+\\s+)?\\b(' + STOCK + ')\\b', 'gi'))) {
+    const before = (m[1] ?? '').trim().toLowerCase(), at = m.index + (m[1]?.length ?? 0), own = /^(?:hourglass|mesa)$/i.test(m[2]) && !/^(?:a|an|like)$/.test(before);
+    if (/^(?:a|an|like)$/.test(before) || !(own || before === 'map' || (at > 0 && /^[A-Z]/.test(m[2])))) continue;
+    const left = t.slice(0, at).toLowerCase(), right = t.slice(at + m[2].length).toLowerCase();
+    if (/\b(?:add|put|fit|place|change|same as|take|bigger|wider|larger|smaller)\b/.test(left) || /\b(?:pads?|towers?|turrets?) (?:on|in|to|for)\b/.test(left) || /^\W+(?:map\W+)?(?:but|bigger|wider|larger|smaller|and (?:add|give|put|change|make))\b/.test(right) || (own && /^\W+(?:map\W+)?with\b.*\b(?:pads?|towers?|turrets?|bases?)\b/.test(right))) return m[2].toLowerCase();
+  }
+  return null;
+}
+export function toolkit({ make, check, explain, ideas, themes, shapes, exists, edit, edits = {} }, { most = 4, say = () => {}, request = '' } = {}) {
+  const done = [], again = new Set(), FAILS = 3, plain = (t) => stems(t).join(' '); let finished = null, told = false, reminded = 0, boasted = false;
+  const tools = [
+    T('list_ideas', 'Only when the person named nothing. Without land: the names of the ready ideas of every land. With land: the ideas of that land, each with a wish and shape (and a theme where the wish does not say it) to pass to make_map.', { land: str('The land whose ideas you want to read.', LANDS) }),
+    T('list_choices', 'Every look and every ground shape.'),
+    T('make_map', 'Design, build and check one map. Takes 3 to 7 minutes. If no layout works it tries other layouts by itself. ok true means done: do not make or check that map again.', { wish: str('One sentence: look, time of day, and at least two things to find (lab, mine, bridge, bunkers, tunnel, cave, farm, waterfall, streets, sniper cliffs, crashed spaceship, rocket launch pad, lost temple, giant radio dish, foundry with molten metal, medieval castle, Tiberium reactor, train station). Use the person\'s own words for what they named.'), name: str('One new lowercase word.'), theme: str('Only if the person asked for this look, or with the idea it belongs to.', Object.keys(themes)), shape: str('Only if the person asked for a shape, or with the idea it belongs to. For an outline unlike other maps: deep-bowl, high-arch, great-cross, anchor.', Object.keys(shapes)), time: str('Only if the person asked for a time.', ['day', 'dusk', 'night']), entrance: str('What the tunnels into the bases look like. Leave out to let the place decide.', Object.keys(REAL.entrances)), gate: str('What stands at the base gates. Leave out to let the place decide.', Object.keys(REAL.gates)), base: str('The kind of base. Leave out to let the place decide.', Object.keys(REAL.bases)) }, ['wish', 'name']),
+    T('explain_failure', 'Why a map failed and what to do.', { name: str('The name from the answer of make_map.') }, ['name']),
+    T('check_map', 'Run every check on a finished map again. Not needed after make_map: it has done so.', { name: str('The map.') }, ['name']),
+    T('finish', 'Call this once, when the request is done or cannot be done.', { summary: str('Two or three short sentences for the person: the names of the maps, what was left out (leftOut and notInThisMap), and that nobody has played them yet. Never say ready to play.') }, ['summary']),
+  ];
+  // a map of the game the person named: changed, not drawn new. Offered only then, so other requests see the same tools as before
+  // "shaped like an hourglass" is an outline of our own
+  const known = edit ? Object.keys(edits).filter((k) => new RegExp('(?<!\\b(?:an?|like)\\s+)\\b' + k + '\\b(?!\\W+(?:shaped?|outline|form)\\b)', 'i').test(request)) : [];
+  if (known.length) tools.unshift(T('edit_map', 'Change a map of the game and leave all the rest as it is. Use this, not make_map, when the person names ' + known.join(' or ') + '. The one ready change: ' + known.map((k) => edits[k].says).join('; ') + '. If the person wants something else on it too, make this and say in finish what is not in it. ok true means done.', { map: str('The map of the game.', known), name: str('A new name, one word.'), towers: str('no only if the person wants no guard towers.', ['yes', 'no']) }, ['map', 'name']));
+  // a map called "map" tells nobody anything: then its name comes out of the wish
+  const fromWish = (w) => String(w ?? '').toLowerCase().replace(/[^a-z ]/g, ' ').split(/\s+/).filter((q) => q.length > 3 && !/^(?:with|that|from|beside|under|over|through|into|where|make|made|some|their|there|and|day|night|dusk|dawn|crossing|tanks?|maps?|big|wide)$/.test(q)).slice(0, 2).join('').slice(0, 16);
+  const fresh = (name, wish) => { const own = String(name ?? '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 16), base = (/^(?:|(?:my|new|the|a|test)?map\d*|name|test)$/.test(own) ? fromWish(wish) : own) || 'map'; let id = base, n = 2; while (exists(id)) id = base + n++; return id; };
+  const short = (r) => ({ ok: r.ok, name: r.name, passed: r.build && r.build.passed + ' of ' + r.build.checks + ' checks', places: r.design?.placed ?? r.placed, scenes: r.design?.beside_the_roads, rooms: r.design?.structures?.caves_and_tunnels, leftOut: r.design?.askedButLeftOut, notInThisMap: r.ok && r.design ? notIn(request, r.design) : undefined, why: r.why ?? r.build?.why, failed: r.build?.failed?.map((f) => f.check), play: r.ok ? r.play : undefined });
+  const LISTS = { theme: Object.keys(themes ?? {}), shape: Object.keys(shapes ?? {}), time: ['day', 'dusk', 'night'], entrance: Object.keys(REAL.entrances), gate: Object.keys(REAL.gates), base: Object.keys(REAL.bases) };
+  const ignoredOf = (a) => Object.entries(a).filter(([k, v]) => v !== undefined && v !== null && v !== '' && !['wish', 'name'].includes(k) && !LISTS[k]?.includes(v)).map(([k, v]) => (LISTS[k] ? k + '=' + v : k));
+  // the advice of `explain` is written for the command line: this tool takes no seed
+  const noSeed = (v) => (typeof v === 'string' ? v.replace(/,?\s*(and\s+)?(with\s+)?(another\s+seed|seed\s*=?\s*\d+)/gi, '') : Array.isArray(v) ? v.map(noSeed) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, q]) => [k, noSeed(q)])) : v);
+  const act = {
+    list_ideas: ({ land } = {}) => {
+      const all = Array.isArray(ideas.ideas ?? ideas) ? ideas.ideas ?? ideas : [], look = THEMES[land]?.look ?? land, mine = all.filter((i) => landOf(i) === look);
+      if (mine.length) return { land: look, ideas: mine.map(({ name, shape, theme, wish }) => ({ name, shape, ...(themeOf(wish ?? '') !== theme && { theme }), wish })) };
+      return { lands: Object.fromEntries([...new Set(all.map(landOf))].map((l) => [l, all.filter((i) => landOf(i) === l).map((i) => i.name)])), next: (land ? 'there are no ideas for "' + land + '". ' : '') + 'call list_ideas again with one of these lands to read its ideas' };
+    }, list_choices: () => ({ themes, shapes }),
+    make_map: async (a) => {
+      const original = known[0] ?? wantsOriginal(request);
+      if (original) return { ok: false, why: known.length ? 'the person wants the original ' + original + ' with a change, not a new map: call edit_map' : 'the person wants the original ' + original + ' with a change, and there is no ready change for that map. A new map is not what was asked. Call finish and say so: the change has to be written first, as guides/EDIT-A-MAP.md explains' };
+      if (!a.wish || String(a.wish).trim().split(/\s+/).length < 4) return { ok: false, why: 'the wish is too thin: give the look and at least two things to find' };
+      const gone = lost(request, a.wish), copied = (ideas.ideas ?? ideas).some?.((i) => i.wish?.trim().toLowerCase() === String(a.wish).trim().toLowerCase());
+      if (!told && copied && gone.length && named(request).length > 1) { told = true; return { ok: false, why: 'that is a ready idea word for word, and the person asked for something else: "' + request + '". Missing from your wish: ' + gone.join(', ') + '. Write the wish with their own words and call make_map again' }; }
+      const left = forgotten(request, a.wish);
+      if (left.length && reminded < 2) { reminded++; return { ok: false, why: 'the person asked for: ' + left.join(', ') + '. Your wish does not say so, and the map would be sent back. Put those words in the wish and call make_map again. If they belong to another of the maps, call make_map again as it is' }; }
+      if (done.filter((d) => d.ok).length >= most) return { ok: false, why: 'that is enough maps for one request: call finish' };
+      if (done.filter((d) => !d.ok).length >= FAILS) return { ok: false, why: FAILS + ' maps did not pass, no more are tried: call finish and say so' };
+      const same = done.find((d) => d.ok && plain(d.wish) === plain(a.wish));
+      if (same && !again.has(plain(a.wish))) { again.add(plain(a.wish)); return { ok: false, why: 'this wish is already made: ' + same.name + ' is ok and done. If every map the person asked for is made, call finish. If not, give the next map its own wish' }; }
+      const o = { ai: 'local', tries: 4, ...(themes[a.theme] && { theme: a.theme }), ...(shapes[a.shape] && { shape: a.shape }), ...(['day', 'dusk', 'night'].includes(a.time) && { time: a.time }), ...(REAL.entrances[a.entrance] && { entrance: a.entrance }), ...(REAL.gates[a.gate] && { gate: a.gate }), ...(REAL.bases[a.base] && { base: a.base }) }; let r;
+      for (const seed of [1, 21]) { const name = fresh(a.name, a.wish); say('making ' + name + ': ' + a.wish); r = await make(a.wish, { ...o, name, seed }); r.name ??= name; if (r.ok || !(r.tried || r.build?.failed?.length)) break; say(name + ' did not pass, trying other layouts'); }
+      const no = ignoredOf(a), out = { ...short(r), ...(no.length && { ignored: no.join(', ') + ': not used by this tool' + (no.some((k) => /^seed/.test(k)) ? '. Other layouts are tried by themselves' : '') }) }; done.push({ wish: a.wish, ...out }); return out;
+    },
+    ...(known.length && { edit_map: async (a) => {
+      if (done.some((d) => d.ok && d.changed === a.map)) return { ok: false, why: 'that map is made and ok: call finish' };
+      if (done.filter((d) => !d.ok).length >= FAILS) return { ok: false, why: 'it did not work ' + FAILS + ' times: call finish and say so' };
+      const name = fresh(known.includes(String(a.name).toLowerCase()) ? a.name + 'pad' : a.name); say('changing ' + a.map + ' as ' + name); const r = await edit(a.map, { name, towers: a.towers === 'no' ? 'no' : 'yes' });
+      const out = { ok: r.ok, name: r.name ?? name, changed: a.map, whatChanged: r.ok ? edits[a.map].says + (a.towers === 'no' ? '. No guard towers were added' : edits[a.map].towers ? '. ' + edits[a.map].towers : '') : undefined, notChanged: r.ok ? 'all the rest: ground, textures, trees, the middle of the map' : undefined, checks: r.checks, why: r.why, failed: r.failed, play: r.play, next: r.ok ? 'call finish: say what changed, what did not, and that nobody has played it yet' : undefined }; done.push(out); return out;
+    } }),
+    explain_failure: async (a) => noSeed(await explain(String(a.name))), check_map: async (a) => { const r = await check(String(a.name)); return { ok: r.ok, passed: r.passed, checks: r.checks, failed: r.failed, why: r.why }; },
+    finish: (a) => { if (!boasted && done.length && /\bready (to|for) (be )?play/i.test(a.summary ?? '') && !/\bnot (yet )?ready/i.test(a.summary)) { boasted = true; return { ok: false, why: 'nobody has played these maps, so do not say ready to play. Call finish again: the names, what was left out, and that nobody has played them yet' }; } finished = String(a.summary ?? ''); return { ok: true }; },
+  };
+  return { tools, done, first: (tools[0].function ?? tools[0]).name, get finished() { return finished; }, call: async (name, args) => { if (!act[name]) return { ok: false, why: 'there is no tool called ' + name }; try { return await act[name](args ?? {}); } catch (e) { return { ok: false, why: e.message }; } } };
+}
+export async function ask(request, parts, { root, model, steps = 14, chat, guide } = {}) {
+  // an original map we have no change for: a small model gave up here or drew a new map, so the program answers
+  const ready = Object.keys(parts.edits ?? {}), original = wantsOriginal(request); if (original && !ready.includes(original)) return { ok: false, maps: [], original, says: 'No map was made. You asked for the original ' + original[0].toUpperCase() + original.slice(1) + ' with a change, and there is no ready change for that map yet' + (ready.length ? ' (there is one for: ' + ready.join(', ') + ')' : '') + '. guides/EDIT-A-MAP.md explains how one is written. If you want a new map instead, say "a new map" and what should be on it.' };
+  model ??= await localModel().catch(() => null); if (!model && !chat) return { ok: false, why: 'no local model answered at ' + HOST + '. Start Ollama and install one, for example: ollama pull qwen3.5:9b' };
+  const kit = toolkit(parts, { most: Math.min(6, Math.max(1, Number(parts.most ?? 4))), say: (t) => process.stderr.write(t + '\n'), request }), text = guide ?? toolGuide(['guides/ROADMAP.md', 'LOCAL-AI.md'].map((f) => fs.readFileSync(path.join(root, f), 'utf8')).join('\n\n'));
+  chat ??= async (messages) => (await (await fetch(HOST + '/api/chat', { method: 'POST', signal: AbortSignal.timeout(240000), body: JSON.stringify({ model, stream: false, think: false, options: { temperature: 0.3, num_ctx: 16384 }, messages, tools: kit.tools }) })).json()).message;
+  const messages = [{ role: 'system', content: 'You make Command & Conquer Renegade maps with the tools you are given. Do the whole job: make every map the person asked for, one at a time, then call finish. Never ask a question back. Give every map its own idea. Keep to what the person asked. The guide below is about the same program; use the tools instead of typing its commands.\n\n' + text }, { role: 'user', content: request }], log = [];
+  for (let i = 0, idle = 0; i < steps && kit.finished === null && idle < 2; i++) {
+    const m = await chat(messages); if (!m) break; messages.push(m); log.push({ said: m.content, calls: m.tool_calls?.map((c) => c.function) });
+    if (!m.tool_calls?.length) { idle++; messages.push({ role: 'user', content: kit.done.length ? 'If every map is made, call finish. If not, call make_map.' : 'Use a tool now: call ' + (kit.first === 'edit_map' ? 'edit_map' : 'make_map') + '.' }); continue; }
+    idle = 0;
+    for (const c of m.tool_calls) { let a = c.function.arguments; if (typeof a === 'string') try { a = JSON.parse(a); } catch { a = {}; } const out = await kit.call(c.function.name, a); log.push({ tool: c.function.name, out }); messages.push({ role: 'tool', tool_name: c.function.name, content: JSON.stringify(out).slice(0, ROOM) }); }
+  }
+  const dir = path.join(root, 'logs'), file = path.join(dir, 'ask-' + new Date().toISOString().replace(/[:.]/g, '-') + '.json'); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(file, JSON.stringify({ request, model, log }, null, 1));
+  return { ok: kit.done.length > 0 && kit.done.every((d) => d.ok), model: model ?? 'test', maps: kit.done, says: kit.finished ?? 'the model stopped without finishing', note: 'Measured by the program. No map is finished before a person has played it.', log: path.relative(root, file) };
+}

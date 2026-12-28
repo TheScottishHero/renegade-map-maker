@@ -1,0 +1,508 @@
+[
+  {
+    "id": "soft-field-renders-rock",
+    "match": "ground grey",
+    "signature": "one texture over the whole map",
+    "symptom": "Whole map shows one grey rock texture instead of snow; offline blend score still passes (up to 100)",
+    "cause": "soft_transitions (on by default since CX-23) lays rock as the bottom pass of every tile with snow painted over; the game showed the rock",
+    "fix": "usesSoftTransitions() is off in terrain-field.mjs. Blend scores gained with it (snow-glacier-pass, frozen-gauntlet 47 to 90) are not real. Open: tunnel lid edges need another fix",
+    "files": [
+      "tools/renegade-builder/terrain-field.mjs"
+    ],
+    "test": "node --test tools/renegade-builder/soft-transitions-off.test.mjs, then an outdoor in-game screenshot",
+    "auto": false,
+    "fixed_at": "2026-12-03T08:12:49.922Z"
+  },
+  {
+    "id": "spawn-walk-stuck-indoors",
+    "match": "STUCK after walking",
+    "signature": "STUCK after walking",
+    "symptom": "Spawn test reports STUCK after 3.5 s on both teams and pictures flagged BLACK",
+    "cause": "Players spawn inside Barracks or Hand of Nod; the default plan walks straight ahead into a wall. Checked 3 Dec on snow_owner: the Nod player walks out when turned",
+    "fix": "Not fixed in the test plan yet. A sequence of turns and walktos (research/qa/mb-snow-owner-pt0726/explore-nod) got outside; do not treat STUCK alone as a map fault",
+    "files": [
+      "ollama-package/work/qa-loop.ps1"
+    ],
+    "test": "view the explore pictures",
+    "auto": false
+  },
+  {
+    "id": "preflight-before-work",
+    "match": "share copy",
+    "signature": "preflight|copy differs|share",
+    "symptom": "Maps or scripts on the share could be stale or half copied; a game test could start while someone is playing",
+    "cause": "No check before work; copies were done by hand",
+    "fix": "node tools/renegade-builder/preflight.mjs [--sync] [--deliver <map>]; auto-runner runs it before game jobs and waits while plans\\PAUSE exists or the game is in use",
+    "files": [
+      "tools/renegade-builder/preflight.mjs",
+      "ollama-package/work/wait-for-clear.ps1",
+      "ollama-package/work/auto-runner.ps1"
+    ],
+    "test": "node --test tools/renegade-builder/preflight.test.mjs",
+    "auto": true,
+    "fixed_at": "2026-12-03T07:11:15.106Z"
+  },
+  {
+    "id": "trial-field-refused",
+    "match": "refused: terrain fields",
+    "signature": "agent-error",
+    "symptom": "AI job ends agent-error (no tool result) and loops on report",
+    "cause": "One cause seen: the task asked terrain-trial.mjs for a field it refuses (soft_transitions); the agent cannot report a refusal. Other agent-error jobs may differ",
+    "fix": "soft_transitions added to the allowed trial fields. When writing a task, use only fields the tool allows (see the log.md of the job under updateforclaude/jobs)",
+    "files": [
+      "tools/renegade-builder/terrain-trial.mjs"
+    ],
+    "test": "node terrain-trial.mjs snow-glacier-pass check \"{\\\"terrain\\\":{\\\"soft_transitions\\\":true}}\"",
+    "auto": false,
+    "fixed_at": "2026-12-03T06:57:28.882Z"
+  },
+  {
+    "id": "cx23-gate-fixes",
+    "match": "batch gate",
+    "signature": "street lamps|wrecks on flat ground|object inside another|texture seam|traversal grades",
+    "symptom": "Batch gate: stray street lamps, wrecks on slopes, objects inside each other, texture seams and lid brightness, route grade check failing on generated maps",
+    "cause": "Generator placed them; several checks read the design instead of the built map; generated templates had no primary route role",
+    "fix": "CX-23 (stopped by the usage limit, reviewed by Claude): generator limits lamps and places defences/cover; stages read the exported placements and surface; lanes ending at the Tiberium field count as primary (traversal-routes.mjs)",
+    "files": [
+      "tools/renegade-builder/peniswar-build.mjs",
+      "tools/renegade-builder/traversal-routes.mjs",
+      "tools/renegade-builder/place-defences.mjs",
+      "tools/renegade-builder/place-yard-cover.mjs"
+    ],
+    "test": "node tools/renegade-builder/batch-signoff.mjs all --maps 10 --seed 20261202",
+    "auto": true,
+    "fixed_at": "2026-12-03T06:15:26.937Z"
+  },
+  {
+    "id": "harvest-offset-default",
+    "match": "separate spots",
+    "signature": "harvesters end at separate spots",
+    "symptom": "Generated maps fail harvesters end at separate spots (20 m or more apart)",
+    "cause": "Default design.harvest_offset was 8 m (16 m apart); the batch only kept 10 as a temporary trial setting",
+    "fix": "Default is now 10 m in peniswar-build.mjs, stages/harvester.mjs and base-fix",
+    "files": [
+      "tools/renegade-builder/peniswar-build.mjs",
+      "tools/renegade-builder/stages/harvester.mjs"
+    ],
+    "test": "node tools/renegade-builder/batch-signoff.mjs all --maps 10 --seed 20261202",
+    "auto": true,
+    "fixed_at": "2026-12-03T05:48:50.243Z"
+  },
+  {
+    "id": "stage-order-build-first",
+    "match": "build required",
+    "signature": "build required for tunnel geometry checks",
+    "symptom": "On a fresh map tunnels, textures and exported-lamp checks fail with build required; a re-run judges the previous build",
+    "cause": "The kit stages.json lists build after the stages that read the built map",
+    "fix": "mapbuilder.mjs applies stage-order.mjs buildFirst (build runs before tunnels/textures/objects/harvester/signoff). The share stages.json is unchanged",
+    "files": [
+      "tools/renegade-builder/stage-order.mjs",
+      "tools/renegade-builder/mapbuilder.mjs"
+    ],
+    "test": "node --test tools/renegade-builder/stage-order.test.mjs",
+    "auto": true,
+    "fixed_at": "2026-12-03T05:48:50.243Z"
+  },
+  {
+    "id": "keepbusy-dead-pictures",
+    "match": "picture",
+    "signature": "no-output-file.*(PIC|PN-|picture)",
+    "symptom": "AI jobs keep failing with no-output-file, about one a minute, picture reviews of old maps",
+    "cause": "The Hub keep-busy list still held picture tasks whose screenshots had been deleted, and old-map tasks while the PC was reserved. Pausing the generator did not remove tasks already listed.",
+    "fix": "node tools/renegade-builder/keepbusy-prune.mjs parks them (error-review.mjs runs it every pass); parked tasks are in hub/keepbusy-tasks.parked.json",
+    "files": [
+      "tools/renegade-builder/keepbusy-prune.mjs",
+      "tools/renegade-builder/error-review.mjs"
+    ],
+    "test": "node --test tools/renegade-builder/keepbusy-prune.test.mjs",
+    "auto": true,
+    "fixed_at": "2026-12-03T04:13:08.953Z"
+  },
+  {
+    "id": "tunnel-barrier-return-edges",
+    "match": "portal barriers have no open or nonmanifold edges above grade",
+    "signature": "Barrier return has open edges with positive barrier_inset or barrier_sink",
+    "symptom": "Exported portal barrier contains open edges above grade",
+    "cause": "The return used the trench half-width and grade instead of the adjacent inner rail edge",
+    "fix": "Share the inset and sunk rail endpoints across the return front and split its roof at the matching lateral positions",
+    "files": "tools/renegade-builder/tunnel-free.mjs, tools/renegade-builder/tunnel-portal-barrier.test.mjs",
+    "test": "node --test tools/renegade-builder/tunnel-portal-barrier.test.mjs; replay tunnel lab seed 20261204",
+    "auto": null,
+    "fixed_at": "2026-12-03"
+  },
+  {
+    "id": "tunnel-covered-bend-overlap",
+    "match": "no overlapping tunnel surface triangles",
+    "signature": "Covered bend has projected floor or roof overlaps from ordinary samples inside a mitre",
+    "symptom": "Inside bend triangles fold and overlap",
+    "cause": "Regular samples can land between the corner and its offset along a segment",
+    "fix": "Default to removing ordinary samples that fall within the mitre offset when the bend is clear of fixed sections and adjacent offsets",
+    "files": "tools/renegade-builder/tunnel-free.mjs",
+    "test": "node tools/renegade-builder/tunnel-lab.mjs --seed 20261203 --count 1; inspect the projected surface overlap check",
+    "auto": null,
+    "fixed_at": "2026-12-03"
+  },
+  {
+    "id": "wreck-float",
+    "match": "placement",
+    "symptom": "wrecks or models float above the ground or lie tilted (check-placement float/tilt)",
+    "cause": "the plane fit lifts the body over the highest footprint corner; bumpy or steep ground leaves a gap",
+    "fix": "move each wreck to a flat legal spot: node fix-wreck-spots.mjs <design>; then regenerate viewpoints and rebuild",
+    "files": "fix-wreck-spots.mjs, check-placement.mjs, peniswar-build.mjs (wreck plane fit)",
+    "test": "check-placement.mjs <design>: float <= 0.35 m, tilt <= 12 deg",
+    "auto": "fix-wreck-spots"
+  },
+  {
+    "id": "gun-spawner-nod",
+    "match": "neutrality",
+    "symptom": "a team-tagged emplacement spawner or red/gold texture outside a base",
+    "cause": "CnC_Spawner_Gun_Emplacement spawns CnC_NOD_Gun_Emplacement (Nod tagged, the GDI tower shoots it)",
+    "fix": "use CnC_Spawner_Rocket_Emplacement or CnC_Spawner_Cannon_Emplacement; for textures pick a grey or brown one from texture-calm-stats.json",
+    "files": "designs/*.design.json spawners, check-neutral.mjs",
+    "test": "check-neutral.mjs <design> exits 0",
+    "auto": "neutral-spawner"
+  },
+  {
+    "id": "tunnel-plug",
+    "match": "tunnel plugged",
+    "symptom": "terrain inside a tunnel tube (find-tunnel-plugs PLUGGED)",
+    "cause": "the heightfield climbs through the tube about 6 m past each portal",
+    "fix": "terrain-field.mjs drops terrain triangles inside the tube footprint below the roof (already in); if it returns check that the tunnel list GT is passed and the footprint test uses g.proj",
+    "files": "terrain-field.mjs (triangle drop), tunnel-free.mjs",
+    "test": "find-tunnel-plugs.mjs <design> <mix>: all clear",
+    "auto": null
+  },
+  {
+    "id": "base-pieces",
+    "match": "base incomplete",
+    "symptom": "a building has fewer package objects than the baseline (missing door, interior, VIS pieces)",
+    "cause": "stock Under names some pieces with another building's prefix (MNPWR_ at the GDI plant, MNREF_ at the GDI refinery); prefix matching drops them",
+    "fix": "building-package.mjs: VIS/VISX/prefix-mismatched pieces belong to the NEAREST building within 45 m",
+    "files": "building-package.mjs, check-base.mjs, check-base-baseline.json",
+    "test": "check-base.mjs <build-log>",
+    "auto": null
+  },
+  {
+    "id": "tile-seams",
+    "match": "texture seams",
+    "symptom": "hard texture edges at tile borders or slope changes (find-texture-seams places over 12)",
+    "cause": "4-pass limit per tile: neighbouring tiles drop different layers; narrow rock or road fades",
+    "fix": "widen fades (rock_blend [24,52], road fade 21 m, wide patch smoothstep); do NOT choose layers from neighbour unions (tried 25 Nov: seams doubled); idea: draw the road through the base alpha to free a pass",
+    "files": "terrain-field.mjs",
+    "test": "find-texture-seams.mjs <design> 0.6",
+    "auto": null
+  },
+  {
+    "id": "lid-step",
+    "match": "lid step",
+    "symptom": "tunnel pit lid not flush with the ground",
+    "cause": "lid at fz+0.03 versus the heightfield next to the pit",
+    "fix": "flat pads at mouths, cut only w/2+6 m; check pad margins in tunnel-free.mjs",
+    "files": "tunnel-free.mjs, terrain-field.mjs",
+    "test": "find-flush.mjs <design>",
+    "auto": null
+  },
+  {
+    "id": "sky-gap",
+    "match": "sky showing",
+    "symptom": "blue sky pixels in the lower half of a picture",
+    "cause": "a hole in the ground or a missing floor",
+    "fix": "run find-gaps.mjs on the mix; check lids and tile edges; rebuild",
+    "files": "find-gaps.mjs, terrain-field.mjs",
+    "test": "find-gaps.mjs: 0 columns with no surface",
+    "auto": null
+  },
+  {
+    "id": "tunnel-blocked",
+    "match": "tunnel blocked",
+    "symptom": "find-walk-blocks: BLOCKED",
+    "cause": "cover blocks too deep, pillars, kerb across the way in, or a low ray hitting the exit ramp (false positive below 0.5 m on _FLR)",
+    "fix": "cover depth 0.8 m (middle 1.4 m open); no pillars (size classes keep tanks out); heights outside use the real ground",
+    "files": "tunnel-free.mjs, find-walk-blocks.mjs",
+    "test": "find-walk-blocks.mjs <design> <mix>",
+    "auto": null
+  },
+  {
+    "id": "build-error",
+    "match": "build error|build or launch failed",
+    "symptom": "the build script crashed (ReferenceError, ENOENT)",
+    "cause": "my last code edit broke peniswar-build.mjs, tunnel-free.mjs or terrain-field.mjs: a // comment swallowing the rest of a long line, a shell-eaten backslash, a missing variable",
+    "fix": "run node --check on the three files, then run the build directly: node peniswar-build.mjs <out> --design designs/<d>.design.json --pkg=all ...; restore the .bak copy if needed",
+    "files": "peniswar-build.mjs, tunnel-free.mjs, terrain-field.mjs (*.bak-* copies exist)",
+    "test": "node --check and one clean build",
+    "auto": null
+  },
+  {
+    "id": "driver-stuck",
+    "match": "launch failed|no pictures",
+    "symptom": "the game did not reach the map or no pictures were taken",
+    "cause": "Team Selection OCR miss, loading slower than the check, game window not focused, screen locked",
+    "fix": "the driver falls back to fixed button positions; run-viewpoint-test counts the team screen as loaded; check the screen is unlocked; ensure-running.ps1",
+    "files": "game-drive.ps1, run-viewpoint-test.ps1",
+    "test": "run-viewpoint-test.ps1 -Vp vp-wreck -Ver <v> returns PASS",
+    "auto": null
+  },
+  {
+    "id": "walk-in",
+    "match": "walk-in|cannot walk",
+    "symptom": "the player stops at the tunnel entrance although static tests pass",
+    "cause": "unknown (F20): static ray tests do not see what the game collides with",
+    "fix": "spawn inside the tube (spawn_gdi_z) to test the interior; heading-tracked walks (face); compare collision surface flags with a stock tunnel; try variants cover_clear 0, rails false",
+    "files": "tunnel-free.mjs, game-drive.ps1",
+    "test": "drive job vp-lip: walkto passes the mouth with a roof overhead",
+    "auto": null
+  },
+  {
+    "id": "shell-edit-broke-file",
+    "match": "build error|ReferenceError|SyntaxError",
+    "symptom": "a script or generator stops working right after an edit",
+    "cause": "an edit through node -e or sed lost backslashes or a // comment swallowed the rest of a long line",
+    "fix": "restore the *.bak-* copy or fix with the Edit tool; use Write/Edit tools for code with backslashes; /* */ comments; node --check after every edit",
+    "files": "peniswar-build.mjs, tunnel-free.mjs, terrain-field.mjs, *.ps1",
+    "test": "node --check <file> and one clean build",
+    "auto": null
+  },
+  {
+    "id": "wiring-silent-fail",
+    "match": "not wired|missing from the report|no check line",
+    "symptom": "a check or step is claimed as wired in but never appears in the output",
+    "cause": "the wiring edit did not match (shell quoting) and nothing complained",
+    "fix": "grep the target file for the new line and run it once; add the line with the Edit tool",
+    "files": "build-maps.ps1, qa-loop.ps1, auto-runner.ps1",
+    "test": "the check line appears in the next build output",
+    "auto": null
+  },
+  {
+    "id": "flat-assumption",
+    "match": "walk test|false positive",
+    "symptom": "a test script reports a block or gap that is not real",
+    "cause": "the script assumed flat ground (height 0) outside the object under test",
+    "fix": "use heightAt(d, x, y) for ground height in every test script",
+    "files": "find-walk-blocks.mjs and any new test",
+    "test": "the test passes on a map known to be fine",
+    "auto": null
+  },
+  {
+    "id": "nod-sky-pictures",
+    "match": "sky showing",
+    "symptom": "SKY flag on every picture of one team (sky fraction 0.9+), the other team fine",
+    "cause": "the view pitch points at the sky after changeteam (the picture shows clear sky with the weapon visible), not a hole in the map",
+    "fix": "game-drive step 'level' (look down to the stop then up 2750 counts) before the first picture; check a picture by eye before changing the map",
+    "files": "game-drive.ps1, qa-loop.ps1",
+    "test": "re-run the qa job: sky fraction under 0.5 for both teams",
+    "auto": null
+  },
+  {
+    "id": "runner-lost-backslash",
+    "match": "runner error|is not recognized as the name",
+    "symptom": "every job fails instantly with 'The term -checks.ps1 is not recognized' or similar",
+    "cause": "a shell edit ate the backslash in a path string like \"$W\\picture-checks.ps1\" (became \"$Wpicture-checks.ps1\")",
+    "fix": "run ollama-package\\work\\lint-scripts.ps1 to list the damaged line; repair it with the Edit tool (never node -e/sed); requeue the failed plan",
+    "files": "qa-loop.ps1, autopilot.ps1, any .ps1 edited by shell",
+    "test": "lint-scripts.ps1 prints nothing; the next run produces pictures",
+    "auto": null
+  },
+  {
+    "id": "tunnel-looks-plain",
+    "match": "tunnel (plain|looks)|texture theme",
+    "symptom": "tunnels look like one grey box that does not match the map theme",
+    "cause": "one steel style, no lights or props, constant section (TUNNEL-DEEP-DIVE.md)",
+    "fix": "theme styles (earth/concrete/metal/ice) with floor, wall, roof; lights, beams and barrels along the path; chambers; portal frames",
+    "files": "tunnel-free.mjs, tunnel-styles.json, designs",
+    "test": "find-walk-blocks, find-tunnel-plugs, picture in vp-bay",
+    "auto": null
+  },
+  {
+    "id": "vp-spawn-ground",
+    "match": "build or launch failed",
+    "symptom": "a qa job on a *-vp-mid (or yard/tib) map stops before the game: the report says BUILD CHECKS FAILED and the build shows \"=> 1 errors\"",
+    "cause": "make-generic-viewpoints put the mid-field spawn at (-45,0) whatever the ground is; design-check ERROR \"spawn (45,0) ground 7.0 m, 6 m around varies 14.4 m\" (snow, desert, grass, tank-graveyard)",
+    "fix": "node fix-vp-spawns.mjs <design>-vp-mid searches for a flat spot within 70 m (make-generic-viewpoints now runs it by itself); then rebuild",
+    "files": "fix-vp-spawns.mjs, make-generic-viewpoints.mjs, design-check.mjs",
+    "test": "design-check.mjs designs/<name>.design.json shows 0 errors and the qa job reaches the game",
+    "auto": "fix-vp-spawns"
+  },
+  {
+    "id": "spawn-inside-prop",
+    "match": "walk stuck|stuck after|dark room|inside a building|tree|trunk",
+    "symptom": "one team of a viewpoint QA run reports STUCK after a few seconds and its pictures show a dark box or room (the player stands inside a stock BUNK or building prop) OR the first picture shows a tree trunk or rock filling the view (snow vp-mid: pine 3 m ahead)",
+    "cause": "a spawn placed within 24 m of a stock BUNK prop; the bunker model is not mirror symmetric, so only one side (usually Nod) lands in its interior (desert-mesa-run vp-mid, 26 Nov); scattered trees/bushes (prop-scatter.mjs, deterministic) are also checked: 6 m clear",
+    "fix": "node fix-vp-spawns.mjs <design>-vp-mid (it now keeps 24 m from BUNK props and 8 m from other props on both sides); make-generic-viewpoints runs it by itself",
+    "files": "fix-vp-spawns.mjs, make-generic-viewpoints.mjs",
+    "test": "QA run: no STUCK line for either team and the walked pictures show open ground",
+    "auto": null
+  },
+  {
+    "id": "hub-queue-stuck",
+    "match": "hub queue|pending for hours|lanes idle|no local ai output",
+    "symptom": "the Hub shows tasks pending for hours while the PC lanes are up and idle (busy 0, running 0); no new reports from the local AI",
+    "cause": "head-of-line blocking in the scheduler tick: the first board with a pending task had only a task with avoid=pc (failed once on pc, the other big lane = the Mac is down), so the tick skipped and no later board was ever looked at (26 Nov: 21 tasks pending 10 hours)",
+    "fix": "renegade-hub.mjs tick now searches all boards for the first task the lane may take and ignores a down lane as the other lane (backup .bak-hol); restart the Hub (start-hub-hidden.ps1, health takes ~60 s)",
+    "files": "ollama-package/hub/renegade-hub.mjs",
+    "test": "api/health shows pc busy=1 within a minute and pending tasks drop",
+    "auto": null
+  },
+  {
+    "id": "launch-menu-stall",
+    "match": "launch failed",
+    "symptom": "the game opens but stays on the main menu (screenshots show Renegade menu or Team Selection), launch failed",
+    "cause": "the Multiplay LAN click (relative mouse moves from the screen corner) sometimes misses, or the game was killed seconds before the launch",
+    "fix": "launch-game-to-map.ps1 retries the LAN click up to 4 times checking the screen; qa-loop.ps1 retries the whole launch 3 times with a full game kill and 75 s wait; requeue-failed.mjs queues one more retry. Never remove these (lint-scripts.ps1 checks); restore from the .good-26nov copies."
+  },
+  {
+    "id": "ai-report-lost",
+    "match": "local-ai-report",
+    "signature": "local AI job: (invalid-evidence|stale-output|no-output-file)",
+    "symptom": "local AI job fails with invalid-evidence, stale-output or no-output-file although the tool ran",
+    "cause": "the model had to hand-write the report JSON and wrote it badly or not at all",
+    "fix": "renegade-agent.mjs records each tool run and writes the output file itself (autoOutput)",
+    "files": "ollama-package/agent/renegade-agent.mjs",
+    "test": "one AI- terrain-trial job ends state=done",
+    "auto": null,
+    "fixed_at": "2026-12-03T00:05:58.072Z"
+  },
+  {
+    "id": "launch-in-game-missed",
+    "match": "build or launch failed",
+    "signature": "game test: .*(launch failed|no pictures)",
+    "symptom": "game loaded and player in game but the test says LAUNCH FAILED, no pictures",
+    "cause": "launcher says 'final: in game as <team>'; the checker only accepted 'first person'",
+    "fix": "run-viewpoint-test.ps1 accepts 'in game as'",
+    "files": "ollama-package/work/run-viewpoint-test.ps1",
+    "test": "commit-fix.ps1 -CheckOnly (sample lines)",
+    "auto": null,
+    "fixed_at": "2026-12-03T00:05:58.072Z"
+  },
+  {
+    "id": "lint-ref-path",
+    "match": "scripts damaged",
+    "signature": "path lost its backslash",
+    "symptom": "every test plan held: lint says a path lost its backslash",
+    "cause": "a variable such as $Ref before '-ref.json' reads as $R plus letters",
+    "fix": "write ${Ref} in the string",
+    "files": "ollama-package/work/lint-scripts.ps1",
+    "test": "lint-scripts.ps1 prints nothing",
+    "auto": null,
+    "fixed_at": "2026-12-03T00:05:58.072Z"
+  },
+  {
+    "id": "vision-all-false",
+    "match": "mac vision",
+    "signature": "mac vision",
+    "symptom": "vision model finds none of the known faults",
+    "cause": "likely: one prompt showed every answer as false and the model copied it (not yet proven)",
+    "fix": "ask one question per fault; calibrate on known photos before trusting",
+    "files": "tools/renegade-builder/mac-vision.mjs",
+    "test": "research/mac-vision/SUMMARY.md calibration count",
+    "auto": null
+  },
+  {
+    "id": "picture-task-images-deleted",
+    "match": "picture notes",
+    "symptom": "local picture-note jobs end with no output file: image or folder does not exist",
+    "cause": "the hourly cleanup deletes old QA folders after picture tasks for them were already queued",
+    "fix": "old-map picture boards parked and generator paused until 6 Dec (queue/picture-tasks.stamp); before re-enabling, skip tasks whose images are gone",
+    "files": "make-picture-tasks.mjs, autopilot-extras.ps1 (Clean-Old)",
+    "test": "no new PN- failures in queue/ERRORS.md",
+    "auto": null
+  },
+  {
+    "id": "cx18-stage-execution",
+    "signature": "stage exits or times out without a valid STAGE_RESULT",
+    "match": "stage timed out|stage exited with an error|stage script gave no STAGE_RESULT|stage tool failed",
+    "symptom": "The build summary did not distinguish execution errors from failed map checks.",
+    "cause": "The master discarded child process failures and accepted malformed results.",
+    "fix": "Record execution failures, keep the stage summary and roll back failed FIX stage edits.",
+    "files": "mapbuilder.mjs, stages/_lib.mjs, batch-signoff.mjs",
+    "test": "Run the batch gate and check the per-stage checks completed metrics.",
+    "fixed_at": "2026-12-03",
+    "auto": null
+  },
+  {
+    "id": "cx18-tool-result-receipt",
+    "signature": "invalid-evidence after a builder tool prints a JSON object with id and at",
+    "match": "evidence does not quote a tool result",
+    "symptom": "The board could reject an agent-generated result after a successful tool run.",
+    "cause": "The agent assumed a tool's JSON object was already present in the evidence ledger.",
+    "fix": "Append a fresh receipt for every successful run before citing it.",
+    "files": "ollama-package/agent/renegade-agent.mjs",
+    "test": "Check the generated tool receipt and its cited row on the next AI board attempt.",
+    "fixed_at": "2026-12-03",
+    "auto": null
+  },
+  {
+    "id": "cx17-blend-reference-transects",
+    "signature": "approved blend photo scores worse than rejected square on fixed transects",
+    "symptom": "The approved photograph and rejected hard swaps could not be separated by the old transects.",
+    "fix": "Sample the ground across the visible transitions and fail the texture batch when a reference is misclassified.",
+    "files": "blend-photo-reference.ps1, batch-signoff.mjs, batch-evidence.mjs",
+    "test": "Run blend-photo-reference.ps1 and confirm one approved fade passes and three rejected edges fail.",
+    "fixed_at": "2026-12-03"
+  },
+  {
+    "id": "cx21-batch-design-collision",
+    "signature": "EEXIST.*mb-qa-",
+    "symptom": "Batch setup fails when the numbered QA design already exists.",
+    "cause": "The sign-off batch and the QA runner used the same design filenames.",
+    "fix": "Generate distinct design and job names per batch run while retaining stable map labels in receipts.",
+    "files": "batch-signoff.mjs",
+    "test": "Run the seeded all-stage batch with existing QA designs present and check all 11 map receipts.",
+    "fixed_at": "2026-12-03"
+  },
+  {
+    "id": "cx21-pit-lid-end-at-bend",
+    "signature": "Overlapping tunnel surface triangles when a pit lid terminates within a bend mitre",
+    "symptom": "The audit reports projected overlap at a pit lid termination beside a bend.",
+    "cause": "The fixed lid end lies inside the bend's lateral mitre offset.",
+    "fix": "Terminate the lid at the nearby mitred cross-section and share that end with the terrain approach, pad and skirt.",
+    "files": "tunnel-free.mjs",
+    "test": "Replay batch seed 20261202 and check the wide-snow-valley-crossover template in mb-qa-5.",
+    "fixed_at": "2026-12-03"
+  },
+  {
+    "id": "cx21-batch-balance-undeclared-route",
+    "signature": "Batch balance fails a route check on maps that do not define that lane or tunnel",
+    "symptom": "The batch fails named route checks even when every map passes its balance stage.",
+    "cause": "Route check names vary with each map's authored lanes and tunnels.",
+    "fix": "Treat map-specific route names as optional across maps. Each map must still pass all balance checks it emits.",
+    "files": "batch-signoff.json",
+    "test": "Replay all stages and inspect per-map balance receipts and aggregate balance metrics.",
+    "fixed_at": "2026-12-03"
+  },
+  {
+    "id": "cx21-terrain-envelope-cut-default",
+    "signature": "Height envelope rejects default tunnel excavation depth or ignores non-finite samples",
+    "symptom": "Legal excavation can fall below the reported envelope, and invalid height samples can be ignored.",
+    "cause": "The stage used a separate default excavation depth and computed bounds using only finite samples.",
+    "fix": "Use the generator's resolved excavation depth and count every non-finite height sample.",
+    "files": "stages/terrain.mjs",
+    "test": "Replay the terrain stage and check the sampled lower bound and non-finite count.",
+    "fixed_at": "2026-12-03"
+  },
+  {
+    "id": "cx21-legacy-rail-mouth-foot",
+    "signature": "RAIL.*gap 0[.]022 m",
+    "symptom": "The proximity audit finds legacy rail outer feet just above the draped apron at the mouth.",
+    "cause": "The outer kerb feet terminate at a shallower depth than the later draped lid edge.",
+    "fix": "Bury the outer mouth corners at the same depth as the stone barrier feet.",
+    "files": "tunnel-free.mjs",
+    "test": "Replay batch seed 20261202 and tunnel lab seed 20261203, checking the 0.01 m rail proximity test.",
+    "fixed_at": "2026-12-03"
+  },
+  {
+    "id": "cx22-exported-lid-and-lamps",
+    "signature": "exported lid edge brightness continuity|exported street lamps only near buildings or in settlements",
+    "symptom": "A score from the current design can pass while an older MIX still contains a hard lid boundary or isolated street lamps.",
+    "cause": "Design checks did not read the exported material passes or the baked lamp positions.",
+    "fix": "Check lid brightness and lamp position from the built MIX. Enable the shared soft material field on Glacier Pass and Frozen Gauntlet.",
+    "files": [
+      "check-lid-blend.mjs",
+      "package-ground-materials.mjs",
+      "check-package-lamps.mjs",
+      "stages/textures.mjs",
+      "stages/objects.mjs"
+    ],
+    "test": "Compare mbqf4py with cx13step1 using check-lid-blend.mjs and check-package-lamps.mjs. Run batch-signoff.mjs all.",
+    "fixed_at": "2026-12-03"
+  }
+]

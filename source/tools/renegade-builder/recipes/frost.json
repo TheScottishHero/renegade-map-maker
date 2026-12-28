@@ -1,0 +1,13 @@
+{
+  "name": "frost",
+  "theme": "snow",
+  "symmetry": "mirrored",
+  "hills": 0,
+  "tunnels": "normal",
+  "trees": "normal",
+  "options": {
+    "backDoor": false,
+    "extraTowers": false
+  },
+  "seed": 11
+}

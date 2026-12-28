@@ -1,0 +1,11 @@
+{
+ "title": "tib grove",
+ "kind": "tiberium grove",
+ "site": "north middle",
+ "use": "Tiberium trees and crystals in an empty stretch",
+ "numbers": {
+  "radius": 22,
+  "crystals": 10,
+  "trees": 3
+ }
+}

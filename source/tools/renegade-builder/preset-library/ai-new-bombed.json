@@ -1,0 +1,630 @@
+{
+ "id": "ai-new-bombed",
+ "kind": "buildings",
+ "title": "bombed street corner",
+ "tags": [
+  "invented"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "spec": {
+  "title": "bombed street corner",
+  "edge": "low",
+  "back": [
+   "crates",
+   "drums",
+   "pallets"
+  ],
+  "left": [
+   "rubble",
+   "sandbags"
+  ],
+  "right": [
+   "bricks",
+   "table",
+   "benches"
+  ],
+  "entrance": [
+   "roadblock"
+  ],
+  "corners": []
+ },
+ "score": 10,
+ "left_out": [
+  "edge rubble became low",
+  "there is no \"cracked concrete\"",
+  "there is no \"open doorway\"",
+  "roadblock moved to entrance",
+  "added rubble, a bombed street corner needs it",
+  "barrier left off the left, no room"
+ ],
+ "parts": [
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -16,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    -16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    -16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -16,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -12,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    -12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    -12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -12,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -8,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    -8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    -8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -8,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -4,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    -4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    -4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    0,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    0
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    0
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    4,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    8,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    8,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    12,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    12,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    16,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -18,
+    16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    18,
+    16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    16,
+    -18
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -11.02,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9.62,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -8.22,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9.62,
+    15.24
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -5.93,
+    13.75
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -4.63,
+    13.75
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -3.33,
+    13.75
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -2.03,
+    13.75
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -5.93,
+    15.35
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -4.63,
+    15.35
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -3.33,
+    15.35
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -2.03,
+    15.35
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    0.61,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    3.01,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    5.41,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    8.22,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9.62,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    11.02,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9.62,
+    15.24
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_rubblewall",
+   "offset": [
+    -14.76,
+    -7.07
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_rubble3",
+   "offset": [
+    -15.06,
+    -3.47
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_x6rubble5",
+   "offset": [
+    -14.56,
+    -0.47
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -15.35,
+    3.36
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -15.35,
+    5.76
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -15.35,
+    8.16
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_palletbrick",
+   "offset": [
+    14.44,
+    -4.91
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_palletbrick",
+   "offset": [
+    14.44,
+    -7.91
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_table",
+   "offset": [
+    14.1,
+    -1.1
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_chair",
+   "offset": [
+    12.7,
+    -1.1
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_chair",
+   "offset": [
+    15.5,
+    -1.1
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_bench",
+   "offset": [
+    15.52,
+    7.23
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_bench",
+   "offset": [
+    15.52,
+    3.03
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_concretwal",
+   "offset": [
+    -8.86,
+    -13
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_concretwal",
+   "offset": [
+    -6.06,
+    -13
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    -10.66,
+    -13
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    -4.26,
+    -13
+   ],
+   "deg": 0
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "map": "complex",
+ "ground": "mp_complex.w3d",
+ "kinds": {
+  "MESH": {
+   "count": 82,
+   "wide": 34.9,
+   "deep": 19.2,
+   "high": 7.3,
+   "apart": 17.2
+  },
+  "OBJECT": {
+   "count": 51,
+   "wide": 32.5,
+   "deep": 15,
+   "high": 15.2,
+   "apart": 20.8
+  },
+  "SAND": {
+   "count": 2,
+   "wide": 84.6,
+   "deep": 67.4,
+   "high": 0.1,
+   "apart": 249.6
+  },
+  "SAND_BLND": {
+   "count": 8,
+   "wide": 97.3,
+   "deep": 67.5,
+   "high": 2,
+   "apart": 69.7
+  },
+  "METEOR": {
+   "count": 1,
+   "wide": 22.5,
+   "deep": 16,
+   "high": 15.5,
+   "apart": null
+  },
+  "CRATER": {
+   "count": 1,
+   "wide": 71,
+   "deep": 28.4,
+   "high": 27.2,
+   "apart": null
+  },
+  "46GS": {
+   "count": 1,
+   "wide": 89.9,
+   "deep": 58.1,
+   "high": 4.1,
+   "apart": null
+  },
+  "TIBCEILING": {
+   "count": 1,
+   "wide": 36,
+   "deep": 23.8,
+   "high": 7.9,
+   "apart": null
+  },
+  "LOP": {
+   "count": 22,
+   "wide": 15,
+   "deep": 12,
+   "high": 3.5,
+   "apart": 1.8
+  },
+  "LINE": {
+   "count": 6,
+   "wide": 12,
+   "deep": 12,
+   "high": 8,
+   "apart": 44.7
+  },
+  "FLOOR": {
+   "count": 18,
+   "wide": 22,
+   "deep": 12,
+   "high": 0,
+   "apart": 12.9
+  },
+  "YELLOW_WALLS": {
+   "count": 1,
+   "wide": 44,
+   "deep": 31.8,
+   "high": 7,
+   "apart": null
+  },
+  "YELLOW_RAMP": {
+   "count": 1,
+   "wide": 6,
+   "deep": 5,
+   "high": 7,
+   "apart": null
+  },
+  "YELLOW STAIRS": {
+   "count": 1,
+   "wide": 6,
+   "deep": 5,
+   "high": 7,
+   "apart": null
+  },
+  "75BD": {
+   "count": 1,
+   "wide": 31.1,
+   "deep": 27.3,
+   "high": 0.1,
+   "apart": null
+  },
+  "HILLS": {
+   "count": 1,
+   "wide": 36.9,
+   "deep": 32.8,
+   "high": 7.5,
+   "apart": null
+  },
+  "TYBERIAN_SOLID": {
+   "count": 3,
+   "wide": 77.2,
+   "deep": 36.6,
+   "high": 1.4,
+   "apart": 60.3
+  },
+  "TIBER": {
+   "count": 4,
+   "wide": 93.7,
+   "deep": 32.8,
+   "high": 1.1,
+   "apart": 60.5
+  },
+  "BRIDGE": {
+   "count": 1,
+   "wide": 94.4,
+   "deep": 47.6,
+   "high": 7.5,
+   "apart": null
+  },
+  "NOD_WALLS": {
+   "count": 1,
+   "wide": 54,
+   "deep": 26,
+   "high": 7.5,
+   "apart": null
+  },
+  "STAIR ": {
+   "count": 1,
+   "wide": 18,
+   "deep": 7,
+   "high": 3.5,
+   "apart": null
+  },
+  "STAIR SIDE": {
+   "count": 1,
+   "wide": 18,
+   "deep": 4,
+   "high": 3.5,
+   "apart": null
+  },
+  "RED_RAMP": {
+   "count": 1,
+   "wide": 6,
+   "deep": 5,
+   "high": 7,
+   "apart": null
+  },
+  "ROCK": {
+   "count": 1,
+   "wide": 7,
+   "deep": 3.9,
+   "high": 17.5,
+   "apart": null
+  },
+  "": {
+   "count": 1,
+   "wide": 23.1,
+   "deep": 18.3,
+   "high": 2,
+   "apart": null
+  },
+  "TYBERIUM_FIELD": {
+   "count": 1,
+   "wide": 88.7,
+   "deep": 44.5,
+   "high": 2,
+   "apart": null
+  },
+  "Y43BD": {
+   "count": 1,
+   "wide": 62.8,
+   "deep": 27,
+   "high": 2,
+   "apart": null
+  },
+  "M": {
+   "count": 1,
+   "wide": 45.9,
+   "deep": 1.9,
+   "high": 13.4,
+   "apart": null
+  },
+  "STAIRS": {
+   "count": 1,
+   "wide": 21,
+   "deep": 18,
+   "high": 3.5,
+   "apart": null
+  },
+  "GREYWALLS": {
+   "count": 1,
+   "wide": 78,
+   "deep": 38,
+   "high": 7.5,
+   "apart": null
+  },
+  "MOUNTAINS": {
+   "count": 1,
+   "wide": 44.8,
+   "deep": 11,
+   "high": 14.5,
+   "apart": null
+  },
+  "GROUND": {
+   "count": 1,
+   "wide": 77.9,
+   "deep": 60.9,
+   "high": 2,
+   "apart": null
+  },
+  "TYBERIUM": {
+   "count": 1,
+   "wide": 34.7,
+   "deep": 15.6,
+   "high": 0,
+   "apart": null
+  },
+  "TYBER_BLEND": {
+   "count": 1,
+   "wide": 58.6,
+   "deep": 33.5,
+   "high": 1,
+   "apart": null
+  }
+ },
+ "buildings": null
+}

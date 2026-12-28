@@ -1,0 +1,1178 @@
+{
+ "GDI_Power_Plant": {
+  "tilt": 0,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 6,
+    "record_offset": [
+     0.15,
+     3.46,
+     10.31
+    ],
+    "origin_minus_ground": -0.08,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 6,
+    "record_offset": [
+     -0.01,
+     3.65,
+     7.98
+    ],
+    "origin_minus_ground": 0.2,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 6,
+    "record_offset": [
+     -0.02,
+     3.2,
+     11.7
+    ],
+    "origin_minus_ground": 0.19,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 6,
+    "record_offset": [
+     0.03,
+     -3.41,
+     11.61
+    ],
+    "origin_minus_ground": 0.08,
+    "ring_points": 15
+   },
+   {
+    "map": "C&C_Volcano",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 6,
+    "record_offset": [
+     -0.05,
+     3.77,
+     11.66
+    ],
+    "origin_minus_ground": 0.18,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Walls",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 6,
+    "record_offset": [
+     -0.52,
+     3.67,
+     13.03
+    ],
+    "origin_minus_ground": 0.19,
+    "ring_points": 16
+   }
+  ],
+  "record_offset": [
+   -0.01,
+   3.65,
+   11.66
+  ],
+  "origin_minus_ground": 0.19
+ },
+ "GDI_Refinery": {
+  "tilt": 0,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -2.79,
+     -10.03,
+     -9.34
+    ],
+    "origin_minus_ground": 16.73,
+    "ring_points": 10
+   },
+   {
+    "map": "C&C_Canyon",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 12,
+    "record_offset": [
+     -3.11,
+     -10.49,
+     -9.81
+    ],
+    "origin_minus_ground": 16.76,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 12,
+    "record_offset": [
+     -3.21,
+     -8.71,
+     -8.76
+    ],
+    "origin_minus_ground": 16.87,
+    "ring_points": 13
+   },
+   {
+    "map": "C&C_Complex",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 12,
+    "record_offset": [
+     -3.09,
+     -10.54,
+     -9.66
+    ],
+    "origin_minus_ground": 16.74,
+    "ring_points": 13
+   },
+   {
+    "map": "C&C_Field",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -3.14,
+     -9.85,
+     -9.91
+    ],
+    "origin_minus_ground": 13.13,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 12,
+    "record_offset": [
+     -2.9,
+     -9.26,
+     -8.73
+    ],
+    "origin_minus_ground": 16.83,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Islands",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 12,
+    "record_offset": [
+     -2.82,
+     -9.91,
+     -9.96
+    ],
+    "origin_minus_ground": 16.76,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 12,
+    "record_offset": [
+     -3.02,
+     -9.96,
+     -9.57
+    ],
+    "origin_minus_ground": 16.39,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Volcano",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -3.19,
+     -9.04,
+     -8.25
+    ],
+    "origin_minus_ground": 16.83,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Walls",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 12,
+    "record_offset": [
+     -2.95,
+     -10,
+     -8.62
+    ],
+    "origin_minus_ground": 16.82,
+    "ring_points": 16
+   }
+  ],
+  "record_offset": [
+   -3.02,
+   -9.91,
+   -9.34
+  ],
+  "origin_minus_ground": 16.76
+ },
+ "GDI_Barracks": {
+  "tilt": 1,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 1,
+    "yaw": 0,
+    "meshes": 11,
+    "record_offset": [
+     0.28,
+     -8.14,
+     0.3
+    ],
+    "origin_minus_ground": 3.05,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Canyon",
+    "tilt": 1,
+    "yaw": 180,
+    "meshes": 11,
+    "record_offset": [
+     -0.07,
+     -7.88,
+     -0.1
+    ],
+    "origin_minus_ground": 2.09,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 1,
+    "yaw": 90,
+    "meshes": 11,
+    "record_offset": [
+     -0.12,
+     -8.21,
+     -1.01
+    ],
+    "origin_minus_ground": 3.11,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Complex",
+    "tilt": 1,
+    "yaw": 0,
+    "meshes": 11,
+    "record_offset": [
+     -0.14,
+     -7.99,
+     -0.08
+    ],
+    "origin_minus_ground": 3.06,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Field",
+    "tilt": 1,
+    "yaw": 0,
+    "meshes": 11,
+    "record_offset": [
+     0.24,
+     -8.25,
+     -0.66
+    ],
+    "origin_minus_ground": 3.06,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 1,
+    "yaw": 90,
+    "meshes": 11,
+    "record_offset": [
+     -0.04,
+     -7.92,
+     -0.43
+    ],
+    "origin_minus_ground": 3.12,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Islands",
+    "tilt": 1,
+    "yaw": 0,
+    "meshes": 11,
+    "record_offset": [
+     -0.25,
+     -8.01,
+     -0.67
+    ],
+    "origin_minus_ground": 3.07,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 1,
+    "yaw": 270,
+    "meshes": 11,
+    "record_offset": [
+     -0.27,
+     -8.37,
+     -0.44
+    ],
+    "origin_minus_ground": 3.08,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Volcano",
+    "tilt": 1,
+    "yaw": 270,
+    "meshes": 11,
+    "record_offset": [
+     0.27,
+     -8.09,
+     0.24
+    ],
+    "origin_minus_ground": 3.1,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Walls",
+    "tilt": 1,
+    "yaw": 90,
+    "meshes": 11,
+    "record_offset": [
+     -0.08,
+     -8.05,
+     -0.97
+    ],
+    "origin_minus_ground": 3.15,
+    "ring_points": 16
+   }
+  ],
+  "record_offset": [
+   -0.07,
+   -8.05,
+   -0.43
+  ],
+  "origin_minus_ground": 3.08
+ },
+ "GDI_War_Factory": {
+  "tilt": 0,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 9,
+    "record_offset": [
+     4.57,
+     -5.47,
+     0.32
+    ],
+    "origin_minus_ground": 10.22,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Canyon",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 9,
+    "record_offset": [
+     7.95,
+     3.06,
+     -5.02
+    ],
+    "origin_minus_ground": 10.2,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 9,
+    "record_offset": [
+     4.39,
+     -5.77,
+     0.03
+    ],
+    "origin_minus_ground": 10.23,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Complex",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 9,
+    "record_offset": [
+     6.76,
+     2.31,
+     -4.49
+    ],
+    "origin_minus_ground": 10.21,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Field",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 9,
+    "record_offset": [
+     13.86,
+     8.43,
+     -5.35
+    ],
+    "origin_minus_ground": 10.2,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 9,
+    "record_offset": [
+     7.92,
+     5.02,
+     -2.76
+    ],
+    "origin_minus_ground": 10.24,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Islands",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 9,
+    "record_offset": [
+     7.81,
+     2.69,
+     -5.97
+    ],
+    "origin_minus_ground": 10.2,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 9,
+    "record_offset": [
+     3.82,
+     -5.18,
+     0.58
+    ],
+    "origin_minus_ground": 10.19,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Volcano",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 9,
+    "record_offset": [
+     5.41,
+     2.72,
+     -3.48
+    ],
+    "origin_minus_ground": 10.27,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Walls",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 9,
+    "record_offset": [
+     2.12,
+     -5.52,
+     -3.06
+    ],
+    "origin_minus_ground": 10.25,
+    "ring_points": 16
+   }
+  ],
+  "record_offset": [
+   6.76,
+   2.69,
+   -3.06
+  ],
+  "origin_minus_ground": 10.22
+ },
+ "GDI_Advanced_Guard_Tower": {
+  "tilt": 0,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 5,
+    "record_offset": [
+     0.05,
+     -1.45,
+     18.19
+    ],
+    "origin_minus_ground": -29.18,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 5,
+    "record_offset": [
+     -0.07,
+     -0.64,
+     18.28
+    ],
+    "origin_minus_ground": 0.04,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Field",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 5,
+    "record_offset": [
+     -0.07,
+     -0.69,
+     18.18
+    ],
+    "origin_minus_ground": 0,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 5,
+    "record_offset": [
+     -0.1,
+     -0.69,
+     18.2
+    ],
+    "origin_minus_ground": 0.04,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 5,
+    "record_offset": [
+     -0.04,
+     -1.57,
+     18.28
+    ],
+    "origin_minus_ground": 0,
+    "ring_points": 16
+   }
+  ],
+  "record_offset": [
+   -0.07,
+   -0.69,
+   18.2
+  ],
+  "origin_minus_ground": 0
+ },
+ "Nod_Power_Plant": {
+  "tilt": 0,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 6,
+    "record_offset": [
+     -3.79,
+     0.31,
+     8.75
+    ],
+    "origin_minus_ground": 0.03,
+    "ring_points": 13
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 6,
+    "record_offset": [
+     -0.02,
+     3.61,
+     6.44
+    ],
+    "origin_minus_ground": 0.12,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 6,
+    "record_offset": [
+     -0.25,
+     3.22,
+     9.82
+    ],
+    "origin_minus_ground": 0.15,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 6,
+    "record_offset": [
+     -0.09,
+     -3.59,
+     11.48
+    ],
+    "origin_minus_ground": 0.06,
+    "ring_points": 15
+   },
+   {
+    "map": "C&C_Volcano",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 6,
+    "record_offset": [
+     -0.35,
+     3.6,
+     9.64
+    ],
+    "origin_minus_ground": 0.16,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Walls",
+    "tilt": 0,
+    "yaw": 180,
+    "meshes": 6,
+    "record_offset": [
+     0.06,
+     3.07,
+     12.08
+    ],
+    "origin_minus_ground": 0.15,
+    "ring_points": 16
+   }
+  ],
+  "record_offset": [
+   -0.09,
+   3.22,
+   9.82
+  ],
+  "origin_minus_ground": 0.15
+ },
+ "Nod_Refinery": {
+  "tilt": 0,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -2.76,
+     -10.13,
+     -10.57
+    ],
+    "origin_minus_ground": 16.84,
+    "ring_points": 7
+   },
+   {
+    "map": "C&C_Canyon",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 12,
+    "record_offset": [
+     -2.89,
+     -9.85,
+     -9.65
+    ],
+    "origin_minus_ground": 16.75,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -3.03,
+     -9.15,
+     -8.77
+    ],
+    "origin_minus_ground": 16.82,
+    "ring_points": 13
+   },
+   {
+    "map": "C&C_Complex",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -2.82,
+     -9.79,
+     -8.99
+    ],
+    "origin_minus_ground": 16.76,
+    "ring_points": 15
+   },
+   {
+    "map": "C&C_Field",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 12,
+    "record_offset": [
+     -2.8,
+     -9.73,
+     -9.38
+    ],
+    "origin_minus_ground": 14.81,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -2.69,
+     -10.05,
+     -10.05
+    ],
+    "origin_minus_ground": 16.81,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Islands",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -3.24,
+     -10.35,
+     -9.99
+    ],
+    "origin_minus_ground": 16.91,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -2.8,
+     -9.67,
+     -9.24
+    ],
+    "origin_minus_ground": 16.44,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Volcano",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 12,
+    "record_offset": [
+     -2.15,
+     -8.87,
+     -7.68
+    ],
+    "origin_minus_ground": 16.8,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Walls",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 12,
+    "record_offset": [
+     -3.05,
+     -10.21,
+     -9.98
+    ],
+    "origin_minus_ground": 16.81,
+    "ring_points": 16
+   }
+  ],
+  "record_offset": [
+   -2.8,
+   -9.79,
+   -9.38
+  ],
+  "origin_minus_ground": 16.81
+ },
+ "Hand_of_Nod": {
+  "tilt": 0,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 16,
+    "record_offset": [
+     -0.11,
+     -14.56,
+     11.1
+    ],
+    "origin_minus_ground": 0.08,
+    "ring_points": 13
+   },
+   {
+    "map": "C&C_Canyon",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 16,
+    "record_offset": [
+     0.17,
+     -15.05,
+     9.81
+    ],
+    "origin_minus_ground": 0,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 16,
+    "record_offset": [
+     0.48,
+     -14.52,
+     10.07
+    ],
+    "origin_minus_ground": 0.05,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Complex",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 16,
+    "record_offset": [
+     0.12,
+     -13.84,
+     13.59
+    ],
+    "origin_minus_ground": 0,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Field",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 16,
+    "record_offset": [
+     0.4,
+     -15.29,
+     9.45
+    ],
+    "origin_minus_ground": 0.03,
+    "ring_points": 13
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 16,
+    "record_offset": [
+     0.24,
+     -14.83,
+     9.43
+    ],
+    "origin_minus_ground": 0.09,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Islands",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 16,
+    "record_offset": [
+     -0.21,
+     -14.64,
+     10.18
+    ],
+    "origin_minus_ground": 0.08,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 16,
+    "record_offset": [
+     0.01,
+     -14.4,
+     11.35
+    ],
+    "origin_minus_ground": 0,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Volcano",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 16,
+    "record_offset": [
+     -0.14,
+     -15.31,
+     9.06
+    ],
+    "origin_minus_ground": 0.09,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Walls",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 16,
+    "record_offset": [
+     -0.21,
+     -15.41,
+     8.88
+    ],
+    "origin_minus_ground": 0.05,
+    "ring_points": 16
+   }
+  ],
+  "record_offset": [
+   0.12,
+   -14.64,
+   10.07
+  ],
+  "origin_minus_ground": 0.05
+ },
+ "Nod_Airstrip": {
+  "tilt": 0,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 10,
+    "record_offset": [
+     25.84,
+     8.72,
+     1.87
+    ],
+    "origin_minus_ground": -0.25,
+    "ring_points": 9
+   },
+   {
+    "map": "C&C_Canyon",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 10,
+    "record_offset": [
+     0.43,
+     37.99,
+     1.14
+    ],
+    "origin_minus_ground": -0.35,
+    "ring_points": 11
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 10,
+    "record_offset": [
+     32.75,
+     1.5,
+     2.43
+    ],
+    "origin_minus_ground": -0.27,
+    "ring_points": 10
+   },
+   {
+    "map": "C&C_Complex",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 10,
+    "record_offset": [
+     5.23,
+     9.84,
+     4.73
+    ],
+    "origin_minus_ground": -0.28,
+    "ring_points": 13
+   },
+   {
+    "map": "C&C_Field",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 10,
+    "record_offset": [
+     -26.93,
+     11.8,
+     2.25
+    ],
+    "origin_minus_ground": -0.29,
+    "ring_points": 10
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 10,
+    "record_offset": [
+     33.89,
+     -0.25,
+     3.25
+    ],
+    "origin_minus_ground": -0.27,
+    "ring_points": 15
+   },
+   {
+    "map": "C&C_Islands",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 10,
+    "record_offset": [
+     -35.42,
+     -18.02,
+     0.82
+    ],
+    "origin_minus_ground": 0.09,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 10,
+    "record_offset": [
+     -21.07,
+     26.14,
+     1.92
+    ],
+    "origin_minus_ground": -0.28,
+    "ring_points": 10
+   },
+   {
+    "map": "C&C_Volcano",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 10,
+    "record_offset": [
+     25.49,
+     25.32,
+     2.94
+    ],
+    "origin_minus_ground": -0.18,
+    "ring_points": 15
+   },
+   {
+    "map": "C&C_Walls",
+    "tilt": 0,
+    "yaw": 90,
+    "meshes": 10,
+    "record_offset": [
+     32.15,
+     1.02,
+     3.25
+    ],
+    "origin_minus_ground": -0.29,
+    "ring_points": 12
+   }
+  ],
+  "record_offset": [
+   25.49,
+   9.84,
+   2.43
+  ],
+  "origin_minus_ground": -0.27
+ },
+ "Nod_Obelisk": {
+  "tilt": 0,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "tilt": 0,
+    "yaw": 0,
+    "meshes": 4,
+    "record_offset": [
+     4.99,
+     -0.1,
+     -10.5
+    ],
+    "origin_minus_ground": 0,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_City",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 4,
+    "record_offset": [
+     4.94,
+     0.03,
+     -10.53
+    ],
+    "origin_minus_ground": 0.07,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Field",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 4,
+    "record_offset": [
+     5.04,
+     -0.01,
+     -11
+    ],
+    "origin_minus_ground": 0,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Hourglass",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 4,
+    "record_offset": [
+     5.35,
+     -0.5,
+     -10.53
+    ],
+    "origin_minus_ground": 0.07,
+    "ring_points": 16
+   },
+   {
+    "map": "C&C_Mesa",
+    "tilt": 0,
+    "yaw": 270,
+    "meshes": 4,
+    "record_offset": [
+     5,
+     -0.01,
+     -10
+    ],
+    "origin_minus_ground": 1.35,
+    "ring_points": 16
+   }
+  ],
+  "record_offset": [
+   5,
+   -0.01,
+   -10.53
+  ],
+  "origin_minus_ground": 0.07
+ }
+}

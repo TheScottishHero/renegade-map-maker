@@ -1,0 +1,462 @@
+{
+ "id": "ai-new-mine",
+ "kind": "buildings",
+ "title": "mine yard camp",
+ "tags": [
+  "invented"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "spec": {
+  "title": "mine yard camp",
+  "edge": "walls",
+  "back": [
+   "crates",
+   "drums",
+   "pallets"
+  ],
+  "left": [
+   "rocks",
+   "logs"
+  ],
+  "right": [
+   "machine",
+   "generator"
+  ],
+  "entrance": [],
+  "corners": []
+ },
+ "score": 10,
+ "left_out": [
+  "hay does not belong in a mine yard camp",
+  "tower does not belong in a mine yard camp",
+  "added rocks, a mine yard camp needs it"
+ ],
+ "parts": [
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    -14
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    -14
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    14
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    14
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-post",
+   "offset": [
+    -10,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-post",
+   "offset": [
+    10,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "log-pile",
+   "offset": [
+    -14.91,
+    4.19
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "log-pile",
+   "offset": [
+    -14.91,
+    7.39
+   ],
+   "yaw": 1
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -11.02,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9.62,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -8.22,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9.62,
+    15.24
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -5.93,
+    13.75
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -4.63,
+    13.75
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -3.33,
+    13.75
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -2.03,
+    13.75
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -5.93,
+    15.35
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -4.63,
+    15.35
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -3.33,
+    15.35
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -2.03,
+    15.35
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    0.61,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    3.01,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    5.41,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    8.22,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9.62,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    11.02,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9.62,
+    15.24
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_rock2",
+   "offset": [
+    -13.36,
+    -5.58
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_rock1",
+   "offset": [
+    -13.36,
+    -1.18
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    -6.45
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    -7.75
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    -9.05
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    -10.35
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    -6.45
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    -7.75
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    -9.05
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    -10.35
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_tibmachine",
+   "offset": [
+    13.94,
+    -3.12
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_genrtr",
+   "offset": [
+    15.21,
+    2.35
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum03",
+   "offset": [
+    15.21,
+    0.85
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_co2tank",
+   "offset": [
+    15.21,
+    -0.25
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    14.44,
+    9.83
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    14.44,
+    7.43
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    14.44,
+    5.03
+   ],
+   "deg": 270
+  }
+ ]
+}

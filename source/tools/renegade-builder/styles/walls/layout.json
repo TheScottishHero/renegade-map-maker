@@ -1,0 +1,140 @@
+{
+ "map": "walls",
+ "ground": "mp_walls.w3d",
+ "kinds": {
+  "V_GRND": {
+   "count": 9,
+   "wide": 41.1,
+   "deep": 31.3,
+   "high": 1.3,
+   "apart": 55.7
+  },
+  "POST": {
+   "count": 10,
+   "wide": 12.2,
+   "deep": 12.2,
+   "high": 4.8,
+   "apart": 58.1
+  },
+  "BASE": {
+   "count": 12,
+   "wide": 74.4,
+   "deep": 52.8,
+   "high": 4.2,
+   "apart": 47.6
+  },
+  "V_WALL": {
+   "count": 8,
+   "wide": 143,
+   "deep": 22.6,
+   "high": 32.1,
+   "apart": 101.6
+  },
+  "MNT": {
+   "count": 12,
+   "wide": 180.3,
+   "deep": 51.1,
+   "high": 25.4,
+   "apart": 36.5
+  },
+  "FLOOR": {
+   "count": 9,
+   "wide": 62.7,
+   "deep": 55.5,
+   "high": 6.1,
+   "apart": 49
+  },
+  "LRG_ROCK": {
+   "count": 10,
+   "wide": 9,
+   "deep": 7.7,
+   "high": 6,
+   "apart": 38.3
+  },
+  "TB": {
+   "count": 4,
+   "wide": 36.9,
+   "deep": 25.1,
+   "high": 3.4,
+   "apart": 83.5
+  },
+  "V_TIBER": {
+   "count": 4,
+   "wide": 42.3,
+   "deep": 29.7,
+   "high": 4.1,
+   "apart": 84
+  },
+  "MED_ROCK": {
+   "count": 20,
+   "wide": 5.6,
+   "deep": 5,
+   "high": 3.7,
+   "apart": 7.1
+  },
+  "TUN": {
+   "count": 6,
+   "wide": 25.6,
+   "deep": 22.1,
+   "high": 36.8,
+   "apart": 27.5
+  },
+  "OBJECT": {
+   "count": 1,
+   "wide": 68.2,
+   "deep": 52.6,
+   "high": 2.6,
+   "apart": null
+  },
+  "V_MID": {
+   "count": 3,
+   "wide": 140,
+   "deep": 20.8,
+   "high": 26.9,
+   "apart": 19.3
+  },
+  "BOX": {
+   "count": 2,
+   "wide": 44.5,
+   "deep": 28.5,
+   "high": 21.4,
+   "apart": 1.1
+  },
+  "WALKS": {
+   "count": 1,
+   "wide": 48.7,
+   "deep": 30,
+   "high": 12.4,
+   "apart": null
+  },
+  "CNTR": {
+   "count": 4,
+   "wide": 133.8,
+   "deep": 20.6,
+   "high": 26.2,
+   "apart": 19.2
+  },
+  "TOP": {
+   "count": 1,
+   "wide": 134.5,
+   "deep": 56.6,
+   "high": 1.6,
+   "apart": null
+  },
+  "SNIPE": {
+   "count": 2,
+   "wide": 25.1,
+   "deep": 14.3,
+   "high": 8.3,
+   "apart": 44.2
+  },
+  "GRNF": {
+   "count": 1,
+   "wide": 118.4,
+   "deep": 55.4,
+   "high": 6.2,
+   "apart": null
+  }
+ },
+ "buildings": null
+}

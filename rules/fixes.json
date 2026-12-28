@@ -1,0 +1,180 @@
+{
+ "_about": "What each check means, the usual cause and what to do. do: again = make the map again with another seed and name; person = the program needs a repair, show the person. Used by: node map.mjs explain <name>, and by the local AI.",
+ "checks": {
+  "design rules": [
+   "the layout breaks a basic map rule",
+   "two big places too close, or a base thing missing",
+   "again"
+  ],
+  "objects stand on the ground, guns out of range": [
+   "an object is sunk or hangs, or a base gun reaches the enemy",
+   "ground changed after the object was placed (settle.mjs)",
+   "again"
+  ],
+  "players cannot get stuck, whole map": [
+   "a player can walk in somewhere and not get out",
+   "a hollow or shelf between two hills (PEAKS in network-map.mjs)",
+   "again"
+  ],
+  "the two halves differ and are fair to both teams": [
+   "one team has a shorter way or more high ground, the halves are copies, or there is a crack on the middle line",
+   "a big place on one side only (fairness, joinHalves in compose.mjs); a crack: networkMeshes in network-map.mjs",
+   "again"
+  ],
+  "both bases can be attacked": [
+   "infantry cannot reach a Power Plant unseen, or there is nowhere to shoot from",
+   "a big place blocks the back road",
+   "again"
+  ],
+  "buildings and mission pieces stand on the ground": [
+   "a building does not stand level",
+   "its ground was not levelled (clear_sites, flat)",
+   "again"
+  ],
+  "tunnel ramps are closed": [
+   "sky shows over a tunnel ramp",
+   "a hill cut away above it",
+   "again"
+  ],
+  "no pointed ground": [
+   "a pyramid tip in the ground",
+   "two hills meet in a point (rollGround in compose.mjs)",
+   "again"
+  ],
+  "tunnel textures join": [
+   "rock is smeared on too many steep faces, or a tunnel's wall and roof do not join",
+   "many slanting cliffs in this layout. If several maps in a row fail it, a person must look at MOUNTAIN, CRAG and LEDGE in network-map.mjs",
+   "again"
+  ],
+  "no holes in the ground": [
+   "a gap through the ground, a wall or a cave mouth",
+   "two pieces drawn by different rules meet there",
+   "person"
+  ],
+  "cave contents clear of the rock": [
+   "something inside a cave stands in its wall",
+   "the room is wider than the cave there (fit-out.mjs)",
+   "again"
+  ],
+  "no gap round a cave frame": [
+   "space between a cave frame and the rock",
+   "the mouth in network-map.mjs",
+   "person"
+  ],
+  "no two objects share an id": [
+   "two objects have one number, the game drops one",
+   "id-collision-fix.mjs did not finish",
+   "person"
+  ],
+  "level file is sound": [
+   "the level file is damaged",
+   "the build stopped half way: disk full or data missing (doctor)",
+   "person"
+  ],
+  "script names exist": [
+   "a script the game does not know",
+   "a new object with a wrong script",
+   "person"
+  ],
+  "both teams can spawn": [
+   "a team has no place to appear",
+   "the spawn step did not run",
+   "person"
+  ],
+  "static objects on the ground": [
+   "an object in the finished file hangs or is sunk",
+   "settle.mjs, then the step that placed it",
+   "again"
+  ],
+  "objects are where the design says": [
+   "an object is not where it was planned",
+   "a builder step moved it (place-defences.mjs)",
+   "person"
+  ],
+  "every object is exactly where the design put it": [
+   "an object was moved, lost or lifted",
+   "a builder step moved it",
+   "person"
+  ],
+  "no hard line where two pieces of ground meet": [
+   "a zig-zag line in the ground",
+   "the two pieces mix their pictures differently (spread, looks, meets in network-map.mjs)",
+   "person"
+  ],
+  "props on the built ground": [
+   "a prop hangs or is sunk",
+   "settle.mjs",
+   "again"
+  ],
+  "no prop hangs over an edge": [
+   "a prop sticks out over a drop",
+   "placed too near a cliff",
+   "again"
+  ],
+  "nothing floats, no gaps, all of it can be reached": [
+   "something floats, a surface has an open edge, or a tunnel or base cannot be reached on foot",
+   "the message names the spot and the mesh",
+   "again"
+  ],
+  "Obelisk and 2 turrets against guard tower and 2 guns": [
+   "a base defence is missing",
+   "a big place took its spot",
+   "again"
+  ],
+  "wind, water and the rest are heard where they belong": [
+   "a sound of the design is not in the finished map, or a wave the game does not have",
+   "sounds.mjs (SOUNDS, HEARD) and the sound step in peniswar-build.mjs",
+   "person"
+  ],
+  "everything belongs to the theme": [
+   "a plant, rock or picture from another climate, or daylight objects on a night map",
+   "rules/theme-fit.json; at night tintW3d in peniswar-build.mjs",
+   "person"
+  ],
+  "every building has its inside and its doors, and they are joined to it": [
+   "a building without its inside, or a door off its wall",
+   "building-package.mjs copies them from the game's own map",
+   "person"
+  ],
+  "tanks get round every building, harvester roads are clear": [
+   "something stands in a lane between buildings or beside a harvester road",
+   "clearLanes in yard-lanes.mjs takes such things away before the map is built",
+   "again"
+  ],
+  "base is complete": [
+   "a base building or terminal is missing",
+   "the build stopped half way",
+   "person"
+  ],
+  "harvesters reach their Tiberium": [
+   "the harvester's road is blocked",
+   "an object or hill on the road (HARVEST in compose.mjs)",
+   "again"
+  ],
+  "size and object counts are normal": [
+   "the file is far too big or small",
+   "data missing (doctor)",
+   "person"
+  ],
+  "pine trunks on the ground": [
+   "a pine hangs over a slope",
+   "settle.mjs",
+   "again"
+  ],
+  "narrow roads, tunnels, and real ways into each base": [
+   "the map is one open field, a base can be walked into over its front, or a way in is missing",
+   "too many big places on it, or a place stands on the gate, the front tunnel or the back road (RAMPART, backRoad in compose.mjs)",
+   "again"
+  ],
+  "every tunnel joins up, with more than one way out": [
+   "a passage nobody reaches, a dead end, a step between two floors, a ramp too steep, or too little ground over a sunken passage",
+   "two halls whose floors differ where they meet (z in tunnel-kinds.mjs), or a crater dug over a link (join-up.mjs)",
+   "again"
+  ],
+  "light enough to draw: no water or ground painted many times over": [
+   "the map asks too much of the graphics card and will stutter",
+   "too many layers of water, or ground and objects in too many small pieces (draw-work.mjs says which): ask for one lake or one pair of waterfalls and fewer bushes",
+   "again"
+  ]
+ }
+}

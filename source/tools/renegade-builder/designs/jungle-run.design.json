@@ -1,0 +1,1494 @@
+{
+ "name": "Jungle Run",
+ "note": "grass map: dense foliage, narrow tracks, wet dark ground",
+ "extent": {
+  "x": 330,
+  "y": 160
+ },
+ "terrain": {
+  "cell": 4,
+  "tile": 8,
+  "floor_z": 0,
+  "wall_h": 18,
+  "wall_run": 14,
+  "terrace": 0.2,
+  "wobble": 11,
+  "melt": 26,
+  "bumps": 5,
+  "seed": 52,
+  "mirror": true,
+  "open": [
+   {
+    "ellipse": {
+     "c": [
+      -188,
+      -6
+     ],
+     "r": [
+      100,
+      108
+     ]
+    }
+   },
+   {
+    "path": [
+     [
+      -110,
+      -62
+     ],
+     [
+      -60,
+      -80
+     ],
+     [
+      0,
+      -76
+     ]
+    ],
+    "w": 33
+   },
+   {
+    "circle": {
+     "c": [
+      0,
+      -76
+     ],
+     "r": 38
+    }
+   },
+   {
+    "path": [
+     [
+      -250,
+      -92
+     ],
+     [
+      -326,
+      -92
+     ]
+    ],
+    "w": 33
+   },
+   {
+    "path": [
+     [
+      -175,
+      -25
+     ],
+     [
+      -120,
+      -55
+     ],
+     [
+      -40,
+      -72
+     ],
+     [
+      0,
+      -72
+     ]
+    ],
+    "w": 23
+   },
+   {
+    "path": [
+     [
+      -100,
+      70
+     ],
+     [
+      -60,
+      94
+     ],
+     [
+      0,
+      100
+     ]
+    ],
+    "w": 29
+   },
+   {
+    "path": [
+     [
+      -92,
+      10
+     ],
+     [
+      -55,
+      24
+     ],
+     [
+      -25,
+      4
+     ],
+     [
+      0,
+      8
+     ]
+    ],
+    "w": 20
+   }
+  ],
+  "mounds": [
+   {
+    "c": [
+     -26,
+     100
+    ],
+    "r": 32,
+    "h": 10,
+    "top": 8
+   },
+   {
+    "c": [
+     -50,
+     52
+    ],
+    "r": 32,
+    "h": 9,
+    "top": 10
+   },
+   {
+    "c": [
+     -20,
+     28
+    ],
+    "r": 24,
+    "h": 6,
+    "top": 8
+   },
+   {
+    "c": [
+     -80,
+     96
+    ],
+    "r": 22,
+    "h": 8,
+    "top": 8
+   },
+   {
+    "c": [
+     -150,
+     -40
+    ],
+    "r": 14,
+    "h": 2.5,
+    "top": 3
+   }
+  ],
+  "rocks": [
+   {
+    "c": [
+     -30,
+     -100
+    ],
+    "r": [
+     12,
+     9
+    ],
+    "h": 10
+   },
+   {
+    "c": [
+     -60,
+     70
+    ],
+    "r": [
+     8,
+     10
+    ],
+    "h": 10
+   },
+   {
+    "c": [
+     -50,
+     0
+    ],
+    "r": [
+     8,
+     10
+    ],
+    "h": 9
+   },
+   {
+    "c": [
+     -25,
+     -55
+    ],
+    "r": [
+     9,
+     8
+    ],
+    "h": 8
+   }
+  ],
+  "roads": [
+   {
+    "path": [
+     [
+      -175,
+      -25
+     ],
+     [
+      -120,
+      -55
+     ],
+     [
+      -40,
+      -72
+     ],
+     [
+      0,
+      -70
+     ]
+    ],
+    "w": 14
+   }
+  ],
+  "layers": {
+   "rock": "l03_lvrock.tga",
+   "ground": "l03_wetdrt.tga",
+   "accent": "cc_grass1.tga",
+   "road": "l03_wetdrt.tga",
+   "tib": "l03_tibgrnd.tga"
+  },
+  "flat": [
+   {
+    "key": "GDI_Refinery",
+    "min": [
+     -209.8,
+     -32.2
+    ],
+    "max": [
+     -170.2,
+     -7.8
+    ]
+   },
+   {
+    "key": "GDI_Power_Plant",
+    "min": [
+     -217.2,
+     37.5
+    ],
+    "max": [
+     -182.8,
+     62.5
+    ]
+   },
+   {
+    "key": "GDI_Barracks",
+    "min": [
+     -162.1,
+     40.8
+    ],
+    "max": [
+     -137.9,
+     79.2
+    ]
+   },
+   {
+    "key": "GDI_War_Factory",
+    "min": [
+     -176.1,
+     -84.4
+    ],
+    "max": [
+     -143.9,
+     -55.6
+    ]
+   },
+   {
+    "key": "GDI_Advanced_Guard_Tower",
+    "min": [
+     -128.7,
+     2
+    ],
+    "max": [
+     -111.3,
+     18
+    ]
+   },
+   {
+    "key": "Nod_Refinery",
+    "min": [
+     170.2,
+     -32.2
+    ],
+    "max": [
+     209.8,
+     -7.8
+    ]
+   },
+   {
+    "key": "Nod_Power_Plant",
+    "min": [
+     182.8,
+     37.5
+    ],
+    "max": [
+     217.2,
+     62.5
+    ]
+   },
+   {
+    "key": "Hand_of_Nod",
+    "min": [
+     141,
+     27.9
+    ],
+    "max": [
+     159,
+     72.1
+    ]
+   },
+   {
+    "key": "Nod_Airstrip",
+    "min": [
+     138,
+     -114.2
+    ],
+    "max": [
+     242,
+     -65.8
+    ]
+   },
+   {
+    "key": "Nod_Obelisk",
+    "min": [
+     115.1,
+     4
+    ],
+    "max": [
+     124.9,
+     16
+    ]
+   }
+  ],
+  "rock_uv": 6,
+  "keep_out": [
+   {
+    "path": [
+     [
+      -80,
+      -84
+     ],
+     [
+      -330,
+      -84
+     ]
+    ],
+    "w": 30,
+    "why": "C-130 flight corridor"
+   }
+  ],
+  "scatter": [
+   {
+    "model": "pine_grn",
+    "count": 18,
+    "where": "edge",
+    "spacing": 18,
+    "radius": 4
+   },
+   {
+    "model": "dsp_large_bush",
+    "count": 35,
+    "where": "edge",
+    "spacing": 14,
+    "radius": 3
+   },
+   {
+    "model": "dsp_small_bush",
+    "count": 45,
+    "where": "edge",
+    "spacing": 10,
+    "radius": 2
+   },
+   {
+    "group": "HEDGHOG",
+    "map": "City",
+    "count": 6,
+    "where": "open",
+    "spacing": 22,
+    "radius": 2
+   },
+   {
+    "model": "dsp_large_bush",
+    "count": 30,
+    "where": "edge",
+    "spacing": 9,
+    "radius": 3
+   },
+   {
+    "model": "palm_c-l",
+    "count": 24,
+    "where": "edge",
+    "spacing": 11,
+    "radius": 3
+   }
+  ],
+  "tunnels": [
+   {
+    "name": "VEH",
+    "path": [
+     [
+      -125,
+      -30
+     ],
+     [
+      125,
+      -30
+     ]
+    ],
+    "w": 12,
+    "h": 7,
+    "depth": -12,
+    "ramp": 46,
+    "style": "cave",
+    "mirror": false,
+    "ramp_deg": 20,
+    "size_class": "vehicle",
+    "lamp_tex": "pwr_emisv_light01.tga",
+    "wall_uv": 8,
+    "alcoves_vehicle": true
+   },
+   {
+    "name": "INF",
+    "path": [
+     [
+      -70,
+      84
+     ],
+     [
+      -70,
+      140
+     ],
+     [
+      -250,
+      140
+     ],
+     [
+      -250,
+      64
+     ]
+    ],
+    "w": 3,
+    "h": 3,
+    "depth": -8.5,
+    "ramp": 26,
+    "style": "cave",
+    "blockers": false,
+    "ramp_deg": 26,
+    "size_class": "infantry",
+    "lamp_tex": "pwr_emisv_light01.tga",
+    "wall_uv": 8
+   }
+  ]
+ },
+ "pads": {
+  "GDI_Refinery": [
+   -190,
+   -20
+  ],
+  "GDI_Power_Plant": [
+   -200,
+   50
+  ],
+  "GDI_Barracks": [
+   -150,
+   60
+  ],
+  "GDI_War_Factory": [
+   -160,
+   -70
+  ],
+  "GDI_Advanced_Guard_Tower": [
+   -120,
+   10
+  ],
+  "Nod_Refinery": [
+   190,
+   -20
+  ],
+  "Nod_Power_Plant": [
+   200,
+   50
+  ],
+  "Hand_of_Nod": [
+   150,
+   50
+  ],
+  "Nod_Airstrip": [
+   190,
+   -90
+  ],
+  "Nod_Obelisk": [
+   120,
+   10
+  ]
+ },
+ "yaw": {
+  "GDI_Refinery": 0,
+  "Nod_Refinery": 0,
+  "Nod_Airstrip": 1
+ },
+ "tiberium": [
+  0,
+  -72,
+  0
+ ],
+ "tiberium_radius": 20,
+ "harvester_via": {
+  "GDI_Refinery": [
+   [
+    -120,
+    -55
+   ],
+   [
+    -40,
+    -72
+   ]
+  ],
+  "Nod_Refinery": [
+   [
+    120,
+    -55
+   ],
+   [
+    40,
+    -72
+   ]
+  ]
+ },
+ "spawn_area": {
+  "x": [
+   -250,
+   -236
+  ],
+  "y": [
+   -6,
+   18
+  ],
+  "centre": [
+   -243,
+   6
+  ]
+ },
+ "spawn_nod": [
+  243,
+  6
+ ],
+ "props": [
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    -80,
+    70
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    -58,
+    70
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    -260,
+    52
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    -238,
+    52
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    80,
+    70
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    58,
+    70
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    260,
+    52
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    238,
+    52
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    -98,
+    46
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    98,
+    46
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    -98,
+    26
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    98,
+    26
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    -91.5,
+    34.5
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    91.5,
+    34.5
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    -98,
+    -4
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    98,
+    -4
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "BUNK",
+   "map": "Field",
+   "at": [
+    -31.5,
+    -1.5
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BUNK",
+   "map": "Field",
+   "at": [
+    31.5,
+    -1.5
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    -46,
+    20
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    46,
+    20
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    -28,
+    30
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    28,
+    30
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "BUNK",
+   "map": "Field",
+   "at": [
+    -35.5,
+    -2
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "BUNK",
+   "map": "Field",
+   "at": [
+    35.5,
+    -2
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    -57.5,
+    -8.5
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    57.5,
+    -8.5
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    -29.5,
+    -6
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    29.5,
+    -6
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BUNK",
+   "map": "Field",
+   "at": [
+    -26,
+    100
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BUNK",
+   "map": "Field",
+   "at": [
+    26,
+    100
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LRG",
+   "map": "Field",
+   "at": [
+    -26,
+    108
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LRG",
+   "map": "Field",
+   "at": [
+    26,
+    108
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    -10,
+    90
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    10,
+    90
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    -30,
+    109.5
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    30,
+    109.5
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LRG",
+   "map": "Field",
+   "at": [
+    -26,
+    -41.5
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LRG",
+   "map": "Field",
+   "at": [
+    26,
+    -41.5
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    -6,
+    -34
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    6,
+    -34
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    -43.5,
+    -36
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    43.5,
+    -36
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "LRG",
+   "map": "Field",
+   "at": [
+    -18,
+    -106
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LRG",
+   "map": "Field",
+   "at": [
+    18,
+    -106
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    -8,
+    -110
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    8,
+    -110
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    -30.5,
+    -101.5
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Field",
+   "at": [
+    30.5,
+    -101.5
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "LRG",
+   "map": "Field",
+   "at": [
+    -84,
+    62
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LRG",
+   "map": "Field",
+   "at": [
+    84,
+    62
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    -44,
+    48
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    44,
+    48
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    -84,
+    46
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "MED",
+   "map": "Field",
+   "at": [
+    84,
+    46
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    -52,
+    68
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "SMRCK",
+   "map": "Islands",
+   "at": [
+    52,
+    68
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LAMP",
+   "map": "Field",
+   "at": [
+    -108,
+    84
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LAMP",
+   "map": "Field",
+   "at": [
+    108,
+    84
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LAMP",
+   "map": "Field",
+   "at": [
+    -106,
+    60
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LAMP",
+   "map": "Field",
+   "at": [
+    106,
+    60
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LAMP",
+   "map": "Field",
+   "at": [
+    -110,
+    36.5
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LAMP",
+   "map": "Field",
+   "at": [
+    110,
+    36.5
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LAMP",
+   "map": "Field",
+   "at": [
+    -108,
+    10
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LAMP",
+   "map": "Field",
+   "at": [
+    108,
+    10
+   ],
+   "yaw": 180
+  }
+ ],
+ "models": [
+  {
+   "model": "e_19_smoke2",
+   "at": [
+    -57.3,
+    -42.8
+   ]
+  },
+  {
+   "model": "e_19_smoke2",
+   "at": [
+    57.3,
+    -42.8
+   ]
+  },
+  {
+   "model": "e_19_smoke1",
+   "at": [
+    -38.3,
+    0.7
+   ]
+  },
+  {
+   "model": "e_19_smoke1",
+   "at": [
+    38.3,
+    0.7
+   ]
+  },
+  {
+   "model": "VDX_NOD_BUGGY",
+   "at": [
+    -39.5,
+    -0.5
+   ],
+   "deg": 315
+  },
+  {
+   "model": "VDX_NOD_BUGGY",
+   "at": [
+    39.5,
+    -0.5
+   ],
+   "deg": 225
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    -38.3,
+    0.7
+   ]
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    38.3,
+    0.7
+   ]
+  },
+  {
+   "model": "VDX_GDI_HUMVEE",
+   "at": [
+    -53,
+    122.5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "VDX_GDI_HUMVEE",
+   "at": [
+    53,
+    122.5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    -51.8,
+    123.7
+   ]
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    51.8,
+    123.7
+   ]
+  },
+  {
+   "model": "VDX_NOD_TRUCK",
+   "at": [
+    -58.5,
+    -44
+   ],
+   "deg": 90
+  },
+  {
+   "model": "VDX_NOD_TRUCK",
+   "at": [
+    58.5,
+    -44
+   ],
+   "deg": 90
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    -57.3,
+    -42.8
+   ]
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    57.3,
+    -42.8
+   ]
+  },
+  {
+   "model": "VDX_GDI_HUMVEE",
+   "at": [
+    -60.5,
+    -98.5
+   ],
+   "deg": 0
+  },
+  {
+   "model": "VDX_GDI_HUMVEE",
+   "at": [
+    60.5,
+    -98.5
+   ],
+   "deg": 180
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    -59.3,
+    -97.3
+   ]
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    59.3,
+    -97.3
+   ]
+  },
+  {
+   "model": "dsp_firelog",
+   "at": [
+    -29.5,
+    33
+   ]
+  },
+  {
+   "model": "dsp_firelog",
+   "at": [
+    29.5,
+    33
+   ]
+  },
+  {
+   "model": "dsp_firelog",
+   "at": [
+    -38,
+    -2
+   ]
+  },
+  {
+   "model": "dsp_firelog",
+   "at": [
+    38,
+    -2
+   ]
+  }
+ ],
+ "spawn_inside": {
+  "GDI": "GDI_Barracks",
+  "Nod": "Hand_of_Nod"
+ },
+ "spawners": [
+  {
+   "preset": "CnC_Spawner_Crate_Weapon",
+   "at": [
+    -50,
+    18
+   ],
+   "points": [
+    [
+     -30,
+     4
+    ],
+    [
+     -72,
+     22
+    ]
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Crate_Weapon",
+   "at": [
+    -62,
+    96
+   ],
+   "points": [
+    [
+     -45,
+     108
+    ],
+    [
+     -80,
+     82
+    ]
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Crate_Weapon",
+   "at": [
+    -40,
+    -95
+   ],
+   "points": [
+    [
+     -25,
+     -108
+    ],
+    [
+     -60,
+     -88
+    ]
+   ]
+  },
+  {
+   "preset": "MP_Health+050_Spawner",
+   "at": [
+    -225,
+    30
+   ]
+  },
+  {
+   "preset": "MP_Armor+050_Spawner",
+   "at": [
+    -225,
+    -60
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Crate",
+   "at": [
+    0,
+    6
+   ],
+   "mirror": false
+  },
+  {
+   "preset": "CnC_Spawner_Rocket_Emplacement",
+   "at": [
+    -110,
+    30
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Rocket_Emplacement",
+   "at": [
+    -26,
+    100
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Cannon_Emplacement",
+   "at": [
+    -70,
+    -95
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Rocket_Emplacement",
+   "at": [
+    -125,
+    -14
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Cannon_Emplacement",
+   "at": [
+    -125,
+    -46
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Rocket_Emplacement",
+   "at": [
+    -86,
+    84
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Cannon_Emplacement",
+   "at": [
+    -54,
+    84
+   ]
+  }
+ ],
+ "pickups": [
+  [
+   -70,
+   2
+  ],
+  [
+   -118,
+   -118
+  ],
+  [
+   -16,
+   116
+  ],
+  [
+   -118,
+   98
+  ],
+  [
+   -34,
+   -118
+  ],
+  [
+   -16,
+   44
+  ],
+  [
+   -22,
+   -52
+  ]
+ ]
+}

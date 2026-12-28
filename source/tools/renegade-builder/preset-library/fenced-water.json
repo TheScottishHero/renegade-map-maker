@@ -1,0 +1,19 @@
+{
+ "id": "fenced-water",
+ "kind": "lake",
+ "title": "Water behind a low wall: seen, not reached",
+ "radius": 21.5,
+ "minRadius": 21.5,
+ "depth": 2,
+ "parts": [
+  {
+   "from": "M07",
+   "model": "water-fence",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ]
+}

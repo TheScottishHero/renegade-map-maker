@@ -1,0 +1,94 @@
+{
+  "name": "C&C_City_Flying",
+  "source": "base game",
+  "terrain": "other",
+  "terrainFiles": [
+    "cityfly_lm.w3d",
+    "mpcity_airfix.w3d",
+    "mp_city_add.w3d"
+  ],
+  "terrainW3d": "cityfly_lm.w3d",
+  "terrainTextures": {
+    "ref_cemnt.tga": 5,
+    "gd_metl.tga": 8,
+    "gdi_gold.tga": 1,
+    "pwr_band.tga": 2,
+    "gdi_trim.tga": 2,
+    "emp_bags.tga": 8,
+    "ref_corg.tga": 3,
+    "Hpad_bolt.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "CC_conc3.tga": 4,
+    "20_GDI_concrt01.tga": 2,
+    "CC_bldg2.tga": 4,
+    "pwr_mtl_beam01.tga": 4,
+    "CC_conc2.tga": 1,
+    "Ob_N-wall01.tga": 2,
+    "gdi_base.tga": 1,
+    "gdi_con.tga": 1,
+    "atr_metal02.tga": 1,
+    "ob_ribs.tga": 1,
+    "gdi_slt.tga": 1,
+    "gdi_cmnt.tga": 1,
+    "grill_128.tga": 2,
+    "hnd_grill.tga": 1,
+    "ref_side.tga": 2,
+    "pwr_base.tga": 2,
+    "ref_red.tga": 1,
+    "pwr_red.tga": 2,
+    "atr_metal.tga": 1
+  },
+  "textureNames": [
+    "20_GDI_concrt01.tga",
+    "CC_bldg2.tga",
+    "CC_conc2.tga",
+    "CC_conc3.tga",
+    "Hpad_bolt.tga",
+    "Ob_N-wall01.tga",
+    "atr_metal.tga",
+    "atr_metal02.tga",
+    "emp_bags.tga",
+    "gd_metl.tga",
+    "gdi_base.tga",
+    "gdi_cmnt.tga",
+    "gdi_con.tga",
+    "gdi_gold.tga",
+    "gdi_slt.tga",
+    "gdi_trim.tga",
+    "grill_128.tga",
+    "hnd_grill.tga",
+    "ob_ribs.tga",
+    "pwr_band.tga",
+    "pwr_base.tga",
+    "pwr_mtl_beam01.tga",
+    "pwr_red.tga",
+    "ref_cemnt.tga",
+    "ref_corg.tga",
+    "ref_gdilogo.tga",
+    "ref_red.tga",
+    "ref_side.tga"
+  ],
+  "modelNames": {},
+  "modelCountsByFamily": {
+    "tunnels": null,
+    "buildings": 0,
+    "defences": null,
+    "trees": null,
+    "rocks": null,
+    "props": 0
+  },
+  "spawnAndBasePads": {
+    "status": "not decoded in indexed placement data",
+    "items": []
+  },
+  "harvesterFields": {
+    "status": "not decoded in indexed placement data"
+  },
+  "lighting": {
+    "status": "WLT/light settings not indexed"
+  },
+  "sourceEvidence": {
+    "terrainSlots": "tools/game-data/catalog/terrain-slots.json",
+    "structureKits": "tools/game-data/catalog/structure-kits.json"
+  }
+}

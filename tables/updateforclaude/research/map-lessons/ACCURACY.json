@@ -1,0 +1,21 @@
+﻿{
+    "judge":  "gpt-oss:20b",
+    "writer":  "qwen3:14b (topic selection only)",
+    "scope":  "lessonVersion 2 maps only",
+    "mapsScored":  5,
+    "sentences":  13,
+    "priorAIClaimsNowMeasured":  13,
+    "tally":  {
+                  "supported":  13,
+                  "contradicted":  0,
+                  "not shown by the numbers":  0
+              },
+    "judgeFailures":  [
+
+                      ],
+    "supportedPct":  100,
+    "note":  "same judge and supported / sentences calculation; old and new lesson formats are not mixed; judge is also an AI, not ground truth",
+    "wrong":  [
+
+              ]
+}

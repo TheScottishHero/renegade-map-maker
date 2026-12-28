@@ -1,0 +1,92 @@
+{
+ "name": "Peniswar",
+ "note": "Test map: all Nod buildings close together on flat ground (gaps 8-15 m), Airstrip with a clear runway line (nothing within 15 m of its long axis), Nod turrets from the Obelisk preset, a Tiberium field zone about 110 m from the Refinery. GDI buildings are not built. v12: Refinery dock transform (record 0x219044 micro 6, DockTM) copied from Under; spawns moved next to the Refinery.",
+ "grid_cell": 4,
+ "extent": {
+  "x": 150,
+  "y": 150
+ },
+ "wall_top_z": 30,
+ "floor": {
+  "z": -5,
+  "texture": "l03_wetdrt.tga",
+  "uv": 16
+ },
+ "base": {
+  "top_z": 9,
+  "top_texture": "cc_grass1.tga",
+  "skirt_texture": "l01-rock2.tga",
+  "uv": 16,
+  "mirror": false,
+  "shapes": [
+   {
+    "type": "rect",
+    "min": [
+     -148,
+     -148
+    ],
+    "max": [
+     148,
+     148
+    ]
+   }
+  ]
+ },
+ "only": [
+  "Hand_of_Nod",
+  "Nod_Power_Plant",
+  "Nod_Refinery",
+  "Nod_Airstrip",
+  "Nod_Obelisk"
+ ],
+ "pads": {
+  "Hand_of_Nod": [
+   20,
+   30
+  ],
+  "Nod_Power_Plant": [
+   -40,
+   -40
+  ],
+  "Nod_Refinery": [
+   -110,
+   0
+  ],
+  "Nod_Obelisk": [
+   40,
+   30
+  ],
+  "Nod_Airstrip": [
+   -20,
+   -110
+  ]
+ },
+ "tiberium": [
+  -110,
+  -65,
+  10
+ ],
+ "spawn_area": {
+  "x": [
+   -135,
+   -105
+  ],
+  "y": [
+   95,
+   135
+  ],
+  "centre": [
+   -120,
+   115
+  ]
+ },
+ "yaw": {
+  "Nod_Airstrip": 1,
+  "Nod_Refinery": 0
+ },
+ "harvester_via": {},
+ "spawn_nod": [
+  -80,
+  20
+ ]
+}

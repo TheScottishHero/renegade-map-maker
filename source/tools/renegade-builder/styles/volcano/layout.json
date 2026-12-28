@@ -1,0 +1,476 @@
+{
+ "map": "volcano",
+ "ground": "mp_volcano.w3d",
+ "kinds": {
+  "MNT": {
+   "count": 29,
+   "wide": 109.5,
+   "deep": 69.7,
+   "high": 54.5,
+   "apart": 38.4
+  },
+  "UWNBS": {
+   "count": 1,
+   "wide": 75.4,
+   "deep": 53.7,
+   "high": 38,
+   "apart": null
+  },
+  "UWUTU": {
+   "count": 1,
+   "wide": 77,
+   "deep": 36.5,
+   "high": 28.4,
+   "apart": null
+  },
+  "GRND": {
+   "count": 18,
+   "wide": 65.5,
+   "deep": 40.8,
+   "high": 1.3,
+   "apart": 37.5
+  },
+  "BUTT": {
+   "count": 7,
+   "wide": 4,
+   "deep": 4,
+   "high": 3.5,
+   "apart": 42.6
+  },
+  "HOG": {
+   "count": 21,
+   "wide": 2.3,
+   "deep": 2.2,
+   "high": 2.4,
+   "apart": 4.2
+  },
+  "GRSSPASS": {
+   "count": 1,
+   "wide": 50.7,
+   "deep": 39.2,
+   "high": 4.2,
+   "apart": null
+  },
+  "JWVB": {
+   "count": 1,
+   "wide": 85.9,
+   "deep": 29.1,
+   "high": 30.5,
+   "apart": null
+  },
+  "YTRYR": {
+   "count": 1,
+   "wide": 57.3,
+   "deep": 20.2,
+   "high": 1.3,
+   "apart": null
+  },
+  "TETE": {
+   "count": 1,
+   "wide": 56.2,
+   "deep": 20.4,
+   "high": 0.1,
+   "apart": null
+  },
+  "GGFD": {
+   "count": 1,
+   "wide": 38.7,
+   "deep": 30.5,
+   "high": 1.3,
+   "apart": null
+  },
+  "POST": {
+   "count": 3,
+   "wide": 10.6,
+   "deep": 10.6,
+   "high": 4.8,
+   "apart": 109.8
+  },
+  "POIHJG": {
+   "count": 1,
+   "wide": 132.2,
+   "deep": 55.5,
+   "high": 48.5,
+   "apart": null
+  },
+  "YTUT": {
+   "count": 1,
+   "wide": 39.6,
+   "deep": 27.8,
+   "high": 0.1,
+   "apart": null
+  },
+  "ETE": {
+   "count": 1,
+   "wide": 19.9,
+   "deep": 18,
+   "high": 0.2,
+   "apart": null
+  },
+  "SANDY": {
+   "count": 2,
+   "wide": 11.6,
+   "deep": 5.8,
+   "high": 1.8,
+   "apart": 84.5
+  },
+  "VOLTUN": {
+   "count": 4,
+   "wide": 30.4,
+   "deep": 18.2,
+   "high": 10.5,
+   "apart": 26.4
+  },
+  "HKF": {
+   "count": 1,
+   "wide": 42.6,
+   "deep": 38.9,
+   "high": 41.6,
+   "apart": null
+  },
+  "BDRGBIT": {
+   "count": 2,
+   "wide": 31.2,
+   "deep": 24.9,
+   "high": 63.4,
+   "apart": 2.9
+  },
+  "RTRE": {
+   "count": 1,
+   "wide": 25.6,
+   "deep": 14.9,
+   "high": 0.6,
+   "apart": null
+  },
+  "WERW": {
+   "count": 1,
+   "wide": 25.7,
+   "deep": 15.6,
+   "high": 0.9,
+   "apart": null
+  },
+  "GH": {
+   "count": 1,
+   "wide": 39.7,
+   "deep": 28.8,
+   "high": 10.9,
+   "apart": null
+  },
+  "FDNN": {
+   "count": 1,
+   "wide": 46.7,
+   "deep": 26.8,
+   "high": 27.2,
+   "apart": null
+  },
+  "3GW": {
+   "count": 1,
+   "wide": 32.4,
+   "deep": 11.8,
+   "high": 30.3,
+   "apart": null
+  },
+  "NEST": {
+   "count": 4,
+   "wide": 7.8,
+   "deep": 6,
+   "high": 4.9,
+   "apart": 53.7
+  },
+  "SUPPORTS": {
+   "count": 4,
+   "wide": 4,
+   "deep": 3.8,
+   "high": 2.7,
+   "apart": 52.7
+  },
+  "GDF": {
+   "count": 1,
+   "wide": 71,
+   "deep": 27.7,
+   "high": 36.9,
+   "apart": null
+  },
+  "YYTREE": {
+   "count": 1,
+   "wide": 53.2,
+   "deep": 36.8,
+   "high": 1.3,
+   "apart": null
+  },
+  "LKLJ": {
+   "count": 1,
+   "wide": 39.7,
+   "deep": 27.3,
+   "high": 0.2,
+   "apart": null
+  },
+  "TUNNEL": {
+   "count": 9,
+   "wide": 29.3,
+   "deep": 24.6,
+   "high": 7.5,
+   "apart": 12.5
+  },
+  "TERTBX": {
+   "count": 1,
+   "wide": 54.8,
+   "deep": 40.8,
+   "high": 0.1,
+   "apart": null
+  },
+  "VCTE": {
+   "count": 1,
+   "wide": 55.8,
+   "deep": 33.5,
+   "high": 0.9,
+   "apart": null
+  },
+  "GSDG": {
+   "count": 1,
+   "wide": 62.5,
+   "deep": 24.1,
+   "high": 37.4,
+   "apart": null
+  },
+  "GS": {
+   "count": 2,
+   "wide": 85.2,
+   "deep": 81.8,
+   "high": 29,
+   "apart": 66.9
+  },
+  "TW": {
+   "count": 1,
+   "wide": 34.8,
+   "deep": 30.3,
+   "high": 25.9,
+   "apart": null
+  },
+  "": {
+   "count": 1,
+   "wide": 45.4,
+   "deep": 23.2,
+   "high": 23.3,
+   "apart": null
+  },
+  "HH": {
+   "count": 1,
+   "wide": 50,
+   "deep": 41.8,
+   "high": 40.6,
+   "apart": null
+  },
+  "GRV_2PASS": {
+   "count": 1,
+   "wide": 87.1,
+   "deep": 81.2,
+   "high": 4.3,
+   "apart": null
+  },
+  "SDFSHJ": {
+   "count": 1,
+   "wide": 70.9,
+   "deep": 69.3,
+   "high": 14.9,
+   "apart": null
+  },
+  "DFGVX": {
+   "count": 1,
+   "wide": 27.6,
+   "deep": 25.8,
+   "high": 10.1,
+   "apart": null
+  },
+  "YRNC": {
+   "count": 1,
+   "wide": 67.8,
+   "deep": 67.1,
+   "high": 12.6,
+   "apart": null
+  },
+  "FORT": {
+   "count": 3,
+   "wide": 26.8,
+   "deep": 24.2,
+   "high": 4.5,
+   "apart": 3.6
+  },
+  "MWMRT": {
+   "count": 1,
+   "wide": 69.9,
+   "deep": 38,
+   "high": 54.8,
+   "apart": null
+  },
+  "JASS": {
+   "count": 1,
+   "wide": 58.5,
+   "deep": 44.1,
+   "high": 44.5,
+   "apart": null
+  },
+  "BRDG": {
+   "count": 2,
+   "wide": 17.1,
+   "deep": 17.1,
+   "high": 3.1,
+   "apart": 32.9
+  },
+  "MESH": {
+   "count": 2,
+   "wide": 64.2,
+   "deep": 40.9,
+   "high": 29.3,
+   "apart": 149.4
+  },
+  "DFGYE": {
+   "count": 1,
+   "wide": 64.3,
+   "deep": 37.9,
+   "high": 4.5,
+   "apart": null
+  },
+  "ERTBBV": {
+   "count": 1,
+   "wide": 60.2,
+   "deep": 34.7,
+   "high": 0.1,
+   "apart": null
+  },
+  "KJDAS": {
+   "count": 1,
+   "wide": 55.8,
+   "deep": 55.5,
+   "high": 0.1,
+   "apart": null
+  },
+  "BCDSS": {
+   "count": 1,
+   "wide": 59.3,
+   "deep": 32,
+   "high": 0.1,
+   "apart": null
+  },
+  "OYUI": {
+   "count": 1,
+   "wide": 33.5,
+   "deep": 33.5,
+   "high": 0.2,
+   "apart": null
+  },
+  "KH": {
+   "count": 1,
+   "wide": 51.4,
+   "deep": 33.3,
+   "high": 8.5,
+   "apart": null
+  },
+  "YYTRE": {
+   "count": 1,
+   "wide": 22.1,
+   "deep": 16.2,
+   "high": 1,
+   "apart": null
+  },
+  "JFGJ": {
+   "count": 1,
+   "wide": 39.1,
+   "deep": 27,
+   "high": 25.6,
+   "apart": null
+  },
+  "HGBVC": {
+   "count": 1,
+   "wide": 67.4,
+   "deep": 65.7,
+   "high": 32.4,
+   "apart": null
+  },
+  "RWEDFS": {
+   "count": 1,
+   "wide": 89,
+   "deep": 64.1,
+   "high": 52,
+   "apart": null
+  },
+  "GRTT": {
+   "count": 1,
+   "wide": 31.4,
+   "deep": 28.6,
+   "high": 35.3,
+   "apart": null
+  },
+  "YRTHF": {
+   "count": 1,
+   "wide": 47.7,
+   "deep": 34,
+   "high": 22.2,
+   "apart": null
+  },
+  "3FGS": {
+   "count": 1,
+   "wide": 59.9,
+   "deep": 25.8,
+   "high": 36.3,
+   "apart": null
+  },
+  "SSS": {
+   "count": 1,
+   "wide": 63.7,
+   "deep": 23.4,
+   "high": 0.2,
+   "apart": null
+  },
+  "MNBF": {
+   "count": 1,
+   "wide": 32.2,
+   "deep": 28.4,
+   "high": 59.3,
+   "apart": null
+  },
+  "HSZXV": {
+   "count": 1,
+   "wide": 82.3,
+   "deep": 50.4,
+   "high": 47.9,
+   "apart": null
+  },
+  "KS5KR": {
+   "count": 1,
+   "wide": 110.4,
+   "deep": 45.4,
+   "high": 38.6,
+   "apart": null
+  },
+  "64SG": {
+   "count": 1,
+   "wide": 78.2,
+   "deep": 28.9,
+   "high": 29.1,
+   "apart": null
+  },
+  "75DFTH": {
+   "count": 1,
+   "wide": 49,
+   "deep": 38,
+   "high": 62.3,
+   "apart": null
+  },
+  "SDFS": {
+   "count": 1,
+   "wide": 47.6,
+   "deep": 45.2,
+   "high": 63.8,
+   "apart": null
+  },
+  "473DGG": {
+   "count": 1,
+   "wide": 69.8,
+   "deep": 64.2,
+   "high": 0.1,
+   "apart": null
+  }
+ },
+ "buildings": null
+}

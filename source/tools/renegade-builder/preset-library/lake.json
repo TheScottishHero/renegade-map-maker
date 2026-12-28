@@ -1,0 +1,8 @@
+{
+  "id": "lake",
+  "kind": "lake",
+  "title": "Shallow lake you can walk and drive through",
+  "radius": 30,
+  "minRadius": 12,
+  "depth": 2.5
+}

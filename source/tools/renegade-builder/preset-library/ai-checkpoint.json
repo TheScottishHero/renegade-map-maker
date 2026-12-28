@@ -1,0 +1,147 @@
+{
+ "id": "ai-checkpoint",
+ "kind": "buildings",
+ "title": "checkpoint",
+ "tags": [
+  "set-layout"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -13.4,
+    0
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -3,
+    -9
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    3,
+    9
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    14,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    5,
+    -5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    7.4,
+    -5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    9.8,
+    -5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -9.8,
+    6
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -7.4,
+    6
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -5,
+    6
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    7,
+    4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    8.4,
+    4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9.8,
+    4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    11.8,
+    4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    11.8,
+    5.4
+   ],
+   "deg": 0
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "code": "INVALID_PROMPT",
+  "stage": "input",
+  "message": "prompt must contain 1 to 3000 characters",
+  "attempts": [],
+  "elapsedMs": 0
+}

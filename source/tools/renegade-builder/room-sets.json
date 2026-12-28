@@ -1,0 +1,117 @@
+{
+ "_note": "What belongs inside what (7 Dec, the owner: a house has the TV, chairs, tables; nothing out of place). front = the way the model faces as shipped, in degrees. wall = back against a wall. with = pieces set out in front of it.",
+ "front": {
+  "dsp_couch": 0,
+  "dsp_tvmonitor": 90,
+  "dsp_lazychair": 0,
+  "dsp_bookshelf": 0,
+  "dsp_deskchair": 0,
+  "dsp_officedesk": 0,
+  "dsp_cofeetable": 90,
+  "dsp_table": 90
+ },
+ "rooms": {
+  "house": {
+   "match": "house|cabin|cottage|home",
+   "items": [
+    {
+     "model": "dsp_couch",
+     "wall": true,
+     "with": [
+      {
+       "model": "dsp_cofeetable",
+       "ahead": 1.4
+      },
+      {
+       "model": "dsp_cofeetable",
+       "ahead": 3,
+       "faceBack": true
+      },
+      {
+       "model": "dsp_tvmonitor",
+       "ahead": 3,
+       "faceBack": true,
+       "up": 0.5,
+       "on": "dsp_cofeetable"
+      }
+     ]
+    },
+    {
+     "model": "dsp_bookshelf",
+     "wall": true
+    },
+    {
+     "model": "dsp_table",
+     "with": [
+      {
+       "model": "dsp_deskchair",
+       "ahead": 1.3,
+       "faceBack": true
+      }
+     ]
+    },
+    {
+     "model": "dsp_lazychair",
+     "wall": true
+    },
+    {
+     "model": "dsp_potplant1",
+     "wall": true
+    }
+   ]
+  },
+  "barn": {
+   "match": "barn|shed|stable",
+   "items": [
+    {
+     "model": "dsp_haybail",
+     "wall": true
+    },
+    {
+     "model": "dsp_haybail",
+     "wall": true
+    },
+    {
+     "model": "dsp_haybail2",
+     "wall": true
+    },
+    {
+     "model": "dsp_haybail",
+     "wall": true
+    },
+    {
+     "model": "dsp_srcrate",
+     "wall": true
+    },
+    {
+     "model": "dsp_lgtoolbox",
+     "wall": true
+    }
+   ]
+  },
+  "office": {
+   "match": "office|command|headquarters",
+   "items": [
+    {
+     "model": "dsp_officedesk",
+     "wall": true,
+     "with": [
+      {
+       "model": "dsp_deskchair",
+       "ahead": 1.1,
+       "faceBack": true
+      }
+     ]
+    },
+    {
+     "model": "dsp_bookshelf",
+     "wall": true
+    },
+    {
+     "model": "dsp_locker",
+     "wall": true
+    }
+   ]
+  }
+ }
+}

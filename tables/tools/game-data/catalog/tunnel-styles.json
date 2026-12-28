@@ -1,0 +1,56 @@
+{
+ "styles": {
+  "stone": {
+   "look": "stone tunnels with rough rock or concrete walls, floors like stp_tarmak.tga or l03_wetdrt.tga, often with cement or rock ceilings, sometimes doors, pipes, crates, or lights",
+   "floor": "lv8_stone-flr2.tga",
+   "wall": "l05_stone06.tga",
+   "roof": "gdi_cmnt.tga",
+   "themes": [
+    "desert",
+    "snow",
+    "green",
+    "city"
+   ],
+   "extras": [
+    "a light every 12 m",
+    "crates at the mouth"
+   ],
+   "fields_from": "measured contrast (texture-calm-stats.json) and the bridge descriptions"
+  },
+  "metal": {
+   "look": "industrial metallic tunnels featuring ob_tube.tga or atr_metal.tga for floors, walls, and roofs, often with lights, pipes, doors, and mechanical props"
+  },
+  "cave": {
+   "look": "natural cave tunnels with earthy textures like l01-harddirt.tga, l01-cavetx.tga, l11_gravel.tga, irregular rock walls and mixed dirt or gravel floors, sometimes with wooden planks or props",
+   "floor": "l01-harddirt.tga",
+   "wall": "l01-rock2.tga",
+   "roof": "l01-rock2.tga",
+   "themes": [
+    "desert",
+    "green",
+    "volcanic"
+   ],
+   "extras": [
+    "no lights, fires at the mouth"
+   ],
+   "fields_from": "measured contrast (texture-calm-stats.json) and the bridge descriptions"
+  },
+  "tunnel": {
+   "look": "purpose-built dirt tunnels with l01-harddirt.tga floors and l01-cavetx.tga walls, simple arched roof pieces like l01-tunnel+0.tga, minimal props such as lights and doors"
+  },
+  "mine": {
+   "look": "mining tunnels with wooden planks on floors and reinforced walls or cave textures, roofs using mine-specific textures, often supported with beams and entrances like AR1-MINENTER"
+  },
+  "pipe": {
+   "look": "pipe or conduit tunnels with cylindrical or tubular interiors, using ob_tube.tga or stealth-like metal for floors and walls, often lined with pipe meshes"
+  },
+  "sewer": {
+   "look": "sewer tunnels with dark, grimy interiors, minimal detail, often lacking distinct floor or wall textures and themed for drainage or waste channels"
+  }
+ },
+ "rules": [
+  "Stone and cave styles are neutral (grey or brown, no red or gold).",
+  "Metal tunnels pair well with snow and dirt ground (the owner).",
+  "Floors under contrast 30, walls under 35."
+ ]
+}

@@ -1,0 +1,69 @@
+# For the AI that uses this package
+
+A small model on this computer: follow `LOCAL-AI.md` instead, it is shorter.
+
+Use the one command and read the JSON it prints. Do not open the big folders: details are in `logs/<name>/`.
+
+    node map.mjs doctor                         is everything here?
+    node map.mjs ideas | shapes | themes | places | cards
+    node map.mjs make "<wish>" name= shape= theme= time= tries= ai=local|antigravity
+    node map.mjs design "<wish>"                layout only, about a minute
+    node map.mjs build <name>                   turn a layout into a map and check it
+    node map.mjs check <name>                   check it again
+    node map.mjs explain <name>                 why it failed and what to do
+    node map.mjs tanks <name>                   how a finished map drives
+    node map.mjs pictures <name>                photographs to look at
+    node map.mjs edit hourglass name=<new>      the game's own Hourglass with a repair pad in each base and guard towers, all else the same (guides/EDIT-A-MAP.md)
+    node map.mjs structures | pieces            ready scenes, tunnels, gates, bases
+    node map.mjs routes <shape>                 a ground plan as a picture
+    node map.mjs brief "<wish>"                 how a wish is read, builds nothing
+    node map.mjs foreman                        gives the local model its open tasks
+    node map.mjs ask "<request>"                a model on this computer does the whole job
+    node map.mjs workshop <kind> "..."          the local model makes something new (thing, scene, base, land, outline); workshop drills = its practice, with the pass rate
+    node map.mjs test | pack
+
+## Rules
+
+1. A map counts only when `ok` is true. Never call it finished, or playable, before a person has played it.
+2. Never loosen a check to get a pass. Find the cause.
+3. Every build gets a new name. Never overwrite a map.
+4. Not one open field: narrow bent roads, arenas and at least two tunnels. A base has three ways in: gate, front tunnel, back road (`routes-check.mjs`). Draw new ground plans in `presets/shapes.json` and look at them with `node map.mjs routes <shape>`.
+5. Both bases stay the same; the ground between them differs left and right, and must stay fair (`halves-check.mjs`). Nod: Obelisk and 2 turrets. GDI: Advanced Guard Tower and 2 guard towers.
+6. Only things that belong: `rules/theme-fit.json` decides.
+7. Every place needs a purpose: `guides/ROADMAP.md` says what belongs where. Kitchens, beds and wash rooms go in houses and castles, never in a tunnel. Do not scatter objects at random. One map tells one story: a new scene from the past, from space or from the railway gets a `story` (`presets/structures.json`).
+8. A new map gets a layout of its own: never copy a map of the game for it. But "use the original map and change ..." means that very map with only the change, under a new name: `guides/EDIT-A-MAP.md`.
+9. `data/`, `output/` and `logs/` stay on this machine. Share only what `pack` makes.
+10. The game's own files are read-only.
+
+## How a map is made
+
+wish → `expand.mjs` (theme, shape, choices) → `compose.mjs` (bases, tunnels and the middle once; then the west half and the east half apart, joined at the middle) → `field-dress.mjs` and `fit-out.mjs` (scenes, rooms) → `settle.mjs` (stands every object on the real ground) → the builder → 34 or 35 checks on the finished file → `repair.mjs` (takes out a prop that still fails, with its twin, and builds once more).
+
+## Rules for a new outline
+
+- The front wall of a base (`WALLS` in `compose.mjs`) may only change north of y 66: turrets and the closed-front check stand on the rest.
+- One very wide mountain in a desert needs `"crags": true`, or players climb it and get stuck.
+- After any change to a wall or shape, lay out several old shapes too, not just the new one.
+
+## When a check fails
+
+First `node map.mjs explain <name>` (from `rules/fixes.json`). Past faults and their real causes: `guides/LESSONS.md`. From a drawing to a finished map: `guides/MAP-FROM-A-DRAWING.md`.
+
+| Check | Look first at |
+|---|---|
+| props, floating, hanging | `settle.mjs`, then the step that placed the object |
+| not where the design put it | a builder step that moves things, such as `place-defences.mjs` |
+| stretched texture | `MOUNTAIN`, `CRAG`, `LEDGE` in `network-map.mjs` |
+| player stuck | a hollow or shelf in `PEAKS` in `network-map.mjs` |
+| open edge | a surface with no side, such as `city-street.mjs` |
+| the two halves | `fairness` and `joinHalves` in `compose.mjs`; ground at the middle line: `N.join` in `network-map.mjs` |
+| hard line on the ground | `spread`, `looks` and the seam in `networkMeshes`, `network-map.mjs` |
+| objects too bright at night | `HOURS` in `tint-names.mjs` |
+| cannot sneak to the Power Plant | a big place blocking the back road, in `compose.mjs` |
+| blocks a door, stands by itself | `base-doors.mjs`, `rules/base-doors.json` |
+| light enough to draw | `draw-work.mjs`, then `lighter-ground.mjs`, `valley.mjs`, `one-mesh.mjs` |
+| harvester | `rules/base-solids.json`; make it again with `measure-bases.mjs` |
+
+## Adding things
+
+New ideas, shapes, themes and places are data in `presets/`. New scenes: `SCENES` in `field-dress.mjs`. New rooms: `ROOMS` in `fit-out.mjs`. New built objects: `REAL_PIECES` in `real-pieces.mjs` (drawn round 0,0, front towards -y, 0.3 m into the ground, name of 15 letters at most); where they stand: `presets/real-life.json`. All of them: `guides/OBJECTS.md`. The newer ones are in `cool-*.mjs`, drawn with the ready tools of `cool-draw.mjs` (turned blocks, balls, wheels, lorries, roofs, glow): copy an entry there, that is the quickest way to a good object. Snow, sand, moss and burnt versions come by themselves (`finishes.mjs`). New ground looks: `GROUNDS` in `themes.mjs`, measured with `colour-of.mjs`. What burns, steams or gives light: `ON_PIECES`, `ON_WRECKS`, `FIRES` and `LAMPS` in `effects.mjs` (never a loose flame). See-through check of a new piece: `node source/tools/renegade-builder/piece-gaps.mjs <piece>`. A whole new file of pieces with its scenes goes in with one command: `node source/tools/renegade-builder/hook-pieces.mjs <pieces file> <scenes file>` reports every fault; the same with `--write` puts them in, and refuses while a fault is left. Then `node map.mjs structures guide`. What is heard: `SOUNDS` and `HEARD` in `sounds.mjs`. Words that call a room: `called` in `structures.json`. **Work for the local model:** `presets/local-tasks.json`, run with `node map.mjs foreman`; it marks each map from the design, sends it back once, and keeps the record in `logs/foreman.json`. Before adding a task, see with `design` that the program itself can do it. What grows beside things: `GROWS` in `planting.mjs` (always leaning on something, never alone). What the workshop teaches: `presets/workshop.json`; approved objects land in `presets/things.json`, grounds in `presets/grounds.json`. New tunnel walls: `STYLES` in `cave-dress.mjs`. How a way into the ground is finished: `FINISH` in `way-down.mjs`; what may not stand there: `way-check.mjs`. A new program file the maker opens also goes into `presets/package-files.json`. After any change run `node map.mjs test`, then make one map in each theme.

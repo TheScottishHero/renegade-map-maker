@@ -1,0 +1,10 @@
+{
+ "title": "volcano overlook",
+ "kind": "cliff overlook",
+ "site": "north middle",
+ "use": "A bunker on a high rock looking towards the enemy base, path up from your own side",
+ "numbers": {
+  "height": 10,
+  "top": 11
+ }
+}

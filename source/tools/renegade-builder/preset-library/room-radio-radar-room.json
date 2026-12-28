@@ -1,0 +1,233 @@
+{
+ "id": "room-radio-radar-room",
+ "kind": "room",
+ "type": "radio",
+ "title": "Radio & Radar Room",
+ "status": "new",
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "tries": 1,
+ "size": [
+  12,
+  10
+ ],
+ "radius": 8,
+ "spec": {
+  "action": "room",
+  "title": "Radio & Radar Room",
+  "type": "radio",
+  "size": [
+   12,
+   10
+  ],
+  "units": [
+   {
+    "unit": "panel-bank",
+    "wall": "back"
+   },
+   {
+    "unit": "world-map",
+    "wall": "back"
+   },
+   {
+    "unit": "monitor-desk",
+    "wall": "left"
+   },
+   {
+    "unit": "workstation",
+    "wall": "right"
+   },
+   {
+    "unit": "screen-green",
+    "wall": "left"
+   },
+   {
+    "unit": "screen-blue",
+    "wall": "right"
+   },
+   {
+    "unit": "chart-wall",
+    "wall": "left"
+   },
+   {
+    "unit": "filing",
+    "wall": "right"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "from": "M01",
+   "model": "room-12x10",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "panel-bank",
+   "offset": [
+    -4.35,
+    4.55
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "screen-map",
+   "offset": [
+    -0.05,
+    4.78
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "screen-green",
+   "offset": [
+    -5.78,
+    -0.7
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "screen-blue",
+   "offset": [
+    5.78,
+    0.55
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "screen-charts",
+   "offset": [
+    5.78,
+    -2.55
+   ],
+   "yaw": 3
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_officedesk",
+   "offset": [
+    -5.01,
+    2.25
+   ],
+   "deg": 180,
+   "up": 0
+  },
+  {
+   "model": "dsp_tvmonitor",
+   "offset": [
+    -5.42,
+    1.61
+   ],
+   "deg": 270,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_commonitor2",
+   "offset": [
+    -5.45,
+    2.91
+   ],
+   "deg": 270,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_keyboard",
+   "offset": [
+    -4.7,
+    2.35
+   ],
+   "deg": 270,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_coffeemug",
+   "offset": [
+    -4.68,
+    3.35
+   ],
+   "deg": 0,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_deskchair",
+   "offset": [
+    -3.72,
+    2.25
+   ],
+   "deg": 180,
+   "up": 0
+  },
+  {
+   "model": "dsp_officedesk",
+   "offset": [
+    5.01,
+    3.5
+   ],
+   "deg": 0,
+   "up": 0
+  },
+  {
+   "model": "dsp_commonitor",
+   "offset": [
+    5.45,
+    3.49
+   ],
+   "deg": 90,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_keyboard",
+   "offset": [
+    4.75,
+    3.5
+   ],
+   "deg": 90,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_deskchair",
+   "offset": [
+    3.72,
+    3.5
+   ],
+   "deg": 0,
+   "up": 0
+  },
+  {
+   "model": "dsp_filecablg",
+   "offset": [
+    -5.68,
+    -4.53
+   ],
+   "deg": 0,
+   "up": 0
+  },
+  {
+   "model": "dsp_filecablg",
+   "offset": [
+    -5.68,
+    -3.65
+   ],
+   "deg": 0,
+   "up": 0
+  },
+  {
+   "model": "dsp_filecablg",
+   "offset": [
+    -5.68,
+    -2.77
+   ],
+   "deg": 0,
+   "up": 0
+  }
+ ]
+}

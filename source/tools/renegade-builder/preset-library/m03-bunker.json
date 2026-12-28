@@ -1,0 +1,19 @@
+{
+ "id": "m03-bunker",
+ "title": "Small bunker",
+ "single": true,
+ "radius": 8,
+ "minRadius": 8,
+ "parts": [
+  {
+   "from": "M03",
+   "model": "m03-bunker",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": []
+}

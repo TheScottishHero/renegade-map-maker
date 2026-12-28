@@ -1,0 +1,20 @@
+{
+  "name": "glacier-trial",
+  "theme": "snow",
+  "symmetry": "mirrored",
+  "hills": 2,
+  "tunnels": "few",
+  "trees": "dense",
+  "seed": 12,
+  "options": { "backDoor": false, "extraTowers": false },
+  "features": { "repairBays": "trial" },
+  "mapRules": {
+    "community": [
+      { "map": "c&c_canyon_rxd", "staticsPerHa": 283 },
+      { "map": "c&c_glacier_flying_hd", "staticsPerHa": 102 },
+      { "map": "c&c_land_hd", "staticsPerHa": 256 },
+      { "map": "c&c_dethriver_hd", "staticsPerHa": 117 }
+    ],
+    "spacing": { "minimumM": 3 }
+  }
+}

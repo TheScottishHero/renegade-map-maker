@@ -1,0 +1,35 @@
+{
+ "id": "ammunition-store-mouth",
+ "wish": "the way into an army ammunition store",
+ "by": "Qwen on the Mac",
+ "status": "binned",
+ "made": "2026-12-08",
+ "tries": 1,
+ "title": "Ammunition Store Mouth",
+ "style": "concrete",
+ "width": 11,
+ "height": 5.5,
+ "post": 1.5,
+ "lean": 0.2,
+ "lamps": "both",
+ "dress": [
+  {
+   "thing": "boulder",
+   "side": "left",
+   "off": 10,
+   "out": 3.5
+  },
+  {
+   "thing": "boulder",
+   "side": "right",
+   "off": 10,
+   "out": 4
+  },
+  {
+   "thing": "sandbags",
+   "side": "left",
+   "off": 12,
+   "out": 2.5
+  }
+ ]
+}

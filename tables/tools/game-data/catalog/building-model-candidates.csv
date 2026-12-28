@@ -1,0 +1,29 @@
+definition,id,mesh_prefix,status,model_path,physdefs_uses,exact_in_physdefs,physdef_instance_id,method,inference
+SP_Comm_Center_Nod,491530001,com,candidate,tiles\building aggregates\communications center\com_ag_cnf.w3d,1,yes,328990059,prefix match (18 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+SP_Hand_Of_Nod_Nod,491530002,hnd,candidate,tiles\building aggregates\hand of nod\hnd_ag_exp.w3d,1,yes,328990070,prefix match (20 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+SP_Refinery_Nod,491530003,ref,candidate,tiles\building aggregates\refinery\ref_ag_exp.w3d,1,yes,328990077,prefix match (25 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+SP_Power_Plant_Nod,491530004,pwr,candidate,tiles\building aggregates\gdi power plant\pwr_gdi_ag_exp.w3d,1,yes,328990085,prefix match (18 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+SP_Con_Yard_GDI,491530005,con,candidate,tiles\building aggregates\gdi construction yard\con_gdi_ag_exp.w3d,1,yes,328990083,prefix match (15 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+SP_Power_Plant_GDI,491530006,pwr,candidate,tiles\building aggregates\gdi power plant\pwr_gdi_ag_exp.w3d,1,yes,328990085,prefix match (18 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+SP_Obelisk_Nod,491530007,obl,candidate,tiles\building aggregates\obelisk\obl_ag_exp.w3d,1,yes,328990073,prefix match (13 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+SP_Con_Yard_Nod,491530008,con,candidate,tiles\building aggregates\nod construction yard\con_ag_ext1.w3d,1,yes,328990182,prefix match (15 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+SP_Weapons_Factory_GDI,491530009,wep,candidate,tiles\building aggregates\gdi weapons factory\wep#construct.w3d,1,yes,327760009,prefix match (2 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+SP_Silo_Nod,491530011,silo,candidate,tiles\building aggregates\sp - nod tiberium silo\silo_ag_exp.w3d,1,yes,328990198,prefix match (1 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+mp_GDI_Advanced_Guard_Tower,491530012,mgagd,candidate,tiles\building aggregates - multiplay\mp - gdi advanced guard tower\mgagd_ag_1.w3d,1,yes,328990141,prefix match (7 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+mp_GDI_Helipad,491530013,mghel,candidate,tiles\building aggregates - multiplay\mp - gdi helicopter pad\mghel_ag_1.w3d,1,yes,328990147,prefix match (1 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+mp_Nod_Turret,491530014,mntur,candidate,tiles\building aggregates - multiplay\mp - nod turret\mntur_ag_1.w3d,1,yes,328990125,prefix match (1 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+mp_Nod_Sam_Site,491530015,mnsam,candidate,tiles\building aggregates - multiplay\mp - nod sam site\mnsam_ag_1.w3d,1,yes,328990148,prefix match (1 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+mp_Nod_Helipad,491530016,mnhel,candidate,tiles\building aggregates - multiplay\mp - nod helicopter pad\mnhel_ag_1.w3d,1,yes,328990109,prefix match (1 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+mp_Mutant_Lab,491530017,mut,none,,,,,no aggregate file with prefix,INFERRED
+SP_Nod_Air_Tower,491530018,atr,candidate,tiles\building aggregates\nod air tower\atr_ag_dam.w3d,1,yes,328990092,prefix match (6 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+SP_Helipad_Nod,491530019,hel,candidate,tiles\building aggregates\sp - nod helicopter pad\hel_ag_exp.w3d,1,yes,328990095,prefix match (1 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+SP_M04_ShipEngine_Nod,491530020,eng,none,,,,,no aggregate file with prefix,INFERRED
+mp_Nod_Obelisk,491530021,mnobl,candidate,tiles\building aggregates - multiplay\mp - nod obelisk\mnobl_ag_1.w3d,1,yes,328990110,prefix match (7 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+Tut_Weapons_Factory_GDI,491530022,mgw,candidate,tiles\building aggregates - multiplay\mp - gdi weapons factory\mgwep_ag_1.w3d,1,yes,328990137,prefix match (8 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+Tut_Power_Plant_GDI,491530023,mgp,candidate,tiles\building aggregates - multiplay\mp - gdi power plant\mgpwr_ag_1.w3d,1,yes,328990129,prefix match (8 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+Tut_Infantry_Barracks_GDI,491530024,mgb,candidate,tiles\building aggregates - multiplay\mp - gdi barracks\mgbar_ag_1.w3d,1,yes,328990144,prefix match (6 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+Tut_Tiberium_Refinery_GDI,491530025,mgr,candidate,tiles\building aggregates - multiplay\mp - gdi refinery\mgref_ag_1.w3d,1,yes,328990133,prefix match (9 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+Tut_Advanced_Guard_Tower_GDI,491530026,mgagd,candidate,tiles\building aggregates - multiplay\mp - gdi advanced guard tower\mgagd_ag_1.w3d,1,yes,328990141,prefix match (7 aggregate files); team hint=gdi; base _ag_1 preferred,INFERRED
+Test_nod_refinery,491530027,mnref,candidate,tiles\building aggregates - multiplay\mp - nod refinery\mnref_ag_1.w3d,1,yes,328990117,prefix match (9 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED
+Joes test building stuff,491530028,atr,candidate,tiles\building aggregates\nod air tower\atr_ag_dam.w3d,1,yes,328990092,prefix match (6 aggregate files); team hint=none; base _ag_1 preferred,INFERRED
+test_nod_airtower,491530029,mnatr,candidate,tiles\building aggregates - multiplay\mp - nod air tower\mnatr_ag_1.w3d,1,yes,328990104,prefix match (6 aggregate files); team hint=nod; base _ag_1 preferred,INFERRED

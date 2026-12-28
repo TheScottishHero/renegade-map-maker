@@ -1,0 +1,1039 @@
+{
+ "ref_gdilogo.tga": {
+  "type": 0,
+  "triangles": 440,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ref_pipe.tga": {
+  "type": 0,
+  "triangles": 840,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "gd_metl.tga": {
+  "type": 8,
+  "triangles": 772,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "gdi_con.tga": {
+  "type": 0,
+  "triangles": 790,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "gdi_base.tga": {
+  "type": 8,
+  "triangles": 100,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "atr_metal02.tga": {
+  "type": 1,
+  "triangles": 364,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "gdi_trim.tga": {
+  "type": 8,
+  "triangles": 604,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "l01-rock2.tga": {
+  "type": 10,
+  "triangles": 1172,
+  "maps": [
+   "Under"
+  ]
+ },
+ "gdi_cmnt.tga": {
+  "type": 8,
+  "triangles": 1692,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ref_corg.tga": {
+  "type": 0,
+  "triangles": 1140,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "gdi_slt.tga": {
+  "type": 1,
+  "triangles": 570,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ref_win4.tga": {
+  "type": 0,
+  "triangles": 160,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "tpl_side.tga": {
+  "type": 1,
+  "triangles": 40,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ref_cemnt.tga": {
+  "type": 8,
+  "triangles": 2405,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "l03_wetdrt.tga": {
+  "type": 4,
+  "triangles": 1092,
+  "maps": [
+   "Under",
+   "Field",
+   "Hourglass",
+   "Volcano"
+  ]
+ },
+ "con_windw.tga": {
+  "type": 14,
+  "triangles": 216,
+  "maps": [
+   "Under",
+   "City",
+   "Hourglass",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "gdi_gold.tga": {
+  "type": 1,
+  "triangles": 510,
+  "maps": [
+   "Under",
+   "City",
+   "Hourglass",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "pwr_band.tga": {
+  "type": 1,
+  "triangles": 96,
+  "maps": [
+   "Under",
+   "City",
+   "Hourglass",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "l03_crtside.tga": {
+  "type": 7,
+  "triangles": 48,
+  "maps": [
+   "Under"
+  ]
+ },
+ "hpad_bolt.tga": {
+  "type": 0,
+  "triangles": 1160,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ref_grate.tga": {
+  "type": 8,
+  "triangles": 30,
+  "maps": [
+   "Under"
+  ]
+ },
+ "emp_bags.tga": {
+  "type": 3,
+  "triangles": 1806,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "gd_top2.tga": {
+  "type": 8,
+  "triangles": 857,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Mesa"
+  ]
+ },
+ "pwr_base.tga": {
+  "type": 8,
+  "triangles": 1971,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "pwr_red.tga": {
+  "type": 1,
+  "triangles": 610,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "hnd_window.tga": {
+  "type": 14,
+  "triangles": 126,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ref_nodlogo.tga": {
+  "type": 0,
+  "triangles": 230,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ref_side.tga": {
+  "type": 8,
+  "triangles": 3296,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "hnd_grill.tga": {
+  "type": 0,
+  "triangles": 99,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ob_crystal2.tga": {
+  "type": 14,
+  "triangles": 120,
+  "maps": [
+   "Under",
+   "City",
+   "Field",
+   "Hourglass",
+   "Mesa"
+  ]
+ },
+ "ob_tube.tga": {
+  "type": 12,
+  "triangles": 160,
+  "maps": [
+   "Under",
+   "City",
+   "Field",
+   "Hourglass",
+   "Mesa"
+  ]
+ },
+ "l02_snow.tga": {
+  "type": 11,
+  "triangles": 774,
+  "maps": [
+   "Under",
+   "Mesa"
+  ]
+ },
+ "ref_reflect2.tga": {
+  "type": 13,
+  "triangles": 216,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "atr_metal.tga": {
+  "type": 1,
+  "triangles": 1452,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "stp_arrow.tga": {
+  "type": 0,
+  "triangles": 216,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ref_red.tga": {
+  "type": 1,
+  "triangles": 570,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "ref_roll.tga": {
+  "type": 0,
+  "triangles": 120,
+  "maps": [
+   "Under",
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Hourglass",
+   "Islands",
+   "Mesa",
+   "Volcano",
+   "Walls"
+  ]
+ },
+ "l02_bckdrop01.tga": {
+  "type": 13,
+  "triangles": 12,
+  "maps": [
+   "Under"
+  ]
+ },
+ "con_01.tga": {
+  "type": 1,
+  "triangles": 30,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "ref_wall.tga": {
+  "type": 1,
+  "triangles": 304,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "gate1.tga": {
+  "type": 1,
+  "triangles": 528,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "l10_cliff1.tga": {
+  "type": 10,
+  "triangles": 1227,
+  "maps": [
+   "Canyon",
+   "Mesa",
+   "Walls"
+  ]
+ },
+ "l10_sandruff.tga": {
+  "type": 10,
+  "triangles": 198,
+  "maps": [
+   "Canyon",
+   "Complex",
+   "Walls"
+  ]
+ },
+ "20_gdi_concrt01.tga": {
+  "type": 8,
+  "triangles": 199,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "ref_barrel.tga": {
+  "type": 1,
+  "triangles": 288,
+  "maps": [
+   "Canyon",
+   "City"
+  ]
+ },
+ "grill_128.tga": {
+  "type": 0,
+  "triangles": 24,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "gdi_wall.tga": {
+  "type": 8,
+  "triangles": 286,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "wp_wall01.tga": {
+  "type": 8,
+  "triangles": 208,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "l03_cann02.tga": {
+  "type": 8,
+  "triangles": 2136,
+  "maps": [
+   "Canyon",
+   "City",
+   "Islands",
+   "Mesa",
+   "Volcano"
+  ]
+ },
+ "deadtree.tga": {
+  "type": 7,
+  "triangles": 60,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "razorw.tga": {
+  "type": 17,
+  "triangles": 604,
+  "maps": [
+   "Canyon",
+   "Islands",
+   "Mesa"
+  ]
+ },
+ "deadtree1.tga": {
+  "type": 7,
+  "triangles": 225,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "desergrass1.tga": {
+  "type": 17,
+  "triangles": 82,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "l01-harddirt.tga": {
+  "type": 8,
+  "triangles": 29,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "cactus.tga": {
+  "type": 7,
+  "triangles": 626,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "bush2.tga": {
+  "type": 17,
+  "triangles": 24,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "foxtail.tga": {
+  "type": 7,
+  "triangles": 28,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "l03_cargo.tga": {
+  "type": 1,
+  "triangles": 82,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "l10_sandsmth.tga": {
+  "type": 3,
+  "triangles": 44,
+  "maps": [
+   "Canyon",
+   "Walls"
+  ]
+ },
+ "cactusd.tga": {
+  "type": 17,
+  "triangles": 112,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "bush1.tga": {
+  "type": 17,
+  "triangles": 20,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "joshua3.tga": {
+  "type": 7,
+  "triangles": 60,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "joshua2.tga": {
+  "type": 17,
+  "triangles": 126,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "bush3.tga": {
+  "type": 17,
+  "triangles": 10,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "l10_botcliff.tga": {
+  "type": 10,
+  "triangles": 795,
+  "maps": [
+   "Canyon",
+   "Mesa",
+   "Walls"
+  ]
+ },
+ "l07_dedgrs.tga": {
+  "type": 6,
+  "triangles": 6,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "l03_tibgrnd.tga": {
+  "type": 16,
+  "triangles": 171,
+  "maps": [
+   "Canyon",
+   "City",
+   "Complex",
+   "Field",
+   "Islands",
+   "Mesa",
+   "Walls"
+  ]
+ },
+ "0204stnewall.tga": {
+  "type": 10,
+  "triangles": 30,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "bush4a.tga": {
+  "type": 17,
+  "triangles": 10,
+  "maps": [
+   "Canyon"
+  ]
+ },
+ "cc_bldg4.tga": {
+  "type": 8,
+  "triangles": 78,
+  "maps": [
+   "City"
+  ]
+ },
+ "cc_conc2.tga": {
+  "type": 8,
+  "triangles": 416,
+  "maps": [
+   "City"
+  ]
+ },
+ "cc_road3.tga": {
+  "type": 8,
+  "triangles": 601,
+  "maps": [
+   "City",
+   "Walls"
+  ]
+ },
+ "pwr_mtl_beam01.tga": {
+  "type": 1,
+  "triangles": 124,
+  "maps": [
+   "City"
+  ]
+ },
+ "hnd_cndt.tga": {
+  "type": 1,
+  "triangles": 116,
+  "maps": [
+   "City"
+  ]
+ },
+ "cc_bldg3.tga": {
+  "type": 8,
+  "triangles": 36,
+  "maps": [
+   "City"
+  ]
+ },
+ "l01-cavetx.tga": {
+  "type": 10,
+  "triangles": 372,
+  "maps": [
+   "Complex"
+  ]
+ },
+ "0201tarmak.tga": {
+  "type": 8,
+  "triangles": 584,
+  "maps": [
+   "Complex"
+  ]
+ },
+ "17_ramp_floor.tga": {
+  "type": 1,
+  "triangles": 963,
+  "maps": [
+   "Complex"
+  ]
+ },
+ "21_raw_cement.tga": {
+  "type": 8,
+  "triangles": 139,
+  "maps": [
+   "Complex"
+  ]
+ },
+ "ug_gdi.tga": {
+  "type": 8,
+  "triangles": 52,
+  "maps": [
+   "Complex"
+  ]
+ },
+ "cc_mnt1.tga": {
+  "type": 10,
+  "triangles": 1009,
+  "maps": [
+   "Complex",
+   "Hourglass",
+   "Volcano"
+  ]
+ },
+ "ug_nod.tga": {
+  "type": 8,
+  "triangles": 150,
+  "maps": [
+   "Complex"
+  ]
+ },
+ "l05_wood03.tga": {
+  "type": 7,
+  "triangles": 142,
+  "maps": [
+   "Field"
+  ]
+ },
+ "l03_lvrock.tga": {
+  "type": 10,
+  "triangles": 415,
+  "maps": [
+   "Field",
+   "Islands"
+  ]
+ },
+ "l05_creek.tga": {
+  "type": 2,
+  "triangles": 57,
+  "maps": [
+   "Field"
+  ]
+ },
+ "l11_gravel.tga": {
+  "type": 10,
+  "triangles": 257,
+  "maps": [
+   "Field",
+   "Mesa"
+  ]
+ },
+ "l03_mossrock.tga": {
+  "type": 10,
+  "triangles": 114,
+  "maps": [
+   "Field"
+  ]
+ },
+ "l03_wtrfall.tga": {
+  "type": 2,
+  "triangles": 84,
+  "maps": [
+   "Field",
+   "Hourglass"
+  ]
+ },
+ "l02_drtconc.tga": {
+  "type": 8,
+  "triangles": 120,
+  "maps": [
+   "Field"
+  ]
+ },
+ "mnt_bckdrp1.tga": {
+  "type": 13,
+  "triangles": 30,
+  "maps": [
+   "Field"
+  ]
+ },
+ "l02_hauswd02.tga": {
+  "type": 7,
+  "triangles": 200,
+  "maps": [
+   "Hourglass",
+   "Mesa"
+  ]
+ },
+ "ref_oven.tga": {
+  "type": 8,
+  "triangles": 48,
+  "maps": [
+   "Hourglass"
+  ]
+ },
+ "snd.tga": {
+  "type": 3,
+  "triangles": 308,
+  "maps": [
+   "Islands"
+  ]
+ },
+ "ref_ramp.tga": {
+  "type": 1,
+  "triangles": 28,
+  "maps": [
+   "Islands"
+  ]
+ },
+ "l03_tibcrys.tga": {
+  "type": 16,
+  "triangles": 433,
+  "maps": [
+   "Islands",
+   "Mesa"
+  ]
+ },
+ "bunkr.tga": {
+  "type": 8,
+  "triangles": 302,
+  "maps": [
+   "Islands"
+  ]
+ },
+ "nod_mnt05.tga": {
+  "type": 10,
+  "triangles": 76,
+  "maps": [
+   "Islands"
+  ]
+ },
+ "water_texture.tga": {
+  "type": 27,
+  "triangles": 72,
+  "maps": [
+   "Islands"
+  ]
+ },
+ "grn_rck2.tga": {
+  "type": 10,
+  "triangles": 43,
+  "maps": [
+   "Islands"
+  ]
+ },
+ "l02_road01.tga": {
+  "type": 8,
+  "triangles": 120,
+  "maps": [
+   "Mesa"
+  ]
+ },
+ "stp_tarmak.tga": {
+  "type": 8,
+  "triangles": 28,
+  "maps": [
+   "Mesa"
+  ]
+ },
+ "cc_lavarck.tga": {
+  "type": 10,
+  "triangles": 125,
+  "maps": [
+   "Volcano"
+  ]
+ },
+ "cht_steel_5.tga": {
+  "type": 1,
+  "triangles": 64,
+  "maps": [
+   "Volcano"
+  ]
+ },
+ "l03_lav001.tga": {
+  "type": 26,
+  "triangles": 21,
+  "maps": [
+   "Volcano"
+  ]
+ },
+ "l11_tmb2.tga": {
+  "type": 10,
+  "triangles": 16,
+  "maps": [
+   "Walls"
+  ]
+ },
+ "l10_wall1.tga": {
+  "type": 10,
+  "triangles": 84,
+  "maps": [
+   "Walls"
+  ]
+ }
+}

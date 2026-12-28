@@ -1,0 +1,24 @@
+{
+  "name": "Peniswar",
+  "note": "Spec drafted from the supplied design images. No triangle budget is claimed; compare the built stats with the stock maps afterwards (see reference/HANDOVER_NEXT_CHAT.md).",
+  "grid_cell": 4,
+  "extent": { "x": 273, "y": 180 },
+  "wall_top_z": 45,
+  "floor": { "z": -5, "texture": "l03_wetdrt.tga", "uv": 16 },
+  "water": { "z": -2, "half_x": 120, "texture": "water_texture.tga", "uv": 16 },
+  "base": {
+    "top_z": 9, "top_texture": "cc_grass1.tga", "skirt_texture": "l01-rock2.tga", "uv": 16,
+    "mirror": true,
+    "shapes": [
+      { "type": "circle", "c": [-236, 35], "r": 37 },
+      { "type": "circle", "c": [-236, -35], "r": 37 },
+      { "type": "rect", "min": [-236, -28], "max": [-140, 28] },
+      { "type": "circle", "c": [-158, 0], "r": 30 },
+      { "type": "rect", "min": [-140, -11], "max": [-120, 11] }
+    ],
+    "ramp": { "x": -236, "y_from": -72, "y_to": -110, "width": 16, "texture": "l01-rock2.tga" }
+  },
+  "bridge": { "x_end": 120, "width": 22, "thickness": 4, "crest_z": 34, "crest_half_length": 38, "texture": "con_01.tga", "segments": 24, "uv": 8 },
+  "cave": { "c": [0, -70], "r": 24, "top_z": -1, "sides": 24, "texture": "l03_tibgrnd.tga", "uv": 16 },
+  "tunnels": []
+}

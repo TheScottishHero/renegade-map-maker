@@ -1,0 +1,16 @@
+{
+ "title": "Run of coiled barbed wire (from Canyon), 18 m",
+ "single": true,
+ "parts": [
+  {
+   "from": "C&C_CANYON",
+   "model": "barbwire-run",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": []
+}

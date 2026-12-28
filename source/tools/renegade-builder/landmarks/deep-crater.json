@@ -1,0 +1,14 @@
+{
+ "title": "deep crater",
+ "kind": "tiberium crater",
+ "site": "south middle",
+ "use": "A deeper, tighter crater with more spurs and more crystals",
+ "numbers": {
+  "radius": 28,
+  "rim": 7,
+  "depth": 4,
+  "juts": 6,
+  "crystals": 14,
+  "trees": 2
+ }
+}

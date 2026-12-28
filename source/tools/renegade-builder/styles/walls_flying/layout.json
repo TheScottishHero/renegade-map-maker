@@ -1,0 +1,21 @@
+{
+ "map": "walls_flying",
+ "ground": "wallfly_ramp.w3d",
+ "kinds": {
+  "ADD_BRIDAGEG": {
+   "count": 1,
+   "wide": 75.9,
+   "deep": 9.1,
+   "high": 35.8,
+   "apart": null
+  },
+  "ADD_BRIDAGEN": {
+   "count": 1,
+   "wide": 77,
+   "deep": 9.1,
+   "high": 35.2,
+   "apart": null
+  }
+ },
+ "buildings": null
+}

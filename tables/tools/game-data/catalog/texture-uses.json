@@ -1,0 +1,75 @@
+{
+ "about": "Where each texture belongs, as judged by the owner from snow-fade pictures. These outrank chat bridge scores and catalogue guesses. The map builder does not read this file yet.",
+ "judge": "the owner",
+ "date": "2026-12-03",
+ "textures": {
+  "l02_mnt02.tga": {
+   "status": "use",
+   "uses": [
+    "cliff-edge"
+   ],
+   "note": "good for snow running to the edge of a cliff"
+  },
+  "ref_cemnt.tga": {
+   "status": "use",
+   "uses": [
+    "base-wall",
+    "base-building"
+   ],
+   "note": "base building things such as a wall"
+  },
+  "gd_top2.tga": {
+   "status": "use",
+   "uses": [
+    "base-wall-side",
+    "bunker"
+   ],
+   "note": "side of a wall or a bunker, much like ref_cemnt"
+  },
+  "cc_road3.tga": {
+   "status": "needs-rule",
+   "uses": [],
+   "note": "a small square of road; the repeating squares do not make sense as a road"
+  },
+  "l05_cbble02.tga": {
+   "status": "unused",
+   "uses": [],
+   "note": "no idea where it would be used"
+  },
+  "cc_road2.tga": {
+   "status": "use-needed",
+   "uses": [
+    "main-road",
+    "marked-road",
+    "bridge"
+   ],
+   "note": "the owner 3 Dec: the main road wanted. Dashed line up the middle, yellow edges. Must be laid along the road direction; it cannot be tiled like ground"
+  },
+  "l05_gravel.tga": {
+   "status": "use",
+   "uses": [
+    "infantry-path-in-cliffs",
+    "base-road",
+    "tank-path-round-base"
+   ],
+   "note": "base road, changing to dirt as it leaves the base"
+  },
+  "l02_road01.tga": {
+   "status": "use",
+   "uses": [
+    "road",
+    "bridge"
+   ],
+   "note": "the owner 3 Dec: plain dark road, second choice to cc_road2"
+  }
+ },
+ "chains": [
+  {
+   "name": "road leaving a base",
+   "from": "l05_gravel.tga",
+   "to": "dirt",
+   "dirt_texture": null,
+   "note": "which dirt is not chosen yet"
+  }
+ ]
+}

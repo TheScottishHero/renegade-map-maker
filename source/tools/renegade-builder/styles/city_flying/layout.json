@@ -1,0 +1,42 @@
+{
+ "map": "city_flying",
+ "ground": "cityfly_lm.w3d",
+ "kinds": {
+  "ADD_STAIRB": {
+   "count": 1,
+   "wide": 37.8,
+   "deep": 36.3,
+   "high": 27.8,
+   "apart": null
+  },
+  "ADD_STAIRA": {
+   "count": 1,
+   "wide": 38.3,
+   "deep": 37.6,
+   "high": 27.8,
+   "apart": null
+  },
+  "ADD_WALLBACK": {
+   "count": 1,
+   "wide": 520.6,
+   "deep": 340.3,
+   "high": 33.7,
+   "apart": null
+  },
+  "ADD_STAIRD": {
+   "count": 1,
+   "wide": 37.2,
+   "deep": 35.2,
+   "high": 27.8,
+   "apart": null
+  },
+  "ADD_STAIRC": {
+   "count": 1,
+   "wide": 36.9,
+   "deep": 34.6,
+   "high": 27.7,
+   "apart": null
+  }
+ },
+ "buildings": null
+}

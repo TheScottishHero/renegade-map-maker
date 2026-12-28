@@ -1,0 +1,98 @@
+{
+  "design": "ollama-silicon-spine-final",
+  "mix": "../map-system/out/ollama-silicon-spine-final-r2/with-base-spawns/C&C_SiliconWard.mix",
+  "date": "2026-12-09T08:17:37.372Z",
+  "checks": [
+    {
+      "name": "design placement (floating, sunk, uneven, overlap, pad gap)",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "PLACEMENT PROBLEMS: none"
+    },
+    {
+      "name": "buildings and mission pieces stand on the ground",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "BUILDING FOOTING: 384 pieces, 0 flagged"
+    },
+    {
+      "name": "static objects on the ground (built level)",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "STATIC OBJECTS CHECKED: 450 of 675 (free props only unless --all); FLAGGED: 0"
+    },
+    {
+      "name": "built objects at design spots, rock origins at baseline (find-objects-near)",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "BUILT OBJECT PROBLEMS: none"
+    },
+    {
+      "name": "open-ground props on the built ground (W3D mesh bounds; skips pines, pads, building assemblies)",
+      "status": "FAIL",
+      "exit": 1,
+      "tail": "OPEN-GROUND OBJECTS CHECKED: 441 of 675 (skipped: pines 0, inside pads 7, building parts 227, no model bounds 0)\nOPEN-GROUND FLAGS: 4\n  {\"kind\":\"on a slope\",\"what\":\"STREETLAMP\",\"at\":[10.31,25.05,3.82],\"status\":\"ok\",\"bottom\":0.2,\"gmin\":0.24,\"gmax\":0.72}\n  {\"kind\":\"on a slope\",\"what\":\"STREETLAMP\",\"at\":[-10.31,-77.45,3.82],\"status\":\"ok\",\"bottom\":0.2,\"gmin\":0.24,\"gmax\":0.72}\n  {\"kind\":\"on a slope\",\"what\":\"STREETLAMP\",\"at\":[405.69,-25.05,3.82],\"status\":\"ok\",\"bottom\":0.2,\"gmin\":0.24,\"gmax\":0.72}\n  {\"kind\":\"on a slope\",\"what\":\"STREETLAMP\",\"at\":[-405.69,77.45,3.82],\"status\":\"ok\",\"bottom\":0.2,\"gmin\":0.24,\"gmax\":0.72}"
+    },
+    {
+      "name": "no side of any prop or trunk hanging in the air (base ring against the ground)",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "UNDERSIDE CHECK: 448 objects, 0 hanging"
+    },
+    {
+      "name": "covered tunnel ramps have no open sides (roof inside the hill)",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "OPEN TUNNEL SIDES: none"
+    },
+    {
+      "name": "no pointed ground tips in the play area",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "POINTED TIPS: none"
+    },
+    {
+      "name": "tunnel textures continue from wall to ceiling, no streaked surfaces",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "TEXTURE JOINS PASS: wall-to-ceiling pattern breaks 41 of 497 m | stretched 1933 m2 (0.19 %)"
+    },
+    {
+      "name": "no holes: nothing but the map seen when looking down at cliffs and caves",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "HOLES PASS"
+    },
+    {
+      "name": "nothing built inside a cave reaches into its rock",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "IN ROCK PASS"
+    },
+    {
+      "name": "no gap round any cave frame",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "✔ no space round the frame: tiberium-power-intake.json (13.9631ms)\n✔ no space round the frame: tiberium-research-lab-entrance.json (12.4482ms)\n✔ the smallest and largest frame the AI may design are closed too (62.7057ms)\n✔ a mouth with no frame draws no broken shapes (7.0748ms)\nℹ tests 16\nℹ suites 0\nℹ pass 16\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 339.9967"
+    },
+    {
+      "name": "both bases can be attacked (way in unseen, places to shoot from)",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "GDI base: infantry can sneak in yes, spots to shoot the Power Plant 34, the defence 161\nNod base: infantry can sneak in yes, spots to shoot the Power Plant 48, the defence 161\nATTACK CHECK OK"
+    },
+    {
+      "name": "harvesters have a clear way to their Tiberium",
+      "status": "FAIL",
+      "exit": 8,
+      "tail": "harvester path check: C:\\CHATGPT\\Projects\\Renegade\\tools\\map-system\\out\\ollama-silicon-spine-final-r2\\with-base-spawns has no routes.json (the build did not produce route evidence)"
+    },
+    {
+      "name": "tunnels walkable mouth to mouth",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "11315 collision triangles"
+    }
+  ],
+  "pass": false
+}

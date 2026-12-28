@@ -1,0 +1,16 @@
+{
+ "title": "Barbed wire obstacle (from Canyon), 6 m, stops infantry walking through",
+ "single": true,
+ "parts": [
+  {
+   "from": "C&C_CANYON",
+   "model": "barbwire-block",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": []
+}

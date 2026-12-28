@@ -1,0 +1,98 @@
+{
+  "design": "ollama-freight-exchange",
+  "mix": "../map-system/out/ollama-freight-exchange-r1/C&C_Peniswar.mix",
+  "date": "2026-12-09T08:10:48.772Z",
+  "checks": [
+    {
+      "name": "design placement (floating, sunk, uneven, overlap, pad gap)",
+      "status": "FAIL",
+      "exit": 1,
+      "tail": "PLACEMENT PROBLEMS: 8\n  {\"kind\":\"sunk\",\"what\":\"dsp_sandbags\",\"at\":[-15,186],\"z\":null,\"float\":-0.38,\"dig\":2.7}\n  {\"kind\":\"sunk\",\"what\":\"dsp_sandbags\",\"at\":[15,186],\"z\":null,\"float\":-0.41,\"dig\":2.84}\n  {\"kind\":\"sunk\",\"what\":\"dsp_desk\",\"at\":[64.5,189],\"z\":null,\"float\":0.12,\"dig\":2.87}\n  {\"kind\":\"sunk\",\"what\":\"dsp_deskchair\",\"at\":[64.5,187],\"z\":null,\"float\":-0.73,\"dig\":1.48}\n  {\"kind\":\"sunk\",\"what\":\"dsp_filecablg\",\"at\":[59.5,190],\"z\":null,\"float\":-0.98,\"dig\":1.98}\n  {\"kind\":\"sunk\",\"what\":\"dsp_desk\",\"at\":[-64.5,189],\"z\":null,\"float\":0.17,\"dig\":3.06}\n  {\"kind\":\"sunk\",\"what\":\"dsp_deskchair\",\"at\":[-64.5,187],\"z\":null,\"float\":-0.86,\"dig\":1.74}\n  {\"kind\":\"sunk\",\"what\":\"dsp_filecablg\",\"at\":[-59.5,190],\"z\":null,\"float\":-0.99,\"dig\":2.03}"
+    },
+    {
+      "name": "buildings and mission pieces stand on the ground",
+      "status": "FAIL",
+      "exit": 1,
+      "tail": "  streetlamp at 193,178.8 is 0.8 m into the ground\n  streetlamp at -193,178.8 is 0.8 m into the ground\n  streetlamp at 301,178.8 is 0.9 m into the ground\n  streetlamp at -301,178.8 is 0.9 m into the ground\n  streetlamp at 271,178.8 is 0.9 m into the ground\n  streetlamp at -271,178.8 is 0.9 m into the ground\n  streetlamp at 380,163.2 is 1.0 m into the ground\n  streetlamp at -380,163.2 is 1.0 m into the ground\n  streetlamp at 380,178.8 is 1.0 m into the ground\n  streetlamp at -380,178.8 is 1.0 m into the ground\n  streetlamp at 350,178.8 is 0.8 m into the ground\n  streetlamp at -350,178.8 is 1.1 m into the ground"
+    },
+    {
+      "name": "static objects on the ground (built level)",
+      "status": "FAIL",
+      "exit": 1,
+      "tail": "  FLOATING DSP_DESK at 64.5, 144, 12.85 (float 12.85, dig -12.85)\n  FLOATING DSP_DESKCHAIR at 64.5, 142, 12.85 (float 12.98, dig -12.98)\n  FLOATING DSP_FILECABLG at 59.5, 145, 12.85 (float 12.85, dig -12.85)\n  FLOATING DSP_DESK at -64.5, 144, 12.85 (float 12.85, dig -12.85)\n  FLOATING DSP_DESKCHAIR at -64.5, 142, 12.85 (float 12.98, dig -12.98)\n  FLOATING DSP_FILECABLG at -59.5, 145, 12.85 (float 12.85, dig -12.85)\n  FLOATING DSP_DESK at 64.5, 189, 12.85 (float 6.27, dig -3.28)\n  FLOATING DSP_DESKCHAIR at 64.5, 187, 12.85 (float 7.26, dig -6.51)\n  FLOATING DSP_FILECABLG at 59.5, 190, 12.85 (float 3.98, dig -2.98)\n  FLOATING DSP_DESK at -64.5, 189, 12.85 (float 5.07, dig -1.84)\n  FLOATING DSP_DESKCHAIR at -64.5, 187, 12.85 (float 6.18, dig -5.3)\n  FLOATING DSP_FILECABLG at -59.5, 190, 12.85 (float 3.34, dig -2.3)"
+    },
+    {
+      "name": "built objects at design spots, rock origins at baseline (find-objects-near)",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "BUILT OBJECT PROBLEMS: none"
+    },
+    {
+      "name": "open-ground props on the built ground (W3D mesh bounds; skips pines, pads, building assemblies)",
+      "status": "FAIL",
+      "exit": 1,
+      "tail": "  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[-15,-66,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[15,-66,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[-15,-21,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[15,-21,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[-15,51,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[15,51,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[-15,96,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[15,96,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[-15,141,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"on a slope\",\"what\":\"DSP_SANDBAGS\",\"at\":[15,141,-0.15],\"status\":\"ok\",\"bottom\":-0.14,\"gmin\":0,\"gmax\":17}\n  {\"kind\":\"uneven\",\"what\":\"DSP_SANDBAGS\",\"at\":[-15,186,5.74],\"status\":\"uneven\",\"range\":12.03,\"bottom\":5.75,\"gmin\":4.97,\"gmax\":17}\n  {\"kind\":\"uneven\",\"what\":\"DSP_SANDBAGS\",\"at\":[15,186,5.92],\"status\":\"uneven\",\"range\":11.89,\"bottom\":5.93,\"gmin\":5.11,\"gmax\":17}"
+    },
+    {
+      "name": "no side of any prop or trunk hanging in the air (base ring against the ground)",
+      "status": "FAIL",
+      "exit": 1,
+      "tail": "UNDERSIDE CHECK: 64 objects, 2 hanging\n  DSP_SANDBAGS: 2, worst 0.82 m, e.g. (-15,186) 0.79 (15,186) 0.82"
+    },
+    {
+      "name": "covered tunnel ramps have no open sides (roof inside the hill)",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "OPEN TUNNEL SIDES: none"
+    },
+    {
+      "name": "no pointed ground tips in the play area",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "POINTED TIPS: none"
+    },
+    {
+      "name": "tunnel textures continue from wall to ceiling, no streaked surfaces",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "TEXTURE JOINS PASS: wall-to-ceiling pattern breaks 41 of 497 m | stretched 221 m2 (0.02 %)"
+    },
+    {
+      "name": "no holes: nothing but the map seen when looking down at cliffs and caves",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "HOLES PASS"
+    },
+    {
+      "name": "nothing built inside a cave reaches into its rock",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "IN ROCK PASS"
+    },
+    {
+      "name": "no gap round any cave frame",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "✔ no space round the frame: tiberium-power-intake.json (16.817ms)\n✔ no space round the frame: tiberium-research-lab-entrance.json (11.4593ms)\n✔ the smallest and largest frame the AI may design are closed too (76.8713ms)\n✔ a mouth with no frame draws no broken shapes (7.1378ms)\nℹ tests 16\nℹ suites 0\nℹ pass 16\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 372.3592"
+    },
+    {
+      "name": "both bases can be attacked (way in unseen, places to shoot from)",
+      "status": "FAIL",
+      "exit": 1,
+      "tail": "GDI base: infantry can sneak in yes, spots to shoot the Power Plant 6, the defence 74\nNod base: infantry can sneak in yes, spots to shoot the Power Plant 9, the defence 74\nATTACK CHECK FAILED: nowhere to shoot the GDI Power Plant from (6 spots); nowhere to shoot the Nod Power Plant from (9 spots)"
+    },
+    {
+      "name": "harvesters have a clear way to their Tiberium",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "ok      Nod_Refinery -> Tiberium field: clear ground\nok      GDI_War_Factory -> Tiberium field: clear ground\nok      GDI_Refinery -> Tiberium field: clear ground\nok      Nod_Airstrip -> Tiberium field: clear ground\nBLOCKED ROUTES 0"
+    },
+    {
+      "name": "tunnels walkable mouth to mouth",
+      "status": "PASS",
+      "exit": 0,
+      "tail": "9565 collision triangles"
+    }
+  ],
+  "pass": false
+}

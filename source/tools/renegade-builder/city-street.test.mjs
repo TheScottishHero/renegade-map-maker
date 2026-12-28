@@ -1,0 +1,39 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { streets, BLOCKS, HUTS, HALF_ROAD, PAVEMENT } from './city-street.mjs';
+
+const drawn = () => {
+  const out = [];
+  streets([{ c: [-40, 10], length: 60 }], { add: (group, passes, points) => out.push({ group, passes, points }) });
+  return out;
+};
+
+test('the street is the same for both teams', () => {
+  const key = (t, flip) => t.points.map(([x, y, z]) => `${(flip ? -x : x).toFixed(2)},${y.toFixed(2)},${z.toFixed(2)}`).sort().join('|');
+  const all = drawn(), have = new Set(all.map((t) => key(t, false)));
+  assert.deepEqual(all.filter((t) => !have.has(key(t, true))).length, 0);
+});
+
+test('nothing solid stands on the road', () => {
+  for (const t of drawn()) {
+    if (t.passes[0].add) continue;   // light on the road is driven through
+    const on = t.points.some(([, y]) => Math.abs(y - 10) < HALF_ROAD - 0.1);
+    assert.ok(!on || t.points.every(([, , z]) => z < 0.1), JSON.stringify(t.points));
+  }
+});
+
+test('buildings stand behind the pavement and do not overlap', () => {
+  const spans = [...BLOCKS.map(([a, b, side]) => [a, b, side]), ...HUTS.map(([m, side]) => [m - 5, m + 5, side])];
+  for (const [i, [a, b, side]] of spans.entries()) for (const [c, d, other] of spans.slice(i + 1)) assert.ok(side !== other || b <= c || d <= a, `${a},${b} over ${c},${d}`);
+  for (const t of drawn().filter((t) => t.group === 'SB' || t.group === 'SH')) for (const [, y] of t.points) assert.ok(Math.abs(y - 10) >= HALF_ROAD + PAVEMENT - 0.1);
+});
+
+test('the city street is a place a map can hold, the same for both teams, its lamps clear of the road', async () => {
+  const { footprint, addLandmark } = await import('./landmarks.mjs');
+  const { DEEP_KINDS } = await import('./deep-kinds.mjs');
+  const preset = JSON.parse((await import('node:fs')).readFileSync(new URL('landmarks/city-street.json', import.meta.url), 'utf8'));
+  const part = DEEP_KINDS['city street'].make({}, preset);
+  assert.ok(part.streets[0].blocks.length >= 3, 'the AI street is used');
+  for (const p of part.pieces) assert.ok(Math.abs(p.at[1]) > HALF_ROAD && Math.abs(p.at[1]) < HALF_ROAD + PAVEMENT);
+  assert.ok(footprint(preset));
+});

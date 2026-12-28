@@ -1,0 +1,11 @@
+What the reviewer saw going wrong in earlier layouts:
+- Several built sets spread about with nothing joining them: pick one main set or building and put the rest round it, facing the same way.
+- The reviewer said no to yard diamond army camp: square yards dropped on top of a diamond outline
+- The reviewer said no to yard diamond army camp 2: fence used where walls were asked; gate and towers missing
+- The reviewer said no to yard round prison compound 2: one giant ring object pushed everything outside the wall
+- the owner (8 Dec): with an outline, towers stand on the side corners and the walls run into them (never loose inside the walls); the gate joins the walls. The code does this: just ask for the outline, one gate and the towers.
+- the owner (8 Dec): floors must look right. A piece whose walked surface wears the wrong picture is not in the list; do not ask for it.
+- the owner (8 Dec): a place does not need loads of towers. Two at most in the whole place, even when sets bring their own; one is often enough.
+- the owner (8 Dec): the entrance is flush with the gap in the wall and joined on both sides. One closed outline, one gate in its front side.
+- the owner (8 Dec): the entrance is a tall arch standing above the wall, in line with it (wall-gate does this).
+- Barbed wire: staggered rows of X posts, strung wire and coils in front of the wall, with one open path between them to the gate. Never across the way in.

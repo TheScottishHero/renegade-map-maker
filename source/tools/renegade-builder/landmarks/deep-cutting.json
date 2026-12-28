@@ -1,0 +1,11 @@
+{
+ "title": "deep cutting",
+ "kind": "sunken road",
+ "site": "south middle",
+ "use": "A hidden dirt road between banks; mine it or ambush it from above",
+ "numbers": {
+  "length": 80,
+  "depth": 5,
+  "bank": 4
+ }
+}

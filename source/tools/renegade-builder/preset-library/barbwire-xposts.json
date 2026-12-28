@@ -1,0 +1,16 @@
+{
+ "title": "Big crossed beams with wire (M13), about 11 m",
+ "single": true,
+ "parts": [
+  {
+   "from": "M13",
+   "model": "barbwire-xposts",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": []
+}

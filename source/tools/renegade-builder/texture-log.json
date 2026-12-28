@@ -1,0 +1,259 @@
+{
+ "about": "Textures and what they are for, with the owner's verdicts. Read before picking a texture; add with: node texture-log.mjs add <name.tga> <use|avoid> \"<uses>\" \"<why>\"",
+ "textures": {
+  "l02_mnt02.tga": {
+   "verdict": "use",
+   "uses": [
+    "cliff-edge"
+   ],
+   "note": "good for snow running to the edge of a cliff",
+   "date": "2026-12-03"
+  },
+  "ref_cemnt.tga": {
+   "verdict": "use",
+   "uses": [
+    "base-wall",
+    "base-building"
+   ],
+   "note": "base building things such as a wall",
+   "date": "2026-12-03"
+  },
+  "gd_top2.tga": {
+   "verdict": "use",
+   "uses": [
+    "tower",
+    "bunker",
+    "base-wall-side"
+   ],
+   "note": "upper half and roof of the tower the owner wants (game screenshot): leave as the game has it",
+   "date": "2026-12-07"
+  },
+  "cc_road3.tga": {
+   "verdict": "use",
+   "uses": [],
+   "note": "a small square of road; the repeating squares do not make sense as a road [needs-rule]",
+   "date": "2026-12-03"
+  },
+  "l05_cbble02.tga": {
+   "verdict": "avoid",
+   "uses": [],
+   "note": "no idea where it would be used",
+   "date": "2026-12-03"
+  },
+  "cc_road2.tga": {
+   "verdict": "use",
+   "uses": [
+    "main-road",
+    "marked-road",
+    "bridge"
+   ],
+   "note": "the owner 3 Dec: the main road wanted. Dashed line up the middle, yellow edges. Must be laid along the road direction; it cannot be tiled like ground [use-needed]",
+   "date": "2026-12-03"
+  },
+  "l05_gravel.tga": {
+   "verdict": "use",
+   "uses": [
+    "infantry-path-in-cliffs",
+    "base-road",
+    "tank-path-round-base"
+   ],
+   "note": "base road, changing to dirt as it leaves the base",
+   "date": "2026-12-03"
+  },
+  "l02_road01.tga": {
+   "verdict": "use",
+   "uses": [
+    "road",
+    "bridge"
+   ],
+   "note": "the owner 3 Dec: plain dark road, second choice to cc_road2",
+   "date": "2026-12-03"
+  },
+  "pws_conc.tga": {
+   "verdict": "use",
+   "uses": [
+    "bunker",
+    "base-wall"
+   ],
+   "note": "our lined copy of gd_top2; tried on towers, the owner chose the game textures instead",
+   "date": "2026-12-07"
+  },
+  "gd_metl.tga": {
+   "verdict": "avoid",
+   "uses": [
+    "pipes",
+    "trim"
+   ],
+   "note": "flat grey: blends in on towers, cannot see the shape",
+   "date": "2026-12-07"
+  },
+  "bun_pbox.tga": {
+   "verdict": "avoid",
+   "uses": [],
+   "note": "dark braced panels: too busy on towers",
+   "date": "2026-12-07"
+  },
+  "gd_wall.tga": {
+   "verdict": "use",
+   "uses": [
+    "tower",
+    "inside-wall"
+   ],
+   "note": "lower half of the tower the owner wants, with the red stripe",
+   "date": "2026-12-07"
+  },
+  "ref_gdilogo.tga": {
+   "verdict": "use",
+   "uses": [
+    "logo"
+   ],
+   "note": "GDI badge, liked on towers; the owner likes badges on towers, barrier walls and barrels",
+   "date": "2026-12-07"
+  },
+  "ref_nodlogo.tga": {
+   "verdict": "use",
+   "uses": [
+    "logo"
+   ],
+   "note": "Nod badge, liked on towers; the owner likes badges on towers, barrier walls and barrels",
+   "date": "2026-12-07"
+  },
+  "l07_stnwall01.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-wall"
+   ],
+   "note": "old town stone (M07), foot of house walls",
+   "date": "2026-12-07"
+  },
+  "l07_wood01.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-trim"
+   ],
+   "note": "old town timber (M07)",
+   "date": "2026-12-07"
+  },
+  "l05_stone06.tga": {
+   "verdict": "use",
+   "uses": [
+    "house-wall"
+   ],
+   "note": "stone skin for wooden houses",
+   "date": "2026-12-07"
+  },
+  "l01-stucco.tga": {
+   "verdict": "use",
+   "uses": [
+    "house-wall"
+   ],
+   "note": "stucco skin for wooden houses",
+   "date": "2026-12-07"
+  },
+  "l01-brick.tga": {
+   "verdict": "use",
+   "uses": [
+    "house-wall"
+   ],
+   "note": "brick skin for wooden houses",
+   "date": "2026-12-07"
+  },
+  "l01-redbarn.tga": {
+   "verdict": "use",
+   "uses": [
+    "house-wall"
+   ],
+   "note": "red barn skin",
+   "date": "2026-12-07"
+  },
+  "water_texture.tga": {
+   "verdict": "use",
+   "uses": [
+    "water"
+   ],
+   "note": "lake and sea surface",
+   "date": "2026-12-07"
+  },
+  "l07_ongstc04.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-upper",
+    "town-wall"
+   ],
+   "note": "orange plaster with a window",
+   "date": "2026-12-07"
+  },
+  "l07_stuc04.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-upper"
+   ],
+   "note": "white plaster with a shuttered window",
+   "date": "2026-12-07"
+  },
+  "l07_stuc05.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-door"
+   ],
+   "note": "timber door bay",
+   "date": "2026-12-07"
+  },
+  "l07_stuc06.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-gable"
+   ],
+   "note": "white plaster with A-frame timbers",
+   "date": "2026-12-07"
+  },
+  "l07_stuc07.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-foot"
+   ],
+   "note": "timber over stone, ground floor",
+   "date": "2026-12-07"
+  },
+  "l07_stuc08.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-gable"
+   ],
+   "note": "tan plaster with timber frame",
+   "date": "2026-12-07"
+  },
+  "l07_stuc09.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-upper"
+   ],
+   "note": "tan plaster with shutters",
+   "date": "2026-12-07"
+  },
+  "l07_ongstc02.tga": {
+   "verdict": "use",
+   "uses": [
+    "town-gable"
+   ],
+   "note": "plain orange plaster",
+   "date": "2026-12-07"
+  },
+  "l05_shng01.tga": {
+   "verdict": "use",
+   "uses": [
+    "roof"
+   ],
+   "note": "town roof shingles",
+   "date": "2026-12-07"
+  },
+  "l05_shng02.tga": {
+   "verdict": "use",
+   "uses": [
+    "roof"
+   ],
+   "note": "town roof shingles, second kind",
+   "date": "2026-12-07"
+  }
+ }
+}

@@ -1,0 +1,215 @@
+# Theme database summary
+
+textures 750, models 456
+
+| theme | textures allowed | models allowed |
+|---|---|---|
+| desert | 314 | 135 |
+| snow | 313 | 166 |
+| green | 279 | 214 |
+| city | 395 | 184 |
+| industrial | 209 | 174 |
+| volcanic | 155 | 51 |
+
+## Flags to review
+- texture bump_water.tga (water) colour unknown, not filtered by colour
+- texture l02_bckdrop02.tga (other) colour unknown, not filtered by colour
+- texture l02_ice.tga (snow) colour unknown, not filtered by colour
+- texture cc_mnt1.tga (rock, brown) is allowed in 3 themes: desert, industrial, green
+- texture jo_ocean02.tga (water) colour unknown, not filtered by colour
+- texture snd.tga (sand) colour unknown, not filtered by colour
+- texture l01-mtn01.tga (other) colour unknown, not filtered by colour
+- texture l03_wetdrt.tga (dirt, dark brown) is allowed in 3 themes: green, desert, volcanic
+- texture ref_cemnt.tga (rock, light grey) is allowed in 3 themes: desert, city, snow
+- texture water_caustic_gridmike.tga (water) colour unknown, not filtered by colour
+- texture wtr1.tga (water) colour unknown, not filtered by colour
+- texture l05_creek.tga (other, grey) is allowed in 3 themes: green, city, snow
+- texture l07_dedgrs.tga (grass, dark olive) is allowed in 4 themes: desert, industrial, snow, city
+- texture cht_mount.tga (other) colour unknown, not filtered by colour
+- texture mnt_bckdrp1.tga (rock) colour unknown, not filtered by colour
+- texture l01-cavetx.tga (rock, grey) is allowed in 5 themes: desert, industrial, snow, green, city
+- texture cht_snwmts.tga (other) colour unknown, not filtered by colour
+- texture l05_gravel.tga (dirt, grey) is allowed in 4 themes: desert, green, city, snow
+- texture l01-scree.tga (other) colour unknown, not filtered by colour
+- texture gd_top2.tga (other, grey) is allowed in 5 themes: desert, city, industrial, green, snow
+- texture gdi_cmnt.tga (rock, grey) is allowed in 5 themes: desert, city, industrial, green, snow
+- texture pwr_red.tga (other, dark red) is allowed in 3 themes: desert, industrial, volcanic
+- texture l07_stone02.tga (rock) colour unknown, not filtered by colour
+- texture grnd1.tga (dirt) colour unknown, not filtered by colour
+- texture grn_rck2.tga (rock) colour unknown, not filtered by colour
+- texture nod_mnt05.tga (rock) colour unknown, not filtered by colour
+- texture l03_ocean.tga (water) colour unknown, not filtered by colour
+- texture ob_ribs.tga (other, dark grey) is allowed in 4 themes: city, industrial, snow, volcanic
+- texture l07_stone01.tga (rock) colour unknown, not filtered by colour
+- texture mtn.tga (other) colour unknown, not filtered by colour
+- texture grn2.tga (other) colour unknown, not filtered by colour
+- texture gdi_con.tga (other, brown) is allowed in 4 themes: desert, city, industrial, green
+- texture pwr_base.tga (other, grey) is allowed in 5 themes: desert, city, industrial, green, snow
+- texture shp_contr.tga (other) colour unknown, not filtered by colour
+- texture shp_contr.tga (other) has no allowed theme
+- texture l03_rock01.tga (rock) colour unknown, not filtered by colour
+- texture l07_stone05.tga (rock) colour unknown, not filtered by colour
+- texture l10_alienext.tga (other) colour unknown, not filtered by colour
+- texture l03_rock02.tga (rock, grey) is allowed in 3 themes: green, desert, snow
+- texture l00_dedgrs.tga (grass) colour unknown, not filtered by colour
+- texture l00_dedgrs.tga (grass) has no allowed theme
+- texture l05_stuc04.tga (other) colour unknown, not filtered by colour
+- texture hnd_cmnt.tga (rock, grey) is allowed in 3 themes: snow, city, industrial
+- texture l03_cann02.tga (other, dark grey) is allowed in 4 themes: green, city, snow, volcanic
+- texture l07_stuc04.tga (other) colour unknown, not filtered by colour
+- texture hnd_grill.tga (other, black) is allowed in 3 themes: city, industrial, snow
+- texture lv8_grvl.tga (dirt) colour unknown, not filtered by colour
+- texture l07_stnwin01.tga (other) colour unknown, not filtered by colour
+- texture shp_hull.tga (other) colour unknown, not filtered by colour
+- texture shp_hull.tga (other) has no allowed theme
+- texture shp_eng-wl.tga (other) colour unknown, not filtered by colour
+- texture shp_eng-wl.tga (other) has no allowed theme
+- texture l10_alienflr.tga (other) colour unknown, not filtered by colour
+- texture l05_stuc05.tga (other) colour unknown, not filtered by colour
+- texture l07_stuc05.tga (other) colour unknown, not filtered by colour
+- texture cht_ext_plasb.tga (other) colour unknown, not filtered by colour
+- texture l05_stuc08.tga (other) colour unknown, not filtered by colour
+- texture l07_stuc08.tga (other) colour unknown, not filtered by colour
+- texture gdi_trim.tga (other, grey) is allowed in 5 themes: desert, city, industrial, green, snow
+- texture l07_stone03.tga (rock) colour unknown, not filtered by colour
+- texture hnd_cable.tga (other, grey) is allowed in 5 themes: green, city, snow, desert, industrial
+- texture l05_stuc09.tga (other) colour unknown, not filtered by colour
+- texture l07_stuc09.tga (other) colour unknown, not filtered by colour
+- texture l07_stuc02.tga (other) colour unknown, not filtered by colour
+- texture wake.tga (other) colour unknown, not filtered by colour
+- texture wake.tga (other) has no allowed theme
+- texture l01-harddirt.tga (dirt, grey) is allowed in 3 themes: desert, green, city
+- texture ob_tile3.tga (other, black) is allowed in 3 themes: city, snow, industrial
+- texture l05_stuc03.tga (other) colour unknown, not filtered by colour
+- texture l07_stuc03.tga (other) colour unknown, not filtered by colour
+- texture l07_ongstc04.tga (other) colour unknown, not filtered by colour
+- texture l05_ongstc04.tga (other) colour unknown, not filtered by colour
+- texture l07_ongstc03.tga (other) colour unknown, not filtered by colour
+- texture l05_ongstc03.tga (other) colour unknown, not filtered by colour
+- texture shp_deck5.tga (other) colour unknown, not filtered by colour
+- texture shp_deck5.tga (other) has no allowed theme
+- texture l07_ongstc02.tga (other) colour unknown, not filtered by colour
+- texture l05_ongstc02.tga (other) colour unknown, not filtered by colour
+- texture l07_stuc06.tga (other) colour unknown, not filtered by colour
+- texture cht_rshingles.tga (other) colour unknown, not filtered by colour
+- texture l03_cargo.tga (other, grey) is allowed in 3 themes: green, desert, snow
+- texture l03_wtrfall.tga (water, grey) is allowed in 3 themes: green, desert, snow
+- texture 17_ramp_floor.tga (other) colour unknown, not filtered by colour
+- texture shp_engflr.tga (other) colour unknown, not filtered by colour
+- texture shp_engflr.tga (other) has no allowed theme
+- texture l11_volume.tga (other) colour unknown, not filtered by colour
+- texture l11_volume.tga (other) has no allowed theme
+- texture l07_yelstc01.tga (other) colour unknown, not filtered by colour
+- texture l05_yelstc01.tga (other) colour unknown, not filtered by colour
+- texture razorw.tga (other, dark grey) is allowed in 4 themes: city, industrial, snow, volcanic
+- texture shp_engroom2.tga (other) has no allowed theme
+- texture l07_yelstc02.tga (other) colour unknown, not filtered by colour
+- texture pwr_band.tga (other, grey) is allowed in 5 themes: city, snow, desert, green, industrial
+- texture l05_yelstc02.tga (other) colour unknown, not filtered by colour
+- texture l03_bshrck01.tga (rock) colour unknown, not filtered by colour
+- texture shp_floor3.tga (other) colour unknown, not filtered by colour
+- texture shp_floor3.tga (other) has no allowed theme
+- texture lv8_flr.tga (other) colour unknown, not filtered by colour
+- texture l10_alienwal.tga (other) colour unknown, not filtered by colour
+- texture gdi_slt.tga (other, brown) is allowed in 4 themes: desert, city, industrial, green
+- texture shp_hall2.tga (other) colour unknown, not filtered by colour
+- texture shp_hall2.tga (other) has no allowed theme
+- texture hnd_cndt.tga (other, grey) is allowed in 5 themes: desert, city, industrial, green, snow
+- texture l05_stuc07.tga (other) colour unknown, not filtered by colour
+- texture l07_stuc07.tga (other) colour unknown, not filtered by colour
+- texture l01-toilet.tga (other) colour unknown, not filtered by colour
+- texture l01-toilet.tga (other) has no allowed theme
+- texture l07_ongstc01.tga (other) colour unknown, not filtered by colour
+- texture gdflor-gdi.tga (other, colour unknown) is allowed in 3 themes: desert, green, city
+- texture gdflor-gdi.tga (other) colour unknown, not filtered by colour
+- texture cht_oakplank.tga (wood) colour unknown, not filtered by colour
+- texture shp_dckwl.tga (other) colour unknown, not filtered by colour
+- texture shp_dckwl.tga (other) has no allowed theme
+- texture 16cargoends2.tga (other) colour unknown, not filtered by colour
+- texture l05_rckwin01.tga (rock) colour unknown, not filtered by colour
+- texture l07_rckwin01.tga (rock) colour unknown, not filtered by colour
+- texture emp_bags.tga (other, dark brown) is allowed in 4 themes: desert, city, industrial, green
+- texture water_caustic_grid1.tga (water) colour unknown, not filtered by colour
+- texture water_caustic_grid1.tga (water) has no allowed theme
+- texture ref_stone.tga (rock) colour unknown, not filtered by colour
+- texture cht_ext_plas2.tga (other) colour unknown, not filtered by colour
+- texture l11_redflr.tga (other) colour unknown, not filtered by colour
+- texture l11_redflr.tga (other) has no allowed theme
+- texture l02_wareflr.tga (other) colour unknown, not filtered by colour
+- texture church_rck.tga (rock) colour unknown, not filtered by colour
+- texture shp_deck4.tga (other) colour unknown, not filtered by colour
+- texture shp_deck4.tga (other) has no allowed theme
+- texture l02_walldrt.tga (dirt) colour unknown, not filtered by colour
+- texture sam_base.tga (other, grey) is allowed in 3 themes: snow, green, industrial
+- texture l07_stone04.tga (rock) colour unknown, not filtered by colour
+- texture shp_hall.tga (other) colour unknown, not filtered by colour
+- texture shp_hall.tga (other) has no allowed theme
+- texture cht_pasrgh.tga (other) colour unknown, not filtered by colour
+- texture cht_cornsnow.tga (snow) colour unknown, not filtered by colour
+- texture l11_woodflr.tga (wood) colour unknown, not filtered by colour
+- texture l11_woodflr.tga (wood) has no allowed theme
+- texture ug_nod.tga (other) colour unknown, not filtered by colour
+- texture shp_deck2.tga (other) colour unknown, not filtered by colour
+- texture shp_deck2.tga (other) has no allowed theme
+- texture cht_lfloor1.tga (other) colour unknown, not filtered by colour
+- texture com-02.tga (other, grey) is allowed in 3 themes: green, city, industrial
+- texture shp_deck7.tga (other) colour unknown, not filtered by colour
+- texture shp_deck7.tga (other) has no allowed theme
+- texture 01_c130-prop.tga (other) colour unknown, not filtered by colour
+- texture lv8_xlab2.tga (other) colour unknown, not filtered by colour
+- texture l03_pln01.tga (other) colour unknown, not filtered by colour
+- texture cht_clggridtga.tga (other) colour unknown, not filtered by colour
+- texture cht_ivy.tga (other) colour unknown, not filtered by colour
+- texture shp_crane.tga (other) colour unknown, not filtered by colour
+- texture shp_crane.tga (other) has no allowed theme
+- texture atr_ceiling.tga (other) has no allowed theme
+- texture shp_table.tga (other, grey) is allowed in 3 themes: snow, city, desert
+- texture shp_eng-c.tga (other) has no allowed theme
+- texture tpl_side.tga (other, dark grey) is allowed in 4 themes: city, industrial, snow, volcanic
+- texture shp_post.tga (other) has no allowed theme
+- texture leaf_ded.tga (foliage) colour unknown, not filtered by colour
+- texture grill_128.tga (other, colour unknown) is allowed in 3 themes: desert, city, snow
+- texture grill_128.tga (other) colour unknown, not filtered by colour
+- texture 19_bmflare3.tga (other) has no allowed theme
+- texture shp_rail2.tga (other) colour unknown, not filtered by colour
+- texture shp_rail2.tga (other) has no allowed theme
+- texture l02_snopost.tga (snow) colour unknown, not filtered by colour
+- texture cht_lfloor3.tga (other) colour unknown, not filtered by colour
+- texture shp_kitchen.tga (other, grey) is allowed in 3 themes: snow, city, desert
+- texture 19_bmflare1.tga (other) has no allowed theme
+- texture gate1.tga (other) colour unknown, not filtered by colour
+- texture shp_pri-wl2.tga (other) colour unknown, not filtered by colour
+- texture shp_pri-wl2.tga (other) has no allowed theme
+- texture ug_gdi.tga (other) colour unknown, not filtered by colour
+- texture cht_stuco.tga (other) colour unknown, not filtered by colour
+- texture shp_deck8.tga (other) colour unknown, not filtered by colour
+- texture shp_deck8.tga (other) has no allowed theme
+- texture submap.tga (other) has no allowed theme
+- texture l01-mtn_screeblnd.tga (other) colour unknown, not filtered by colour
+- texture ob_tube.tga (other, grey) is allowed in 5 themes: city, green, snow, desert, industrial
+- texture cht_ghroof.tga (other) colour unknown, not filtered by colour
+- texture l01-stucco.tga (other) colour unknown, not filtered by colour
+- texture alpha_crack1.tga (other, dark grey) is allowed in 3 themes: snow, city, industrial
+- texture l01-wightplnk.tga (other) colour unknown, not filtered by colour
+- texture lv8_tent.tga (other) colour unknown, not filtered by colour
+- texture l10_alienblu.tga (other) colour unknown, not filtered by colour
+- texture shp_engroom.tga (other) colour unknown, not filtered by colour
+- texture shp_engroom.tga (other) has no allowed theme
+- texture l05_bann02.tga (other) colour unknown, not filtered by colour
+- texture l05_bann02.tga (other) has no allowed theme
+- texture pwr_vent.tga (other, dark grey) is allowed in 3 themes: city, snow, industrial
+- texture l05_hvydor.tga (other) colour unknown, not filtered by colour
+- texture sec_door01.tga (other) has no allowed theme
+- texture shp_wood.tga (wood) colour unknown, not filtered by colour
+- texture shp_wood.tga (wood) has no allowed theme
+- texture pine_deadsno.tga (snow) colour unknown, not filtered by colour
+- texture cht_ext_plasq.tga (other) colour unknown, not filtered by colour
+- texture hnd_tile002.tga (other, light orange) is allowed in 3 themes: snow, city, desert
+- texture 18_console.tga (other) colour unknown, not filtered by colour
+- texture shp_deck1.tga (other) colour unknown, not filtered by colour
+- texture shp_deck1.tga (other) has no allowed theme
+- texture shp_tp-dk.tga (other) colour unknown, not filtered by colour
+- texture shp_tp-dk.tga (other) has no allowed theme
+- texture shp_engdck.tga (other) colour unknown, not filtered by colour
+- texture shp_engdck.tga (other) has no allowed theme
+- ... 219 more

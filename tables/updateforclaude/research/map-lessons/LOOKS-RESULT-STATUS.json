@@ -1,0 +1,1930 @@
+{
+  "model-looks.jsonl": [
+    {
+      "index": 0,
+      "name": "dsp_gtcrys",
+      "status": "superseded"
+    },
+    {
+      "index": 1,
+      "name": "pine_sno",
+      "status": "superseded"
+    },
+    {
+      "index": 2,
+      "name": "dsp_btcrys",
+      "status": "superseded"
+    },
+    {
+      "index": 3,
+      "name": "dsp_lit_fixt3",
+      "status": "superseded"
+    },
+    {
+      "index": 4,
+      "name": "dsp_palletbox2",
+      "status": "superseded"
+    },
+    {
+      "index": 5,
+      "name": "dsp_ptree2",
+      "status": "superseded"
+    },
+    {
+      "index": 6,
+      "name": "dsp_ptree3",
+      "status": "superseded"
+    },
+    {
+      "index": 7,
+      "name": "dsp_ptree4",
+      "status": "superseded"
+    },
+    {
+      "index": 8,
+      "name": "dsp_ptree1",
+      "status": "superseded"
+    },
+    {
+      "index": 9,
+      "name": "dsp_pedistal",
+      "status": "superseded"
+    },
+    {
+      "index": 10,
+      "name": "dsp_lit_fixt",
+      "status": "superseded"
+    },
+    {
+      "index": 11,
+      "name": "dsp_rock2",
+      "status": "superseded"
+    },
+    {
+      "index": 12,
+      "name": "dsp_tibsingle",
+      "status": "superseded"
+    },
+    {
+      "index": 13,
+      "name": "dsp_lit_fixt2",
+      "status": "superseded"
+    },
+    {
+      "index": 14,
+      "name": "dsp_exting2",
+      "status": "superseded"
+    },
+    {
+      "index": 15,
+      "name": "dsp_firelog",
+      "status": "superseded"
+    },
+    {
+      "index": 16,
+      "name": "dsp_rock1",
+      "status": "superseded"
+    },
+    {
+      "index": 17,
+      "name": "dsp_tibsingl2",
+      "status": "superseded"
+    },
+    {
+      "index": 18,
+      "name": "dsp_wall",
+      "status": "superseded"
+    },
+    {
+      "index": 19,
+      "name": "dsp_sm_ac",
+      "status": "superseded"
+    },
+    {
+      "index": 20,
+      "name": "dsp_rock3",
+      "status": "superseded"
+    },
+    {
+      "index": 21,
+      "name": "dsp_rock4",
+      "status": "superseded"
+    },
+    {
+      "index": 22,
+      "name": "o_barrl_toxic",
+      "status": "superseded"
+    },
+    {
+      "index": 23,
+      "name": "dsp_fusebox",
+      "status": "superseded"
+    },
+    {
+      "index": 24,
+      "name": "dsp_ramp",
+      "status": "superseded"
+    },
+    {
+      "index": 25,
+      "name": "dsp_toilet_prc",
+      "status": "superseded"
+    },
+    {
+      "index": 26,
+      "name": "dsp_small_bush",
+      "status": "superseded"
+    },
+    {
+      "index": 27,
+      "name": "dsp_tibtree2",
+      "status": "superseded"
+    },
+    {
+      "index": 28,
+      "name": "dsp_stibduble",
+      "status": "superseded"
+    },
+    {
+      "index": 29,
+      "name": "dsp_big_duct4",
+      "status": "superseded"
+    },
+    {
+      "index": 30,
+      "name": "dsp_ltibquad",
+      "status": "superseded"
+    },
+    {
+      "index": 31,
+      "name": "dsp_mrcrate",
+      "status": "superseded"
+    },
+    {
+      "index": 32,
+      "name": "pine_grn",
+      "status": "superseded"
+    },
+    {
+      "index": 33,
+      "name": "dsp_big_duct2",
+      "status": "superseded"
+    },
+    {
+      "index": 34,
+      "name": "dsp_ltrod",
+      "status": "superseded"
+    },
+    {
+      "index": 35,
+      "name": "dsp_large_bush",
+      "status": "superseded"
+    },
+    {
+      "index": 36,
+      "name": "dsp_gdidummy",
+      "status": "superseded"
+    },
+    {
+      "index": 37,
+      "name": "dsp_big_ac",
+      "status": "superseded"
+    },
+    {
+      "index": 38,
+      "name": "dsp_lit_fixt1",
+      "status": "superseded"
+    },
+    {
+      "index": 39,
+      "name": "dsp_o2tank",
+      "status": "superseded"
+    },
+    {
+      "index": 40,
+      "name": "dsp_vase1",
+      "status": "superseded"
+    },
+    {
+      "index": 41,
+      "name": "dsp_lrcrate",
+      "status": "superseded"
+    },
+    {
+      "index": 42,
+      "name": "dsp_metdrum03",
+      "status": "superseded"
+    },
+    {
+      "index": 43,
+      "name": "o_barrl_bio",
+      "status": "superseded"
+    },
+    {
+      "index": 44,
+      "name": "dsp_noddummy",
+      "status": "superseded"
+    },
+    {
+      "index": 45,
+      "name": "dsp_commonitor2",
+      "status": "superseded"
+    },
+    {
+      "index": 46,
+      "name": "dsp_keyboard",
+      "status": "superseded"
+    },
+    {
+      "index": 47,
+      "name": "dsp_vase3",
+      "status": "superseded"
+    },
+    {
+      "index": 48,
+      "name": "dsp_plate",
+      "status": "superseded"
+    },
+    {
+      "index": 49,
+      "name": "dsp_concretwal",
+      "status": "superseded"
+    },
+    {
+      "index": 50,
+      "name": "vdx_nod_ltank",
+      "status": "superseded"
+    },
+    {
+      "index": 51,
+      "name": "vdx_nod_truck",
+      "status": "superseded"
+    },
+    {
+      "index": 52,
+      "name": "dsp_gdicapped",
+      "status": "superseded"
+    },
+    {
+      "index": 53,
+      "name": "dsp_nodcapped",
+      "status": "superseded"
+    },
+    {
+      "index": 54,
+      "name": "dsp_vase2",
+      "status": "superseded"
+    },
+    {
+      "index": 55,
+      "name": "dsp_potplant5",
+      "status": "superseded"
+    },
+    {
+      "index": 56,
+      "name": "dsp_coffeemug",
+      "status": "superseded"
+    },
+    {
+      "index": 57,
+      "name": "dsp_compressor",
+      "status": "superseded"
+    },
+    {
+      "index": 58,
+      "name": "dsp_big_pipes",
+      "status": "superseded"
+    },
+    {
+      "index": 59,
+      "name": "dsp_chair",
+      "status": "superseded"
+    },
+    {
+      "index": 60,
+      "name": "dsp_wineglass",
+      "status": "superseded"
+    },
+    {
+      "index": 61,
+      "name": "dsp_metdrum08",
+      "status": "superseded"
+    },
+    {
+      "index": 62,
+      "name": "o_barrl_ful_sid",
+      "status": "superseded"
+    },
+    {
+      "index": 63,
+      "name": "o_barrl_tox_sid",
+      "status": "superseded"
+    },
+    {
+      "index": 64,
+      "name": "dsp_mtibtriple",
+      "status": "superseded"
+    },
+    {
+      "index": 65,
+      "name": "dsp_videocam",
+      "status": "superseded"
+    },
+    {
+      "index": 66,
+      "name": "dsp_candlhold",
+      "status": "superseded"
+    },
+    {
+      "index": 67,
+      "name": "dsp_sodamachin2",
+      "status": "superseded"
+    },
+    {
+      "index": 68,
+      "name": "dsp_f-tank",
+      "status": "superseded"
+    },
+    {
+      "index": 69,
+      "name": "dsp_filecablg",
+      "status": "superseded"
+    },
+    {
+      "index": 70,
+      "name": "dsp_metdrum02",
+      "status": "superseded"
+    },
+    {
+      "index": 71,
+      "name": "dsp_metdrum07",
+      "status": "superseded"
+    },
+    {
+      "index": 72,
+      "name": "vdx_nod_buggy",
+      "status": "superseded"
+    },
+    {
+      "index": 73,
+      "name": "dsp_potplant1",
+      "status": "superseded"
+    },
+    {
+      "index": 74,
+      "name": "dsp_shipphone",
+      "status": "superseded"
+    },
+    {
+      "index": 75,
+      "name": "dsp_l-tank",
+      "status": "superseded"
+    },
+    {
+      "index": 76,
+      "name": "dsp_tib_basin",
+      "status": "superseded"
+    },
+    {
+      "index": 77,
+      "name": "dsp_vending2",
+      "status": "superseded"
+    },
+    {
+      "index": 78,
+      "name": "dsp_rubbleexp",
+      "status": "superseded"
+    },
+    {
+      "index": 79,
+      "name": "dsp_halolamp",
+      "status": "superseded"
+    },
+    {
+      "index": 80,
+      "name": "dsp_rock5",
+      "status": "superseded"
+    },
+    {
+      "index": 81,
+      "name": "dsp_tibspill",
+      "status": "superseded"
+    },
+    {
+      "index": 82,
+      "name": "vdx_gdi_humvee",
+      "status": "superseded"
+    },
+    {
+      "index": 83,
+      "name": "dsp_officelamp",
+      "status": "superseded"
+    },
+    {
+      "index": 84,
+      "name": "dsp_couch4",
+      "status": "superseded"
+    },
+    {
+      "index": 85,
+      "name": "dsp_workstate",
+      "status": "superseded"
+    },
+    {
+      "index": 86,
+      "name": "dsp_largetrash",
+      "status": "superseded"
+    },
+    {
+      "index": 87,
+      "name": "dsp_stealwall",
+      "status": "superseded"
+    },
+    {
+      "index": 88,
+      "name": "dsp_lrghalogram",
+      "status": "superseded"
+    },
+    {
+      "index": 89,
+      "name": "dsp_tubemixer2",
+      "status": "superseded"
+    },
+    {
+      "index": 90,
+      "name": "dsp_beakerred",
+      "status": "superseded"
+    },
+    {
+      "index": 91,
+      "name": "dsp_nodposter3",
+      "status": "superseded"
+    },
+    {
+      "index": 92,
+      "name": "dsp_tvmonitor",
+      "status": "superseded"
+    },
+    {
+      "index": 93,
+      "name": "dsp_potplant2",
+      "status": "superseded"
+    },
+    {
+      "index": 94,
+      "name": "dsp_swg_chn",
+      "status": "superseded"
+    },
+    {
+      "index": 95,
+      "name": "dsp_big_duct3",
+      "status": "superseded"
+    },
+    {
+      "index": 96,
+      "name": "dsp_potplant3",
+      "status": "superseded"
+    },
+    {
+      "index": 97,
+      "name": "dsp_big_duct",
+      "status": "superseded"
+    },
+    {
+      "index": 98,
+      "name": "dsp_desklamp2",
+      "status": "superseded"
+    },
+    {
+      "index": 99,
+      "name": "dsp_sandbags",
+      "status": "superseded"
+    },
+    {
+      "index": 100,
+      "name": "dsp_metdrum01",
+      "status": "superseded"
+    },
+    {
+      "index": 101,
+      "name": "dsp_metdrum06",
+      "status": "superseded"
+    },
+    {
+      "index": 102,
+      "name": "o_barrl_bio_sid",
+      "status": "superseded"
+    },
+    {
+      "index": 103,
+      "name": "dsp_firesign",
+      "status": "superseded"
+    },
+    {
+      "index": 104,
+      "name": "dsp_oxygentank",
+      "status": "superseded"
+    },
+    {
+      "index": 105,
+      "name": "dsp_tibgrande",
+      "status": "superseded"
+    },
+    {
+      "index": 106,
+      "name": "dsp_table",
+      "status": "superseded"
+    },
+    {
+      "index": 107,
+      "name": "dsp_potplant4",
+      "status": "superseded"
+    },
+    {
+      "index": 108,
+      "name": "dsp_gascan",
+      "status": "superseded"
+    },
+    {
+      "index": 109,
+      "name": "dsp_container2",
+      "status": "superseded"
+    },
+    {
+      "index": 110,
+      "name": "dsp_l3biocone",
+      "status": "superseded"
+    },
+    {
+      "index": 111,
+      "name": "dsp_beaker",
+      "status": "superseded"
+    },
+    {
+      "index": 112,
+      "name": "dsp_beakergrn",
+      "status": "superseded"
+    },
+    {
+      "index": 113,
+      "name": "dsp_nodposter4",
+      "status": "superseded"
+    },
+    {
+      "index": 114,
+      "name": "dsp_nodposter2",
+      "status": "superseded"
+    },
+    {
+      "index": 115,
+      "name": "dsp_cofeetable",
+      "status": "superseded"
+    },
+    {
+      "index": 116,
+      "name": "dsp_metdrum04",
+      "status": "superseded"
+    },
+    {
+      "index": 117,
+      "name": "vdx_nod_apache",
+      "status": "superseded"
+    },
+    {
+      "index": 118,
+      "name": "dsp_genrtr",
+      "status": "superseded"
+    },
+    {
+      "index": 119,
+      "name": "dsp_cooler",
+      "status": "superseded"
+    },
+    {
+      "index": 120,
+      "name": "dsp_plst_drum01",
+      "status": "superseded"
+    },
+    {
+      "index": 121,
+      "name": "dsp_tibtreesm",
+      "status": "superseded"
+    },
+    {
+      "index": 122,
+      "name": "dsp_hedgehog",
+      "status": "superseded"
+    },
+    {
+      "index": 123,
+      "name": "dsp_deskchair2",
+      "status": "superseded"
+    },
+    {
+      "index": 124,
+      "name": "dsp_ravashbed",
+      "status": "superseded"
+    },
+    {
+      "index": 125,
+      "name": "dsp_couch3",
+      "status": "superseded"
+    },
+    {
+      "index": 126,
+      "name": "dsp_rubble3",
+      "status": "superseded"
+    },
+    {
+      "index": 127,
+      "name": "dsp_ornatepic2",
+      "status": "superseded"
+    },
+    {
+      "index": 128,
+      "name": "dsp_gtcrys",
+      "result_key": "fd56dd2a13214ce1937f1be41926a493bee963bc6297d2d2937085c5a7283bd4",
+      "status": "current"
+    },
+    {
+      "index": 129,
+      "name": "pine_sno",
+      "result_key": "5d9b050feb5c22f319840fec049652595e346b3c1e24cb671d23313c5dc3ff65",
+      "status": "current"
+    },
+    {
+      "index": 130,
+      "name": "dsp_palletbox2",
+      "result_key": "bb31982eb5c07db4aa07a2ad14771d7bae47b533177cdb47a632cdf33d344e09",
+      "status": "current"
+    },
+    {
+      "index": 131,
+      "name": "dsp_ptree2",
+      "result_key": "dd320ce7174829af0b54620a735bd88db7a03c8148e84c7b243f5619656f9761",
+      "status": "current"
+    },
+    {
+      "index": 132,
+      "name": "dsp_ptree3",
+      "result_key": "baff5756bfcb82feaf8ae6c43791c8a9435df6248ef38945a7c01a2a6ac09d48",
+      "status": "current"
+    },
+    {
+      "index": 133,
+      "name": "dsp_ptree1",
+      "result_key": "347cfbafdaa7154ffcfc33a95b1bed36e9b126033ab7d5667e57fbcc09291867",
+      "status": "current"
+    },
+    {
+      "index": 134,
+      "name": "dsp_pedistal",
+      "result_key": "ee621cfb5d98f8c92f1122848812216f6c89274a51106a2fc04b764e5908aa78",
+      "status": "current"
+    },
+    {
+      "index": 135,
+      "name": "dsp_lit_fixt",
+      "result_key": "1d74da8eaac0bc398edba62cf65a49ca902b058935e3565ed9e38cbe2fb48b0a",
+      "status": "current"
+    },
+    {
+      "index": 136,
+      "name": "dsp_rock2",
+      "result_key": "11a6329264f5debcf70c106166f64603aa393623b90bc8456ed91794adb2f376",
+      "status": "current"
+    },
+    {
+      "index": 137,
+      "name": "dsp_tibsingle",
+      "result_key": "0735e9755a99ac8546dec0828920b5780b700eb92d7a84097c9000567d6bf9fd",
+      "status": "current"
+    },
+    {
+      "index": 138,
+      "name": "dsp_lit_fixt2",
+      "result_key": "1d540102a2b710781da612bba1536a1031d941ce12e9cc16b1140fa0a85bb87c",
+      "status": "current"
+    },
+    {
+      "index": 139,
+      "name": "dsp_exting2",
+      "result_key": "65e4b76c83216331443c76a150c52ffa2c1cf44555d61fd93a61b786b55ec516",
+      "status": "current"
+    },
+    {
+      "index": 140,
+      "name": "dsp_firelog",
+      "result_key": "1b279b7e27dc0ec7ad86d3ef9216cd979e5bde7bf47716e017a129cdd37f6755",
+      "status": "current"
+    },
+    {
+      "index": 141,
+      "name": "dsp_rock1",
+      "result_key": "d57521f2c11699817cebcb08455d1b00c590681016ab7d5437debaa52418b3de",
+      "status": "current"
+    },
+    {
+      "index": 142,
+      "name": "dsp_tibsingl2",
+      "result_key": "f6ed7f41927c021c1ed41cecf1978d5bb734e2d63badd009cc5112d1ff23f7a4",
+      "status": "current"
+    },
+    {
+      "index": 143,
+      "name": "dsp_sm_ac",
+      "result_key": "db5e2f7f49cf9ea7781a85671dfa8cf72161d77d71913f6d11b5963face7dd31",
+      "status": "current"
+    },
+    {
+      "index": 144,
+      "name": "dsp_rock3",
+      "result_key": "f4494383c17706931a366bd3449f7c347fbf4f45ea30a1cb9bffba3b7120bf74",
+      "status": "current"
+    },
+    {
+      "index": 145,
+      "name": "dsp_rock4",
+      "result_key": "ee57506f8ae60769f9d0a4ded21f22f753d21d1bccf15ffbde6ddc21a0eeba77",
+      "status": "current"
+    },
+    {
+      "index": 146,
+      "name": "o_barrl_toxic",
+      "result_key": "3fd2391de0adf9360b6a9642dac89ab11864438bee29379f3ddcea8e551d6788",
+      "status": "current"
+    },
+    {
+      "index": 147,
+      "name": "dsp_fusebox",
+      "result_key": "36af92bf4007d1b6afda79aa2f1436ecceae8b18a850ade8e940bc8a1ea3dfe8",
+      "status": "current"
+    },
+    {
+      "index": 148,
+      "name": "dsp_toilet_prc",
+      "result_key": "d8d3a14117e03e9c64ab0c4a8936066f822863dabadf68238d98a93ab72a4f41",
+      "status": "current"
+    },
+    {
+      "index": 149,
+      "name": "dsp_small_bush",
+      "result_key": "c2273e8e9d846198075b0005aca5006fd1e193f5fa93cd079fb9df50b33b5012",
+      "status": "current"
+    },
+    {
+      "index": 150,
+      "name": "dsp_tibtree2",
+      "result_key": "47e2a2f980ba4537a4e58143689f47e20ef6f3edadfcdcb9d91125d2ca772610",
+      "status": "current"
+    },
+    {
+      "index": 151,
+      "name": "dsp_stibduble",
+      "result_key": "5720361ab6ac6e49dd26f3c165770405229c767d723c5d9e35e139039368bca9",
+      "status": "current"
+    },
+    {
+      "index": 152,
+      "name": "dsp_ltibquad",
+      "result_key": "120d76d34ad9f41e34997ba458bf921cefb846526dd6070545ad0ffb3b65a6a8",
+      "status": "current"
+    },
+    {
+      "index": 153,
+      "name": "pine_grn",
+      "result_key": "ee28e454d3467130cdf09247edcf3a309dff2b208894d172abcfe5a5d5864ea7",
+      "status": "current"
+    },
+    {
+      "index": 154,
+      "name": "dsp_big_duct2",
+      "result_key": "236451f730a3b70f926042b6dda2c56d9491ee506f488192500c30bda536bdde",
+      "status": "current"
+    },
+    {
+      "index": 155,
+      "name": "dsp_ltrod",
+      "result_key": "4f14ceb277af69d7596bf4fc0de93ce0687c4ce5c13cb38b45655f2c4a57aa10",
+      "status": "current"
+    },
+    {
+      "index": 156,
+      "name": "dsp_large_bush",
+      "result_key": "0acfd2e6560e92b1c99f391df8bc7a3c23f67d4868051a785e661d1110ec9654",
+      "status": "current"
+    },
+    {
+      "index": 157,
+      "name": "dsp_lit_fixt1",
+      "result_key": "182ca8b672643d4ac8b08c5aacd4f909afa3373a8eb86d693f738c248f0dece1",
+      "status": "current"
+    },
+    {
+      "index": 158,
+      "name": "dsp_o2tank",
+      "result_key": "7f7b88dc63b6c2b1be85da5668c586d6d35a337c5807d6dfda2156c60bca2580",
+      "status": "current"
+    },
+    {
+      "index": 159,
+      "name": "dsp_lrcrate",
+      "result_key": "b75b7d00b68f218d924495c77661f7cc115ea6687b6763bacada3f785a4dd5f4",
+      "status": "current"
+    },
+    {
+      "index": 160,
+      "name": "dsp_metdrum03",
+      "result_key": "723ec04a8a75d8006ddc96e6555aa6e58aa80a85bfda029b922efa0e209f462d",
+      "status": "current"
+    },
+    {
+      "index": 161,
+      "name": "dsp_commonitor2",
+      "result_key": "c677afa2214e7e22d94e5357760a42e0338a8f8015be2aa6b51a34413903fa33",
+      "status": "current"
+    },
+    {
+      "index": 162,
+      "name": "dsp_keyboard",
+      "result_key": "85de2c2de63329d1165a00b1d83fc31cf8eb322d6475fd903e2e72a71152b2f7",
+      "status": "current"
+    },
+    {
+      "index": 163,
+      "name": "dsp_concretwal",
+      "result_key": "7aab50b11b88eb43fdfe0cd57ee4b40796f3fb3a2019c18702113d5566d3eaaf",
+      "status": "current"
+    },
+    {
+      "index": 164,
+      "name": "vdx_nod_ltank",
+      "result_key": "c9323b59f1793cad46e3b54c1eab9169914875dfc69c36d41efd125e44c766ad",
+      "status": "current"
+    },
+    {
+      "index": 165,
+      "name": "vdx_nod_truck",
+      "result_key": "f0b50fb8609fbe06b07230daef8d3ab9300c18998bc3ee2963c5553d09b60468",
+      "status": "current"
+    },
+    {
+      "index": 166,
+      "name": "dsp_nodcapped",
+      "result_key": "eadf7bc829a8fbcd8788b91c14a9b597d1b9db23d87fd720e27a55b7f72febd5",
+      "status": "current"
+    },
+    {
+      "index": 167,
+      "name": "dsp_vase2",
+      "result_key": "54f8557647a92c57591fe6ee9059cb2815ffa8d70f6a72baf775d0eb1bd0d84a",
+      "status": "current"
+    }
+  ],
+  "map-looks.jsonl": [
+    {
+      "index": 0,
+      "name": "canyon",
+      "status": "superseded"
+    },
+    {
+      "index": 1,
+      "name": "canyon_rxd",
+      "status": "superseded"
+    },
+    {
+      "index": 2,
+      "name": "canyonmelt",
+      "status": "superseded"
+    },
+    {
+      "index": 3,
+      "name": "city",
+      "status": "superseded"
+    },
+    {
+      "index": 4,
+      "name": "city_flying",
+      "status": "superseded"
+    },
+    {
+      "index": 5,
+      "name": "city_u1",
+      "status": "superseded"
+    },
+    {
+      "index": 6,
+      "name": "complex",
+      "status": "superseded"
+    },
+    {
+      "index": 7,
+      "name": "complex_hd",
+      "status": "superseded"
+    },
+    {
+      "index": 8,
+      "name": "crevasse",
+      "status": "superseded"
+    },
+    {
+      "index": 9,
+      "name": "deth_river",
+      "status": "superseded"
+    },
+    {
+      "index": 10,
+      "name": "dethriver_hd",
+      "status": "superseded"
+    },
+    {
+      "index": 11,
+      "name": "field",
+      "status": "superseded"
+    },
+    {
+      "index": 12,
+      "name": "glacier_flying",
+      "status": "superseded"
+    },
+    {
+      "index": 13,
+      "name": "glacier_flying_hd",
+      "status": "superseded"
+    },
+    {
+      "index": 14,
+      "name": "glacier_flying_u1",
+      "status": "superseded"
+    },
+    {
+      "index": 15,
+      "name": "hourglass",
+      "status": "superseded"
+    },
+    {
+      "index": 16,
+      "name": "islands",
+      "status": "superseded"
+    },
+    {
+      "index": 17,
+      "name": "islands_complex",
+      "status": "superseded"
+    },
+    {
+      "index": 18,
+      "name": "islands_u1",
+      "status": "superseded"
+    },
+    {
+      "index": 19,
+      "name": "land_hd",
+      "status": "superseded"
+    },
+    {
+      "index": 20,
+      "name": "m00_tutorial",
+      "status": "superseded"
+    },
+    {
+      "index": 21,
+      "name": "m01",
+      "status": "superseded"
+    },
+    {
+      "index": 22,
+      "name": "m02",
+      "status": "superseded"
+    },
+    {
+      "index": 23,
+      "name": "m03",
+      "status": "superseded"
+    },
+    {
+      "index": 24,
+      "name": "m04",
+      "status": "superseded"
+    },
+    {
+      "index": 25,
+      "name": "m05",
+      "status": "superseded"
+    },
+    {
+      "index": 26,
+      "name": "m06",
+      "status": "superseded"
+    },
+    {
+      "index": 27,
+      "name": "m07",
+      "status": "superseded"
+    },
+    {
+      "index": 28,
+      "name": "m08",
+      "status": "superseded"
+    },
+    {
+      "index": 29,
+      "name": "m09",
+      "status": "superseded"
+    },
+    {
+      "index": 30,
+      "name": "m10",
+      "status": "superseded"
+    },
+    {
+      "index": 31,
+      "name": "city",
+      "result_key": "97e0690f49faed8f4d6cb5d5e4e4a6e7e89c33fbdc49f665a9e65177cecb4459",
+      "status": "superseded"
+    },
+    {
+      "index": 32,
+      "name": "complex",
+      "result_key": "cf24560892385ea08d35070639c48deb0ab3fa3e3c319b8e47f7e67df52e0b20",
+      "status": "superseded"
+    },
+    {
+      "index": 33,
+      "name": "dethriver_hd",
+      "result_key": "2e6bab6914e7f336dac7fc7b87278d5ddda981de5f2faeb36f059b343cae0a06",
+      "status": "superseded"
+    },
+    {
+      "index": 34,
+      "name": "field",
+      "result_key": "066f38e3b583dee490636b7d0b670dce95b92a659fec4a4ea0172ac5eb80756f",
+      "status": "superseded"
+    },
+    {
+      "index": 35,
+      "name": "glacier_flying",
+      "result_key": "1e79047f80ac2cd3704f51dda8dbf66acef019c27320b49dee8629a482c2bd28",
+      "status": "superseded"
+    },
+    {
+      "index": 36,
+      "name": "hourglass",
+      "result_key": "c7e4198bac28a847d59cb06a4e2222201397f67ad0916d27ddb5598ae92c19d7",
+      "status": "superseded"
+    },
+    {
+      "index": 37,
+      "name": "islands",
+      "result_key": "ecb0ea81a7204168dd6bd2163de313f4c89fd36dbf3ca3b00c05390ada9a34c3",
+      "status": "superseded"
+    },
+    {
+      "index": 38,
+      "name": "islands_complex",
+      "result_key": "4c7566b94b1f01d21aaa52d91f51fac22938d799d77e1b8cf7da8534cd351230",
+      "status": "superseded"
+    },
+    {
+      "index": 39,
+      "name": "m00_tutorial",
+      "result_key": "03f4cef9f72ab00020dbe576082c7fbc37908758bf615b9e75d8571df9bb0f63",
+      "status": "superseded"
+    },
+    {
+      "index": 40,
+      "name": "m01",
+      "result_key": "f4efdb07de6ca09a642029c992e935446342fe88e54a31a3ec9d8c8da076f817",
+      "status": "superseded"
+    },
+    {
+      "index": 41,
+      "name": "m02",
+      "result_key": "5d280f0e2946e7ae2ebe5edd8ed334233e829eccf3c62c6c10195f5e4992a38d",
+      "status": "superseded"
+    },
+    {
+      "index": 42,
+      "name": "m03",
+      "result_key": "e605435afe10d48f713dcdfba8c8ead937716a1037a7147b26068fb0fb318689",
+      "status": "superseded"
+    },
+    {
+      "index": 43,
+      "name": "m05",
+      "result_key": "c681afa3c831871151b60face81e76b58a3b3a8b21c625597866940f5e92ed8d",
+      "status": "superseded"
+    },
+    {
+      "index": 44,
+      "name": "m07",
+      "result_key": "1566389cd3d5b39ba26f06f8c3d6410592d616a25aa274c9aaf108f798b3422d",
+      "status": "superseded"
+    },
+    {
+      "index": 45,
+      "name": "m10",
+      "result_key": "a71ce50ba9337334094ebee55f198807f8f6b86d810b45809f6b93b08d6d48ca",
+      "status": "superseded"
+    }
+  ],
+  "model-looks-mac.jsonl": [
+    {
+      "index": 0,
+      "name": "dsp_beaker",
+      "status": "superseded"
+    },
+    {
+      "index": 1,
+      "name": "dsp_beakergrn",
+      "status": "superseded"
+    },
+    {
+      "index": 2,
+      "name": "dsp_beakerred",
+      "status": "superseded"
+    },
+    {
+      "index": 3,
+      "name": "dsp_big_ac",
+      "status": "superseded"
+    },
+    {
+      "index": 4,
+      "name": "dsp_big_duct",
+      "status": "superseded"
+    },
+    {
+      "index": 5,
+      "name": "dsp_big_duct2",
+      "status": "superseded"
+    },
+    {
+      "index": 6,
+      "name": "dsp_big_duct3",
+      "status": "superseded"
+    },
+    {
+      "index": 7,
+      "name": "dsp_big_duct4",
+      "status": "superseded"
+    },
+    {
+      "index": 8,
+      "name": "dsp_big_pipes",
+      "status": "superseded"
+    },
+    {
+      "index": 9,
+      "name": "dsp_btcrys",
+      "status": "superseded"
+    },
+    {
+      "index": 10,
+      "name": "dsp_candlhold",
+      "status": "superseded"
+    },
+    {
+      "index": 11,
+      "name": "dsp_chair",
+      "status": "superseded"
+    },
+    {
+      "index": 12,
+      "name": "dsp_cofeetable",
+      "status": "superseded"
+    },
+    {
+      "index": 13,
+      "name": "dsp_coffeemug",
+      "status": "superseded"
+    },
+    {
+      "index": 14,
+      "name": "dsp_commonitor2",
+      "status": "superseded"
+    },
+    {
+      "index": 15,
+      "name": "dsp_compressor",
+      "status": "superseded"
+    },
+    {
+      "index": 16,
+      "name": "dsp_concretwal",
+      "status": "superseded"
+    },
+    {
+      "index": 17,
+      "name": "dsp_container2",
+      "status": "superseded"
+    },
+    {
+      "index": 18,
+      "name": "dsp_cooler",
+      "status": "superseded"
+    },
+    {
+      "index": 19,
+      "name": "dsp_couch3",
+      "status": "superseded"
+    },
+    {
+      "index": 20,
+      "name": "dsp_couch4",
+      "status": "superseded"
+    },
+    {
+      "index": 21,
+      "name": "dsp_dead_bush",
+      "status": "superseded"
+    },
+    {
+      "index": 22,
+      "name": "dsp_deskchair2",
+      "status": "superseded"
+    },
+    {
+      "index": 23,
+      "name": "dsp_desklamp2",
+      "status": "superseded"
+    },
+    {
+      "index": 24,
+      "name": "dsp_exting2",
+      "status": "superseded"
+    },
+    {
+      "index": 25,
+      "name": "dsp_f-tank",
+      "status": "superseded"
+    },
+    {
+      "index": 26,
+      "name": "dsp_filecablg",
+      "status": "superseded"
+    },
+    {
+      "index": 27,
+      "name": "dsp_firelog",
+      "status": "superseded"
+    },
+    {
+      "index": 28,
+      "name": "dsp_firesign",
+      "status": "superseded"
+    },
+    {
+      "index": 29,
+      "name": "dsp_fusebox",
+      "status": "superseded"
+    },
+    {
+      "index": 30,
+      "name": "dsp_gascan",
+      "status": "superseded"
+    },
+    {
+      "index": 31,
+      "name": "dsp_gdicapped",
+      "status": "superseded"
+    },
+    {
+      "index": 32,
+      "name": "dsp_gdidummy",
+      "status": "superseded"
+    },
+    {
+      "index": 33,
+      "name": "dsp_genrtr",
+      "status": "superseded"
+    },
+    {
+      "index": 34,
+      "name": "dsp_gtcrys",
+      "status": "superseded"
+    },
+    {
+      "index": 35,
+      "name": "dsp_halolamp",
+      "status": "superseded"
+    },
+    {
+      "index": 36,
+      "name": "dsp_hedgehog",
+      "status": "superseded"
+    },
+    {
+      "index": 37,
+      "name": "dsp_keyboard",
+      "status": "superseded"
+    },
+    {
+      "index": 38,
+      "name": "dsp_l-tank",
+      "status": "superseded"
+    },
+    {
+      "index": 39,
+      "name": "dsp_l3biocone",
+      "status": "superseded"
+    },
+    {
+      "index": 40,
+      "name": "dsp_large_bush",
+      "status": "superseded"
+    },
+    {
+      "index": 41,
+      "name": "dsp_largetrash",
+      "status": "superseded"
+    },
+    {
+      "index": 42,
+      "name": "dsp_metdrum06",
+      "status": "superseded"
+    },
+    {
+      "index": 43,
+      "name": "dsp_metdrum07",
+      "status": "superseded"
+    },
+    {
+      "index": 44,
+      "name": "dsp_metdrum08",
+      "status": "superseded"
+    },
+    {
+      "index": 45,
+      "name": "dsp_mrcrate",
+      "status": "superseded"
+    },
+    {
+      "index": 46,
+      "name": "dsp_mtibtriple",
+      "status": "superseded"
+    },
+    {
+      "index": 47,
+      "name": "dsp_nodcapped",
+      "status": "superseded"
+    },
+    {
+      "index": 48,
+      "name": "dsp_noddummy",
+      "status": "superseded"
+    },
+    {
+      "index": 49,
+      "name": "dsp_nodposter2",
+      "status": "superseded"
+    },
+    {
+      "index": 50,
+      "name": "dsp_nodposter3",
+      "status": "superseded"
+    },
+    {
+      "index": 51,
+      "name": "dsp_nodposter4",
+      "status": "superseded"
+    },
+    {
+      "index": 52,
+      "name": "dsp_o2tank",
+      "status": "superseded"
+    },
+    {
+      "index": 53,
+      "name": "dsp_officelamp",
+      "status": "superseded"
+    },
+    {
+      "index": 54,
+      "name": "dsp_ornatepic2",
+      "status": "superseded"
+    },
+    {
+      "index": 55,
+      "name": "dsp_oxygentank",
+      "status": "superseded"
+    },
+    {
+      "index": 56,
+      "name": "dsp_palletbox2",
+      "status": "superseded"
+    },
+    {
+      "index": 57,
+      "name": "dsp_pedistal",
+      "status": "superseded"
+    },
+    {
+      "index": 58,
+      "name": "dsp_plate",
+      "status": "superseded"
+    },
+    {
+      "index": 59,
+      "name": "dsp_plst_drum01",
+      "status": "superseded"
+    },
+    {
+      "index": 60,
+      "name": "dsp_potplant1",
+      "status": "superseded"
+    },
+    {
+      "index": 61,
+      "name": "dsp_potplant2",
+      "status": "superseded"
+    },
+    {
+      "index": 62,
+      "name": "dsp_potplant3",
+      "status": "superseded"
+    },
+    {
+      "index": 63,
+      "name": "dsp_potplant4",
+      "status": "superseded"
+    },
+    {
+      "index": 64,
+      "name": "dsp_potplant5",
+      "status": "superseded"
+    },
+    {
+      "index": 65,
+      "name": "dsp_ptree1",
+      "status": "superseded"
+    },
+    {
+      "index": 66,
+      "name": "dsp_ptree2",
+      "status": "superseded"
+    },
+    {
+      "index": 67,
+      "name": "dsp_ptree3",
+      "status": "superseded"
+    },
+    {
+      "index": 68,
+      "name": "dsp_ptree4",
+      "status": "superseded"
+    },
+    {
+      "index": 69,
+      "name": "dsp_ramp",
+      "status": "superseded"
+    },
+    {
+      "index": 70,
+      "name": "dsp_ravashbed",
+      "status": "superseded"
+    },
+    {
+      "index": 71,
+      "name": "dsp_rock1",
+      "status": "superseded"
+    },
+    {
+      "index": 72,
+      "name": "dsp_rock2",
+      "status": "superseded"
+    },
+    {
+      "index": 73,
+      "name": "dsp_rock3",
+      "status": "superseded"
+    },
+    {
+      "index": 74,
+      "name": "dsp_rock4",
+      "status": "superseded"
+    },
+    {
+      "index": 75,
+      "name": "dsp_rock5",
+      "status": "superseded"
+    },
+    {
+      "index": 76,
+      "name": "dsp_rubble3",
+      "status": "superseded"
+    },
+    {
+      "index": 77,
+      "name": "dsp_rubbleexp",
+      "status": "superseded"
+    },
+    {
+      "index": 78,
+      "name": "dsp_sandbags",
+      "status": "superseded"
+    },
+    {
+      "index": 79,
+      "name": "dsp_shipphone",
+      "status": "superseded"
+    },
+    {
+      "index": 80,
+      "name": "dsp_sm_ac",
+      "status": "superseded"
+    },
+    {
+      "index": 81,
+      "name": "dsp_small_bush",
+      "status": "superseded"
+    },
+    {
+      "index": 82,
+      "name": "dsp_sodamachin2",
+      "status": "superseded"
+    },
+    {
+      "index": 83,
+      "name": "dsp_stealwall",
+      "status": "superseded"
+    },
+    {
+      "index": 84,
+      "name": "dsp_stibduble",
+      "status": "superseded"
+    },
+    {
+      "index": 85,
+      "name": "dsp_swg_chn",
+      "status": "superseded"
+    },
+    {
+      "index": 86,
+      "name": "dsp_table",
+      "status": "superseded"
+    },
+    {
+      "index": 87,
+      "name": "dsp_lit_fixt",
+      "status": "superseded"
+    },
+    {
+      "index": 88,
+      "name": "dsp_lit_fixt1",
+      "status": "superseded"
+    },
+    {
+      "index": 89,
+      "name": "dsp_lit_fixt2",
+      "status": "superseded"
+    },
+    {
+      "index": 90,
+      "name": "dsp_lit_fixt3",
+      "status": "superseded"
+    },
+    {
+      "index": 91,
+      "name": "dsp_lrcrate",
+      "status": "superseded"
+    },
+    {
+      "index": 92,
+      "name": "dsp_lrghalogram",
+      "status": "superseded"
+    },
+    {
+      "index": 93,
+      "name": "dsp_ltibquad",
+      "status": "superseded"
+    },
+    {
+      "index": 94,
+      "name": "dsp_ltrod",
+      "status": "superseded"
+    },
+    {
+      "index": 95,
+      "name": "dsp_metdrum01",
+      "status": "superseded"
+    },
+    {
+      "index": 96,
+      "name": "dsp_metdrum02",
+      "status": "superseded"
+    },
+    {
+      "index": 97,
+      "name": "dsp_metdrum03",
+      "status": "superseded"
+    },
+    {
+      "index": 98,
+      "name": "dsp_metdrum04",
+      "status": "superseded"
+    },
+    {
+      "index": 99,
+      "name": "dsp_tib_basin",
+      "status": "superseded"
+    },
+    {
+      "index": 100,
+      "name": "dsp_tibgrande",
+      "status": "superseded"
+    },
+    {
+      "index": 101,
+      "name": "dsp_tibsingl2",
+      "status": "superseded"
+    },
+    {
+      "index": 102,
+      "name": "dsp_tibsingle",
+      "status": "superseded"
+    },
+    {
+      "index": 103,
+      "name": "dsp_tibspill",
+      "status": "superseded"
+    },
+    {
+      "index": 104,
+      "name": "dsp_tibtree2",
+      "status": "superseded"
+    },
+    {
+      "index": 105,
+      "name": "dsp_tibtreesm",
+      "status": "superseded"
+    },
+    {
+      "index": 106,
+      "name": "dsp_toilet_prc",
+      "status": "superseded"
+    },
+    {
+      "index": 107,
+      "name": "dsp_tubemixer2",
+      "status": "superseded"
+    },
+    {
+      "index": 108,
+      "name": "dsp_tvmonitor",
+      "status": "superseded"
+    },
+    {
+      "index": 109,
+      "name": "dsp_vase1",
+      "status": "superseded"
+    },
+    {
+      "index": 110,
+      "name": "dsp_vase2",
+      "status": "superseded"
+    },
+    {
+      "index": 111,
+      "name": "dsp_vase3",
+      "status": "superseded"
+    },
+    {
+      "index": 112,
+      "name": "dsp_vending2",
+      "status": "superseded"
+    },
+    {
+      "index": 113,
+      "name": "dsp_videocam",
+      "status": "superseded"
+    },
+    {
+      "index": 114,
+      "name": "dsp_wall",
+      "status": "superseded"
+    },
+    {
+      "index": 115,
+      "name": "dsp_wineglass",
+      "status": "superseded"
+    },
+    {
+      "index": 116,
+      "name": "dsp_workstate",
+      "status": "superseded"
+    },
+    {
+      "index": 117,
+      "name": "o_barrl_bio",
+      "status": "superseded"
+    },
+    {
+      "index": 118,
+      "name": "o_barrl_bio_sid",
+      "status": "superseded"
+    },
+    {
+      "index": 119,
+      "name": "o_barrl_ful_sid",
+      "status": "superseded"
+    },
+    {
+      "index": 120,
+      "name": "o_barrl_tox_sid",
+      "status": "superseded"
+    },
+    {
+      "index": 121,
+      "name": "o_barrl_toxic",
+      "status": "superseded"
+    },
+    {
+      "index": 122,
+      "name": "pine_grn",
+      "status": "superseded"
+    },
+    {
+      "index": 123,
+      "name": "pine_sno",
+      "status": "superseded"
+    },
+    {
+      "index": 124,
+      "name": "vdx_gdi_humvee",
+      "status": "superseded"
+    },
+    {
+      "index": 125,
+      "name": "vdx_nod_apache",
+      "status": "superseded"
+    },
+    {
+      "index": 126,
+      "name": "vdx_nod_buggy",
+      "status": "superseded"
+    },
+    {
+      "index": 127,
+      "name": "vdx_nod_ltank",
+      "status": "superseded"
+    },
+    {
+      "index": 128,
+      "name": "vdx_nod_truck",
+      "status": "superseded"
+    }
+  ],
+  "map-looks-mac.jsonl": [
+    {
+      "index": 0,
+      "name": "canyon",
+      "status": "superseded"
+    },
+    {
+      "index": 1,
+      "name": "canyon_rxd",
+      "status": "superseded"
+    },
+    {
+      "index": 2,
+      "name": "canyonmelt",
+      "status": "superseded"
+    },
+    {
+      "index": 3,
+      "name": "city",
+      "status": "superseded"
+    },
+    {
+      "index": 4,
+      "name": "city_flying",
+      "status": "superseded"
+    },
+    {
+      "index": 5,
+      "name": "city_u1",
+      "status": "superseded"
+    },
+    {
+      "index": 6,
+      "name": "complex",
+      "status": "superseded"
+    },
+    {
+      "index": 7,
+      "name": "complex_hd",
+      "status": "superseded"
+    },
+    {
+      "index": 8,
+      "name": "crevasse",
+      "status": "superseded"
+    },
+    {
+      "index": 9,
+      "name": "deth_river",
+      "status": "superseded"
+    },
+    {
+      "index": 10,
+      "name": "dethriver_hd",
+      "status": "superseded"
+    },
+    {
+      "index": 11,
+      "name": "field",
+      "status": "superseded"
+    },
+    {
+      "index": 12,
+      "name": "glacier_flying",
+      "status": "superseded"
+    },
+    {
+      "index": 13,
+      "name": "glacier_flying_hd",
+      "status": "superseded"
+    },
+    {
+      "index": 14,
+      "name": "glacier_flying_u1",
+      "status": "superseded"
+    },
+    {
+      "index": 15,
+      "name": "hourglass",
+      "status": "superseded"
+    },
+    {
+      "index": 16,
+      "name": "islands",
+      "status": "superseded"
+    },
+    {
+      "index": 17,
+      "name": "islands_complex",
+      "status": "superseded"
+    },
+    {
+      "index": 18,
+      "name": "land_hd",
+      "status": "superseded"
+    },
+    {
+      "index": 19,
+      "name": "m00_tutorial",
+      "status": "superseded"
+    },
+    {
+      "index": 20,
+      "name": "m01",
+      "status": "superseded"
+    },
+    {
+      "index": 21,
+      "name": "m02",
+      "status": "superseded"
+    },
+    {
+      "index": 22,
+      "name": "m03",
+      "status": "superseded"
+    },
+    {
+      "index": 23,
+      "name": "m04",
+      "status": "superseded"
+    },
+    {
+      "index": 24,
+      "name": "m05",
+      "status": "superseded"
+    },
+    {
+      "index": 25,
+      "name": "m06",
+      "status": "superseded"
+    },
+    {
+      "index": 26,
+      "name": "m07",
+      "status": "superseded"
+    },
+    {
+      "index": 27,
+      "name": "m08",
+      "status": "superseded"
+    },
+    {
+      "index": 28,
+      "name": "m09",
+      "status": "superseded"
+    },
+    {
+      "index": 29,
+      "name": "m10",
+      "status": "superseded"
+    }
+  ]
+}

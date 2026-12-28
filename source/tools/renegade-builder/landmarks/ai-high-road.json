@@ -1,0 +1,9 @@
+{
+ "title": "ai high road",
+ "kind": "ridge road",
+ "site": "south of middle",
+ "use": "shared high road both teams can fight over",
+ "numbers": {
+  "length": 120
+ }
+}

@@ -1,0 +1,2092 @@
+[
+ {
+  "file": "e_01_dfsmoke.w3d",
+  "name": "e_01_DFsmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_aflame1.w3d",
+  "name": "e_19_Aflame1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_arock1.w3d",
+  "name": "e_19_ARock1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_asmk1.w3d",
+  "name": "e_19_Asmk1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_brigexp1.w3d",
+  "name": "e_19_BrigExp1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_brigexp2.w3d",
+  "name": "e_19_BrigExp2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_brigsmk1.w3d",
+  "name": "e_19_Brigsmk1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_chgflar1.w3d",
+  "name": "e_19_chgFlar1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_chgflar2.w3d",
+  "name": "e_19_chgFlar2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_chgflar3.w3d",
+  "name": "e_19_chgFlar3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_ex3big.w3d",
+  "name": "e_19_Ex3Big",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_ex4big.w3d",
+  "name": "e_19_Ex4Big",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_expld1a.w3d",
+  "name": "e_19_expld1a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_explode1.w3d",
+  "name": "e_19_explode1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_explode2.w3d",
+  "name": "e_19_explode2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_explode2a.w3d",
+  "name": "e_19_explode2a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_explode2c.w3d",
+  "name": "e_19_explode2c",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_explode3a.w3d",
+  "name": "e_19_explode3a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_explode3b.w3d",
+  "name": "e_19_explode3b",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_explode7.w3d",
+  "name": "e_19_explode7",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_exsprk1a.w3d",
+  "name": "e_19_ExSprk1a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_exsprk2a.w3d",
+  "name": "e_19_ExSprk2a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_fire1.w3d",
+  "name": "e_19_fire1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_fire2.w3d",
+  "name": "e_19_fire2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_fire3.w3d",
+  "name": "e_19_fire3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_fire4.w3d",
+  "name": "e_19_fire4",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_fire5.w3d",
+  "name": "e_19_fire5",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_fire7b.w3d",
+  "name": "e_19_fire7b",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_flame6a.w3d",
+  "name": "e_19_flame6a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_flare1.w3d",
+  "name": "e_19_flare1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_flare1a.w3d",
+  "name": "e_19_flare1a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_humexp1.w3d",
+  "name": "e_19_HumExp1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_humexp2.w3d",
+  "name": "e_19_HumExp2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_humsmk1.w3d",
+  "name": "e_19_Humsmk1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_ionxpl.w3d",
+  "name": "e_19_ionXpl",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_ionxpl2.w3d",
+  "name": "e_19_ionXpl2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_ionxpl3.w3d",
+  "name": "e_19_ionXpl3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_newexp1.w3d",
+  "name": "e_19_NEWExp1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_newexp2.w3d",
+  "name": "e_19_NEWExp2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_newexp3.w3d",
+  "name": "e_19_NEWExp3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_newexp4.w3d",
+  "name": "e_19_NEWExp4",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_newsmk1.w3d",
+  "name": "e_19_NEWsmk1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_newsmk2.w3d",
+  "name": "e_19_NEWsmk2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_nexp1a.w3d",
+  "name": "e_19_Nexp1a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_obelex1.w3d",
+  "name": "e_19_ObelEx1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_obelex2.w3d",
+  "name": "e_19_ObelEx2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_obelex3.w3d",
+  "name": "e_19_ObelEx3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_obfire2.w3d",
+  "name": "e_19_Obfire2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_refsprk1.w3d",
+  "name": "e_19_RefSprk1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_rockp1a.w3d",
+  "name": "e_19_RockP1a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_smfiretrl.w3d",
+  "name": "e_19_SMfireTRL",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_smoke1.w3d",
+  "name": "e_19_smoke1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_smoke2.w3d",
+  "name": "e_19_smoke2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_smoke2a1.w3d",
+  "name": "e_19_smoke2a1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_smoke3.w3d",
+  "name": "e_19_smoke3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_smoke4.w3d",
+  "name": "e_19_smoke4",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_smolder1.w3d",
+  "name": "e_19_smolder1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_smolder2a.w3d",
+  "name": "e_19_smolder2a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_sparks1.w3d",
+  "name": "e_19_sparks1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_sparks2.w3d",
+  "name": "e_19_sparks2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_sparks3a.w3d",
+  "name": "e_19_sparks3a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_tibcp1a.w3d",
+  "name": "e_19_TibCP1a",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_tibcp1b.w3d",
+  "name": "e_19_TibCP1b",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_tibsmk1.w3d",
+  "name": "e_19_tibsmk1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_volspk.w3d",
+  "name": "e_19_VolSpk",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_19_woodp.w3d",
+  "name": "e_19_woodP",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_biggun1.w3d",
+  "name": "e_biggun1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_blcktrial.w3d",
+  "name": "e_BlckTrial",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_blu_tib_mist.w3d",
+  "name": "e_blu_tib_mist",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_blu_tib_mist1.w3d",
+  "name": "e_blu_tib_mist1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_brlblksmk.w3d",
+  "name": "e_BrlBlkSmk",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_brlorgexp.w3d",
+  "name": "e_BrlOrgExp",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_brlorgexp2.w3d",
+  "name": "e_BrlOrgExp2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_brlrckexp.w3d",
+  "name": "e_BrlRckExp",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_brlspkexp.w3d",
+  "name": "e_BrlSpkExp",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_brlwhtexp.w3d",
+  "name": "e_BrlwhtExp",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_brlwhtexp2.w3d",
+  "name": "e_BrlwhtExp2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_c130smoke.w3d",
+  "name": "E_C130smoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_c4_disarm_smk.w3d",
+  "name": "e_C4_disarm_smk",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_c4_fire12.w3d",
+  "name": "e_C4_fire12",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_c4_fire6.w3d",
+  "name": "e_C4_fire6",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_c4_smoke.w3d",
+  "name": "e_C4_smoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_c4_smoketrail.w3d",
+  "name": "e_C4_smoketrail",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_cannon-mist.w3d",
+  "name": "e_cannon-mist",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_cannon.w3d",
+  "name": "e_cannon",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_canon-flame.w3d",
+  "name": "e_canon-flame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_cbubble1.w3d",
+  "name": "E_CBubble1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_chemweapon.w3d",
+  "name": "e_chemweapon",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_chopperdust1.w3d",
+  "name": "e_chopperdust1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_com_pressure.w3d",
+  "name": "e_com_pressure",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_coreflare2.w3d",
+  "name": "e_coreflare2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_coreshower.w3d",
+  "name": "e_coreshower",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_coresmok2.w3d",
+  "name": "e_coresmok2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_corespark2.w3d",
+  "name": "e_corespark2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_damage25.w3d",
+  "name": "E_Damage25",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_damage50.w3d",
+  "name": "E_Damage50",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dirt2.w3d",
+  "name": "e_dirt2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_down_vent.w3d",
+  "name": "e_down_vent",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dsp_fire.w3d",
+  "name": "E_DSP_Fire",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dsp_firebig.w3d",
+  "name": "E_DSP_Firebig",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dsp_firebig2.w3d",
+  "name": "E_DSP_Firebig2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dsp_smokebig.w3d",
+  "name": "E_DSP_Smokebig",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dsp_steam.w3d",
+  "name": "E_DSP_Steam",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dsp_tibgas.w3d",
+  "name": "E_DSP_TibGas",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dsp_tibtree.w3d",
+  "name": "e_DSP_tibtree",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dsp_water.w3d",
+  "name": "E_DSP_Water",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_dsp_waterbig.w3d",
+  "name": "E_DSP_WaterBig",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_e3biketire.w3d",
+  "name": "E_E3biketire",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_e3introspark.w3d",
+  "name": "E_E3Introspark",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_e3strifpuffs.w3d",
+  "name": "E_E3strifpuffs",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_efctspark.w3d",
+  "name": "e_efctSpark",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_effflare1.w3d",
+  "name": "e_effFlare1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_effflare2.w3d",
+  "name": "e_effFlare2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_effflare3.w3d",
+  "name": "e_effFlare3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_elecsmok2.w3d",
+  "name": "e_elecsmok2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_electric01.w3d",
+  "name": "e_electric01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_electric02.w3d",
+  "name": "e_electric02",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_electric03.w3d",
+  "name": "e_electric03",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_electric04.w3d",
+  "name": "e_electric04",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_explode1.w3d",
+  "name": "e_explode1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_explode2.w3d",
+  "name": "e_explode2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_explode3.w3d",
+  "name": "e_explode3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_exp_ballfire1.w3d",
+  "name": "e_exp_ballfire1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_exp_dirt01.w3d",
+  "name": "e_exp_dirt01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_exp_dirt02.w3d",
+  "name": "e_exp_dirt02",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_exp_ring01.w3d",
+  "name": "e_exp_ring01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_exp_trail01.w3d",
+  "name": "e_exp_trail01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_exp_vertcol01.w3d",
+  "name": "e_exp_vertcol01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_falldust1.w3d",
+  "name": "e_falldust1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_fallfire1.w3d",
+  "name": "e_fallfire1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_fallrock1.w3d",
+  "name": "e_fallrock1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_falls_down.w3d",
+  "name": "e_falls_down",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_fallwood1.w3d",
+  "name": "e_fallwood1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_fiery_ex06mtr.w3d",
+  "name": "e_fiery_ex06mtr",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_fiery_ex10mtr.w3d",
+  "name": "e_fiery_ex10mtr",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_fiery_ex16mtr.w3d",
+  "name": "e_fiery_ex16mtr",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_fiery_fall.w3d",
+  "name": "e_fiery_fall",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_fiery_flame.w3d",
+  "name": "e_fiery_flame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_fiery_smoke.w3d",
+  "name": "e_fiery_smoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flame.w3d",
+  "name": "e_flame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flame01.w3d",
+  "name": "e_flame01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flame02.w3d",
+  "name": "e_flame02",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flame03.w3d",
+  "name": "e_flame03",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flame04.w3d",
+  "name": "e_flame04",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flame6.w3d",
+  "name": "e_flame6",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flametank.w3d",
+  "name": "e_flametank",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flamethrower.w3d",
+  "name": "e_flamethrower",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flare01.w3d",
+  "name": "e_flare01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flare02.w3d",
+  "name": "e_flare02",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flare1.w3d",
+  "name": "e_flare1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flare2.w3d",
+  "name": "e_flare2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flare5.w3d",
+  "name": "e_flare5",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flareexp.w3d",
+  "name": "e_flareExp",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flaresm.w3d",
+  "name": "e_flareSM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flesh1.w3d",
+  "name": "e_flesh1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_flesh2.w3d",
+  "name": "e_flesh2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_gen_grass.w3d",
+  "name": "e_gen_grass",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_gen_mud.w3d",
+  "name": "e_gen_mud",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_gen_tiberium.w3d",
+  "name": "e_gen_tiberium",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_glass01.w3d",
+  "name": "e_glass01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_glass02.w3d",
+  "name": "e_glass02",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_glassdust.w3d",
+  "name": "e_glassdust",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grass1.w3d",
+  "name": "e_grass1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grass2.w3d",
+  "name": "e_grass2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grdorgexp2sm.w3d",
+  "name": "e_GrdOrgExp2SM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grdorgexpsm.w3d",
+  "name": "e_GrdOrgExpSM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grdwhtexp2sm.w3d",
+  "name": "e_GrdwhtExp2SM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grdwhtexp3sm.w3d",
+  "name": "e_GrdwhtExp3SM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grdwhtexpsm.w3d",
+  "name": "e_GrdwhtExpSM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_greydust.w3d",
+  "name": "e_greydust",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grnblobssm.w3d",
+  "name": "e_GRNBlobsSM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grnexp3sm.w3d",
+  "name": "e_GRNExp3SM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grnexp4sm.w3d",
+  "name": "e_GRNExp4SM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_grnoutsmk2sm.w3d",
+  "name": "e_GRNoutSmk2SM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_horzarc1.w3d",
+  "name": "e_horzarc1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_hrz_pwr.w3d",
+  "name": "e_hrz_pwr",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_huvfoam.w3d",
+  "name": "E_HuvFoam",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_huv_bigxplod.w3d",
+  "name": "e_Huv_bigXplod",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_iongun_charge.w3d",
+  "name": "e_IonGun_charge",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ion_explode1.w3d",
+  "name": "e_ion_explode1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ion_fireball.w3d",
+  "name": "e_ion_fireball",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ion_smoke.w3d",
+  "name": "e_ion_smoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ion_sparks.w3d",
+  "name": "e_ion_sparks",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_lavballfire_1.w3d",
+  "name": "e_LavBallFire_1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_lavballfire_2.w3d",
+  "name": "e_LavBallFire_2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_lavballfire_3.w3d",
+  "name": "e_LavBallFire_3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_lavballsmk_1.w3d",
+  "name": "e_LavBallsmk_1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_lavballsmk_2.w3d",
+  "name": "e_LavBallsmk_2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_lavballsmk_3.w3d",
+  "name": "e_LavBallsmk_3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_lavballspk.w3d",
+  "name": "e_LavBallSpk",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_lavballspk_2.w3d",
+  "name": "e_LavBallSpk_2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_laz_flesh.w3d",
+  "name": "e_laz_flesh",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_laz_glass.w3d",
+  "name": "e_laz_glass",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_laz_metal.w3d",
+  "name": "e_laz_metal",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_laz_rock.w3d",
+  "name": "e_laz_rock",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_laz_sand.w3d",
+  "name": "e_laz_sand",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_laz_slag.w3d",
+  "name": "e_laz_slag",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_laz_snow.w3d",
+  "name": "e_laz_snow",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_laz_wood.w3d",
+  "name": "e_laz_wood",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_logsparks.w3d",
+  "name": "e_LogSparks",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_low-mist.w3d",
+  "name": "e_low-mist",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_lv01-explode.w3d",
+  "name": "e_lv01-explode",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mech_damage01.w3d",
+  "name": "e_mech_damage01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mendoza_gun01.w3d",
+  "name": "e_mendoza_gun01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_metal1.w3d",
+  "name": "e_metal1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_metal2.w3d",
+  "name": "e_metal2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_metal3.w3d",
+  "name": "e_metal3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_misl-contrail.w3d",
+  "name": "e_misl-contrail",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mist3.w3d",
+  "name": "e_mist3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mud3.w3d",
+  "name": "e_mud3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_muz_rail1.w3d",
+  "name": "e_muz_rail1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_50mm.w3d",
+  "name": "e_mz_50mm",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_electric.w3d",
+  "name": "e_mz_electric",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_electric2.w3d",
+  "name": "e_mz_electric2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_fire_x.w3d",
+  "name": "e_mz_fire_X",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_sam1.w3d",
+  "name": "e_mz_sam1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_smoke_x.w3d",
+  "name": "e_mz_smoke_X",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_smoke_x2.w3d",
+  "name": "e_mz_smoke_X2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_smoke_x3.w3d",
+  "name": "e_mz_smoke_X3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_smoke_x4.w3d",
+  "name": "e_mz_smoke_X4",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_tank1.w3d",
+  "name": "e_mz_tank1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_mz_tib_x.w3d",
+  "name": "e_mz_tib_X",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_obl_fx1.w3d",
+  "name": "e_obl_FX1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ob_power.w3d",
+  "name": "e_Ob_power",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ob_redburn.w3d",
+  "name": "e_ob_redburn",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ob_redstar.w3d",
+  "name": "e_ob_redstar",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ob_smoke.w3d",
+  "name": "e_ob_smoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ob_sparks1.w3d",
+  "name": "e_Ob_sparks1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_outsmksm.w3d",
+  "name": "e_outSmkSM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_perm_electric.w3d",
+  "name": "e_perm_electric",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_perm_flame.w3d",
+  "name": "e_perm_flame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_perm_foliage.w3d",
+  "name": "e_perm_foliage",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_perm_steam.w3d",
+  "name": "e_perm_steam",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_pp_coresmk.w3d",
+  "name": "e_pp_coresmk",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_pressure.w3d",
+  "name": "e_pressure",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_pwr_smoke.w3d",
+  "name": "e_pwr_smoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_pwr_smoke2.w3d",
+  "name": "e_pwr_smoke2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_ref_fire.w3d",
+  "name": "e_ref_fire",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_rise.w3d",
+  "name": "e_rise",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_rise_heat.w3d",
+  "name": "e_rise_heat",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_rock.w3d",
+  "name": "e_rock",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_rockettrail.w3d",
+  "name": "e_RocketTrail",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_rockp.w3d",
+  "name": "e_RockP",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_s19_smoke6b.w3d",
+  "name": "e_s19_smoke6b",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_sand.w3d",
+  "name": "e_sand",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_sig-flare_gld.w3d",
+  "name": "e_sig-flare_gld",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_smk_black1.w3d",
+  "name": "e_smk_black1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_smoke2.w3d",
+  "name": "e_smoke2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_smoke6.w3d",
+  "name": "e_smoke6",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_smolder1.w3d",
+  "name": "e_smolder1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_snowblow.w3d",
+  "name": "e_snowblow",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_snowclump.w3d",
+  "name": "e_snowClump",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_spark2.w3d",
+  "name": "e_spark2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_spark3.w3d",
+  "name": "e_spark3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_sparkexpsm.w3d",
+  "name": "e_SparkExpSM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_sparks.w3d",
+  "name": "e_sparks",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_sparks1.w3d",
+  "name": "e_sparks1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_sparks2.w3d",
+  "name": "e_sparks2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_sparks3.w3d",
+  "name": "e_sparks3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_spark_float.w3d",
+  "name": "e_spark_float",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_splash-big.w3d",
+  "name": "e_splash-big",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_splash-big2.w3d",
+  "name": "e_splash-big2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_splash-mist.w3d",
+  "name": "e_splash-mist",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_splash1.w3d",
+  "name": "e_splash1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_spls-big2.w3d",
+  "name": "e_spls-big2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_spray.w3d",
+  "name": "e_spray",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_stars.w3d",
+  "name": "E_stars",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tboil-mist.w3d",
+  "name": "e_tboil-mist",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tiberium1.w3d",
+  "name": "e_tiberium1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tiberium2.w3d",
+  "name": "e_tiberium2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tiberium3.w3d",
+  "name": "e_tiberium3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tiberium4.w3d",
+  "name": "e_tiberium4",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tiberium5.w3d",
+  "name": "e_tiberium5",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tiber_mix.w3d",
+  "name": "e_tiber_mix",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tib_bullet.w3d",
+  "name": "e_tib_bullet",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tib_down.w3d",
+  "name": "e_tib_down",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tib_dump.w3d",
+  "name": "e_tib_dump",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tib_hit.w3d",
+  "name": "e_tib_hit",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tib_low-mist.w3d",
+  "name": "e_tib_low-mist",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tib_rifl_exp1.w3d",
+  "name": "e_tib_rifl_exp1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tib_shards1.w3d",
+  "name": "e_tib_shards1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tib_trail.w3d",
+  "name": "e_tib_trail",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_roll_dirt.w3d",
+  "name": "e_tk_roll_dirt",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_roll_mud.w3d",
+  "name": "e_tk_roll_mud",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_roll_sand.w3d",
+  "name": "e_tk_roll_sand",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_roll_snow.w3d",
+  "name": "e_tk_roll_snow",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_roll_tib.w3d",
+  "name": "e_tk_roll_tib",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_roll_water.w3d",
+  "name": "e_tk_roll_water",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_conc.w3d",
+  "name": "e_tk_sld_conc",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_dirt.w3d",
+  "name": "e_tk_sld_dirt",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_grass.w3d",
+  "name": "e_tk_sld_grass",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_ice.w3d",
+  "name": "e_tk_sld_ice",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_ltmtl.w3d",
+  "name": "e_tk_sld_ltmtl",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_mud.w3d",
+  "name": "e_tk_sld_mud",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_rock.w3d",
+  "name": "e_tk_sld_rock",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_sand.w3d",
+  "name": "e_tk_sld_sand",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_snow.w3d",
+  "name": "e_tk_sld_snow",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_tib.w3d",
+  "name": "e_tk_sld_tib",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_water.w3d",
+  "name": "e_tk_sld_water",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tk_sld_wood.w3d",
+  "name": "e_tk_sld_wood",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tlow-mist.w3d",
+  "name": "e_tlow-mist",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_trailfire_1.w3d",
+  "name": "e_trailfire_1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_trailsmk_1.w3d",
+  "name": "e_trailsmk_1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_roll_dirt.w3d",
+  "name": "e_tr_roll_dirt",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_roll_mud.w3d",
+  "name": "e_tr_roll_mud",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_roll_sand.w3d",
+  "name": "e_tr_roll_sand",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_roll_snow.w3d",
+  "name": "e_tr_roll_snow",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_roll_tib.w3d",
+  "name": "e_tr_roll_tib",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_roll_water.w3d",
+  "name": "e_tr_roll_water",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_conc.w3d",
+  "name": "e_tr_sld_conc",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_dirt.w3d",
+  "name": "e_tr_sld_dirt",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_grass.w3d",
+  "name": "e_tr_sld_grass",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_hvymtl.w3d",
+  "name": "e_tr_sld_hvymtl",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_ice.w3d",
+  "name": "e_tr_sld_ice",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_ltmt.w3d",
+  "name": "e_tr_sld_ltmt",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_mud.w3d",
+  "name": "e_tr_sld_mud",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_rock.w3d",
+  "name": "e_tr_sld_rock",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_sand.w3d",
+  "name": "e_tr_sld_sand",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_snow.w3d",
+  "name": "e_tr_sld_snow",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_tib.w3d",
+  "name": "e_tr_sld_tib",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_water.w3d",
+  "name": "e_tr_sld_water",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tr_sld_wood.w3d",
+  "name": "e_tr_sld_wood",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tshell_exp01.w3d",
+  "name": "e_Tshell_exp01",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tshell_exp02.w3d",
+  "name": "e_Tshell_exp02",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tshell_exp03.w3d",
+  "name": "e_Tshell_exp03",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tshell_exp05.w3d",
+  "name": "e_Tshell_exp05",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tshell_exp06.w3d",
+  "name": "e_Tshell_exp06",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tshell_trail1.w3d",
+  "name": "e_Tshell_trail1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tshell_trail2.w3d",
+  "name": "e_Tshell_trail2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tshell_trail3.w3d",
+  "name": "e_Tshell_trail3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_v-arc1.w3d",
+  "name": "e_v-arc1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_v-arc2.w3d",
+  "name": "e_v-arc2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_volc-smoke.w3d",
+  "name": "e_volc-smoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_volfire.w3d",
+  "name": "e_VolFire",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_vollava.w3d",
+  "name": "e_VolLava",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_volsmk1.w3d",
+  "name": "e_Volsmk1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_water.w3d",
+  "name": "e_water",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_water2.w3d",
+  "name": "e_water2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_water3.w3d",
+  "name": "e_water3",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_water4.w3d",
+  "name": "e_water4",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_waterbubble1.w3d",
+  "name": "e_waterbubble1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_watertrail1.w3d",
+  "name": "e_WaterTrail1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_water_ring10.w3d",
+  "name": "e_water_ring10",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_wep_fx1.w3d",
+  "name": "e_wep_FX1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_wep_fx2.w3d",
+  "name": "e_wep_FX2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_whitesmoke1.w3d",
+  "name": "e_whitesmoke1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_wood1exp.w3d",
+  "name": "e_wood1Exp",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_wood1sm.w3d",
+  "name": "e_wood1SM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_wood2.w3d",
+  "name": "e_wood2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_wood2exp2.w3d",
+  "name": "e_wood2Exp2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_wood2sm.w3d",
+  "name": "e_wood2SM",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_x3_splash.w3d",
+  "name": "E_x3_splash",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_x_c130boom1.w3d",
+  "name": "E_X_C130boom1",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_x_c130boom2.w3d",
+  "name": "E_X_C130Boom2",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_x_c130fire.w3d",
+  "name": "E_X_C130fire",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_x_c130flare.w3d",
+  "name": "E_X_C130flare",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_x_comrocket.w3d",
+  "name": "E_X_COMRocket",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_x_comrocketf.w3d",
+  "name": "E_X_ComRocketF",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_x_comrockets.w3d",
+  "name": "E_X_COMRockets",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "hnd_flame.w3d",
+  "name": "hnd_flame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "rockettrail.w3d",
+  "name": "RocketTrail",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "tib_mist_02.w3d",
+  "name": "tib_mist_02",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe5_bigsmoke.w3d",
+  "name": "XE5_BigSmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe5_bigxplod.w3d",
+  "name": "XE5_bigXplod",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe5_chsmoke.w3d",
+  "name": "XE5_CHSmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe5_darksmoke.w3d",
+  "name": "XE5_DarkSmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe5_debris.w3d",
+  "name": "XE5_Debris",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe5_rocketflame.w3d",
+  "name": "XE5_Rocketflame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe5_rocketsmoke.w3d",
+  "name": "XE5_rocketsmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe5_smallxplod.w3d",
+  "name": "XE5_SmallXplod",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe5_smoke.w3d",
+  "name": "XE5_Smoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_1bsmoke.w3d",
+  "name": "XE_1BSmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_1b_bxplode.w3d",
+  "name": "XE_1B_BXplode",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_1b_debris.w3d",
+  "name": "XE_1B_Debris",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_1b_flame.w3d",
+  "name": "XE_1B_Flame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_1b_gsmoke.w3d",
+  "name": "XE_1B_GSmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_1b_gxplode.w3d",
+  "name": "XE_1B_GXplode",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_1b_sparks.w3d",
+  "name": "XE_1B_Sparks",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_1b_sxplode.w3d",
+  "name": "XE_1B_SXplode",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2a_rkflame.w3d",
+  "name": "XE_2A_RKflame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2a_rkflare.w3d",
+  "name": "XE_2A_RKflare",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2a_rksmoke.w3d",
+  "name": "XE_2A_RKsmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2g_bxplode.w3d",
+  "name": "XE_2G_BXplode",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2g_flame.w3d",
+  "name": "XE_2G_Flame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2g_flare.w3d",
+  "name": "XE_2G_Flare",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2g_puff.w3d",
+  "name": "XE_2G_Puff",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2g_rocks.w3d",
+  "name": "XE_2G_Rocks",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2g_smoke.w3d",
+  "name": "XE_2G_Smoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2g_sparks.w3d",
+  "name": "XE_2G_Sparks",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2h_puff.w3d",
+  "name": "XE_2H_Puff",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2j_puff.w3d",
+  "name": "XE_2J_Puff",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2j_rksmoke.w3d",
+  "name": "XE_2J_RKsmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_2j_snow.w3d",
+  "name": "XE_2J_Snow",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_5e_tibsmoke.w3d",
+  "name": "XE_5E_Tibsmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_comrocket.w3d",
+  "name": "XE_COMRocket",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_comrocketf.w3d",
+  "name": "XE_ComRocketF",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_debrissmoke.w3d",
+  "name": "XE_Debrissmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_gboat_foam_l.w3d",
+  "name": "XE_Gboat_Foam_L",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_gboat_foam_r.w3d",
+  "name": "XE_Gboat_Foam_R",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_hcrft_foam_l.w3d",
+  "name": "XE_Hcrft_Foam_L",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_hcrft_foam_r.w3d",
+  "name": "XE_HCrft_Foam_R",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_hvsmoke.w3d",
+  "name": "XE_HvSmoke",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_hvxplode.w3d",
+  "name": "XE_HvXplode",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_rocketflame.w3d",
+  "name": "XE_Rocketflame",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_vhcrf_foam_l.w3d",
+  "name": "XE_VHcrf_Foam_L",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xe_vhcrf_foam_r.w3d",
+  "name": "XE_VHCrf_Foam_R",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "xg_ionc_partcle.w3d",
+  "name": "XG_IonC_Partcle",
+  "picture": "19_bmflare1.tga"
+ },
+ {
+  "file": "xg_ionc_smoke.w3d",
+  "name": "XG_IonC_Smoke",
+  "picture": "smoke01.tga"
+ },
+ {
+  "file": "xg_ionc_spark.w3d",
+  "name": "XG_IonC_Spark",
+  "picture": "prtcls.tga"
+ },
+ {
+  "file": "xg_ionc_xplode1.w3d",
+  "name": "XG_IonC_Xplode1",
+  "picture": "expl-lg01.tga"
+ },
+ {
+  "file": "xg_ionc_xplode2.w3d",
+  "name": "XG_IonC_Xplode2",
+  "picture": "expl-lg01.tga"
+ },
+ {
+  "file": "xg_ionc_xplode3.w3d",
+  "name": "XG_IonC_Xplode3",
+  "picture": "expl-lg01.tga"
+ },
+ {
+  "file": "e_tiberium6.w3d",
+  "name": "e_tiberium6",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "e_tiberium7.w3d",
+  "name": "e_tiberium7",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "ev_com_damage25.w3d",
+  "name": "EV_COM_Damage25",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "ev_com_damage50.w3d",
+  "name": "EV_Com_Damage50",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "ev_com_damage75.w3d",
+  "name": "EV_Com_Damage75",
+  "picture": "e_master01.tga"
+ },
+ {
+  "file": "p_damage75.w3d",
+  "name": "P_Damage75",
+  "picture": "smoke01.tga"
+ }
+]

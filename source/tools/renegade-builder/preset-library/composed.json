@@ -1,0 +1,199 @@
+{
+ "M06:gdi-tower": {
+  "file": "cht_ext_lm004.w3d",
+  "meshes": [
+   "GD_TOWER_EXT",
+   "GD_LOGO",
+   "GD_LADDER"
+  ]
+ },
+ "M01:prison-tower": {
+  "file": "lvl_01_ext011.w3d",
+  "meshes": [
+   "PRSN-GTOWER",
+   "PRSN-GTOWER2"
+  ],
+  "extra": [
+   {
+    "file": "nod_tower001.w3d",
+    "meshes": [
+     "AR5-GTWR-B04",
+     "AR5-GTWR-LADR03",
+     "AR5-GTWR-DESK"
+    ]
+   }
+  ]
+ },
+ "C&C_FIELD:field-bunker": {
+  "file": "mp_field.w3d",
+  "meshes": [
+   "BUNK01"
+  ]
+ },
+ "C&C_MESA:mesa-bunker": {
+  "file": "mp_mesa_lm.w3d",
+  "meshes": [
+   "BUNK01"
+  ]
+ },
+ "C&C_CANYON:canyon-gdibunk": {
+  "file": "mp_canyon.w3d",
+  "meshes": [
+   "GDIBUNKERLIGHT",
+   "GDIBUNKER01"
+  ]
+ },
+ "C&C_CANYON:canyon-nodbunk": {
+  "file": "mp_canyon.w3d",
+  "meshes": [
+   "NODBUNKER"
+  ]
+ },
+ "M03:m03-bunker": {
+  "file": "l03.w3d",
+  "meshes": [
+   "BUNKER01"
+  ]
+ },
+ "M01:big-watchtower": {
+  "file": "lvl_01_ext011.w3d",
+  "meshes": [
+   "AR5-GTWR001",
+   "LOGO01"
+  ]
+ },
+ "M06:bunker-up-tower": {
+  "file": "cht_ext_lm004.w3d",
+  "meshes": [
+   "GD_TOWER_EXT",
+   "GD_LADDER",
+   "GD_LOGO"
+  ],
+  "cutAbove": 5.9,
+  "extra": [
+   {
+    "from": "M03",
+    "file": "l03.w3d",
+    "meshes": [
+     "BUNKER01"
+    ],
+    "on": 4.9,
+    "turn": 0
+   }
+  ]
+ },
+ "M07:town-timber": {
+  "file": "l07.w3d",
+  "meshes": [
+   "HOUSE04"
+  ]
+ },
+ "M07:town-round": {
+  "file": "l07.w3d",
+  "meshes": [
+   "5_VILL_E002"
+  ]
+ },
+ "M07:town-tall": {
+  "file": "l07.w3d",
+  "meshes": [
+   "5_VILL_C010"
+  ]
+ },
+ "M07:town-pair": {
+  "file": "l07.w3d",
+  "meshes": [
+   "5_VILL_C005"
+  ]
+ },
+ "M07:town-gable": {
+  "file": "l07.w3d",
+  "meshes": [
+   "5_VILL_M001"
+  ]
+ },
+ "M07:town-cathedral": {
+  "file": "l07.w3d",
+  "meshes": [
+   "CATH_EXT006",
+   "CATH_EXT000",
+   "CATH_EXT005",
+   "CATH_EXT004",
+   "CATH_EXT007",
+   "CATH_EXT010",
+   "CATH_EXT001",
+   "CATH_EXT011",
+   "CATH_EXT002",
+   "CATH_EXT012",
+   "CATH_EXT009",
+   "CATH_EXT008",
+   "CATH_EXT013",
+   "CATH_EXT003"
+  ]
+ },
+ "M06:combo-tower": {
+  "file": "cht_ext_lm004.w3d",
+  "meshes": [
+   "GD_TOWER_EXT",
+   "GD_LADDER",
+   "GD_LOGO"
+  ],
+  "cutAbove": 5.9,
+  "extra": [
+   {
+    "from": "M03",
+    "file": "l03.w3d",
+    "meshes": [
+     "BUNKER01"
+    ],
+    "on": 4.9,
+    "turn": 0
+   },
+   {
+    "file": "cht_ext_lm004.w3d",
+    "meshes": [
+     "GD_TOWER_EXT"
+    ],
+    "as": "GD_ROOF",
+    "keepAbove": 5.65,
+    "lift": 2.7
+   }
+  ]
+ },
+ "C&C_CANYON:barbwire-block": {
+  "file": "mp_canyon.w3d",
+  "meshes": [
+   "ABATIS1"
+  ]
+ },
+ "C&C_CANYON:barbwire-run": {
+  "file": "mp_canyon.w3d",
+  "meshes": [
+   "NODWALLTOP03"
+  ]
+ },
+ "M13:barbwire-coils": {
+  "file": "l00.w3d",
+  "meshes": [
+   "B_WIRE+"
+  ]
+ },
+ "M13:barbwire-fence": {
+  "file": "l00.w3d",
+  "meshes": [
+   "BARB_BEAMS"
+  ]
+ },
+ "M13:barbwire-xposts": {
+  "file": "l00.w3d",
+  "meshes": [
+   "X_BEAM"
+  ]
+ },
+ "C&C_CITY:streetlamp": {
+  "file": "mp_city.w3d",
+  "meshes": [
+   "LAMP_02"
+  ]
+ }
+}

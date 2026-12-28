@@ -1,0 +1,2 @@
+{"at":"2026-12-28T17:34:11.608Z","run":"bad","ok":false,"code":"INVALID_PROMPT","stage":"input","errors":[]}
+{"at":"2026-12-28T17:34:11.626Z","run":"dry-1798479251625","ok":false,"code":"BUILD_OUTPUT_MISSING","stage":"build","errors":[]}

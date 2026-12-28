@@ -1,0 +1,174 @@
+{
+ "id": "room-cave-lab",
+ "kind": "room",
+ "type": "research",
+ "title": "Cave research lab",
+ "status": "new",
+ "by": "claude (example)",
+ "made": "2026-12-08",
+ "size": [
+  15,
+  7
+ ],
+ "radius": 9,
+ "spec": {
+  "title": "Cave research lab",
+  "type": "research",
+  "size": [
+   15,
+   7
+  ],
+  "units": [
+   {
+    "unit": "monitor-desk",
+    "wall": "left"
+   },
+   {
+    "unit": "tib-samples",
+    "wall": "right"
+   },
+   {
+    "unit": "chart-wall",
+    "wall": "back"
+   },
+   {
+    "unit": "screen-green",
+    "wall": "back"
+   },
+   {
+    "unit": "screen-red",
+    "wall": "back"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "from": "M01",
+   "model": "room-15x7",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "screen-charts",
+   "offset": [
+    -2.55,
+    3.28
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "screen-green",
+   "offset": [
+    0.55,
+    3.28
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "screen-red",
+   "offset": [
+    3.05,
+    3.28
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_officedesk",
+   "offset": [
+    -6.51,
+    2
+   ],
+   "deg": 180,
+   "up": 0
+  },
+  {
+   "model": "dsp_tvmonitor",
+   "offset": [
+    -6.92,
+    1.36
+   ],
+   "deg": 270,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_commonitor2",
+   "offset": [
+    -6.95,
+    2.66
+   ],
+   "deg": 270,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_keyboard",
+   "offset": [
+    -6.2,
+    2.1
+   ],
+   "deg": 270,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_coffeemug",
+   "offset": [
+    -6.18,
+    3.1
+   ],
+   "deg": 0,
+   "up": 1.18
+  },
+  {
+   "model": "dsp_deskchair",
+   "offset": [
+    -5.22,
+    2
+   ],
+   "deg": 180,
+   "up": 0
+  },
+  {
+   "model": "dsp_table",
+   "offset": [
+    6.6,
+    2.1
+   ],
+   "deg": 90,
+   "up": 0
+  },
+  {
+   "model": "dsp_tibencase",
+   "offset": [
+    6.6,
+    2.84
+   ],
+   "deg": 180,
+   "up": 1.09
+  },
+  {
+   "model": "dsp_tibencase",
+   "offset": [
+    6.6,
+    2.09
+   ],
+   "deg": 180,
+   "up": 1.09
+  },
+  {
+   "model": "dsp_tibencase",
+   "offset": [
+    6.6,
+    1.34
+   ],
+   "deg": 180,
+   "up": 1.09
+  }
+ ]
+}

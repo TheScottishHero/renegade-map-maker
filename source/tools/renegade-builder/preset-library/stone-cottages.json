@@ -1,0 +1,5 @@
+{ "id": "stone-cottages", "kind": "buildings", "title": "Cottages in stone, stucco and brick", "radius": 24, "minRadius": 22,
+  "parts": [
+    { "from": "M01", "model": "l01-f_house", "skin": "stone", "offset": [-13, 9], "yaw": 0 },
+    { "from": "M01", "model": "cabin001", "skin": "stucco", "offset": [12, 8], "yaw": 1 },
+    { "from": "M01", "model": "l01-f_house", "skin": "brick", "offset": [0, -13], "yaw": 2 } ] }

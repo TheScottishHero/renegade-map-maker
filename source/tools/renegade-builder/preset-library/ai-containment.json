@@ -1,0 +1,259 @@
+{
+ "id": "ai-containment",
+ "kind": "buildings",
+ "title": "containment camp",
+ "tags": [
+  "set-layout"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    -14
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    -14
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    14
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    14
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-post",
+   "offset": [
+    -10,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-post",
+   "offset": [
+    10,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    5
+   ],
+   "yaw": 1
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_tibvattall",
+   "offset": [
+    -8,
+    10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvattall",
+   "offset": [
+    0,
+    10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvattall",
+   "offset": [
+    8,
+    10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvat",
+   "offset": [
+    -11,
+    -4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvat",
+   "offset": [
+    -11,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvat",
+   "offset": [
+    -11,
+    4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibmachine",
+   "offset": [
+    10,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    7,
+    -9
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    8.3,
+    -9
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    9.6,
+    -9
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    10.9,
+    -9
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    7,
+    -7.4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    8.3,
+    -7.4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    9.6,
+    -7.4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    10.9,
+    -7.4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tib_basin",
+   "offset": [
+    10,
+    6
+   ],
+   "deg": 0
+  }
+ ]
+}

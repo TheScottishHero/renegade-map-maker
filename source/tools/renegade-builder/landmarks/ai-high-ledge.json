@@ -1,0 +1,10 @@
+{
+ "title": "ai high ledge",
+ "kind": "firing ledge",
+ "site": "north of middle",
+ "use": "height and a view over the enemy",
+ "numbers": {
+  "height": 8,
+  "width": 10
+ }
+}

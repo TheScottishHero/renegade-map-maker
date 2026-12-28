@@ -1,0 +1,305 @@
+{
+ "id": "ai-trial-store",
+ "kind": "buildings",
+ "title": "Walled bunker entrance with an underground research lab",
+ "tags": [
+  "underground",
+  "bunker",
+  "lab"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    14
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    14
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -13.4,
+    -17.5
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    13.4,
+    -17.5
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -10
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -10
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -4,
+    -23
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    4,
+    -23
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "underground-lab",
+   "offset": [
+    -11,
+    -4
+   ],
+   "yaw": 0,
+   "below": true
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_tibvattall",
+   "offset": [
+    11,
+    15
+   ],
+   "deg": 0,
+   "up": -8
+  },
+  {
+   "model": "dsp_tibvattall",
+   "offset": [
+    15,
+    15
+   ],
+   "deg": 0,
+   "up": -8
+  },
+  {
+   "model": "dsp_tibvattall",
+   "offset": [
+    19,
+    15
+   ],
+   "deg": 0,
+   "up": -8
+  },
+  {
+   "model": "dsp_tibmachine",
+   "offset": [
+    21,
+    8
+   ],
+   "deg": 0,
+   "up": -8
+  },
+  {
+   "model": "dsp_tibvat",
+   "offset": [
+    21.5,
+    2.5
+   ],
+   "deg": 0,
+   "up": -8
+  },
+  {
+   "model": "dsp_tibvat",
+   "offset": [
+    21.5,
+    13
+   ],
+   "deg": 0,
+   "up": -8
+  },
+  {
+   "model": "dsp_tibgrande",
+   "offset": [
+    14,
+    8
+   ],
+   "deg": 0,
+   "up": -8
+  },
+  {
+   "model": "dsp_tibgrande",
+   "offset": [
+    16.5,
+    8
+   ],
+   "deg": 0,
+   "up": -8
+  },
+  {
+   "model": "dsp_officedesk",
+   "offset": [
+    11,
+    0.20000000000000018
+   ],
+   "deg": 90,
+   "up": -8
+  },
+  {
+   "model": "dsp_commonitor",
+   "offset": [
+    11,
+    0.20000000000000018
+   ],
+   "deg": 90,
+   "up": -6.83
+  },
+  {
+   "model": "dsp_deskchair",
+   "offset": [
+    11,
+    1.9000000000000004
+   ],
+   "deg": 270,
+   "up": -8
+  },
+  {
+   "model": "dsp_officedesk",
+   "offset": [
+    16,
+    0.20000000000000018
+   ],
+   "deg": 90,
+   "up": -8
+  },
+  {
+   "model": "dsp_commonitor",
+   "offset": [
+    16,
+    0.20000000000000018
+   ],
+   "deg": 90,
+   "up": -6.83
+  },
+  {
+   "model": "dsp_deskchair",
+   "offset": [
+    16,
+    1.9000000000000004
+   ],
+   "deg": 270,
+   "up": -8
+  },
+  {
+   "model": "dsp_lockers",
+   "offset": [
+    7.449999999999999,
+    2
+   ],
+   "deg": 90,
+   "up": -8
+  },
+  {
+   "model": "dsp_lockers",
+   "offset": [
+    7.449999999999999,
+    14
+   ],
+   "deg": 90,
+   "up": -8
+  }
+ ]
+}

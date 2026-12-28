@@ -1,0 +1,2400 @@
+{
+ "snow": {
+  "cliff": [
+   {
+    "texture": "l02_mnt02.tga",
+    "m2": 1307192,
+    "maps": [
+     "Glacier_Flying",
+     "M00_Tutorial",
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l02_snow.tga",
+    "m2": 445632,
+    "maps": [
+     "Mesa",
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "0202snowmts.tga",
+    "m2": 78306,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l02_tunwall.tga",
+    "m2": 8631,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "cht_cornsnow2.tga",
+    "m2": 7316,
+    "maps": [
+     "M00_Tutorial",
+     "M06"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l02_snopost.tga",
+    "m2": 1063,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l02_lathe1.tga",
+    "m2": 358,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l02_bckdrop01.tga",
+    "m2": 1,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l02_lathe2.tga",
+    "m2": 0,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": false
+   }
+  ],
+  "wall": [
+   {
+    "texture": "l02_bckdrop02.tga",
+    "m2": 384636,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l02_lathe3.tga",
+    "m2": 579,
+    "maps": [
+     "M02",
+     "M13"
+    ],
+    "in_archive": true
+   }
+  ],
+  "floor": [
+   {
+    "texture": "l02_ice.tga",
+    "m2": 338409,
+    "maps": [
+     "Glacier_Flying",
+     "M02"
+    ],
+    "in_archive": false
+   }
+  ],
+  "road": [
+   {
+    "texture": "l02_road01.tga",
+    "m2": 51893,
+    "maps": [
+     "Mesa",
+     "M00_Tutorial",
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l02_wall01.tga",
+    "m2": 17772,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": false
+   }
+  ],
+  "tunnel": [
+   {
+    "texture": "l02_hauswd02.tga",
+    "m2": 20448,
+    "maps": [
+     "Hourglass",
+     "Mesa",
+     "M02"
+    ],
+    "in_archive": true
+   }
+  ],
+  "bridge": [
+   {
+    "texture": "l02_drtconc.tga",
+    "m2": 4145,
+    "maps": [
+     "Field",
+     "M02"
+    ],
+    "in_archive": true
+   }
+  ],
+  "ground": [
+   {
+    "texture": "cht_cornsnow.tga",
+    "m2": 1710,
+    "maps": [
+     "M06"
+    ],
+    "in_archive": false
+   }
+  ],
+  "foliage": [
+   {
+    "texture": "pine_deadsno.tga",
+    "m2": 663,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "bark_pinesno.tga",
+    "m2": 29,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": true
+   }
+  ]
+ },
+ "general": {
+  "ground": [
+   {
+    "texture": "water_texture.tga",
+    "m2": 1106618,
+    "maps": [
+     "Islands",
+     "M00_Tutorial",
+     "M01",
+     "M03",
+     "M04"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "bump_water.tga",
+    "m2": 839750,
+    "maps": [
+     "M01",
+     "M03",
+     "M04"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "water_reflect.tga",
+    "m2": 839750,
+    "maps": [
+     "M01",
+     "M03",
+     "M04"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "lv8_rock.tga",
+    "m2": 380612,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "jo_ocean02.tga",
+    "m2": 280451,
+    "maps": [
+     "M03"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l01-mtn01.tga",
+    "m2": 219632,
+    "maps": [
+     "M01"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "water_caustic_gridmike.tga",
+    "m2": 119054,
+    "maps": [
+     "Islands"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "wtr1.tga",
+    "m2": 118294,
+    "maps": [
+     "Islands"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l07_dedgrs.tga",
+    "m2": 115920,
+    "maps": [
+     "Canyon",
+     "Complex",
+     "Hourglass",
+     "M00_Tutorial",
+     "M07",
+     "M13"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_gravel.tga",
+    "m2": 43358,
+    "maps": [
+     "Hourglass",
+     "M00_Tutorial",
+     "M01",
+     "M05",
+     "M06",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l01-scree.tga",
+    "m2": 34994,
+    "maps": [
+     "M01"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l11_gravel.tga",
+    "m2": 32664,
+    "maps": [
+     "Field",
+     "Mesa",
+     "M08",
+     "M09",
+     "M11",
+     "M13"
+    ],
+    "in_archive": true
+   }
+  ],
+  "tunnel": [
+   {
+    "texture": "lv8_djam.tga",
+    "m2": 878849,
+    "maps": [
+     "Canyon",
+     "Islands",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_eng-wl.tga",
+    "m2": 7337,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "shp_wall6.tga",
+    "m2": 7213,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_wall.tga",
+    "m2": 6980,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l01-harddirt.tga",
+    "m2": 6189,
+    "maps": [
+     "Canyon",
+     "M01"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ob_wall03.tga",
+    "m2": 5225,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_deck5.tga",
+    "m2": 4997,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l01-metal-dark.tga",
+    "m2": 4680,
+    "maps": [
+     "M01",
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_engflr.tga",
+    "m2": 4246,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "shp_hall2.tga",
+    "m2": 3384,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "ob_wall01.tga",
+    "m2": 3214,
+    "maps": [
+     "Canyon",
+     "M06",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "com-01.tga",
+    "m2": 2773,
+    "maps": [
+     "M01",
+     "M03",
+     "M10"
+    ],
+    "in_archive": true
+   }
+  ],
+  "cliff": [
+   {
+    "texture": "l05_snwmnt01.tga",
+    "m2": 247073,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "cht_mount.tga",
+    "m2": 105483,
+    "maps": [
+     "M06"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "mnt_bckdrp1.tga",
+    "m2": 97012,
+    "maps": [
+     "Field"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l01-cavetx.tga",
+    "m2": 76273,
+    "maps": [
+     "Complex",
+     "Glacier_Flying",
+     "M01"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "cht_snwmts.tga",
+    "m2": 75200,
+    "maps": [
+     "M06"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "0201mountn.tga",
+    "m2": 67091,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l07_stone02.tga",
+    "m2": 21448,
+    "maps": [
+     "M07"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "grn_rck2.tga",
+    "m2": 15754,
+    "maps": [
+     "Islands"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l05_stone05.tga",
+    "m2": 13453,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "mtn.tga",
+    "m2": 13387,
+    "maps": [
+     "Islands"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "grn2.tga",
+    "m2": 13387,
+    "maps": [
+     "Islands"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "shp_contr.tga",
+    "m2": 12940,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": false
+   }
+  ],
+  "building": [
+   {
+    "texture": "snd.tga",
+    "m2": 238706,
+    "maps": [
+     "Islands"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "gd_metl.tga",
+    "m2": 45344,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_shng02.tga",
+    "m2": 23371,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_shng01.tga",
+    "m2": 20187,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_stone01.tga",
+    "m2": 18972,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_wood02.tga",
+    "m2": 18574,
+    "maps": [
+     "M01",
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "19_c130.tga",
+    "m2": 17408,
+    "maps": [
+     "M03",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ob_ribs.tga",
+    "m2": 14662,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l07_stone01.tga",
+    "m2": 13926,
+    "maps": [
+     "M07"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "gd_flor.tga",
+    "m2": 12158,
+    "maps": [
+     "Canyon",
+     "City",
+     "Complex",
+     "Field",
+     "Glacier_Flying",
+     "Hourglass"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l07_stuc01.tga",
+    "m2": 10930,
+    "maps": [
+     "M02",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_stuc01.tga",
+    "m2": 10199,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   }
+  ],
+  "wall": [
+   {
+    "texture": "l11_tmb2.tga",
+    "m2": 147603,
+    "maps": [
+     "Walls",
+     "M08",
+     "M09",
+     "M10",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "lv8_xflr.tga",
+    "m2": 67542,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "lv8_conc.tga",
+    "m2": 27573,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_stone06.tga",
+    "m2": 21328,
+    "maps": [
+     "M01",
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_rckwall.tga",
+    "m2": 12906,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ob_panel01.tga",
+    "m2": 11299,
+    "maps": [
+     "M10",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "lv8_ofce.tga",
+    "m2": 9441,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "cht_ext_plasb.tga",
+    "m2": 7074,
+    "maps": [
+     "M06"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "ob_wall02.tga",
+    "m2": 6641,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "gd_wall.tga",
+    "m2": 4970,
+    "maps": [
+     "M01",
+     "M02",
+     "M03",
+     "M05",
+     "M06",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "20_gdi_concrt01.tga",
+    "m2": 4572,
+    "maps": [
+     "Canyon",
+     "City_Flying",
+     "Walls_Flying"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cht_grystn.tga",
+    "m2": 3789,
+    "maps": [
+     "M06"
+    ],
+    "in_archive": true
+   }
+  ],
+  "water": [
+   {
+    "texture": "l05_creek.tga",
+    "m2": 118227,
+    "maps": [
+     "Field",
+     "M01",
+     "M02",
+     "M05",
+     "M07",
+     "M11"
+    ],
+    "in_archive": true
+   }
+  ],
+  "floor": [
+   {
+    "texture": "lv8_cave.tga",
+    "m2": 81183,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_wood01.tga",
+    "m2": 28615,
+    "maps": [
+     "Field",
+     "M01",
+     "M02",
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_wood03.tga",
+    "m2": 16671,
+    "maps": [
+     "Field",
+     "M02",
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "lv8_dirt2.tga",
+    "m2": 8661,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "lv8_wrng.tga",
+    "m2": 7486,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "17_ramp_floor.tga",
+    "m2": 4442,
+    "maps": [
+     "Complex"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "21_raw_cement.tga",
+    "m2": 3624,
+    "maps": [
+     "Complex"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l11_woodflr.tga",
+    "m2": 1672,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "qht_sheet1.tga",
+    "m2": 255,
+    "maps": [
+     "M03",
+     "M04"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_bthtle02.tga",
+    "m2": 247,
+    "maps": [
+     "M05",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_bplat.tga",
+    "m2": 125,
+    "maps": [
+     "M04",
+     "M06"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "cht_lintel.tga",
+    "m2": 71,
+    "maps": [
+     "M00_Tutorial",
+     "M06"
+    ],
+    "in_archive": true
+   }
+  ],
+  "road": [
+   {
+    "texture": "l05_cbble01.tga",
+    "m2": 43376,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_cbble02.tga",
+    "m2": 42122,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l07_wood01.tga",
+    "m2": 12448,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "flar0003.tga",
+    "m2": 439,
+    "maps": [
+     "M05"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "08spotlite.tga",
+    "m2": 439,
+    "maps": [
+     "M05"
+    ],
+    "in_archive": false
+   }
+  ],
+  "bridge": [
+   {
+    "texture": "ti_mtl1.tga",
+    "m2": 32290,
+    "maps": [
+     "Glacier_Flying",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "lv8_vent01.tga",
+    "m2": 6909,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_floor3.tga",
+    "m2": 3684,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cht_steel_5.tga",
+    "m2": 2447,
+    "maps": [
+     "Volcano",
+     "M06"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_scrn3.tga",
+    "m2": 7,
+    "maps": [
+     "M04",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_scrn2.tga",
+    "m2": 7,
+    "maps": [
+     "M04",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ob_clr_arw.tga",
+    "m2": 1,
+    "maps": [
+     "M00_Tutorial",
+     "M02",
+     "M04"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_scrn4.tga",
+    "m2": 1,
+    "maps": [
+     "M04",
+     "M09"
+    ],
+    "in_archive": true
+   }
+  ],
+  "roof": [
+   {
+    "texture": "gd_top2.tga",
+    "m2": 29955,
+    "maps": [
+     "Canyon",
+     "City",
+     "Complex",
+     "Field",
+     "Glacier_Flying",
+     "Hourglass"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ti_uprclgb_.tga",
+    "m2": 9339,
+    "maps": [
+     "M10",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "razorw.tga",
+    "m2": 3787,
+    "maps": [
+     "Canyon",
+     "City",
+     "Complex",
+     "Field",
+     "Glacier_Flying",
+     "Hourglass"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l01-shingle.tga",
+    "m2": 2286,
+    "maps": [
+     "Glacier_Flying",
+     "M01",
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "tur_01.tga",
+    "m2": 1699,
+    "maps": [
+     "M03"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "cht_steel_1.tga",
+    "m2": 1045,
+    "maps": [
+     "M06",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "dsp_tibstorage.tga",
+    "m2": 898,
+    "maps": [
+     "M04",
+     "M05",
+     "M06",
+     "M07",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_bann02.tga",
+    "m2": 733,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "fwallpnl2.tga",
+    "m2": 612,
+    "maps": [
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_cathceil.tga",
+    "m2": 596,
+    "maps": [
+     "M05",
+     "M07"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_bann01.tga",
+    "m2": 460,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "shp_oven.tga",
+    "m2": 329,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": true
+   }
+  ],
+  "ramp/stairs": [
+   {
+    "texture": "cht_plaster.tga",
+    "m2": 4804,
+    "maps": [
+     "M06"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cht_limestn.tga",
+    "m2": 3022,
+    "maps": [
+     "M06"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ug_nod.tga",
+    "m2": 1636,
+    "maps": [
+     "Complex"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "ug_gdi.tga",
+    "m2": 918,
+    "maps": [
+     "Complex"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cht_lstair.tga",
+    "m2": 686,
+    "maps": [
+     "M06",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "20_gdi_runway1.tga",
+    "m2": 579,
+    "maps": [
+     "Canyon"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l01-cement.tga",
+    "m2": 512,
+    "maps": [
+     "M01",
+     "M02"
+    ],
+    "in_archive": true
+   }
+  ],
+  "foliage": [
+   {
+    "texture": "pine_green.tga",
+    "m2": 1199,
+    "maps": [
+     "M01"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "bark_pine.tga",
+    "m2": 359,
+    "maps": [
+     "M01",
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "deadtree.tga",
+    "m2": 162,
+    "maps": [
+     "Canyon"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "deadtree1.tga",
+    "m2": 132,
+    "maps": [
+     "Canyon",
+     "M13"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "bush4a.tga",
+    "m2": 46,
+    "maps": [
+     "Canyon"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "bush4b.tga",
+    "m2": 26,
+    "maps": [
+     "Canyon"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "bush1.tga",
+    "m2": 15,
+    "maps": [
+     "Canyon"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "bush2.tga",
+    "m2": 14,
+    "maps": [
+     "Canyon"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "bush3.tga",
+    "m2": 8,
+    "maps": [
+     "Canyon"
+    ],
+    "in_archive": false
+   }
+  ]
+ },
+ "green": {
+  "floor": [
+   {
+    "texture": "l03_bchsnd.tga",
+    "m2": 527653,
+    "maps": [
+     "M01",
+     "M03"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l03_cann01.tga",
+    "m2": 38,
+    "maps": [
+     "M03"
+    ],
+    "in_archive": false
+   }
+  ],
+  "road": [
+   {
+    "texture": "l03_wetdrt.tga",
+    "m2": 208066,
+    "maps": [
+     "Field",
+     "Glacier_Flying",
+     "Hourglass",
+     "Volcano",
+     "M00_Tutorial",
+     "M02"
+    ],
+    "in_archive": true
+   }
+  ],
+  "cliff": [
+   {
+    "texture": "l03_lvrock.tga",
+    "m2": 168627,
+    "maps": [
+     "Field",
+     "Islands",
+     "M02",
+     "M03"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l03_bushes.tga",
+    "m2": 99501,
+    "maps": [
+     "Field",
+     "Islands",
+     "M00_Tutorial",
+     "M03"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l03_mossrock.tga",
+    "m2": 45007,
+    "maps": [
+     "Field"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l03_lvtree.tga",
+    "m2": 11908,
+    "maps": [
+     "Islands",
+     "M03"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l03_rock01.tga",
+    "m2": 10849,
+    "maps": [
+     "M03"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l03_lav001.tga",
+    "m2": 6105,
+    "maps": [
+     "Volcano",
+     "M03"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l03_bshrck01.tga",
+    "m2": 3684,
+    "maps": [
+     "M03"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l03_tibcrys.tga",
+    "m2": 413,
+    "maps": [
+     "Canyon",
+     "City",
+     "Complex",
+     "Field",
+     "Glacier_Flying",
+     "Hourglass"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "desergrass1.tga",
+    "m2": 321,
+    "maps": [
+     "Canyon",
+     "M13"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l03_nodlgo.tga",
+    "m2": 93,
+    "maps": [
+     "M02",
+     "M03"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "desergrass2.tga",
+    "m2": 22,
+    "maps": [
+     "Canyon"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l03_cann03.tga",
+    "m2": 8,
+    "maps": [
+     "M03"
+    ],
+    "in_archive": false
+   }
+  ],
+  "ground": [
+   {
+    "texture": "l03_tibgrnd.tga",
+    "m2": 53370,
+    "maps": [
+     "Canyon",
+     "City",
+     "Complex",
+     "Field",
+     "Glacier_Flying",
+     "Hourglass"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l05_grass.tga",
+    "m2": 37141,
+    "maps": [
+     "M01",
+     "M05"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l03_ocean.tga",
+    "m2": 15119,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l03_wtrfall.tga",
+    "m2": 4496,
+    "maps": [
+     "Field",
+     "Hourglass",
+     "M02",
+     "M03"
+    ],
+    "in_archive": true
+   }
+  ],
+  "tunnel": [
+   {
+    "texture": "l03_rock02.tga",
+    "m2": 9431,
+    "maps": [
+     "Hourglass",
+     "M01",
+     "M02",
+     "M03"
+    ],
+    "in_archive": true
+   }
+  ],
+  "wall": [
+   {
+    "texture": "l03_cann02.tga",
+    "m2": 8838,
+    "maps": [
+     "Canyon",
+     "City",
+     "Glacier_Flying",
+     "Islands",
+     "Mesa",
+     "Volcano"
+    ],
+    "in_archive": true
+   }
+  ],
+  "bridge": [
+   {
+    "texture": "l03_wood01.tga",
+    "m2": 1538,
+    "maps": [
+     "M00_Tutorial",
+     "M01",
+     "M03"
+    ],
+    "in_archive": true
+   }
+  ],
+  "foliage": [
+   {
+    "texture": "l03_shrub.tga",
+    "m2": 262,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": false
+   }
+  ]
+ },
+ "desert": {
+  "ground": [
+   {
+    "texture": "l10_cliff1.tga",
+    "m2": 504570,
+    "maps": [
+     "Canyon",
+     "Mesa",
+     "Walls",
+     "Walls_Flying",
+     "M10",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l10_sandsmth.tga",
+    "m2": 214409,
+    "maps": [
+     "Canyon",
+     "Walls",
+     "M08",
+     "M09",
+     "M10",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l10_sandruff.tga",
+    "m2": 175353,
+    "maps": [
+     "Canyon",
+     "Complex",
+     "Walls",
+     "M08",
+     "M09",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l10_alienext.tga",
+    "m2": 9620,
+    "maps": [
+     "M10"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l10_alienflr.tga",
+    "m2": 7226,
+    "maps": [
+     "M10"
+    ],
+    "in_archive": false
+   }
+  ],
+  "cliff": [
+   {
+    "texture": "cc_mnt1.tga",
+    "m2": 290812,
+    "maps": [
+     "Complex",
+     "Hourglass",
+     "Volcano"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l10_botcliff.tga",
+    "m2": 134478,
+    "maps": [
+     "Canyon",
+     "Glacier_Flying",
+     "Mesa",
+     "Walls",
+     "M10",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "l10_alienblu.tga",
+    "m2": 749,
+    "maps": [
+     "M10"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "l10_tmplfrnt.tga",
+    "m2": 254,
+    "maps": [
+     "M10"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cactus.tga",
+    "m2": 97,
+    "maps": [
+     "Canyon",
+     "M13"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "cactusd.tga",
+    "m2": 11,
+    "maps": [
+     "Canyon"
+    ],
+    "in_archive": false
+   }
+  ],
+  "wall": [
+   {
+    "texture": "l10_wall1.tga",
+    "m2": 57380,
+    "maps": [
+     "Walls",
+     "Walls_Flying",
+     "M08",
+     "M09",
+     "M10",
+     "M11"
+    ],
+    "in_archive": true
+   }
+  ],
+  "road": [
+   {
+    "texture": "lv8_sand3.tga",
+    "m2": 9109,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   }
+  ],
+  "tunnel": [
+   {
+    "texture": "l10_alienmtl.tga",
+    "m2": 8431,
+    "maps": [
+     "Islands",
+     "M10"
+    ],
+    "in_archive": true
+   }
+  ],
+  "ramp/stairs": [
+   {
+    "texture": "l10_alienwal.tga",
+    "m2": 3658,
+    "maps": [
+     "M10"
+    ],
+    "in_archive": false
+   }
+  ]
+ },
+ "city": {
+  "road": [
+   {
+    "texture": "cc_conc2.tga",
+    "m2": 150980,
+    "maps": [
+     "City",
+     "City_Flying"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cc_road2.tga",
+    "m2": 122583,
+    "maps": [
+     "City",
+     "City_Flying"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cc_conc1.tga",
+    "m2": 20348,
+    "maps": [
+     "City"
+    ],
+    "in_archive": false
+   }
+  ],
+  "cliff": [
+   {
+    "texture": "cc_bldg4.tga",
+    "m2": 94651,
+    "maps": [
+     "City"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cc_bldg3.tga",
+    "m2": 43685,
+    "maps": [
+     "City"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cc_lavarck.tga",
+    "m2": 30971,
+    "maps": [
+     "Volcano"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "cc_conc4.tga",
+    "m2": 30354,
+    "maps": [
+     "City"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cc_bldg1.tga",
+    "m2": 29705,
+    "maps": [
+     "City",
+     "City_Flying"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cc_rdsign.tga",
+    "m2": 942,
+    "maps": [
+     "City"
+    ],
+    "in_archive": false
+   }
+  ],
+  "ground": [
+   {
+    "texture": "cc_grass1.tga",
+    "m2": 78804,
+    "maps": [
+     "City",
+     "Volcano"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "cht_road.tga",
+    "m2": 3704,
+    "maps": [
+     "M06"
+    ],
+    "in_archive": false
+   }
+  ],
+  "building": [
+   {
+    "texture": "cc_road3.tga",
+    "m2": 43725,
+    "maps": [
+     "City",
+     "Walls"
+    ],
+    "in_archive": true
+   }
+  ],
+  "ramp/stairs": [
+   {
+    "texture": "cc_conc3.tga",
+    "m2": 13295,
+    "maps": [
+     "City",
+     "City_Flying"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "cc_bldg2.tga",
+    "m2": 5706,
+    "maps": [
+     "City",
+     "City_Flying"
+    ],
+    "in_archive": false
+   }
+  ]
+ },
+ "base": {
+  "building": [
+   {
+    "texture": "ref_cemnt.tga",
+    "m2": 127687,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ref_side.tga",
+    "m2": 42099,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "gdi_cmnt.tga",
+    "m2": 24730,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ref_corg.tga",
+    "m2": 23817,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "pwr_red.tga",
+    "m2": 23130,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ref_shaft.tga",
+    "m2": 22137,
+    "maps": [
+     "M00_Tutorial",
+     "M02",
+     "M03",
+     "M08",
+     "M09",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "pwr_mtl_beam01.tga",
+    "m2": 21636,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hpad_bolt.tga",
+    "m2": 19046,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "gdi_con.tga",
+    "m2": 13189,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "pwr_base.tga",
+    "m2": 13182,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ref_reflect2.tga",
+    "m2": 12098,
+    "maps": [
+     "Canyon",
+     "City",
+     "Complex",
+     "Field",
+     "Glacier_Flying",
+     "Hourglass"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "stp_arrow.tga",
+    "m2": 11636,
+    "maps": [
+     "Canyon",
+     "City",
+     "Complex",
+     "Field",
+     "Glacier_Flying",
+     "Hourglass"
+    ],
+    "in_archive": true
+   }
+  ],
+  "wall": [
+   {
+    "texture": "hpad_floor1.tga",
+    "m2": 122200,
+    "maps": [
+     "Canyon",
+     "City",
+     "Glacier_Flying",
+     "Volcano",
+     "Walls",
+     "Walls_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "gdi_wall.tga",
+    "m2": 3781,
+    "maps": [
+     "Canyon",
+     "Glacier_Flying",
+     "M00_Tutorial",
+     "M01"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hnd_wall01.tga",
+    "m2": 1479,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "pwr_vent.tga",
+    "m2": 714,
+    "maps": [
+     "M01",
+     "M02",
+     "M03",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hnd_txt.tga",
+    "m2": 237,
+    "maps": [
+     "M10"
+    ],
+    "in_archive": true
+   }
+  ],
+  "ground": [
+   {
+    "texture": "stp_tarmak.tga",
+    "m2": 39709,
+    "maps": [
+     "Canyon",
+     "City",
+     "Complex",
+     "Field",
+     "Glacier_Flying",
+     "Hourglass"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "atr_metal02.tga",
+    "m2": 29935,
+    "maps": [
+     "Canyon",
+     "City",
+     "City_Flying",
+     "Complex",
+     "Field",
+     "Glacier_Flying"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hnd_cryo.tga",
+    "m2": 6546,
+    "maps": [
+     "M08",
+     "M09",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "com_tile01.tga",
+    "m2": 2434,
+    "maps": [
+     "M04",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "atr_ceiling.tga",
+    "m2": 1194,
+    "maps": [
+     "M04"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hnd_tile002.tga",
+    "m2": 652,
+    "maps": [
+     "M04",
+     "M05",
+     "M06",
+     "M08",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hnd_heli.tga",
+    "m2": 252,
+    "maps": [
+     "M02",
+     "M06",
+     "M08",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "con_roll.tga",
+    "m2": 70,
+    "maps": [
+     "M10"
+    ],
+    "in_archive": false
+   }
+  ],
+  "tunnel": [
+   {
+    "texture": "ref_ramp.tga",
+    "m2": 23802,
+    "maps": [
+     "Islands",
+     "M00_Tutorial",
+     "M06",
+     "M08",
+     "M09",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "atr_wall.tga",
+    "m2": 11887,
+    "maps": [
+     "M02",
+     "M06",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "com_pipeing.tga",
+    "m2": 8782,
+    "maps": [
+     "Canyon",
+     "M00_Tutorial",
+     "M02",
+     "M03",
+     "M04",
+     "M08"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hnd_cable.tga",
+    "m2": 6340,
+    "maps": [
+     "M01",
+     "M02",
+     "M08",
+     "M09",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hnd_ceiling.tga",
+    "m2": 4644,
+    "maps": [
+     "M00_Tutorial",
+     "M08",
+     "M10",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ref_wall.tga",
+    "m2": 4121,
+    "maps": [
+     "Canyon",
+     "M02",
+     "M04",
+     "M08",
+     "M09",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ref_concrt.tga",
+    "m2": 3880,
+    "maps": [
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hnd_wall02.tga",
+    "m2": 2876,
+    "maps": [
+     "M08",
+     "M09",
+     "M11"
+    ],
+    "in_archive": true
+   }
+  ],
+  "floor": [
+   {
+    "texture": "ref_grate.tga",
+    "m2": 18259,
+    "maps": [
+     "City",
+     "M00_Tutorial",
+     "M02",
+     "M04",
+     "M10",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ref_floor.tga",
+    "m2": 937,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": true
+   }
+  ],
+  "cliff": [
+   {
+    "texture": "nod_mnt05.tga",
+    "m2": 15313,
+    "maps": [
+     "Islands"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "ref_stone.tga",
+    "m2": 2254,
+    "maps": [
+     "M10"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "hnd_mat.tga",
+    "m2": 630,
+    "maps": [
+     "M00_Tutorial",
+     "M02",
+     "M04",
+     "M08",
+     "M09",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "atr_locker.tga",
+    "m2": 415,
+    "maps": [
+     "M04",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "atr_flar0001.tga",
+    "m2": 379,
+    "maps": [
+     "M00_Tutorial",
+     "M02",
+     "M05",
+     "M06",
+     "M07",
+     "M08"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "nod_tridoor1.tga",
+    "m2": 206,
+    "maps": [
+     "M00_Tutorial",
+     "M01",
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "stp_arrow2.tga",
+    "m2": 121,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "hnd_un.tga",
+    "m2": 51,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "hnd_pe.tga",
+    "m2": 47,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": false
+   },
+   {
+    "texture": "ref_dust.tga",
+    "m2": 34,
+    "maps": [
+     "M04",
+     "M06"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "com_static01.tga",
+    "m2": 33,
+    "maps": [
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ref_bul_glass.tga",
+    "m2": 29,
+    "maps": [
+     "M11"
+    ],
+    "in_archive": true
+   }
+  ],
+  "roof": [
+   {
+    "texture": "hnd_cmnt.tga",
+    "m2": 8852,
+    "maps": [
+     "M00_Tutorial",
+     "M02",
+     "M06",
+     "M10"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "nod_dr.tga",
+    "m2": 2689,
+    "maps": [
+     "M02",
+     "M04",
+     "M06",
+     "M08",
+     "M09"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "ref_barrel.tga",
+    "m2": 1595,
+    "maps": [
+     "Canyon",
+     "City",
+     "Glacier_Flying",
+     "M02"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "hnd_pad.tga",
+    "m2": 61,
+    "maps": [
+     "M04",
+     "M06",
+     "M11"
+    ],
+    "in_archive": true
+   }
+  ],
+  "bridge": [
+   {
+    "texture": "atr_scem01.tga",
+    "m2": 2906,
+    "maps": [
+     "M04",
+     "M08",
+     "M09",
+     "M11"
+    ],
+    "in_archive": true
+   },
+   {
+    "texture": "atr_scrnwrds-b.tga",
+    "m2": 50,
+    "maps": [
+     "M00_Tutorial",
+     "M04",
+     "M06",
+     "M08",
+     "M09",
+     "M11"
+    ],
+    "in_archive": true
+   }
+  ]
+ }
+}

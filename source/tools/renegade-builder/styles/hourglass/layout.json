@@ -1,0 +1,301 @@
+{
+ "map": "hourglass",
+ "ground": "mp_hrglas.w3d",
+ "kinds": {
+  "735HJJ": {
+   "count": 1,
+   "wide": 71.2,
+   "deep": 69.6,
+   "high": 29.1,
+   "apart": null
+  },
+  "POO": {
+   "count": 16,
+   "wide": 116,
+   "deep": 81,
+   "high": 35.5,
+   "apart": 71.7
+  },
+  "GRND_V": {
+   "count": 1,
+   "wide": 142.4,
+   "deep": 108.2,
+   "high": 0.1,
+   "apart": null
+  },
+  "MNAGD#LOGO": {
+   "count": 1,
+   "wide": 7,
+   "deep": 2.4,
+   "high": 2.3,
+   "apart": null
+  },
+  "SML_ROCK": {
+   "count": 16,
+   "wide": 3.4,
+   "deep": 3.1,
+   "high": 2.1,
+   "apart": 12.8
+  },
+  "EXIT": {
+   "count": 2,
+   "wide": 15,
+   "deep": 7,
+   "high": 6.7,
+   "apart": 134.7
+  },
+  "MED_ROCK": {
+   "count": 6,
+   "wide": 5.7,
+   "deep": 5,
+   "high": 4.2,
+   "apart": 49
+  },
+  "436G": {
+   "count": 1,
+   "wide": 123.7,
+   "deep": 88,
+   "high": 38.9,
+   "apart": null
+  },
+  "INNERHALL": {
+   "count": 4,
+   "wide": 68.8,
+   "deep": 12.6,
+   "high": 12.1,
+   "apart": 71.8
+  },
+  "BEAM": {
+   "count": 7,
+   "wide": 35.3,
+   "deep": 0.5,
+   "high": 0.5,
+   "apart": 7.3
+  },
+  "TIBER": {
+   "count": 1,
+   "wide": 116.6,
+   "deep": 41.4,
+   "high": 23.7,
+   "apart": null
+  },
+  "TIBERBLND": {
+   "count": 2,
+   "wide": 122.7,
+   "deep": 45.6,
+   "high": 25.9,
+   "apart": 0.3
+  },
+  "INNERROOM\\": {
+   "count": 1,
+   "wide": 51.2,
+   "deep": 34.8,
+   "high": 10.5,
+   "apart": null
+  },
+  "INNERBLND": {
+   "count": 1,
+   "wide": 51.2,
+   "deep": 34.8,
+   "high": 0.2,
+   "apart": null
+  },
+  "LRG_ROCK": {
+   "count": 6,
+   "wide": 9.3,
+   "deep": 8.8,
+   "high": 7.6,
+   "apart": 31.5
+  },
+  "FALLS": {
+   "count": 2,
+   "wide": 54.7,
+   "deep": 20.6,
+   "high": 68.4,
+   "apart": 137.2
+  },
+  "": {
+   "count": 4,
+   "wide": 134.2,
+   "deep": 28.3,
+   "high": 32.1,
+   "apart": 140.9
+  },
+  "ENTER": {
+   "count": 2,
+   "wide": 5.8,
+   "deep": 1.1,
+   "high": 5.9,
+   "apart": 173.4
+  },
+  "37HDS": {
+   "count": 1,
+   "wide": 107.4,
+   "deep": 90.6,
+   "high": 33.4,
+   "apart": null
+  },
+  "72GS": {
+   "count": 1,
+   "wide": 64.6,
+   "deep": 60.8,
+   "high": 49.4,
+   "apart": null
+  },
+  "GRND": {
+   "count": 1,
+   "wide": 81.7,
+   "deep": 21,
+   "high": 0,
+   "apart": null
+  },
+  "FALL": {
+   "count": 1,
+   "wide": 49.7,
+   "deep": 35.9,
+   "high": 41.3,
+   "apart": null
+  },
+  "SIDERUN": {
+   "count": 2,
+   "wide": 190,
+   "deep": 79.9,
+   "high": 6.4,
+   "apart": 164.7
+  },
+  "FG": {
+   "count": 1,
+   "wide": 56.7,
+   "deep": 5,
+   "high": 7.1,
+   "apart": null
+  },
+  "TII": {
+   "count": 1,
+   "wide": 64.6,
+   "deep": 61.5,
+   "high": 57.4,
+   "apart": null
+  },
+  "WERW": {
+   "count": 1,
+   "wide": 97.3,
+   "deep": 85.5,
+   "high": 38.9,
+   "apart": null
+  },
+  "FRNTBLCK": {
+   "count": 2,
+   "wide": 31.1,
+   "deep": 12.4,
+   "high": 2,
+   "apart": 74.4
+  },
+  "94HAW": {
+   "count": 1,
+   "wide": 83.2,
+   "deep": 43.2,
+   "high": 16.6,
+   "apart": null
+  },
+  "TW": {
+   "count": 1,
+   "wide": 81.9,
+   "deep": 73.4,
+   "high": 29.1,
+   "apart": null
+  },
+  "JDDE": {
+   "count": 1,
+   "wide": 88.8,
+   "deep": 73.4,
+   "high": 29.1,
+   "apart": null
+  },
+  "BLNDY": {
+   "count": 1,
+   "wide": 148.1,
+   "deep": 142,
+   "high": 1.3,
+   "apart": null
+  },
+  "42560UG": {
+   "count": 1,
+   "wide": 95.3,
+   "deep": 90,
+   "high": 33.1,
+   "apart": null
+  },
+  "IJ52O": {
+   "count": 1,
+   "wide": 56.7,
+   "deep": 5,
+   "high": 7.1,
+   "apart": null
+  },
+  "SIDES": {
+   "count": 1,
+   "wide": 460.8,
+   "deep": 146,
+   "high": 38.9,
+   "apart": null
+  },
+  "345GAS": {
+   "count": 1,
+   "wide": 49.2,
+   "deep": 35.2,
+   "high": 41.3,
+   "apart": null
+  },
+  "YO": {
+   "count": 1,
+   "wide": 70.3,
+   "deep": 56.5,
+   "high": 43.9,
+   "apart": null
+  },
+  "JHTJEH": {
+   "count": 1,
+   "wide": 101.5,
+   "deep": 87.3,
+   "high": 33,
+   "apart": null
+  },
+  "FOOTBLCK": {
+   "count": 2,
+   "wide": 31.1,
+   "deep": 12.4,
+   "high": 2,
+   "apart": 74.8
+  },
+  "6LSNW": {
+   "count": 1,
+   "wide": 79.3,
+   "deep": 32.4,
+   "high": 29.1,
+   "apart": null
+  },
+  "46HJJK": {
+   "count": 1,
+   "wide": 88,
+   "deep": 71.2,
+   "high": 29.1,
+   "apart": null
+  },
+  "64GBS": {
+   "count": 1,
+   "wide": 79.3,
+   "deep": 29.9,
+   "high": 29.1,
+   "apart": null
+  },
+  "GNNNM": {
+   "count": 1,
+   "wide": 107.3,
+   "deep": 87.3,
+   "high": 33.1,
+   "apart": null
+  }
+ },
+ "buildings": null
+}

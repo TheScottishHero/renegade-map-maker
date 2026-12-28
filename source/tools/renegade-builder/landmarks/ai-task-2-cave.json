@@ -1,0 +1,11 @@
+{
+ "title": "ai-task-2 cave",
+ "kind": "open cave",
+ "site": "south",
+ "use": "a cave with a concrete mouth and a guarded wall and gate across the cave, barbed wire and sandbags",
+ "numbers": {},
+ "front": "checkpoint-tunnel",
+ "byTask": "ai-task-2",
+ "inside": "ai-cave-cave-checkpoint",
+ "dress": "mine"
+}

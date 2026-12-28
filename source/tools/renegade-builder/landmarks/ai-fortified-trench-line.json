@@ -1,0 +1,11 @@
+{
+ "title": "ai fortified trench line",
+ "kind": "shape ai-fortified-trench-line",
+ "site": "north",
+ "use": "infantry fight along trench and elevated walkway",
+ "numbers": {},
+ "idea": true,
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new"
+}

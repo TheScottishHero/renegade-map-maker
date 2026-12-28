@@ -1,0 +1,432 @@
+{
+ "id": "ai-new-motor",
+ "kind": "buildings",
+ "title": "army motor depot base",
+ "tags": [
+  "invented"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "spec": {
+  "title": "army motor depot base",
+  "edge": "walls",
+  "back": [
+   "crates",
+   "pallets",
+   "container"
+  ],
+  "left": [
+   "water tower"
+  ],
+  "right": [
+   "tyres"
+  ],
+  "entrance": [
+   "generator",
+   "roadblock"
+  ],
+  "corners": [
+   "tower"
+  ]
+ },
+ "score": 10,
+ "left_out": [],
+ "parts": [
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    14
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    14
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -13.4,
+    -17.5
+   ],
+   "yaw": 3
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -10.84,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9.44,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -8.04,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -9.44,
+    15.24
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -5.24,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -2.84,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -0.44,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    6.6,
+    14.16
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -13.94,
+    -7.85
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -13.94,
+    -6.45
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -13.94,
+    -5.05
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -15.24,
+    -6.45
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_tower2",
+   "offset": [
+    -13.94,
+    -1.37
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -14.44,
+    2.68
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -14.44,
+    5.08
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -14.44,
+    7.48
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    13.94,
+    -5.87
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    13.94,
+    -7.27
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    13.94,
+    -8.67
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    15.24,
+    -7.27
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_harvytire",
+   "offset": [
+    14.26,
+    1.9
+   ],
+   "deg": 310
+  },
+  {
+   "model": "dsp_harvytire",
+   "offset": [
+    14.46,
+    -1
+   ],
+   "deg": 285
+  },
+  {
+   "model": "dsp_lgtoolbox",
+   "offset": [
+    14.26,
+    -3.4
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    8.81
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    7.51
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    6.21
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    4.91
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    8.81
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    7.51
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    6.21
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    4.91
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_genrtr",
+   "offset": [
+    -6.82,
+    -13.05
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum03",
+   "offset": [
+    -5.32,
+    -13.05
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_co2tank",
+   "offset": [
+    -4.22,
+    -13.05
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_concretwal",
+   "offset": [
+    6.06,
+    -13
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_concretwal",
+   "offset": [
+    8.86,
+    -13
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    4.26,
+    -13
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    10.66,
+    -13
+   ],
+   "deg": 0
+  }
+ ]
+}

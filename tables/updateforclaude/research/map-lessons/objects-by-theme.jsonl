@@ -1,0 +1,210 @@
+{"model":"dsp_pedistal","kind":"other clutter","stock":true,"placed":50,"themes":{"desert":4,"rock":5,"green":5,"city":3,"unknown":5,"snow":2,"volcanic":1},"maps":25,"usedByUs":false}
+{"model":"dsp_rock2","kind":"rock","stock":true,"placed":24,"themes":{"desert":2,"rock":3,"snow":1,"unknown":1,"city":1},"maps":8,"usedByUs":true}
+{"model":"dsp_tibtree2","kind":"tree","stock":true,"placed":16,"themes":{"unknown":1,"desert":3,"green":3,"snow":1},"maps":8,"usedByUs":false}
+{"model":"dsp_nodcapped","kind":"other clutter","stock":true,"placed":8,"themes":{"unknown":1,"desert":4,"snow":2,"green":1},"maps":8,"usedByUs":false}
+{"model":"dsp_gdicapped","kind":"other clutter","stock":true,"placed":8,"themes":{"unknown":1,"desert":4,"snow":2,"green":1},"maps":8,"usedByUs":false}
+{"model":"dsp_gtcrys","kind":"crystal","stock":false,"placed":305,"themes":{"desert":2,"snow":1,"green":2},"maps":5,"usedByUs":false}
+{"model":"dsp_compressor","kind":"other clutter","stock":true,"placed":7,"themes":{"green":2,"city":2,"snow":1},"maps":5,"usedByUs":false}
+{"model":"dsp_exting2","kind":"other clutter","stock":true,"placed":28,"themes":{"green":1,"city":2,"snow":1},"maps":4,"usedByUs":false}
+{"model":"dsp_firelog","kind":"other clutter","stock":true,"placed":22,"themes":{"unknown":1,"green":1,"snow":1,"desert":1},"maps":4,"usedByUs":true}
+{"model":"pine_sno","kind":"tree","stock":true,"placed":19,"themes":{"snow":2,"unknown":2},"maps":4,"usedByUs":true}
+{"model":"dsp_fusebox","kind":"other clutter","stock":true,"placed":18,"themes":{"rock":2,"snow":1,"city":1},"maps":4,"usedByUs":false}
+{"model":"dsp_rock1","kind":"rock","stock":true,"placed":13,"themes":{"desert":1,"unknown":1,"rock":1,"city":1},"maps":4,"usedByUs":true}
+{"model":"dsp_mrcrate","kind":"barrels, crates, containers","stock":true,"placed":13,"themes":{"green":3,"city":1},"maps":4,"usedByUs":false}
+{"model":"dsp_o2tank","kind":"barrels, crates, containers","stock":true,"placed":10,"themes":{"rock":2,"snow":1,"city":1},"maps":4,"usedByUs":false}
+{"model":"dsp_lrcrate","kind":"barrels, crates, containers","stock":true,"placed":10,"themes":{"green":2,"city":1,"desert":1},"maps":4,"usedByUs":false}
+{"model":"dsp_metdrum03","kind":"other clutter","stock":true,"placed":9,"themes":{"desert":1,"city":2,"snow":1},"maps":4,"usedByUs":false}
+{"model":"dsp_plate","kind":"other clutter","stock":true,"placed":8,"themes":{"green":1,"city":1,"desert":1,"snow":1},"maps":4,"usedByUs":false}
+{"model":"dsp_keyboard","kind":"other clutter","stock":true,"placed":8,"themes":{"city":2,"desert":1,"snow":1},"maps":4,"usedByUs":false}
+{"model":"dsp_commonitor2","kind":"other clutter","stock":true,"placed":8,"themes":{"city":2,"desert":1,"snow":1},"maps":4,"usedByUs":false}
+{"model":"vdx_nod_ltank","kind":"wreck or vehicle","stock":true,"placed":8,"themes":{"green":2,"snow":1,"desert":1},"maps":4,"usedByUs":true}
+{"model":"dsp_metdrum02","kind":"other clutter","stock":true,"placed":5,"themes":{"desert":1,"city":2,"snow":1},"maps":4,"usedByUs":false}
+{"model":"dsp_metdrum07","kind":"other clutter","stock":true,"placed":5,"themes":{"desert":1,"green":1,"city":1,"snow":1},"maps":4,"usedByUs":false}
+{"model":"vdx_nod_buggy","kind":"wreck or vehicle","stock":true,"placed":5,"themes":{"green":2,"snow":1,"desert":1},"maps":4,"usedByUs":true}
+{"model":"dsp_tibspill","kind":"other clutter","stock":true,"placed":4,"themes":{"rock":2,"snow":2},"maps":4,"usedByUs":false}
+{"model":"dsp_lrghalogram","kind":"other clutter","stock":true,"placed":4,"themes":{"green":1,"city":1,"snow":1,"desert":1},"maps":4,"usedByUs":false}
+{"model":"dsp_tubemixer2","kind":"other clutter","stock":true,"placed":4,"themes":{"city":2,"desert":2},"maps":4,"usedByUs":false}
+{"model":"dsp_wall","kind":"barrier or wall","stock":true,"placed":24,"themes":{"green":2,"volcanic":1},"maps":3,"usedByUs":false}
+{"model":"o_barrl_toxic","kind":"barrels, crates, containers","stock":false,"placed":18,"themes":{"rock":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_ramp","kind":"other clutter","stock":true,"placed":18,"themes":{"green":2,"volcanic":1},"maps":3,"usedByUs":false}
+{"model":"dsp_toilet_prc","kind":"other clutter","stock":true,"placed":18,"themes":{"green":1,"snow":1,"desert":1},"maps":3,"usedByUs":false}
+{"model":"dsp_gdidummy","kind":"other clutter","stock":true,"placed":11,"themes":{"green":1,"city":1,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_big_ac","kind":"other clutter","stock":true,"placed":11,"themes":{"city":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"o_barrl_bio","kind":"barrels, crates, containers","stock":false,"placed":9,"themes":{"rock":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_noddummy","kind":"other clutter","stock":true,"placed":8,"themes":{"green":2,"city":1},"maps":3,"usedByUs":false}
+{"model":"vdx_nod_truck","kind":"wreck or vehicle","stock":true,"placed":8,"themes":{"green":2,"snow":1},"maps":3,"usedByUs":true}
+{"model":"dsp_coffeemug","kind":"other clutter","stock":true,"placed":7,"themes":{"green":1,"city":1,"desert":1},"maps":3,"usedByUs":false}
+{"model":"dsp_big_pipes","kind":"other clutter","stock":true,"placed":7,"themes":{"city":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_metdrum08","kind":"other clutter","stock":true,"placed":6,"themes":{"desert":1,"city":1,"snow":1},"maps":3,"usedByUs":false}
+{"model":"o_barrl_ful_sid","kind":"barrels, crates, containers","stock":false,"placed":6,"themes":{"rock":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"o_barrl_tox_sid","kind":"barrels, crates, containers","stock":false,"placed":6,"themes":{"rock":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_sodamachin2","kind":"other clutter","stock":true,"placed":6,"themes":{"city":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_f-tank","kind":"barrels, crates, containers","stock":true,"placed":6,"themes":{"city":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_videocam","kind":"other clutter","stock":true,"placed":6,"themes":{"desert":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_potplant1","kind":"other clutter","stock":true,"placed":5,"themes":{"city":1,"desert":1,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_officelamp","kind":"other clutter","stock":true,"placed":4,"themes":{"green":1,"desert":1,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_beakerred","kind":"other clutter","stock":true,"placed":4,"themes":{"city":2,"desert":1},"maps":3,"usedByUs":false}
+{"model":"dsp_nodposter3","kind":"other clutter","stock":true,"placed":4,"themes":{"city":2,"desert":1},"maps":3,"usedByUs":false}
+{"model":"dsp_tvmonitor","kind":"other clutter","stock":true,"placed":4,"themes":{"city":2,"desert":1},"maps":3,"usedByUs":false}
+{"model":"dsp_workstate","kind":"other clutter","stock":true,"placed":4,"themes":{"green":1,"desert":1,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_potplant3","kind":"other clutter","stock":true,"placed":4,"themes":{"city":1,"snow":1,"desert":1},"maps":3,"usedByUs":false}
+{"model":"dsp_metdrum01","kind":"other clutter","stock":true,"placed":3,"themes":{"desert":1,"city":1,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_metdrum06","kind":"other clutter","stock":true,"placed":3,"themes":{"desert":1,"city":1,"snow":1},"maps":3,"usedByUs":false}
+{"model":"o_barrl_bio_sid","kind":"barrels, crates, containers","stock":false,"placed":3,"themes":{"rock":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_firesign","kind":"other clutter","stock":true,"placed":3,"themes":{"rock":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_oxygentank","kind":"barrels, crates, containers","stock":true,"placed":3,"themes":{"rock":2,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_gascan","kind":"other clutter","stock":true,"placed":3,"themes":{"green":1,"city":1,"snow":1},"maps":3,"usedByUs":false}
+{"model":"dsp_nodposter4","kind":"other clutter","stock":true,"placed":3,"themes":{"city":2,"desert":1},"maps":3,"usedByUs":false}
+{"model":"vdx_nod_apache","kind":"wreck or vehicle","stock":true,"placed":3,"themes":{"green":2,"desert":1},"maps":3,"usedByUs":false}
+{"model":"dsp_cooler","kind":"other clutter","stock":true,"placed":3,"themes":{"city":1,"snow":1,"desert":1},"maps":3,"usedByUs":false}
+{"model":"dsp_btcrys","kind":"crystal","stock":false,"placed":107,"themes":{"desert":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_tibsingle","kind":"other clutter","stock":true,"placed":31,"themes":{"desert":2},"maps":2,"usedByUs":false}
+{"model":"dsp_tibsingl2","kind":"other clutter","stock":true,"placed":24,"themes":{"desert":2},"maps":2,"usedByUs":false}
+{"model":"dsp_sm_ac","kind":"other clutter","stock":true,"placed":20,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_stibduble","kind":"other clutter","stock":true,"placed":14,"themes":{"desert":1,"green":1},"maps":2,"usedByUs":false}
+{"model":"dsp_big_duct4","kind":"other clutter","stock":true,"placed":14,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_ltibquad","kind":"other clutter","stock":true,"placed":13,"themes":{"green":2},"maps":2,"usedByUs":false}
+{"model":"dsp_big_duct2","kind":"other clutter","stock":true,"placed":12,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_ltrod","kind":"other clutter","stock":true,"placed":12,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_vase1","kind":"other clutter","stock":true,"placed":10,"themes":{"desert":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_concretwal","kind":"other clutter","stock":true,"placed":8,"themes":{"green":1,"city":1},"maps":2,"usedByUs":false}
+{"model":"dsp_chair","kind":"other clutter","stock":true,"placed":7,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_potplant5","kind":"other clutter","stock":true,"placed":7,"themes":{"desert":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_vase2","kind":"other clutter","stock":true,"placed":7,"themes":{"desert":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_mtibtriple","kind":"other clutter","stock":true,"placed":6,"themes":{"green":2},"maps":2,"usedByUs":false}
+{"model":"dsp_filecablg","kind":"other clutter","stock":true,"placed":6,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_rock3","kind":"rock","stock":true,"placed":5,"themes":{"desert":2},"maps":2,"usedByUs":true}
+{"model":"dsp_shipphone","kind":"other clutter","stock":true,"placed":5,"themes":{"green":2},"maps":2,"usedByUs":false}
+{"model":"dsp_l-tank","kind":"barrels, crates, containers","stock":true,"placed":5,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_tib_basin","kind":"other clutter","stock":true,"placed":5,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_vending2","kind":"other clutter","stock":true,"placed":5,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_rock5","kind":"rock","stock":true,"placed":4,"themes":{"desert":2},"maps":2,"usedByUs":true}
+{"model":"dsp_stealwall","kind":"barrier or wall","stock":true,"placed":4,"themes":{"green":1,"city":1},"maps":2,"usedByUs":false}
+{"model":"dsp_couch4","kind":"other clutter","stock":true,"placed":4,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_potplant2","kind":"other clutter","stock":true,"placed":4,"themes":{"city":1,"desert":1},"maps":2,"usedByUs":false}
+{"model":"dsp_big_duct3","kind":"other clutter","stock":true,"placed":4,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_big_duct","kind":"other clutter","stock":true,"placed":4,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_largetrash","kind":"other clutter","stock":true,"placed":4,"themes":{"desert":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_tibgrande","kind":"other clutter","stock":true,"placed":3,"themes":{"green":1,"desert":1},"maps":2,"usedByUs":false}
+{"model":"dsp_container2","kind":"barrels, crates, containers","stock":true,"placed":3,"themes":{"green":2},"maps":2,"usedByUs":false}
+{"model":"dsp_beaker","kind":"other clutter","stock":true,"placed":3,"themes":{"city":1,"desert":1},"maps":2,"usedByUs":false}
+{"model":"dsp_beakergrn","kind":"other clutter","stock":true,"placed":3,"themes":{"city":1,"desert":1},"maps":2,"usedByUs":false}
+{"model":"dsp_nodposter2","kind":"other clutter","stock":true,"placed":3,"themes":{"city":2},"maps":2,"usedByUs":false}
+{"model":"dsp_metdrum04","kind":"other clutter","stock":true,"placed":3,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_table","kind":"other clutter","stock":true,"placed":3,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_genrtr","kind":"other clutter","stock":true,"placed":3,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_potplant4","kind":"other clutter","stock":true,"placed":3,"themes":{"desert":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_tibtreesm","kind":"tree","stock":true,"placed":2,"themes":{"desert":2},"maps":2,"usedByUs":false}
+{"model":"vdx_gdi_humvee","kind":"wreck or vehicle","stock":true,"placed":2,"themes":{"green":1,"desert":1},"maps":2,"usedByUs":true}
+{"model":"dsp_can4","kind":"other clutter","stock":true,"placed":2,"themes":{"green":1,"desert":1},"maps":2,"usedByUs":false}
+{"model":"dsp_lgtoolbox","kind":"other clutter","stock":true,"placed":2,"themes":{"green":2},"maps":2,"usedByUs":false}
+{"model":"dsp_sockpole","kind":"other clutter","stock":true,"placed":2,"themes":{"green":1,"desert":1},"maps":2,"usedByUs":false}
+{"model":"dsp_brownjar","kind":"other clutter","stock":true,"placed":2,"themes":{"city":1,"desert":1},"maps":2,"usedByUs":false}
+{"model":"dsp_coffeemug2","kind":"other clutter","stock":true,"placed":2,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_nodposter1","kind":"other clutter","stock":true,"placed":2,"themes":{"city":2},"maps":2,"usedByUs":false}
+{"model":"dsp_lgtoolbox2","kind":"other clutter","stock":true,"placed":2,"themes":{"city":2},"maps":2,"usedByUs":false}
+{"model":"dsp_firealarm","kind":"other clutter","stock":true,"placed":2,"themes":{"city":2},"maps":2,"usedByUs":false}
+{"model":"vdx_nod_trnspt","kind":"wreck or vehicle","stock":true,"placed":2,"themes":{"green":1,"desert":1},"maps":2,"usedByUs":false}
+{"model":"dsp_blu_tib","kind":"other clutter","stock":true,"placed":2,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_framea","kind":"other clutter","stock":true,"placed":2,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_plst_drum04","kind":"other clutter","stock":true,"placed":2,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_plst_drum07","kind":"other clutter","stock":true,"placed":2,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_nodmobil","kind":"other clutter","stock":true,"placed":2,"themes":{"city":1,"snow":1},"maps":2,"usedByUs":false}
+{"model":"dsp_x6rubble1","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":2},"maps":2,"usedByUs":false}
+{"model":"dsp_wirecoil","kind":"other clutter","stock":true,"placed":2,"themes":{"desert":2},"maps":2,"usedByUs":false}
+{"model":"dsp_lit_fixt3","kind":"other clutter","stock":true,"placed":101,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_palletbox2","kind":"other clutter","stock":true,"placed":77,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_ptree2","kind":"tree","stock":false,"placed":67,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_ptree3","kind":"tree","stock":false,"placed":64,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_ptree4","kind":"tree","stock":false,"placed":59,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_ptree1","kind":"tree","stock":false,"placed":53,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_lit_fixt","kind":"other clutter","stock":true,"placed":38,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_lit_fixt2","kind":"other clutter","stock":true,"placed":31,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_tib3","kind":"other clutter","stock":false,"placed":21,"themes":{"unknown":1},"maps":1,"usedByUs":false}
+{"model":"dsp_small_bush","kind":"other clutter","stock":true,"placed":16,"themes":{"rock":1},"maps":1,"usedByUs":true}
+{"model":"dsp_large_bush","kind":"other clutter","stock":true,"placed":12,"themes":{"rock":1},"maps":1,"usedByUs":true}
+{"model":"pine_grn","kind":"tree","stock":false,"placed":12,"themes":{"green":1},"maps":1,"usedByUs":true}
+{"model":"dsp_lit_fixt1","kind":"other clutter","stock":true,"placed":11,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_vase3","kind":"other clutter","stock":true,"placed":8,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_wineglass","kind":"other clutter","stock":true,"placed":7,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_candlhold","kind":"other clutter","stock":true,"placed":6,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_dead_bush","kind":"other clutter","stock":true,"placed":5,"themes":{"green":1},"maps":1,"usedByUs":true}
+{"model":"dsp_rubbleexp","kind":"other clutter","stock":true,"placed":5,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_halolamp","kind":"other clutter","stock":true,"placed":5,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_rock4","kind":"rock","stock":true,"placed":4,"themes":{"desert":1},"maps":1,"usedByUs":true}
+{"model":"dsp_swg_chn","kind":"other clutter","stock":true,"placed":4,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_desklamp2","kind":"other clutter","stock":true,"placed":4,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_sandbags","kind":"barrier or wall","stock":true,"placed":4,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_l3biocone","kind":"other clutter","stock":true,"placed":3,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_cofeetable","kind":"other clutter","stock":true,"placed":3,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_plst_drum01","kind":"other clutter","stock":true,"placed":3,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_hedgehog","kind":"barrier or wall","stock":false,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_speaker3","kind":"other clutter","stock":true,"placed":2,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_candlebar","kind":"other clutter","stock":true,"placed":2,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_smlcandle2","kind":"other clutter","stock":true,"placed":2,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_l1drumstak","kind":"other clutter","stock":true,"placed":2,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"pine_dsno","kind":"tree","stock":false,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_lockers","kind":"other clutter","stock":true,"placed":2,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_co2tank","kind":"barrels, crates, containers","stock":true,"placed":2,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"o_crate_sm","kind":"barrels, crates, containers","stock":true,"placed":2,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"vdx_gdi_trnspt","kind":"wreck or vehicle","stock":true,"placed":2,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_deskchair2","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_ravashbed","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_couch3","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_rubble3","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":true}
+{"model":"dsp_ornatepic2","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_lazychair","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_miniconsel","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_torturseat","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_torturetab","kind":"other clutter","stock":false,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_cryobig","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_lrgcandle2","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_lrgcandle","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_couch","kind":"other clutter","stock":true,"placed":2,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_container","kind":"barrels, crates, containers","stock":true,"placed":2,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_dedbushy","kind":"other clutter","stock":false,"placed":1,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_frameg","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_framee","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_framec","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_medcandle2","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_can2","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_bell","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_rubbletall","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_rubblewall","kind":"barrier or wall","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"o_crate_md","kind":"barrels, crates, containers","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_bench","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_firehose","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_nodflag","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_l3cavewall2","kind":"barrier or wall","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_beakerblue","kind":"other clutter","stock":true,"placed":1,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_can3","kind":"other clutter","stock":true,"placed":1,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_dartboard","kind":"other clutter","stock":true,"placed":1,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_pingpong","kind":"other clutter","stock":true,"placed":1,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_llongcrate","kind":"barrels, crates, containers","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_rubblemid","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_rubblelft","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_rubblerht","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_wallradio","kind":"barrier or wall","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_rave01","kind":"other clutter","stock":false,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_smlhalogram","kind":"other clutter","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_palletjack2","kind":"other clutter","stock":true,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}
+{"model":"dsp_footlocker","kind":"other clutter","stock":true,"placed":1,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_h-bag","kind":"barrier or wall","stock":true,"placed":1,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_cone","kind":"other clutter","stock":true,"placed":1,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_mopbucket","kind":"other clutter","stock":true,"placed":1,"themes":{"city":1},"maps":1,"usedByUs":false}
+{"model":"dsp_drumstack1","kind":"other clutter","stock":true,"placed":1,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_x6rubble2","kind":"other clutter","stock":true,"placed":1,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_rubble5","kind":"other clutter","stock":true,"placed":1,"themes":{"snow":1},"maps":1,"usedByUs":true}
+{"model":"dsp_wirecoil2","kind":"other clutter","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"vdx_gdi_medtnk","kind":"wreck or vehicle","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":true}
+{"model":"vdx_gdi_orca","kind":"wreck or vehicle","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_toilet","kind":"other clutter","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_sink","kind":"other clutter","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_ivbagclear","kind":"barrier or wall","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_ivbagred","kind":"barrier or wall","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_beakerbrn","kind":"other clutter","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_beakerwht","kind":"other clutter","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_fieldradi2","kind":"other clutter","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_glasscup","kind":"other clutter","stock":true,"placed":1,"themes":{"desert":1},"maps":1,"usedByUs":false}
+{"model":"dsp_metalstool","kind":"other clutter","stock":true,"placed":1,"themes":{"snow":1},"maps":1,"usedByUs":false}
+{"model":"dsp_torturewal","kind":"other clutter","stock":false,"placed":1,"themes":{"green":1},"maps":1,"usedByUs":false}

@@ -1,0 +1,14 @@
+{
+ "title": "impact crater",
+ "kind": "tiberium crater",
+ "site": "north",
+ "use": "A rocky Tiberium impact crater with spurs inside: cover and a fight half way to the enemy",
+ "numbers": {
+  "radius": 30,
+  "rim": 6,
+  "depth": 3,
+  "juts": 4,
+  "crystals": 10,
+  "trees": 1
+ }
+}

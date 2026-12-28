@@ -1,0 +1,53 @@
+{
+  "action": "city",
+  "title": "Symmetric Silicon Spine",
+  "rationale": "This mirrored city design creates a balanced battlefield where both teams face identical challenges. The central spine serves as the shared service underpass connecting bases. Distinct zones are allocated: Tiberium harvesting areas on rounded hills away from structures, water and trees clustered in low-lying depressions to avoid roof violations, and army routes leading directly to base entrances. Building heights vary significantly (12m to 34m) to create visual interest without floating elements. The cave mouths feature broken skylines with buttresses and solid rock frames containing no gaps, ensuring structural integrity against 'holes' or 'floating' terrain issues. Infantry paths include ramps, while tank routes utilize the wide central avenues.",
+  "avenues": [
+    34,
+    82,
+    130,
+    174
+  ],
+  "north": [
+    {
+      "kind": "tower",
+      "width": 16,
+      "height": 34,
+      "gap": 4
+    },
+    {
+      "kind": "office",
+      "width": 14,
+      "height": 20,
+      "gap": 5
+    },
+    {
+      "kind": "tower",
+      "width": 10,
+      "height": 18,
+      "gap": 6
+    }
+  ],
+  "south": [
+    {
+      "kind": "office",
+      "width": 15,
+      "height": 12,
+      "gap": 4
+    },
+    {
+      "kind": "tower",
+      "width": 12,
+      "height": 24,
+      "gap": 5
+    },
+    {
+      "kind": "office",
+      "width": 13,
+      "height": 16,
+      "gap": 7
+    }
+  ],
+  "lampsApart": 27,
+  "model": "qwen3.5:9b"
+}

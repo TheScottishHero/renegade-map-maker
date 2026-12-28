@@ -1,0 +1,29 @@
+{
+ "id": "old-digging",
+ "wish": "an abandoned digging with things left outside",
+ "by": "Qwen on the Mac",
+ "status": "binned",
+ "made": "2026-12-08",
+ "tries": 1,
+ "title": "Old Digging",
+ "style": "timber",
+ "width": 11,
+ "height": 5.5,
+ "post": 0.7,
+ "lean": 0.5,
+ "lamps": "one",
+ "dress": [
+  {
+   "thing": "drum",
+   "side": "left",
+   "off": 9,
+   "out": 2.5
+  },
+  {
+   "thing": "container",
+   "side": "right",
+   "off": 10,
+   "out": 3
+  }
+ ]
+}

@@ -1,0 +1,1396 @@
+{
+ "name": "snow-glacier-pass-b",
+ "note": "Snow \"Glacier Pass\": a long ice ridge splits the middle into two lanes; soft drifts and a high north pass; snow pines on the edges. Symmetric (GDI west, Nod east). Layout advice from the chat bridge (25 Nov): North Ridge Overlook (high ground); Northern Tank Cover (tank cover); Central Pass (chokepoint); Southern Ice Bend (infantry cover); Tunnel Flank Ridge (flank route); Midfield Tank Ambush (tank cover); Southern Flank Drift (flank route).",
+ "extent": {
+  "x": 330,
+  "y": 160
+ },
+ "terrain": {
+  "cell": 4,
+  "tile": 8,
+  "floor_z": 0,
+  "wall_h": 28,
+  "wall_run": 13,
+  "terrace": 0.3,
+  "wobble": 9,
+  "melt": 16,
+  "bumps": 2.5,
+  "seed": 33,
+  "mirror": true,
+  "open": [
+   {
+    "ellipse": {
+     "c": [
+      -188,
+      -6
+     ],
+     "r": [
+      100,
+      108
+     ]
+    }
+   },
+   {
+    "path": [
+     [
+      -110,
+      -62
+     ],
+     [
+      -60,
+      -80
+     ],
+     [
+      0,
+      -76
+     ]
+    ],
+    "w": 44
+   },
+   {
+    "circle": {
+     "c": [
+      0,
+      -76
+     ],
+     "r": 38
+    }
+   },
+   {
+    "path": [
+     [
+      -250,
+      -92
+     ],
+     [
+      -326,
+      -92
+     ]
+    ],
+    "w": 44
+   },
+   {
+    "path": [
+     [
+      -175,
+      -25
+     ],
+     [
+      -120,
+      -55
+     ],
+     [
+      -40,
+      -72
+     ],
+     [
+      0,
+      -72
+     ]
+    ],
+    "w": 30
+   },
+   {
+    "path": [
+     [
+      -100,
+      70
+     ],
+     [
+      -60,
+      92
+     ],
+     [
+      0,
+      98
+     ]
+    ],
+    "w": 30
+   },
+   {
+    "path": [
+     [
+      -92,
+      8
+     ],
+     [
+      -55,
+      26
+     ],
+     [
+      -20,
+      12
+     ],
+     [
+      0,
+      14
+     ]
+    ],
+    "w": 22
+   }
+  ],
+  "mounds": [
+   {
+    "c": [
+     -26,
+     96
+    ],
+    "r": 28,
+    "h": 8,
+    "top": 8
+   },
+   {
+    "c": [
+     -58,
+     52
+    ],
+    "r": 26,
+    "h": 5,
+    "top": 8
+   },
+   {
+    "c": [
+     -30,
+     10
+    ],
+    "r": 20,
+    "h": 4,
+    "top": 6
+   },
+   {
+    "c": [
+     -150,
+     -40
+    ],
+    "r": 14,
+    "h": 2.5,
+    "top": 3
+   },
+   {
+    "c": [
+     -95,
+     94
+    ],
+    "r": 20,
+    "h": 10,
+    "top": 6
+   },
+   {
+    "c": [
+     -66,
+     14
+    ],
+    "r": 18,
+    "h": 8,
+    "top": 5
+   },
+   {
+    "c": [
+     -86,
+     -88
+    ],
+    "r": 14,
+    "h": 7,
+    "top": 4
+   },
+   {
+    "c": [
+     -68,
+     -36
+    ],
+    "r": 16,
+    "h": 9,
+    "top": 6
+   },
+   {
+    "c": [
+     -50,
+     4
+    ],
+    "r": 12,
+    "h": 6,
+    "top": 4
+   },
+   {
+    "c": [
+     -60,
+     -102
+    ],
+    "r": 15,
+    "h": 8,
+    "top": 5
+   }
+  ],
+  "rocks": [
+   {
+    "c": [
+     -42,
+     62
+    ],
+    "r": [
+     8,
+     26
+    ],
+    "h": 15
+   },
+   {
+    "c": [
+     -8,
+     40
+    ],
+    "r": [
+     10,
+     12
+    ],
+    "h": 14
+   },
+   {
+    "c": [
+     -76,
+     18
+    ],
+    "r": [
+     9,
+     11
+    ],
+    "h": 12
+   },
+   {
+    "c": [
+     -30,
+     -100
+    ],
+    "r": [
+     12,
+     9
+    ],
+    "h": 10
+   },
+   {
+    "c": [
+     -88,
+     90
+    ],
+    "r": [
+     9,
+     12
+    ],
+    "h": 14
+   },
+   {
+    "c": [
+     -102,
+     102
+    ],
+    "r": [
+     8,
+     6
+    ],
+    "h": 12
+   },
+   {
+    "c": [
+     -80,
+     84
+    ],
+    "r": [
+     10,
+     8
+    ],
+    "h": 15
+   },
+   {
+    "c": [
+     -60,
+     10
+    ],
+    "r": [
+     7,
+     9
+    ],
+    "h": 12
+   },
+   {
+    "c": [
+     -70,
+     20
+    ],
+    "r": [
+     6,
+     8
+    ],
+    "h": 10
+   },
+   {
+    "c": [
+     -82,
+     -92
+    ],
+    "r": [
+     6,
+     8
+    ],
+    "h": 10
+   },
+   {
+    "c": [
+     -62,
+     -32
+    ],
+    "r": [
+     7,
+     6
+    ],
+    "h": 11
+   },
+   {
+    "c": [
+     -48,
+     8
+    ],
+    "r": [
+     6,
+     8
+    ],
+    "h": 12
+   },
+   {
+    "c": [
+     -56,
+     -108
+    ],
+    "r": [
+     8,
+     6
+    ],
+    "h": 12
+   }
+  ],
+  "roads": [
+   {
+    "path": [
+     [
+      -175,
+      -25
+     ],
+     [
+      -120,
+      -55
+     ],
+     [
+      -40,
+      -72
+     ],
+     [
+      0,
+      -70
+     ]
+    ],
+    "w": 14
+   }
+  ],
+  "layers": {
+   "rock": "l02_mnt02.tga",
+   "ground": "l02_snow.tga",
+   "accent": "l02_snow.tga",
+   "road": "cc_road3.tga",
+   "tib": "l03_tibgrnd.tga"
+  },
+  "flat": [
+   {
+    "key": "GDI_Refinery",
+    "min": [
+     -209.8,
+     -32.2
+    ],
+    "max": [
+     -170.2,
+     -7.8
+    ]
+   },
+   {
+    "key": "GDI_Power_Plant",
+    "min": [
+     -217.2,
+     37.5
+    ],
+    "max": [
+     -182.8,
+     62.5
+    ]
+   },
+   {
+    "key": "GDI_Barracks",
+    "min": [
+     -162.1,
+     40.8
+    ],
+    "max": [
+     -137.9,
+     79.2
+    ]
+   },
+   {
+    "key": "GDI_War_Factory",
+    "min": [
+     -176.1,
+     -84.4
+    ],
+    "max": [
+     -143.9,
+     -55.6
+    ]
+   },
+   {
+    "key": "GDI_Advanced_Guard_Tower",
+    "min": [
+     -128.7,
+     2
+    ],
+    "max": [
+     -111.3,
+     18
+    ]
+   },
+   {
+    "key": "Nod_Refinery",
+    "min": [
+     170.2,
+     -32.2
+    ],
+    "max": [
+     209.8,
+     -7.8
+    ]
+   },
+   {
+    "key": "Nod_Power_Plant",
+    "min": [
+     182.8,
+     37.5
+    ],
+    "max": [
+     217.2,
+     62.5
+    ]
+   },
+   {
+    "key": "Hand_of_Nod",
+    "min": [
+     141,
+     27.9
+    ],
+    "max": [
+     159,
+     72.1
+    ]
+   },
+   {
+    "key": "Nod_Airstrip",
+    "min": [
+     138,
+     -114.2
+    ],
+    "max": [
+     242,
+     -65.8
+    ]
+   },
+   {
+    "key": "Nod_Obelisk",
+    "min": [
+     115.1,
+     4
+    ],
+    "max": [
+     124.9,
+     16
+    ]
+   }
+  ],
+  "rock_uv": 6,
+  "keep_out": [
+   {
+    "path": [
+     [
+      -80,
+      -84
+     ],
+     [
+      -330,
+      -84
+     ]
+    ],
+    "w": 30,
+    "why": "C-130 flight corridor"
+   }
+  ],
+  "scatter": [
+   {
+    "model": "pine_sno",
+    "count": 24,
+    "where": "edge",
+    "spacing": 16,
+    "radius": 4
+   },
+   {
+    "group": "BARR",
+    "map": "City",
+    "count": 8,
+    "where": "open",
+    "spacing": 30,
+    "radius": 3
+   },
+   {
+    "group": "HEDGHOG",
+    "map": "City",
+    "count": 8,
+    "where": "open",
+    "spacing": 20,
+    "radius": 2
+   }
+  ],
+  "tunnels": [
+   {
+    "name": "VEH",
+    "path": [
+     [
+      -125,
+      -30
+     ],
+     [
+      125,
+      -30
+     ]
+    ],
+    "w": 12,
+    "h": 7,
+    "depth": -12,
+    "ramp": 46,
+    "style": "concrete",
+    "mirror": false,
+    "ramp_deg": 20,
+    "size_class": "vehicle",
+    "lamp_tex": "pwr_emisv_light01.tga",
+    "wall_uv": 8,
+    "alcoves_vehicle": true
+   },
+   {
+    "name": "INF",
+    "path": [
+     [
+      -70,
+      84
+     ],
+     [
+      -70,
+      140
+     ],
+     [
+      -250,
+      140
+     ],
+     [
+      -250,
+      64
+     ]
+    ],
+    "w": 3,
+    "h": 3,
+    "depth": -8.5,
+    "ramp": 26,
+    "style": "metal",
+    "blockers": false,
+    "ramp_deg": 26,
+    "size_class": "infantry",
+    "lamp_tex": "pwr_emisv_light01.tga",
+    "wall_uv": 8
+   }
+  ],
+  "rock_blend": [
+   40,
+   56
+  ]
+ },
+ "pads": {
+  "GDI_Refinery": [
+   -190,
+   -20
+  ],
+  "GDI_Power_Plant": [
+   -200,
+   50
+  ],
+  "GDI_Barracks": [
+   -150,
+   60
+  ],
+  "GDI_War_Factory": [
+   -160,
+   -70
+  ],
+  "GDI_Advanced_Guard_Tower": [
+   -120,
+   10
+  ],
+  "Nod_Refinery": [
+   190,
+   -20
+  ],
+  "Nod_Power_Plant": [
+   200,
+   50
+  ],
+  "Hand_of_Nod": [
+   150,
+   50
+  ],
+  "Nod_Airstrip": [
+   190,
+   -90
+  ],
+  "Nod_Obelisk": [
+   120,
+   10
+  ]
+ },
+ "yaw": {
+  "GDI_Refinery": 0,
+  "Nod_Refinery": 0,
+  "Nod_Airstrip": 1
+ },
+ "tiberium": [
+  0,
+  -72,
+  0
+ ],
+ "tiberium_radius": 20,
+ "harvester_via": {
+  "GDI_Refinery": [
+   [
+    -120,
+    -55
+   ],
+   [
+    -40,
+    -72
+   ]
+  ],
+  "Nod_Refinery": [
+   [
+    120,
+    -55
+   ],
+   [
+    40,
+    -72
+   ]
+  ]
+ },
+ "spawn_area": {
+  "x": [
+   -250,
+   -236
+  ],
+  "y": [
+   -6,
+   18
+  ],
+  "centre": [
+   -243,
+   6
+  ]
+ },
+ "spawn_nod": [
+  243,
+  6
+ ],
+ "props": [
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    -80,
+    70
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    -58,
+    70
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    -260,
+    52
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    -238,
+    52
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    80,
+    70
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    58,
+    70
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    260,
+    52
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "BARR",
+   "map": "City",
+   "at": [
+    238,
+    52
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LAMP",
+   "map": "Under",
+   "at": [
+    -108,
+    84
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LAMP",
+   "map": "Under",
+   "at": [
+    108,
+    84
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LAMP",
+   "map": "Under",
+   "at": [
+    -108,
+    60
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LAMP",
+   "map": "Under",
+   "at": [
+    108,
+    60
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LAMP",
+   "map": "Under",
+   "at": [
+    -108,
+    36
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LAMP",
+   "map": "Under",
+   "at": [
+    108,
+    36
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LAMP",
+   "map": "Under",
+   "at": [
+    -108,
+    10
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LAMP",
+   "map": "Under",
+   "at": [
+    108,
+    10
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "BUNK",
+   "map": "Under",
+   "at": [
+    -92,
+    92
+   ],
+   "yaw": 45
+  },
+  {
+   "group": "BUNK",
+   "map": "Under",
+   "at": [
+    92,
+    92
+   ],
+   "yaw": 135
+  },
+  {
+   "group": "MED",
+   "map": "Under",
+   "at": [
+    -88,
+    98
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "MED",
+   "map": "Under",
+   "at": [
+    88,
+    98
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Under",
+   "at": [
+    -85,
+    78
+   ],
+   "yaw": 10
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Under",
+   "at": [
+    85,
+    78
+   ],
+   "yaw": 170
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Under",
+   "at": [
+    -75,
+    80
+   ],
+   "yaw": 190
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Under",
+   "at": [
+    75,
+    80
+   ],
+   "yaw": 350
+  },
+  {
+   "group": "BUNK",
+   "map": "Under",
+   "at": [
+    -64,
+    12
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "BUNK",
+   "map": "Under",
+   "at": [
+    64,
+    12
+   ],
+   "yaw": 90
+  },
+  {
+   "group": "HEDGHOG",
+   "map": "City",
+   "at": [
+    -68,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "HEDGHOG",
+   "map": "City",
+   "at": [
+    68,
+    18
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "MED",
+   "map": "Under",
+   "at": [
+    -78,
+    -86
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "MED",
+   "map": "Under",
+   "at": [
+    78,
+    -86
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "HEDGHOG",
+   "map": "City",
+   "at": [
+    -66,
+    -40
+   ],
+   "yaw": 30
+  },
+  {
+   "group": "HEDGHOG",
+   "map": "City",
+   "at": [
+    66,
+    -40
+   ],
+   "yaw": 150
+  },
+  {
+   "group": "MED",
+   "map": "Under",
+   "at": [
+    -70,
+    -32
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "MED",
+   "map": "Under",
+   "at": [
+    70,
+    -32
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Under",
+   "at": [
+    -52,
+    0
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Under",
+   "at": [
+    52,
+    0
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Under",
+   "at": [
+    -48,
+    -4
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "FOOTBLCK",
+   "map": "Under",
+   "at": [
+    48,
+    -4
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "HEDGHOG",
+   "map": "City",
+   "at": [
+    -62,
+    -98
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "HEDGHOG",
+   "map": "City",
+   "at": [
+    62,
+    -98
+   ],
+   "yaw": 180
+  },
+  {
+   "group": "LRG",
+   "map": "Under",
+   "at": [
+    -58,
+    -104
+   ],
+   "yaw": 0
+  },
+  {
+   "group": "LRG",
+   "map": "Under",
+   "at": [
+    58,
+    -104
+   ],
+   "yaw": 180
+  }
+ ],
+ "models": [
+  {
+   "model": "e_19_smoke2",
+   "at": [
+    -56.8,
+    -42.3
+   ]
+  },
+  {
+   "model": "e_19_smoke2",
+   "at": [
+    56.8,
+    -42.3
+   ]
+  },
+  {
+   "model": "e_19_smoke1",
+   "at": [
+    -61.8,
+    -7.8
+   ]
+  },
+  {
+   "model": "e_19_smoke1",
+   "at": [
+    61.8,
+    -7.8
+   ]
+  },
+  {
+   "model": "VDX_NOD_BUGGY",
+   "at": [
+    -63,
+    -9
+   ],
+   "deg": 0
+  },
+  {
+   "model": "VDX_NOD_BUGGY",
+   "at": [
+    63,
+    -9
+   ],
+   "deg": 180
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    -61.8,
+    -7.8
+   ]
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    61.8,
+    -7.8
+   ]
+  },
+  {
+   "model": "VDX_GDI_HUMVEE",
+   "at": [
+    -53.5,
+    122.5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "VDX_GDI_HUMVEE",
+   "at": [
+    53.5,
+    122.5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    -52.3,
+    123.7
+   ]
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    52.3,
+    123.7
+   ]
+  },
+  {
+   "model": "VDX_NOD_TRUCK",
+   "at": [
+    -58,
+    -43.5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "VDX_NOD_TRUCK",
+   "at": [
+    58,
+    -43.5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    -56.8,
+    -42.3
+   ]
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    56.8,
+    -42.3
+   ]
+  },
+  {
+   "model": "VDX_GDI_HUMVEE",
+   "at": [
+    -64.5,
+    -102.5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "VDX_GDI_HUMVEE",
+   "at": [
+    64.5,
+    -102.5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    -63.3,
+    -101.3
+   ]
+  },
+  {
+   "model": "cht_fire",
+   "at": [
+    63.3,
+    -101.3
+   ]
+  },
+  {
+   "model": "dsp_firelog",
+   "at": [
+    -38,
+    28
+   ]
+  },
+  {
+   "model": "dsp_firelog",
+   "at": [
+    38,
+    28
+   ]
+  },
+  {
+   "model": "dsp_firelog",
+   "at": [
+    -38,
+    -2
+   ]
+  },
+  {
+   "model": "dsp_firelog",
+   "at": [
+    38,
+    -2
+   ]
+  }
+ ],
+ "spawn_inside": {
+  "GDI": "GDI_Barracks",
+  "Nod": "Hand_of_Nod"
+ },
+ "spawners": [
+  {
+   "preset": "CnC_Spawner_Crate_Weapon",
+   "at": [
+    -50,
+    18
+   ],
+   "points": [
+    [
+     -30,
+     4
+    ],
+    [
+     -72,
+     22
+    ]
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Crate_Weapon",
+   "at": [
+    -62,
+    96
+   ],
+   "points": [
+    [
+     -45,
+     108
+    ],
+    [
+     -80,
+     82
+    ]
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Crate_Weapon",
+   "at": [
+    -40,
+    -95
+   ],
+   "points": [
+    [
+     -25,
+     -108
+    ],
+    [
+     -60,
+     -88
+    ]
+   ]
+  },
+  {
+   "preset": "MP_Health+050_Spawner",
+   "at": [
+    -225,
+    30
+   ]
+  },
+  {
+   "preset": "MP_Armor+050_Spawner",
+   "at": [
+    -225,
+    -60
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Crate",
+   "at": [
+    0,
+    6
+   ],
+   "mirror": false
+  },
+  {
+   "preset": "CnC_Spawner_Rocket_Emplacement",
+   "at": [
+    -110,
+    30
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Rocket_Emplacement",
+   "at": [
+    -26,
+    100
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Cannon_Emplacement",
+   "at": [
+    -70,
+    -95
+   ]
+  }
+ ],
+ "pickups": [
+  [
+   -70,
+   -4
+  ],
+  [
+   -16,
+   116
+  ],
+  [
+   -16,
+   -118
+  ],
+  [
+   -118,
+   98
+  ],
+  [
+   -118,
+   -106
+  ],
+  [
+   -16,
+   44
+  ],
+  [
+   -16,
+   -46
+  ]
+ ]
+}

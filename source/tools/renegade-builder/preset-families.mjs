@@ -1,0 +1,12 @@
+import { KIT_ROOT } from './kit-root.mjs';
+// preset-families.mjs (25 Nov 2026): group every preset of the game database (catalog\presets-index.csv) into usable families: key cards and power-ups, doors, security and labs, terminals and switches,
+// alarms, elevators, turrets and defences, Tiberium and cryo effects, crates. Output: updateforclaude\research\mission-study\in\_presets.md (for the local AI) and catalog\preset-families.json.
+// Usage: node preset-families.mjs
+import { readFileSync, writeFileSync } from 'node:fs';
+const C = (KIT_ROOT + '/tools/game-data/catalog/'), rows = readFileSync(C + 'presets-index.csv', 'latin1').split(/\r?\n/).slice(1).map((l) => { const m = l.match(/^([^,]*),"?([^",]*)"?,(\d*)/); return m ? { type: m[1], name: m[2].trim(), id: m[3] } : null; }).filter((r) => r && r.name);
+const FAM = [['key cards', /keycard|key card|_cardb|card_/i], ['power-ups (health, armour, weapons)', /^pow_|powerup|health pow|armor pow|armour pow/i], ['doors', /door/i], ['security, labs and research', /secur|lab\b|lab_|research|cryo|clone|stealth|reactor|generator|mainframe|computer/i], ['terminals, switches and consoles', /terminal|switch|console|keyboard|keypad|panel|lever|button/i], ['alarms and sirens', /alarm|siren|alert/i], ['elevators and lifts', /elev|lift/i], ['turrets, defences and emplacements', /turret|emplac|guard.?tower|sam.?site|ceiling.?gun|obelisk|bunker/i], ['Tiberium and effects', /tiberium|tib_|crystal|explos|fire|smoke|spark|steam|flare|beam|glow/i], ['crates and loot', /crate|pickup|loot|box/i], ['houses and village', /hous|barn|cabin|shack|hut|church|farm|villa|cottage|garage|shed/i]];
+const out = {}; for (const r of rows) for (const [f, re] of FAM) if (re.test(r.name)) { (out[f] ||= []).push(r); break; }
+const md = ['# Game presets by family (what the mission maps and multiplayer maps can use)', '', 'type | name | id. Key cards: the Level_01..03_Keycard power-ups (ids 81950037-39) and M04 variants unlock doors through level scripts in the mission maps.', ''];
+for (const [f] of FAM) { const a = (out[f] || []); md.push(`## ${f} (${a.length})`, a.slice(0, 70).map((r) => `${r.type} | ${r.name} | ${r.id}`).join('\n'), ''); }
+writeFileSync((KIT_ROOT + '/updateforclaude/research/mission-study/in/_presets.md'), md.join('\n')); writeFileSync(C + 'preset-families.json', JSON.stringify(Object.fromEntries(Object.entries(out).map(([k, v]) => [k, v.length])), null, 1));
+console.log(Object.entries(out).map(([k, v]) => k + ' ' + v.length).join(' | '));

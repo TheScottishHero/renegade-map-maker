@@ -1,0 +1,412 @@
+{
+ "id": "ai-bunker-store",
+ "kind": "buildings",
+ "title": "Walled bunker, 3 floors down: armoury, store, store",
+ "tags": [
+  "underground",
+  "multi-level"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    14
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    14
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -13.4,
+    -17.5
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    13.4,
+    -17.5
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -10
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -10
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -4,
+    -23
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    4,
+    -23
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "lv-ass",
+   "offset": [
+    -9,
+    -6
+   ],
+   "yaw": 0,
+   "below": true
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -15.8,
+    11.4
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -2.2,
+    11.4
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -15.8,
+    12.9
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -2.2,
+    12.9
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -15.8,
+    14.4
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -2.2,
+    14.4
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -15.8,
+    17.4
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -2.2,
+    17.4
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -15.8,
+    18.9
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -2.2,
+    18.9
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_lockers",
+   "offset": [
+    -13,
+    20.95
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_lockers",
+   "offset": [
+    -9,
+    20.95
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_lockers",
+   "offset": [
+    -5,
+    20.95
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -9,
+    15.4
+   ],
+   "deg": 0,
+   "up": -5
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    -3.5,
+    -17.4
+   ],
+   "deg": 180,
+   "up": -10
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.8,
+    -13.4
+   ],
+   "deg": 180,
+   "up": -10
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.8,
+    -14.6
+   ],
+   "deg": 180,
+   "up": -10
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.8,
+    -15.8
+   ],
+   "deg": 180,
+   "up": -10
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -14,
+    -21.9
+   ],
+   "deg": 180,
+   "up": -10
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -15.4,
+    -21.9
+   ],
+   "deg": 180,
+   "up": -10
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -11,
+    -20.4
+   ],
+   "deg": 180,
+   "up": -10
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    -14.5,
+    15.4
+   ],
+   "deg": 0,
+   "up": -15
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -2.2,
+    11.4
+   ],
+   "deg": 0,
+   "up": -15
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -2.2,
+    12.6
+   ],
+   "deg": 0,
+   "up": -15
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -2.2,
+    13.8
+   ],
+   "deg": 0,
+   "up": -15
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -4,
+    19.9
+   ],
+   "deg": 0,
+   "up": -15
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -2.6,
+    19.9
+   ],
+   "deg": 0,
+   "up": -15
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -7,
+    18.4
+   ],
+   "deg": 0,
+   "up": -15
+  }
+ ]
+}

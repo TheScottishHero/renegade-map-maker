@@ -1,0 +1,473 @@
+{
+ "id": "ai-yard-round-prison-compound-3",
+ "kind": "yard",
+ "title": "Round Prison Compound",
+ "tags": [
+  "local-ai"
+ ],
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new",
+ "asked": "a round prison compound: a wall all the way round (sides 16), a gate in front, a tower in the middle, bunk beds and small cells inside",
+ "sources": [
+  {
+   "title": "Walls (Renegade map)",
+   "url": "https://cnc.fandom.com/wiki/Walls_(Renegade_map)"
+  },
+  {
+   "title": "Bunkers (Renegade map)",
+   "url": "https://cnc.fandom.com/wiki/Bunkers_(Renegade_map)"
+  },
+  {
+   "title": "Turkish language",
+   "url": "https://en.wikipedia.org/wiki/Turkish_language"
+  },
+  {
+   "title": "Guard tower (Renegade)",
+   "url": "https://cnc.fandom.com/wiki/Guard_tower_(Renegade)"
+  },
+  {
+   "title": "Power plant (Renegade)",
+   "url": "https://cnc.fandom.com/wiki/Power_plant_(Renegade)"
+  },
+  {
+   "title": "Watchtower",
+   "url": "https://en.wikipedia.org/wiki/Watchtower"
+  },
+  {
+   "title": "Torre del Oro",
+   "url": "https://en.wikipedia.org/wiki/Torre_del_Oro"
+  }
+ ],
+ "items": [
+  {
+   "use": "wall-short",
+   "sides": 16,
+   "x": 0,
+   "y": 0,
+   "radius": 40
+  },
+  {
+   "use": "wall-gate",
+   "x": 0,
+   "y": -38,
+   "turn": 0
+  },
+  {
+   "use": "gdi-tower",
+   "x": 0,
+   "y": 0,
+   "turn": 0
+  },
+  {
+   "use": "prison-cells",
+   "x": -18,
+   "y": 10,
+   "turn": 90
+  },
+  {
+   "use": "prison-cells",
+   "x": 18,
+   "y": 10,
+   "turn": 270
+  },
+  {
+   "use": "prison-cells",
+   "x": -18,
+   "y": -10,
+   "turn": 90
+  },
+  {
+   "use": "prison-cells",
+   "x": 18,
+   "y": -10,
+   "turn": 270
+  },
+  {
+   "use": "dsp_bunkbeds",
+   "x": -14,
+   "y": 25,
+   "turn": 90
+  },
+  {
+   "use": "dsp_bunkbeds",
+   "x": 14,
+   "y": 25,
+   "turn": 270
+  },
+  {
+   "use": "dsp_bunkbeds",
+   "x": -14,
+   "y": -25,
+   "turn": 90
+  },
+  {
+   "use": "dsp_bunkbeds",
+   "x": 14,
+   "y": -25,
+   "turn": 270
+  }
+ ],
+ "radius": 48,
+ "minRadius": 48,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -39.04
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    13.12,
+    -37.03
+   ],
+   "yaw": 0.24988888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.6,
+    -35.17
+   ],
+   "yaw": 0.24988888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    25.76,
+    -29.72
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    29.72,
+    -25.76
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    35.17,
+    -17.6
+   ],
+   "yaw": 0.7501111111111112
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    37.32,
+    -12.42
+   ],
+   "yaw": 0.7501111111111112
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    39.23,
+    -2.8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    39.23,
+    2.8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    37.32,
+    12.42
+   ],
+   "yaw": 1.2498888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    35.17,
+    17.6
+   ],
+   "yaw": 1.2498888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    29.72,
+    25.76
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    25.76,
+    29.72
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.6,
+    35.17
+   ],
+   "yaw": 1.750111111111111
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    12.42,
+    37.32
+   ],
+   "yaw": 1.750111111111111
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    2.8,
+    39.23
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -2.8,
+    39.23
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -12.42,
+    37.32
+   ],
+   "yaw": 0.24988888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.6,
+    35.17
+   ],
+   "yaw": 0.24988888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -25.76,
+    29.72
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -29.72,
+    25.76
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -35.17,
+    17.6
+   ],
+   "yaw": 0.7501111111111112
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -37.32,
+    12.42
+   ],
+   "yaw": 0.7501111111111112
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -39.23,
+    2.8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -39.23,
+    -2.8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -37.32,
+    -12.42
+   ],
+   "yaw": 1.2498888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -35.17,
+    -17.6
+   ],
+   "yaw": 1.2498888888888888
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -29.72,
+    -25.76
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -25.76,
+    -29.72
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -13.12,
+    -37.03
+   ],
+   "yaw": 1.750111111111111
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.6,
+    -35.17
+   ],
+   "yaw": 1.750111111111111
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    0.46,
+    0.19
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "prison-cells",
+   "offset": [
+    -18,
+    10
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "prison-cells",
+   "offset": [
+    18,
+    10
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "prison-cells",
+   "offset": [
+    -18,
+    -10
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "prison-cells",
+   "offset": [
+    18,
+    -10
+   ],
+   "yaw": 3
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_bunkbeds",
+   "offset": [
+    -14,
+    25
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_bunkbeds",
+   "offset": [
+    14,
+    25
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_bunkbeds",
+   "offset": [
+    -14,
+    -25
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_bunkbeds",
+   "offset": [
+    14,
+    -25
+   ],
+   "deg": 270
+  }
+ ]
+}

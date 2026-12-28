@@ -1,0 +1,5457 @@
+{
+ "C&C_Canyon/mp_canyon.w3d": {
+  "TERRAIN": {
+   "meshes": 90,
+   "verts": 4460,
+   "textures": {
+    "L10_botcliff.tga": 34,
+    "0204StneWall.tga": 5,
+    "L07_dedgrs.tga": 38,
+    "L10_cliff1.tga": 38,
+    "L10_sandruff.tga": 26,
+    "church_rck.tga": 4,
+    "gd_metl.tga": 6,
+    "ref_cemnt.tga": 4,
+    "gdi_cmnt.tga": 1,
+    "L10_sandsmth.tga": 18,
+    "Stp_tarmak.tga": 2,
+    "ref_side.tga": 1,
+    "Ob_N-wall01.tga": 1,
+    "L01-harddirt.tga": 6,
+    "L03_tibgrnd.tga": 8,
+    "Con_01.tga": 1,
+    "gd_top2.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 13,
+   "verts": 970,
+   "textures": {
+    "ref_roll.tga": 1,
+    "ref_side.tga": 3,
+    "ref_nodlogo.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_red.tga": 1,
+    "ref_win4.tga": 2,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1
+   }
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 84,
+   "textures": {}
+  },
+  "NODBANK": {
+   "meshes": 3,
+   "verts": 60,
+   "textures": {
+    "Con_01.tga": 3
+   }
+  },
+  "NOD": {
+   "meshes": 2,
+   "verts": 317,
+   "textures": {
+    "atr_metal.tga": 1,
+    "Stp_tarmak.tga": 1,
+    "Ob_N-wall01.tga": 1,
+    "lv8_nodlab.tga": 1,
+    "DeadTree1.tga": 1
+   }
+  },
+  "MTSUPDOORN": {
+   "meshes": 3,
+   "verts": 172,
+   "textures": {
+    "atr_metal.tga": 2,
+    "0204StneWall.tga": 1
+   }
+  },
+  "MTLIGHTNT": {
+   "meshes": 10,
+   "verts": 380,
+   "textures": {
+    "ref_wall.tga": 10
+   }
+  },
+  "MT": {
+   "meshes": 26,
+   "verts": 1600,
+   "textures": {
+    "L10_sandruff.tga": 15,
+    "L01-harddirt.tga": 9,
+    "ref_oven.tga": 1,
+    "church_rck.tga": 11,
+    "gd_top2.tga": 9,
+    "ref_nodlogo.tga": 1,
+    "pwr_base.tga": 2,
+    "0202Cavetx.tga": 1,
+    "L10_botcliff.tga": 5,
+    "L10_cliff1.tga": 3,
+    "Stp_tarmak.tga": 1,
+    "0204StneWall.tga": 5,
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "MTSUP": {
+   "meshes": 24,
+   "verts": 1008,
+   "textures": {
+    "gate1.tga": 24
+   }
+  },
+  "MTLIGHTNB": {
+   "meshes": 34,
+   "verts": 272,
+   "textures": {}
+  },
+  "MTLIGHTN": {
+   "meshes": 34,
+   "verts": 1808,
+   "textures": {
+    "Ob_wall01.tga": 34,
+    "Stp_tarmak.tga": 34,
+    "ref_wall.tga": 34,
+    "Ob_N-wall01.tga": 34
+   }
+  },
+  "MTDOORNOD": {
+   "meshes": 2,
+   "verts": 108,
+   "textures": {
+    "ref_side.tga": 2
+   }
+  },
+  "MTLIGHTG": {
+   "meshes": 43,
+   "verts": 2258,
+   "textures": {
+    "WP_wall01.tga": 43,
+    "ref_barrel.tga": 43
+   }
+  },
+  "MTLIGHTGB": {
+   "meshes": 38,
+   "verts": 342,
+   "textures": {}
+  },
+  "MTHALL": {
+   "meshes": 1,
+   "verts": 269,
+   "textures": {
+    "Hpad_bolt.tga": 1
+   }
+  },
+  "MTSUPDOORG": {
+   "meshes": 1,
+   "verts": 52,
+   "textures": {
+    "gd_top2.tga": 1
+   }
+  },
+  "MTLIGHTGT": {
+   "meshes": 7,
+   "verts": 140,
+   "textures": {
+    "pwr_base.tga": 7,
+    "qht-flr_lites01.tga": 7
+   }
+  },
+  "GTSUP": {
+   "meshes": 10,
+   "verts": 160,
+   "textures": {
+    "20_GDI_concrt01.tga": 10
+   }
+  },
+  "GDIWALLLIGHT": {
+   "meshes": 5,
+   "verts": 150,
+   "textures": {
+    "gdi_con.tga": 5,
+    "gate1.tga": 5,
+    "qht-flr_lites01.tga": 5
+   }
+  },
+  "GDIWALLTOP": {
+   "meshes": 24,
+   "verts": 256,
+   "textures": {
+    "ref_barrel.tga": 24
+   }
+  },
+  "GDIWALLWIRE": {
+   "meshes": 4,
+   "verts": 18,
+   "textures": {
+    "grill_128.tga": 4
+   }
+  },
+  "GDIWALL": {
+   "meshes": 5,
+   "verts": 225,
+   "textures": {
+    "20_GDI_concrt01.tga": 5
+   }
+  },
+  "GDIBANK": {
+   "meshes": 11,
+   "verts": 484,
+   "textures": {
+    "gdi_wall.tga": 11
+   }
+  },
+  "GDIBUNKER": {
+   "meshes": 4,
+   "verts": 459,
+   "textures": {
+    "Stp_tarmak.tga": 4,
+    "20_GDI_concrt01.tga": 4,
+    "ref_cemnt.tga": 1
+   }
+  },
+  "GHIUPSUP": {
+   "meshes": 10,
+   "verts": 416,
+   "textures": {
+    "WP_wall01.tga": 10
+   }
+  },
+  "GDIBUNKERLIGHT": {
+   "meshes": 1,
+   "verts": 20,
+   "textures": {
+    "Stp_tarmak.tga": 1,
+    "qht-flr_lites01.tga": 1
+   }
+  },
+  "LAMP": {
+   "meshes": 2,
+   "verts": 182,
+   "textures": {
+    "ref_cemnt.tga": 2,
+    "hnd_cndt.tga": 2
+   }
+  },
+  "GDIRAMPUP": {
+   "meshes": 5,
+   "verts": 910,
+   "textures": {
+    "ref_cemnt.tga": 4,
+    "gdi_con.tga": 4,
+    "Stp_tarmak.tga": 3,
+    "20_GDI_runway1.tga": 3,
+    "grill_128.tga": 1,
+    "gdflor-gdi.tga": 1
+   }
+  },
+  "HEDGHOG": {
+   "meshes": 3,
+   "verts": 288,
+   "textures": {
+    "L03_cann02.tga": 3
+   }
+  },
+  "MGWEP": {
+   "meshes": 13,
+   "verts": 673,
+   "textures": {
+    "gdi_con.tga": 3,
+    "ob_ribs.tga": 1,
+    "hnd_cndt.tga": 1,
+    "gd_metl.tga": 2,
+    "gdi_base.tga": 2,
+    "pwr_mtl_beam01.tga": 1,
+    "gdi_trim.tga": 2,
+    "atr_metal02.tga": 1,
+    "ref_gdilogo.tga": 3,
+    "ref_pipe.tga": 1
+   }
+  },
+  "DESERGRASS": {
+   "meshes": 18,
+   "verts": 1074,
+   "textures": {
+    "DeserGrass1.tga": 18,
+    "DeserGrass2.tga": 5
+   }
+  },
+  "DTREETRNK": {
+   "meshes": 1,
+   "verts": 154,
+   "textures": {
+    "DeadTree.tga": 1
+   }
+  },
+  "DTREEBRNCH": {
+   "meshes": 1,
+   "verts": 80,
+   "textures": {
+    "DeadTree.tga": 1
+   }
+  },
+  "MTDOORGDI": {
+   "meshes": 2,
+   "verts": 111,
+   "textures": {
+    "gdi_cmnt.tga": 2
+   }
+  },
+  "COLLOSION": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {}
+  },
+  "ABATIS": {
+   "meshes": 1,
+   "verts": 366,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "DEADTREE": {
+   "meshes": 1,
+   "verts": 48,
+   "textures": {
+    "DeadTree1.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 16,
+   "verts": 1127,
+   "textures": {
+    "hnd_window.tga": 7,
+    "ref_cemnt.tga": 2,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "hnd_grill.tga": 1,
+    "ref_side.tga": 1,
+    "pwr_base.tga": 1,
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 1
+   }
+  },
+  "CACTUS": {
+   "meshes": 6,
+   "verts": 1465,
+   "textures": {
+    "Cactus.tga": 6
+   }
+  },
+  "BUSH": {
+   "meshes": 11,
+   "verts": 232,
+   "textures": {
+    "Bush2.tga": 2,
+    "Bush4a.tga": 6,
+    "Bush4b.tga": 5,
+    "Bush1.tga": 2,
+    "Bush3.tga": 1
+   }
+  },
+  "JOSHUAS": {
+   "meshes": 5,
+   "verts": 1161,
+   "textures": {
+    "Joshua3.tga": 4,
+    "Joshua2.tga": 4
+   }
+  },
+  "FOXTAIL": {
+   "meshes": 2,
+   "verts": 206,
+   "textures": {
+    "Joshua2.tga": 1,
+    "1.tga": 1,
+    "Foxtail.tga": 1
+   }
+  },
+  "GDICARGO": {
+   "meshes": 9,
+   "verts": 316,
+   "textures": {
+    "ref_gdilogo.tga": 6,
+    "L03_cargo.tga": 9
+   }
+  },
+  "MGBAR": {
+   "meshes": 12,
+   "verts": 836,
+   "textures": {
+    "ref_corg.tga": 4,
+    "ref_gdilogo.tga": 1,
+    "ref_cemnt.tga": 1,
+    "Hpad_bolt.tga": 2,
+    "gdi_trim.tga": 2,
+    "emp_bags.tga": 2
+   }
+  },
+  "BOX": {
+   "meshes": 1,
+   "verts": 263,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "gdi_wall.tga": 1
+   }
+  },
+  "OBJECT": {
+   "meshes": 2,
+   "verts": 54,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "gd_top2.tga": 1,
+    "grill_128.tga": 1
+   }
+  },
+  "CACTUSD": {
+   "meshes": 1,
+   "verts": 207,
+   "textures": {
+    "CactusD.tga": 1
+   }
+  },
+  "GDIRAMPLOW": {
+   "meshes": 1,
+   "verts": 58,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "GDIBASEWALL": {
+   "meshes": 1,
+   "verts": 459,
+   "textures": {
+    "L01-harddirt.tga": 1,
+    "gdi_wall.tga": 1,
+    "gdi_con.tga": 1,
+    "lv8_djam.tga": 1,
+    "18_console.tga": 1,
+    "gate1.tga": 1
+   }
+  },
+  "ROCK": {
+   "meshes": 2,
+   "verts": 112,
+   "textures": {
+    "L10_sandsmth.tga": 1,
+    "L10_botcliff.tga": 2
+   }
+  },
+  "MNATR": {
+   "meshes": 12,
+   "verts": 538,
+   "textures": {
+    "Stp_arrow.tga": 2,
+    "atr_metal.tga": 1,
+    "pwr_red.tga": 2,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "ref_reflect2.tga": 6,
+    "Stp_tarmak.tga": 1
+   }
+  },
+  "NODTUNLIG": {
+   "meshes": 13,
+   "verts": 284,
+   "textures": {
+    "atr_metal.tga": 13,
+    "qht-flr_lites01.tga": 13
+   }
+  },
+  "NODTUNNEL": {
+   "meshes": 23,
+   "verts": 1652,
+   "textures": {
+    "ref_wall.tga": 23,
+    "com_pipeing.tga": 3,
+    "Ob_wall01.tga": 12,
+    "L01-harddirt.tga": 11,
+    "Stp_tarmak.tga": 13,
+    "18_console.tga": 11,
+    "lv8_djam.tga": 2,
+    "runway1.tga": 4,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 2
+   }
+  },
+  "NODTUNHOLL": {
+   "meshes": 2,
+   "verts": 136,
+   "textures": {
+    "grill_128.tga": 1,
+    "Ob_wall01.tga": 1,
+    "atr_metal.tga": 1,
+    "Stp_tarmak.tga": 1,
+    "ref_nodlogo.tga": 1
+   }
+  },
+  "STAND": {
+   "meshes": 1,
+   "verts": 163,
+   "textures": {
+    "Hpad_floor1.tga": 1,
+    "Hpad_bolt.tga": 1,
+    "ref_oven.tga": 1
+   }
+  },
+  "NODWALLLIGHT": {
+   "meshes": 6,
+   "verts": 474,
+   "textures": {
+    "Stp_tarmak.tga": 6,
+    "com_pipeing.tga": 6,
+    "qht-flr_lites01.tga": 6
+   }
+  },
+  "NODWALLTOP": {
+   "meshes": 8,
+   "verts": 864,
+   "textures": {
+    "RazorW.tga": 8
+   }
+  },
+  "NODWALLTOPB": {
+   "meshes": 8,
+   "verts": 64,
+   "textures": {
+    "RazorW.tga": 8
+   }
+  },
+  "NODWALL": {
+   "meshes": 4,
+   "verts": 118,
+   "textures": {
+    "Stp_tarmak.tga": 4,
+    "Ob_N-wall01.tga": 4
+   }
+  },
+  "NODCARGO": {
+   "meshes": 9,
+   "verts": 272,
+   "textures": {
+    "ref_nodlogo.tga": 4,
+    "L03_cargo.tga": 9
+   }
+  },
+  "NODBUNKER": {
+   "meshes": 1,
+   "verts": 186,
+   "textures": {
+    "Stp_tarmak.tga": 1,
+    "Ob_N-wall01.tga": 1
+   }
+  },
+  "B": {
+   "meshes": 1,
+   "verts": 184,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "?": {
+   "meshes": 1,
+   "verts": 40,
+   "textures": {}
+  },
+  "BARR": {
+   "meshes": 3,
+   "verts": 78,
+   "textures": {
+    "ref_barrel.tga": 3
+   }
+  },
+  "MGREF": {
+   "meshes": 13,
+   "verts": 967,
+   "textures": {
+    "tpl_side.tga": 1,
+    "gdi_cmnt.tga": 3,
+    "gdi_slt.tga": 1,
+    "ref_win4.tga": 2,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "ref_roll.tga": 1,
+    "ref_cemnt.tga": 1
+   }
+  }
+ },
+ "C&C_Canyon/mp_canyon_emis.w3d": {
+  "COL": {
+   "meshes": 9,
+   "verts": 321,
+   "textures": {
+    "L10_sandsmth.tga": 1
+   }
+  },
+  "BLACKFIX": {
+   "meshes": 1,
+   "verts": 95,
+   "textures": {}
+  },
+  "VIS": {
+   "meshes": 407,
+   "verts": 2285,
+   "textures": {
+    "ref_cemnt.tga": 4,
+    "Stp_tarmak.tga": 1
+   }
+  },
+  "OBJECT": {
+   "meshes": 1,
+   "verts": 50,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "gd_top2.tga": 1
+   }
+  },
+  "TERRAIN": {
+   "meshes": 1,
+   "verts": 17,
+   "textures": {
+    "L10_sandsmth.tga": 1
+   }
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 84,
+   "textures": {}
+  },
+  "CRYSTAL": {
+   "meshes": 51,
+   "verts": 2244,
+   "textures": {
+    "L03_tibcrys.tga": 51
+   }
+  },
+  "GTSUP": {
+   "meshes": 10,
+   "verts": 160,
+   "textures": {
+    "20_GDI_concrt01.tga": 10
+   }
+  }
+ },
+ "C&C_City/mp_city.w3d": {
+  "SKYSCRAP": {
+   "meshes": 19,
+   "verts": 228,
+   "textures": {
+    "CC_bldg4.tga": 13,
+    "CC_bldg3.tga": 6
+   }
+  },
+  "LAMP": {
+   "meshes": 45,
+   "verts": 4517,
+   "textures": {
+    "ref_cemnt.tga": 45,
+    "hnd_cndt.tga": 45
+   }
+  },
+  "ROAD": {
+   "meshes": 13,
+   "verts": 1604,
+   "textures": {
+    "CC_road2.tga": 13,
+    "CC_conc1.tga": 13,
+    "CC_conc2.tga": 13,
+    "CC_conc3.tga": 2
+   }
+  },
+  "POST": {
+   "meshes": 7,
+   "verts": 1155,
+   "textures": {
+    "Hpad_floor1.tga": 7,
+    "Hpad_bolt.tga": 7,
+    "ref_oven.tga": 7
+   }
+  },
+  "MGBAR": {
+   "meshes": 12,
+   "verts": 836,
+   "textures": {
+    "Hpad_bolt.tga": 2,
+    "gdi_trim.tga": 2,
+    "ref_corg.tga": 4,
+    "ref_gdilogo.tga": 1,
+    "ref_cemnt.tga": 1,
+    "emp_bags.tga": 2
+   }
+  },
+  "WALLS": {
+   "meshes": 5,
+   "verts": 284,
+   "textures": {
+    "CC_conc2.tga": 5
+   }
+  },
+  "MGPWR": {
+   "meshes": 6,
+   "verts": 690,
+   "textures": {
+    "gd_metl.tga": 1,
+    "gdi_gold.tga": 1,
+    "Con_windw.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "gdi_trim.tga": 1,
+    "pwr_band.tga": 1
+   }
+  },
+  "MGREF": {
+   "meshes": 13,
+   "verts": 979,
+   "textures": {
+    "gdi_cmnt.tga": 3,
+    "ref_win4.tga": 2,
+    "gdi_slt.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "GDIFLR": {
+   "meshes": 6,
+   "verts": 428,
+   "textures": {
+    "CC_road3.tga": 3,
+    "CC_grass1.tga": 4,
+    "ref_grate.tga": 4
+   }
+  },
+  "MGWEP": {
+   "meshes": 13,
+   "verts": 673,
+   "textures": {
+    "ref_gdilogo.tga": 3,
+    "ref_pipe.tga": 1,
+    "ob_ribs.tga": 1,
+    "hnd_cndt.tga": 1,
+    "gd_metl.tga": 2,
+    "gdi_con.tga": 3,
+    "gdi_base.tga": 2,
+    "pwr_mtl_beam01.tga": 1,
+    "gdi_trim.tga": 2,
+    "atr_metal02.tga": 1
+   }
+  },
+  "SANDBAG": {
+   "meshes": 12,
+   "verts": 447,
+   "textures": {
+    "emp_bags.tga": 12
+   }
+  },
+  "MGAGD": {
+   "meshes": 6,
+   "verts": 494,
+   "textures": {
+    "gd_top2.tga": 5,
+    "ref_cemnt.tga": 1,
+    "gdi_cmnt.tga": 2,
+    "gdi_slt.tga": 2
+   }
+  },
+  "MNAGD": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "LOWBUILD": {
+   "meshes": 2,
+   "verts": 144,
+   "textures": {
+    "CC_conc3.tga": 2,
+    "CC_bldg2.tga": 2,
+    "pwr_mtl_beam01.tga": 2
+   }
+  },
+  "HEDGHOG": {
+   "meshes": 20,
+   "verts": 1920,
+   "textures": {
+    "L03_cann02.tga": 20
+   }
+  },
+  "CNTRBUILD": {
+   "meshes": 4,
+   "verts": 524,
+   "textures": {
+    "pwr_mtl_beam01.tga": 2,
+    "CC_conc4.tga": 2,
+    "CC_bldg1.tga": 2
+   }
+  },
+  "PILLARS": {
+   "meshes": 2,
+   "verts": 480,
+   "textures": {
+    "CC_conc2.tga": 2
+   }
+  },
+  "UNNER": {
+   "meshes": 7,
+   "verts": 412,
+   "textures": {
+    "CC_conc2.tga": 7,
+    "CC_conc3.tga": 7,
+    "pwr_mtl_beam01.tga": 7
+   }
+  },
+  "BARR": {
+   "meshes": 18,
+   "verts": 570,
+   "textures": {
+    "ref_barrel.tga": 18
+   }
+  },
+  "GIRDER": {
+   "meshes": 6,
+   "verts": 368,
+   "textures": {
+    "CC_conc1.tga": 6,
+    "CC_conc2.tga": 6
+   }
+  },
+  "UNDLITE": {
+   "meshes": 7,
+   "verts": 112,
+   "textures": {
+    "hnd_cndt.tga": 7
+   }
+  },
+  "SIGNMETAL": {
+   "meshes": 2,
+   "verts": 184,
+   "textures": {
+    "atr_metal02.tga": 1,
+    "CC_conc4.tga": 1,
+    "CC_rdsign.tga": 1
+   }
+  },
+  "OVERLITE": {
+   "meshes": 4,
+   "verts": 112,
+   "textures": {
+    "hnd_cndt.tga": 4
+   }
+  },
+  "INNER": {
+   "meshes": 7,
+   "verts": 431,
+   "textures": {
+    "CC_conc2.tga": 7,
+    "CC_conc3.tga": 7,
+    "pwr_mtl_beam01.tga": 7
+   }
+  },
+  "MNOBL": {
+   "meshes": 7,
+   "verts": 477,
+   "textures": {
+    "ob_tube.tga": 2,
+    "ref_reflect2.tga": 2,
+    "ob_tile3.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "ob_crystal2.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 12,
+   "verts": 538,
+   "textures": {
+    "ref_reflect2.tga": 6,
+    "ref_nodlogo.tga": 1,
+    "ref_cemnt.tga": 2,
+    "pwr_red.tga": 2,
+    "atr_metal.tga": 1,
+    "Stp_tarmak.tga": 1,
+    "Stp_arrow.tga": 2
+   }
+  },
+  "NODFLR": {
+   "meshes": 7,
+   "verts": 497,
+   "textures": {
+    "CC_grass1.tga": 5,
+    "ref_grate.tga": 4,
+    "CC_road3.tga": 4
+   }
+  },
+  "MNPWR": {
+   "meshes": 6,
+   "verts": 682,
+   "textures": {
+    "gd_metl.tga": 1,
+    "pwr_red.tga": 1,
+    "Con_windw.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "pwr_base.tga": 1,
+    "pwr_band.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 13,
+   "verts": 985,
+   "textures": {
+    "ref_side.tga": 3,
+    "ref_win4.tga": 2,
+    "ref_red.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 16,
+   "verts": 1122,
+   "textures": {
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 1,
+    "hnd_grill.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_cemnt.tga": 2,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "hnd_window.tga": 7,
+    "pwr_base.tga": 1,
+    "ref_side.tga": 1,
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1
+   }
+  },
+  "TIBER": {
+   "meshes": 2,
+   "verts": 76,
+   "textures": {
+    "L03_tibgrnd.tga": 2,
+    "CC_grass1.tga": 2
+   }
+  },
+  "TB": {
+   "meshes": 2,
+   "verts": 21,
+   "textures": {
+    "L03_tibgrnd.tga": 2
+   }
+  }
+ },
+ "C&C_City/mp_city_emis.w3d": {
+  "OBJECT": {
+   "meshes": 15,
+   "verts": 72,
+   "textures": {
+    "CC_road3.tga": 15
+   }
+  },
+  "MESH": {
+   "meshes": 1,
+   "verts": 9,
+   "textures": {
+    "CC_road3.tga": 1
+   }
+  },
+  "VIS": {
+   "meshes": 349,
+   "verts": 1676,
+   "textures": {}
+  },
+  "CRYSTAL": {
+   "meshes": 18,
+   "verts": 792,
+   "textures": {
+    "L03_tibcrys.tga": 18
+   }
+  },
+  "REDLITE": {
+   "meshes": 44,
+   "verts": 528,
+   "textures": {
+    "flrb0003.tga": 44
+   }
+  },
+  "UND": {
+   "meshes": 7,
+   "verts": 28,
+   "textures": {}
+  },
+  "OV": {
+   "meshes": 4,
+   "verts": 16,
+   "textures": {}
+  },
+  "EMIS": {
+   "meshes": 45,
+   "verts": 360,
+   "textures": {}
+  },
+  "PILOO": {
+   "meshes": 16,
+   "verts": 128,
+   "textures": {}
+  },
+  "B": {
+   "meshes": 1,
+   "verts": 184,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "RWERH": {
+   "meshes": 4,
+   "verts": 64,
+   "textures": {}
+  },
+  "WBBS": {
+   "meshes": 3,
+   "verts": 46,
+   "textures": {}
+  },
+  "NNDSS": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {}
+  },
+  "TRTEHN": {
+   "meshes": 1,
+   "verts": 20,
+   "textures": {}
+  },
+  "SDFSHHJ": {
+   "meshes": 1,
+   "verts": 20,
+   "textures": {}
+  },
+  "OYTR": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "KGHFD": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "SDFSB": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "YETE": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "NFNFD": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "BDBSD": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "ETETE": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "SSS": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "BARBCOLL": {
+   "meshes": 1,
+   "verts": 40,
+   "textures": {}
+  },
+  "BAR": {
+   "meshes": 2,
+   "verts": 54,
+   "textures": {}
+  },
+  "HOGCOLL": {
+   "meshes": 20,
+   "verts": 480,
+   "textures": {}
+  },
+  "VEH": {
+   "meshes": 7,
+   "verts": 112,
+   "textures": {}
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 114,
+   "textures": {}
+  }
+ },
+ "C&C_City_Flying/cityfly_lm.w3d": {
+  "MGPWR": {
+   "meshes": 1,
+   "verts": 609,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "gd_metl.tga": 1,
+    "gdi_gold.tga": 1,
+    "pwr_band.tga": 1,
+    "gdi_trim.tga": 1,
+    "emp_bags.tga": 1
+   }
+  },
+  "MGBAR": {
+   "meshes": 1,
+   "verts": 620,
+   "textures": {
+    "ref_corg.tga": 1,
+    "gdi_trim.tga": 1,
+    "ref_cemnt.tga": 1,
+    "Hpad_bolt.tga": 1,
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "ADD": {
+   "meshes": 5,
+   "verts": 8110,
+   "textures": {
+    "emp_bags.tga": 4,
+    "CC_conc3.tga": 4,
+    "20_GDI_concrt01.tga": 2,
+    "CC_bldg2.tga": 4,
+    "gd_metl.tga": 4,
+    "pwr_mtl_beam01.tga": 4,
+    "CC_conc2.tga": 1,
+    "Ob_N-wall01.tga": 2
+   }
+  },
+  "MGWEP": {
+   "meshes": 1,
+   "verts": 511,
+   "textures": {
+    "gdi_base.tga": 1,
+    "gd_metl.tga": 1,
+    "gdi_con.tga": 1,
+    "atr_metal02.tga": 1,
+    "ob_ribs.tga": 1
+   }
+  },
+  "MGREF": {
+   "meshes": 2,
+   "verts": 1732,
+   "textures": {
+    "gdi_slt.tga": 1,
+    "gdi_cmnt.tga": 1,
+    "ref_corg.tga": 1,
+    "grill_128.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 1,
+   "verts": 1393,
+   "textures": {
+    "hnd_grill.tga": 1,
+    "ref_side.tga": 1,
+    "pwr_base.tga": 1,
+    "ref_cemnt.tga": 1,
+    "gd_metl.tga": 1,
+    "emp_bags.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 2,
+   "verts": 1732,
+   "textures": {
+    "ref_red.tga": 1,
+    "ref_side.tga": 1,
+    "ref_corg.tga": 1,
+    "grill_128.tga": 1
+   }
+  },
+  "MNPWR": {
+   "meshes": 1,
+   "verts": 607,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "gd_metl.tga": 1,
+    "pwr_red.tga": 1,
+    "pwr_band.tga": 1,
+    "pwr_base.tga": 1,
+    "emp_bags.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 1,
+   "verts": 591,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "atr_metal.tga": 1,
+    "pwr_red.tga": 1,
+    "emp_bags.tga": 1
+   }
+  }
+ },
+ "C&C_City_Flying/mpcity_airfix.w3d": {
+  "WWWW": {
+   "meshes": 1,
+   "verts": 5,
+   "textures": {}
+  },
+  "WWW": {
+   "meshes": 1,
+   "verts": 5,
+   "textures": {}
+  },
+  "WW": {
+   "meshes": 1,
+   "verts": 5,
+   "textures": {}
+  },
+  "W": {
+   "meshes": 1,
+   "verts": 5,
+   "textures": {}
+  },
+  "VEHI": {
+   "meshes": 25,
+   "verts": 865,
+   "textures": {
+    "CC_conc2.tga": 1,
+    "CC_bldg1.tga": 1
+   }
+  },
+  "PHYS": {
+   "meshes": 59,
+   "verts": 1695,
+   "textures": {
+    "CC_road2.tga": 1
+   }
+  },
+  "BOX": {
+   "meshes": 11,
+   "verts": 226,
+   "textures": {}
+  },
+  "APAC": {
+   "meshes": 4,
+   "verts": 48,
+   "textures": {}
+  }
+ },
+ "C&C_City_Flying/mp_city_add.w3d": {
+  "VEHI": {
+   "meshes": 24,
+   "verts": 610,
+   "textures": {
+    "CC_bldg1.tga": 1
+   }
+  },
+  "VIS": {
+   "meshes": 795,
+   "verts": 6277,
+   "textures": {}
+  },
+  "PHYS": {
+   "meshes": 58,
+   "verts": 1620,
+   "textures": {
+    "CC_road2.tga": 1
+   }
+  }
+ },
+ "C&C_Complex/mp_complex.w3d": {
+  "MESH": {
+   "meshes": 82,
+   "verts": 1179,
+   "textures": {
+    "L07_dedgrs.tga": 48,
+    "CC_mnt1.tga": 54,
+    "L01-Cavetx.tga": 32
+   }
+  },
+  "OBJECT": {
+   "meshes": 51,
+   "verts": 902,
+   "textures": {
+    "CC_mnt1.tga": 47,
+    "L01-Cavetx.tga": 51
+   }
+  },
+  "MNHND": {
+   "meshes": 16,
+   "verts": 1127,
+   "textures": {
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 1,
+    "hnd_grill.tga": 1,
+    "ref_side.tga": 1,
+    "pwr_base.tga": 1,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "hnd_window.tga": 7,
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1
+   }
+  },
+  "SAND": {
+   "meshes": 10,
+   "verts": 364,
+   "textures": {
+    "L10_sandruff.tga": 10,
+    "L07_dedgrs.tga": 8
+   }
+  },
+  "MNREF": {
+   "meshes": 13,
+   "verts": 981,
+   "textures": {
+    "ref_roll.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_side.tga": 3,
+    "ref_red.tga": 1,
+    "ref_win4.tga": 2,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_cemnt.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 12,
+   "verts": 533,
+   "textures": {
+    "ref_reflect2.tga": 6,
+    "pwr_red.tga": 2,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "atr_metal.tga": 1,
+    "Stp_arrow.tga": 2,
+    "Stp_tarmak.tga": 1
+   }
+  },
+  "METEOR": {
+   "meshes": 1,
+   "verts": 33,
+   "textures": {
+    "L01-Tibgrnd.tga": 1,
+    "L01-tib-water1.tga": 1
+   }
+  },
+  "CRATER": {
+   "meshes": 1,
+   "verts": 115,
+   "textures": {
+    "L01-Cavetx.tga": 1,
+    "L01-Tibgrnd.tga": 1
+   }
+  },
+  "?": {
+   "meshes": 3,
+   "verts": 51,
+   "textures": {
+    "L10_sandruff.tga": 3,
+    "L07_dedgrs.tga": 3
+   }
+  },
+  "TIBCEILING": {
+   "meshes": 1,
+   "verts": 45,
+   "textures": {
+    "L01-tib-water1.tga": 1,
+    "Stp_tarmak.tga": 1
+   }
+  },
+  "LOP": {
+   "meshes": 22,
+   "verts": 973,
+   "textures": {
+    "0201tarmak.tga": 22
+   }
+  },
+  "LINE": {
+   "meshes": 6,
+   "verts": 1104,
+   "textures": {
+    "17_ramp_floor.tga": 6
+   }
+  },
+  "FLOOR": {
+   "meshes": 18,
+   "verts": 450,
+   "textures": {
+    "21_raw_cement.tga": 13,
+    "17_ramp_floor.tga": 5
+   }
+  },
+  "YELLOW": {
+   "meshes": 3,
+   "verts": 100,
+   "textures": {
+    "UG_GDI.tga": 3
+   }
+  },
+  "HILLS": {
+   "meshes": 1,
+   "verts": 66,
+   "textures": {
+    "CC_mnt1.tga": 1
+   }
+  },
+  "TYBERIAN": {
+   "meshes": 3,
+   "verts": 38,
+   "textures": {
+    "L03_tibgrnd.tga": 3
+   }
+  },
+  "TIBER": {
+   "meshes": 4,
+   "verts": 69,
+   "textures": {
+    "L07_dedgrs.tga": 3,
+    "L03_tibgrnd.tga": 4
+   }
+  },
+  "BRIDGE": {
+   "meshes": 1,
+   "verts": 44,
+   "textures": {
+    "L07_dedgrs.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "NOD": {
+   "meshes": 1,
+   "verts": 244,
+   "textures": {
+    "UG_NOD.tga": 1
+   }
+  },
+  "STAIR": {
+   "meshes": 2,
+   "verts": 43,
+   "textures": {
+    "17_ramp_floor.tga": 1,
+    "UG_NOD.tga": 1
+   }
+  },
+  "RED": {
+   "meshes": 1,
+   "verts": 12,
+   "textures": {
+    "UG_NOD.tga": 1
+   }
+  },
+  "ROCK": {
+   "meshes": 1,
+   "verts": 41,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L01-Cavetx.tga": 1
+   }
+  },
+  "TYBERIUM": {
+   "meshes": 2,
+   "verts": 29,
+   "textures": {
+    "L07_dedgrs.tga": 1,
+    "L03_tibgrnd.tga": 2
+   }
+  },
+  "Y": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {
+    "L10_sandruff.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "M": {
+   "meshes": 1,
+   "verts": 12,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L01-Cavetx.tga": 1
+   }
+  },
+  "STAIRS": {
+   "meshes": 1,
+   "verts": 101,
+   "textures": {
+    "17_ramp_floor.tga": 1
+   }
+  },
+  "GREYWALLS": {
+   "meshes": 1,
+   "verts": 462,
+   "textures": {
+    "gd_top2.tga": 1
+   }
+  },
+  "MGWEP": {
+   "meshes": 13,
+   "verts": 667,
+   "textures": {
+    "ref_gdilogo.tga": 3,
+    "gdi_trim.tga": 2,
+    "atr_metal02.tga": 1,
+    "gdi_base.tga": 2,
+    "pwr_mtl_beam01.tga": 1,
+    "gdi_con.tga": 3,
+    "gd_metl.tga": 2,
+    "ob_ribs.tga": 1,
+    "hnd_cndt.tga": 1,
+    "ref_pipe.tga": 1
+   }
+  },
+  "MGREF": {
+   "meshes": 13,
+   "verts": 974,
+   "textures": {
+    "ref_win4.tga": 2,
+    "gdi_slt.tga": 1,
+    "gdi_cmnt.tga": 3,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "MOUNTAINS": {
+   "meshes": 1,
+   "verts": 49,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L01-Cavetx.tga": 1
+   }
+  },
+  "GROUND": {
+   "meshes": 1,
+   "verts": 19,
+   "textures": {
+    "L10_sandruff.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "TYBER": {
+   "meshes": 1,
+   "verts": 26,
+   "textures": {
+    "L07_dedgrs.tga": 1,
+    "L03_tibgrnd.tga": 1
+   }
+  },
+  "MGBAR": {
+   "meshes": 12,
+   "verts": 844,
+   "textures": {
+    "emp_bags.tga": 2,
+    "ref_corg.tga": 4,
+    "Hpad_bolt.tga": 2,
+    "gdi_trim.tga": 2,
+    "ref_cemnt.tga": 1,
+    "ref_gdilogo.tga": 1
+   }
+  }
+ },
+ "C&C_Complex/mp_complex_emis.w3d": {
+  "CRYSTAL": {
+   "meshes": 64,
+   "verts": 2816,
+   "textures": {
+    "L03_tibcrys.tga": 64
+   }
+  },
+  "?": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "OBJECT": {
+   "meshes": 180,
+   "verts": 802,
+   "textures": {}
+  },
+  "VIS": {
+   "meshes": 166,
+   "verts": 752,
+   "textures": {}
+  },
+  "VVVV": {
+   "meshes": 1,
+   "verts": 20,
+   "textures": {
+    "L07_dedgrs.tga": 1,
+    "L03_tibgrnd.tga": 1
+   }
+  },
+  "VV": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "L03_tibgrnd.tga": 1
+   }
+  },
+  "VEHKOL": {
+   "meshes": 6,
+   "verts": 54,
+   "textures": {
+    "L10_sandruff.tga": 2,
+    "L07_dedgrs.tga": 3,
+    "L03_tibgrnd.tga": 1,
+    "0201tarmak.tga": 3
+   }
+  },
+  "MID": {
+   "meshes": 1,
+   "verts": 24,
+   "textures": {
+    "L10_sandruff.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "KOLLL": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {
+    "L10_sandruff.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "VEH": {
+   "meshes": 17,
+   "verts": 152,
+   "textures": {
+    "0201tarmak.tga": 1,
+    "L10_sandruff.tga": 12,
+    "L07_dedgrs.tga": 14,
+    "L03_tibgrnd.tga": 4
+   }
+  },
+  "TYWETW": {
+   "meshes": 1,
+   "verts": 4,
+   "textures": {
+    "0201tarmak.tga": 1
+   }
+  },
+  "B": {
+   "meshes": 1,
+   "verts": 184,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "BARBCOLL": {
+   "meshes": 1,
+   "verts": 40,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 114,
+   "textures": {}
+  }
+ },
+ "C&C_Field/mp_field.w3d": {
+  "BRDGE": {
+   "meshes": 3,
+   "verts": 38,
+   "textures": {
+    "L05_wood03.tga": 3
+   }
+  },
+  "BRDGPOST": {
+   "meshes": 5,
+   "verts": 420,
+   "textures": {
+    "L05_wood03.tga": 5,
+    "L02_drtconc.tga": 5
+   }
+  },
+  "LAMP": {
+   "meshes": 22,
+   "verts": 2200,
+   "textures": {
+    "ref_cemnt.tga": 22,
+    "hnd_cndt.tga": 22
+   }
+  },
+  "MED": {
+   "meshes": 26,
+   "verts": 649,
+   "textures": {
+    "L03_lvrock.tga": 26
+   }
+  },
+  "TIBERIUM": {
+   "meshes": 1,
+   "verts": 73,
+   "textures": {
+    "L11_gravel.tga": 1,
+    "L03_tibgrnd.tga": 1
+   }
+  },
+  "RIVER": {
+   "meshes": 1,
+   "verts": 92,
+   "textures": {
+    "L05_creek.tga": 1
+   }
+  },
+  "MNT": {
+   "meshes": 9,
+   "verts": 451,
+   "textures": {
+    "L11_gravel.tga": 1,
+    "L03_bushes.tga": 4,
+    "L03_mossrock.tga": 8
+   }
+  },
+  "RVRBED": {
+   "meshes": 1,
+   "verts": 48,
+   "textures": {
+    "L11_gravel.tga": 1
+   }
+  },
+  "AR": {
+   "meshes": 1,
+   "verts": 102,
+   "textures": {
+    "L01-bail_cap.tga": 1,
+    "L01-bail5.tga": 1
+   }
+  },
+  "BARN": {
+   "meshes": 1,
+   "verts": 724,
+   "textures": {
+    "L01-WoodPlanks.tga": 1,
+    "L01-redbarn.tga": 1,
+    "L01-shingle02.tga": 1,
+    "L05_wood01.tga": 1,
+    "L01-bail_cap.tga": 1
+   }
+  },
+  "BARNGRND": {
+   "meshes": 1,
+   "verts": 14,
+   "textures": {
+    "L03_bushes.tga": 1,
+    "L11_gravel.tga": 1
+   }
+  },
+  "POO": {
+   "meshes": 14,
+   "verts": 396,
+   "textures": {
+    "L11_gravel.tga": 3,
+    "L03_bushes.tga": 6,
+    "L03_mossrock.tga": 9,
+    "L03_wetdrt.tga": 4,
+    "L02_drtconc.tga": 1
+   }
+  },
+  "V": {
+   "meshes": 2,
+   "verts": 301,
+   "textures": {
+    "L11_gravel.tga": 2,
+    "L03_wetdrt.tga": 1,
+    "L03_bushes.tga": 1
+   }
+  },
+  "SNIP": {
+   "meshes": 2,
+   "verts": 43,
+   "textures": {
+    "L03_bushes.tga": 2,
+    "L03_wetdrt.tga": 2
+   }
+  },
+  "BUNK": {
+   "meshes": 2,
+   "verts": 376,
+   "textures": {
+    "Stp_tarmak.tga": 2,
+    "gdi_base.tga": 1,
+    "Con_01.tga": 1
+   }
+  },
+  "TIB": {
+   "meshes": 2,
+   "verts": 21,
+   "textures": {
+    "L03_tibgrnd.tga": 2
+   }
+  },
+  "WTRPATH": {
+   "meshes": 1,
+   "verts": 23,
+   "textures": {
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "WATERFALL": {
+   "meshes": 1,
+   "verts": 56,
+   "textures": {
+    "L03_wtrfall.tga": 1
+   }
+  },
+  "JAM": {
+   "meshes": 5,
+   "verts": 260,
+   "textures": {
+    "L02_drtconc.tga": 5
+   }
+  },
+  "FIXT": {
+   "meshes": 15,
+   "verts": 240,
+   "textures": {
+    "L05_wood03.tga": 15
+   }
+  },
+  "TUNS": {
+   "meshes": 7,
+   "verts": 368,
+   "textures": {
+    "L03_wetdrt.tga": 7,
+    "L03_lvrock.tga": 7,
+    "gd_top2.tga": 7,
+    "L02_drtconc.tga": 1
+   }
+  },
+  "FOOTBLCK": {
+   "meshes": 10,
+   "verts": 224,
+   "textures": {
+    "Hpad_bolt.tga": 10,
+    "gdi_base.tga": 5,
+    "Con_01.tga": 5
+   }
+  },
+  "MGBAR": {
+   "meshes": 12,
+   "verts": 841,
+   "textures": {
+    "ref_corg.tga": 4,
+    "Hpad_bolt.tga": 2,
+    "gdi_trim.tga": 2,
+    "ref_gdilogo.tga": 1,
+    "ref_cemnt.tga": 1,
+    "emp_bags.tga": 2
+   }
+  },
+  "MGWEP": {
+   "meshes": 13,
+   "verts": 673,
+   "textures": {
+    "ref_gdilogo.tga": 3,
+    "gdi_con.tga": 3,
+    "gdi_base.tga": 2,
+    "gd_metl.tga": 2,
+    "pwr_mtl_beam01.tga": 1,
+    "gdi_trim.tga": 2,
+    "atr_metal02.tga": 1,
+    "ref_pipe.tga": 1,
+    "ob_ribs.tga": 1,
+    "hnd_cndt.tga": 1
+   }
+  },
+  "GROUND": {
+   "meshes": 5,
+   "verts": 308,
+   "textures": {
+    "L03_wetdrt.tga": 5
+   }
+  },
+  "FLOOR": {
+   "meshes": 5,
+   "verts": 100,
+   "textures": {
+    "L11_gravel.tga": 3,
+    "L03_wetdrt.tga": 5,
+    "L03_bushes.tga": 2
+   }
+  },
+  "MGREF": {
+   "meshes": 13,
+   "verts": 980,
+   "textures": {
+    "gdi_cmnt.tga": 3,
+    "ref_win4.tga": 2,
+    "gdi_slt.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 13,
+   "verts": 972,
+   "textures": {
+    "tpl_side.tga": 1,
+    "ref_side.tga": 3,
+    "ref_red.tga": 1,
+    "ref_win4.tga": 2,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_roll.tga": 1,
+    "ref_cemnt.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 12,
+   "verts": 538,
+   "textures": {
+    "ref_reflect2.tga": 6,
+    "ref_nodlogo.tga": 1,
+    "ref_cemnt.tga": 2,
+    "pwr_red.tga": 2,
+    "atr_metal.tga": 1,
+    "Stp_tarmak.tga": 1,
+    "Stp_arrow.tga": 2
+   }
+  },
+  "MNOBL": {
+   "meshes": 7,
+   "verts": 477,
+   "textures": {
+    "ob_tube.tga": 2,
+    "ref_reflect2.tga": 2,
+    "ob_tile3.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "ob_crystal2.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 16,
+   "verts": 1127,
+   "textures": {
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 1,
+    "hnd_grill.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_cemnt.tga": 2,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "hnd_window.tga": 7,
+    "ref_side.tga": 1,
+    "pwr_base.tga": 1
+   }
+  },
+  "LRG": {
+   "meshes": 1,
+   "verts": 29,
+   "textures": {
+    "L03_lvrock.tga": 1
+   }
+  },
+  "MESH": {
+   "meshes": 3,
+   "verts": 22,
+   "textures": {
+    "L11_gravel.tga": 2,
+    "L03_wetdrt.tga": 3,
+    "L03_bushes.tga": 1
+   }
+  },
+  "BACKDROP": {
+   "meshes": 1,
+   "verts": 34,
+   "textures": {
+    "mnt_bckdrp1.tga": 1
+   }
+  },
+  "MGAGD": {
+   "meshes": 6,
+   "verts": 494,
+   "textures": {
+    "gd_top2.tga": 5,
+    "gdi_cmnt.tga": 2,
+    "gdi_slt.tga": 2,
+    "ref_cemnt.tga": 1
+   }
+  },
+  "MNAGD": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "ref_gdilogo.tga": 1
+   }
+  }
+ },
+ "C&C_Field/mp_field_emis.w3d": {
+  "B": {
+   "meshes": 1,
+   "verts": 184,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "PLANE": {
+   "meshes": 2,
+   "verts": 8,
+   "textures": {}
+  },
+  "BOX": {
+   "meshes": 1,
+   "verts": 12,
+   "textures": {}
+  },
+  "UEUEN": {
+   "meshes": 1,
+   "verts": 12,
+   "textures": {}
+  },
+  "OBJECT": {
+   "meshes": 86,
+   "verts": 485,
+   "textures": {
+    "L03_wetdrt.tga": 19
+   }
+  },
+  "BARBCOLL": {
+   "meshes": 1,
+   "verts": 40,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "VH": {
+   "meshes": 4,
+   "verts": 52,
+   "textures": {}
+  },
+  "TRAIL": {
+   "meshes": 1,
+   "verts": 14,
+   "textures": {
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "HOLE": {
+   "meshes": 2,
+   "verts": 8,
+   "textures": {
+    "L03_wetdrt.tga": 2,
+    "L03_bushes.tga": 1
+   }
+  },
+  "FGDFG": {
+   "meshes": 2,
+   "verts": 16,
+   "textures": {
+    "L03_wetdrt.tga": 2,
+    "L11_gravel.tga": 2
+   }
+  },
+  "KKK": {
+   "meshes": 1,
+   "verts": 18,
+   "textures": {
+    "L11_gravel.tga": 1
+   }
+  },
+  "BBB": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {
+    "L03_wetdrt.tga": 1,
+    "L11_gravel.tga": 1,
+    "L03_tibgrnd.tga": 1
+   }
+  },
+  "VEHCOL": {
+   "meshes": 2,
+   "verts": 42,
+   "textures": {
+    "L11_gravel.tga": 2,
+    "L03_tibgrnd.tga": 2
+   }
+  },
+  "WINDOW": {
+   "meshes": 2,
+   "verts": 8,
+   "textures": {
+    "L01-window.tga": 2
+   }
+  },
+  "COLL": {
+   "meshes": 1,
+   "verts": 62,
+   "textures": {
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "COL": {
+   "meshes": 7,
+   "verts": 90,
+   "textures": {
+    "L03_bushes.tga": 4,
+    "L03_wetdrt.tga": 7,
+    "L11_gravel.tga": 1
+   }
+  },
+  "VEHCOLL": {
+   "meshes": 2,
+   "verts": 8,
+   "textures": {
+    "L03_wetdrt.tga": 2
+   }
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 114,
+   "textures": {}
+  },
+  "CRYSTAL": {
+   "meshes": 19,
+   "verts": 836,
+   "textures": {
+    "L03_tibcrys.tga": 19
+   }
+  },
+  "EMIS": {
+   "meshes": 22,
+   "verts": 176,
+   "textures": {}
+  },
+  "TUN": {
+   "meshes": 15,
+   "verts": 75,
+   "textures": {}
+  },
+  "MESH": {
+   "meshes": 89,
+   "verts": 532,
+   "textures": {
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "VIIIS": {
+   "meshes": 1,
+   "verts": 17,
+   "textures": {
+    "L05_wood01.tga": 1
+   }
+  }
+ },
+ "C&C_Glacier_Flying/gd_tower.w3d": {
+  "V": {
+   "meshes": 5,
+   "verts": 526,
+   "textures": {
+    "18v_tailgun.tga": 5
+   }
+  },
+  "MUZZLEFLASH": {
+   "meshes": 6,
+   "verts": 72,
+   "textures": {
+    "19_MuzzFlsh_8.tga": 2,
+    "19_MuzzFlsh_5.tga": 2,
+    "muzzlesmoke.tga": 2,
+    "muzzleball2.tga": 2
+   }
+  },
+  "X": {
+   "meshes": 3,
+   "verts": 128,
+   "textures": {
+    "al_tex012.tga": 3
+   }
+  },
+  "LEDGE": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "gd_metl.tga": 1
+   }
+  },
+  "DECK": {
+   "meshes": 1,
+   "verts": 34,
+   "textures": {
+    "L07_stuc04.tga": 1
+   }
+  },
+  "POSTS": {
+   "meshes": 1,
+   "verts": 64,
+   "textures": {
+    "al_tex012.tga": 1
+   }
+  },
+  "TOWER": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {
+    "al_tex012.tga": 1
+   }
+  },
+  "SAND": {
+   "meshes": 1,
+   "verts": 768,
+   "textures": {
+    "emp_bags.tga": 1
+   }
+  },
+  "ROOF": {
+   "meshes": 1,
+   "verts": 10,
+   "textures": {
+    "L01-shingle.tga": 1
+   }
+  }
+ },
+ "C&C_Glacier_Flying/glaciert2.w3d": {
+  "ICE": {
+   "meshes": 1,
+   "verts": 14,
+   "textures": {
+    "l02_ice.tga": 1,
+    "pwr_base.tga": 1
+   }
+  },
+  "VEHI": {
+   "meshes": 12,
+   "verts": 311,
+   "textures": {
+    "ref_cemnt.tga": 2
+   }
+  },
+  "TIB": {
+   "meshes": 1,
+   "verts": 166,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "gd_metl.tga": 1
+   }
+  },
+  "VEHICLE": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 24,
+   "verts": 2102,
+   "textures": {
+    "hnd_window.tga": 14,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "ref_cemnt.tga": 3,
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "pwr_base.tga": 2,
+    "ref_side.tga": 2,
+    "hnd_grill.tga": 2,
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 2,
+    "emp_bags.tga": 1
+   }
+  },
+  "VEHICLEBLOCK": {
+   "meshes": 37,
+   "verts": 972,
+   "textures": {}
+  },
+  "FLIGHTBLOCK": {
+   "meshes": 12,
+   "verts": 132,
+   "textures": {}
+  },
+  "NOD": {
+   "meshes": 2,
+   "verts": 153,
+   "textures": {
+    "ref_side.tga": 1,
+    "ref_cemnt.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 13,
+   "verts": 935,
+   "textures": {
+    "ref_nodlogo.tga": 1,
+    "ref_reflect2.tga": 6,
+    "ref_cemnt.tga": 3,
+    "atr_metal.tga": 2,
+    "pwr_red.tga": 3,
+    "emp_bags.tga": 1,
+    "Stp_tarmak.tga": 1,
+    "Stp_arrow.tga": 2
+   }
+  },
+  "VISFLOOR": {
+   "meshes": 63,
+   "verts": 17171,
+   "textures": {
+    "l02_mnt02.tga": 63,
+    "l02_ice.tga": 63
+   }
+  },
+  "VIS": {
+   "meshes": 192,
+   "verts": 10679,
+   "textures": {
+    "hpad_floor1.tga": 7
+   }
+  },
+  "BRIDGEVIS": {
+   "meshes": 5,
+   "verts": 350,
+   "textures": {
+    "ti_mtl1.tga": 5
+   }
+  },
+  "PHYS": {
+   "meshes": 9,
+   "verts": 638,
+   "textures": {}
+  },
+  "MNAGD": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "MGAGD": {
+   "meshes": 6,
+   "verts": 363,
+   "textures": {
+    "gd_top2.tga": 5,
+    "gdi_cmnt.tga": 2,
+    "gdi_slt.tga": 2,
+    "ref_cemnt.tga": 1
+   }
+  },
+  "BOX": {
+   "meshes": 27,
+   "verts": 880,
+   "textures": {
+    "dsp_signs.tga": 4,
+    "ref_syms.tga": 4
+   }
+  },
+  "LAMPGLASS": {
+   "meshes": 12,
+   "verts": 96,
+   "textures": {
+    "ref_reflect2.tga": 12,
+    "Reflect3.tga": 12
+   }
+  },
+  "LAMP": {
+   "meshes": 12,
+   "verts": 1128,
+   "textures": {
+    "ref_cemnt.tga": 12,
+    "hnd_cndt.tga": 12
+   }
+  },
+  "TIBVIS": {
+   "meshes": 8,
+   "verts": 358,
+   "textures": {
+    "l02_ice.tga": 8,
+    "l03_tibgrnd.tga": 8
+   }
+  },
+  "OBJECT": {
+   "meshes": 18,
+   "verts": 643,
+   "textures": {
+    "ref_cemnt.tga": 2,
+    "gd_metl.tga": 1,
+    "hpad_bolt.tga": 8,
+    "l01-tib-water1.tga": 1,
+    "l02_ice.tga": 5,
+    "l03_tibgrnd.tga": 5,
+    "ti_mtl1.tga": 1
+   }
+  },
+  "MNPWR": {
+   "meshes": 8,
+   "verts": 953,
+   "textures": {
+    "helipad.tga": 1,
+    "Con_windw.tga": 1,
+    "pwr_band.tga": 2,
+    "pwr_red.tga": 2,
+    "gd_metl.tga": 2,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "pwr_base.tga": 2,
+    "emp_bags.tga": 1
+   }
+  },
+  "MGPWR": {
+   "meshes": 9,
+   "verts": 920,
+   "textures": {
+    "helipad.tga": 1,
+    "Con_windw.tga": 1,
+    "pwr_band.tga": 2,
+    "gdI_gold.tga": 2,
+    "Reflect3.tga": 1,
+    "gd_metl.tga": 2,
+    "ref_cemnt.tga": 3,
+    "ref_gdilogo.tga": 1,
+    "gdi_trim.tga": 3,
+    "emp_bags.tga": 1
+   }
+  },
+  "RUNWAYVIS": {
+   "meshes": 2,
+   "verts": 32,
+   "textures": {
+    "runway.tga": 2
+   }
+  },
+  "DIRT": {
+   "meshes": 8,
+   "verts": 236,
+   "textures": {
+    "l02_ice.tga": 8,
+    "l03_wetdrt.tga": 8
+   }
+  },
+  "D": {
+   "meshes": 2,
+   "verts": 100,
+   "textures": {
+    "l02_ice.tga": 2,
+    "l03_wetdrt.tga": 2
+   }
+  },
+  "GDI": {
+   "meshes": 3,
+   "verts": 178,
+   "textures": {
+    "ref_cemnt.tga": 2,
+    "ti_mtl1.tga": 1
+   }
+  },
+  "CMNTVIS": {
+   "meshes": 1,
+   "verts": 47,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "POST": {
+   "meshes": 4,
+   "verts": 684,
+   "textures": {
+    "hpad_floor1.tga": 4,
+    "hpad_bolt.tga": 4,
+    "ref_oven.tga": 4
+   }
+  },
+  "LGLASS": {
+   "meshes": 7,
+   "verts": 28,
+   "textures": {
+    "ref_reflect2.tga": 7,
+    "ref_reflect.tga": 7
+   }
+  },
+  "LIGHT": {
+   "meshes": 17,
+   "verts": 390,
+   "textures": {
+    "shp_table.tga": 7,
+    "wep_gdi_runlight.tga": 10
+   }
+  },
+  "RAIL": {
+   "meshes": 1,
+   "verts": 737,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "MNREP": {
+   "meshes": 1,
+   "verts": 121,
+   "textures": {
+    "rep^NOD_pad.tga": 1
+   }
+  },
+  "MGREP": {
+   "meshes": 1,
+   "verts": 120,
+   "textures": {
+    "rep^gdi_pad.tga": 1
+   }
+  },
+  "?": {
+   "meshes": 3,
+   "verts": 1898,
+   "textures": {
+    "L03_pln02.tga": 2,
+    "l03_pln03.tga": 1,
+    "l03_pln01.tga": 2
+   }
+  },
+  "PLANETAIL": {
+   "meshes": 1,
+   "verts": 45,
+   "textures": {
+    "l03_pln01.tga": 1
+   }
+  },
+  "MGWEP": {
+   "meshes": 14,
+   "verts": 1018,
+   "textures": {
+    "gd_metl.tga": 3,
+    "gdi_con.tga": 5,
+    "gdi_trim.tga": 2,
+    "ob_ribs.tga": 2,
+    "hnd_cndt.tga": 1,
+    "atr_metal02.tga": 2,
+    "gdi_base.tga": 3,
+    "ref_gdilogo.tga": 3,
+    "pwr_mtl_beam01.tga": 1,
+    "ref_pipe.tga": 1
+   }
+  },
+  "WEP": {
+   "meshes": 1,
+   "verts": 139,
+   "textures": {
+    "gdi_con.tga": 1,
+    "ref_cemnt.tga": 1,
+    "gdi_trim.tga": 1
+   }
+  },
+  "WALLS": {
+   "meshes": 2,
+   "verts": 8823,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "l02_mnt02.tga": 1,
+    "l02_ice.tga": 1
+   }
+  },
+  "PWR": {
+   "meshes": 1,
+   "verts": 111,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "gd_metl.tga": 1
+   }
+  },
+  "NODCARGO": {
+   "meshes": 7,
+   "verts": 188,
+   "textures": {
+    "L03_cargo.tga": 7
+   }
+  },
+  "GDICARGO": {
+   "meshes": 9,
+   "verts": 248,
+   "textures": {
+    "L03_cargo.tga": 9
+   }
+  },
+  "RUNWAY": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {
+    "runway.tga": 1
+   }
+  },
+  "RUNWAYTOP": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {
+    "FWallPnl2.tga": 1
+   }
+  },
+  "RUNWAYSIDE": {
+   "meshes": 1,
+   "verts": 20,
+   "textures": {
+    "shp_wall5.tga": 1
+   }
+  },
+  "GDIARCH": {
+   "meshes": 8,
+   "verts": 48,
+   "textures": {}
+  },
+  "T": {
+   "meshes": 1,
+   "verts": 495,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 15,
+   "verts": 2139,
+   "textures": {
+    "ref_side.tga": 4,
+    "ref_nodlogo.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_roll.tga": 1,
+    "ref_corg.tga": 2,
+    "ref_win4.tga": 2,
+    "ref_red.tga": 2,
+    "tpl_side.tga": 1,
+    "grill_128.tga": 1
+   }
+  },
+  "MNOBL": {
+   "meshes": 7,
+   "verts": 362,
+   "textures": {
+    "ref_reflect2.tga": 2,
+    "ob_tile3.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "ob_crystal2.tga": 1,
+    "ob_tube.tga": 2
+   }
+  },
+  "MGREF": {
+   "meshes": 15,
+   "verts": 2129,
+   "textures": {
+    "gdi_cmnt.tga": 4,
+    "ref_gdilogo.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_roll.tga": 1,
+    "ref_corg.tga": 2,
+    "ref_win4.tga": 2,
+    "gdi_slt.tga": 2,
+    "tpl_side.tga": 1,
+    "grill_128.tga": 1
+   }
+  },
+  "MGBAR": {
+   "meshes": 13,
+   "verts": 1192,
+   "textures": {
+    "ref_corg.tga": 5,
+    "gdi_trim.tga": 3,
+    "ref_cemnt.tga": 2,
+    "hpad_bolt.tga": 3,
+    "ref_gdilogo.tga": 2,
+    "emp_bags.tga": 2
+   }
+  },
+  "ROCK": {
+   "meshes": 1,
+   "verts": 158,
+   "textures": {
+    "L10_botcliff.tga": 1
+   }
+  },
+  "F": {
+   "meshes": 1,
+   "verts": 4,
+   "textures": {
+    "hpad_bolt.tga": 1
+   }
+  },
+  "BRIDGE": {
+   "meshes": 2,
+   "verts": 190,
+   "textures": {
+    "ti_mtl1.tga": 2,
+    "gd_metl.tga": 1
+   }
+  },
+  "WALKWAYS": {
+   "meshes": 1,
+   "verts": 874,
+   "textures": {
+    "hpad_floor1.tga": 1
+   }
+  },
+  "SML": {
+   "meshes": 1,
+   "verts": 28,
+   "textures": {
+    "l01-cavetx.tga": 1
+   }
+  },
+  "MED": {
+   "meshes": 1,
+   "verts": 28,
+   "textures": {
+    "l01-cavetx.tga": 1
+   }
+  },
+  "TUNNEL": {
+   "meshes": 1,
+   "verts": 35,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "RAILINGS": {
+   "meshes": 1,
+   "verts": 567,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "TUNNELS": {
+   "meshes": 1,
+   "verts": 1284,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "OVERLOOK": {
+   "meshes": 1,
+   "verts": 230,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "B": {
+   "meshes": 1,
+   "verts": 196,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "BARR": {
+   "meshes": 1,
+   "verts": 78,
+   "textures": {
+    "ref_barrel.tga": 1
+   }
+  },
+  "LRG": {
+   "meshes": 2,
+   "verts": 74,
+   "textures": {
+    "L10_botcliff.tga": 1,
+    "l01-cavetx.tga": 1
+   }
+  },
+  "NODBUNKER": {
+   "meshes": 1,
+   "verts": 184,
+   "textures": {
+    "Stp_tarmak.tga": 1,
+    "CNPOST.TGA": 1
+   }
+  },
+  "ABATIS": {
+   "meshes": 1,
+   "verts": 378,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "COLLOSION": {
+   "meshes": 2,
+   "verts": 44,
+   "textures": {}
+  },
+  "GDIBANK": {
+   "meshes": 1,
+   "verts": 52,
+   "textures": {
+    "gdi_wall.tga": 1
+   }
+  },
+  "HEDGHOG": {
+   "meshes": 1,
+   "verts": 106,
+   "textures": {
+    "L03_cann02.tga": 1
+   }
+  },
+  "NODBANK": {
+   "meshes": 1,
+   "verts": 26,
+   "textures": {
+    "Con_01.tga": 1
+   }
+  },
+  "ROCKS": {
+   "meshes": 1,
+   "verts": 57,
+   "textures": {
+    "L10_botcliff.tga": 1
+   }
+  },
+  "CRYSTAL": {
+   "meshes": 107,
+   "verts": 5564,
+   "textures": {
+    "L03_tibcrys.tga": 107
+   }
+  },
+  "MTSUP": {
+   "meshes": 1,
+   "verts": 370,
+   "textures": {
+    "gd_metl.tga": 1
+   }
+  },
+  "FLOOR": {
+   "meshes": 1,
+   "verts": 1670,
+   "textures": {
+    "l02_mnt02.tga": 1,
+    "l02_ice.tga": 1
+   }
+  }
+ },
+ "C&C_Glacier_Flying/mgrep_ag_1.w3d": {
+  "MGREP": {
+   "meshes": 5,
+   "verts": 32,
+   "textures": {
+    "alpha_crack1.tga": 4,
+    "wep_GDI_runlight.tga": 1
+   }
+  }
+ },
+ "C&C_Glacier_Flying/mnrep_ag_1.w3d": {
+  "MNREP": {
+   "meshes": 5,
+   "verts": 32,
+   "textures": {
+    "alpha_crack1.tga": 4,
+    "pwr_runninglight.tga": 1
+   }
+  }
+ },
+ "C&C_Glacier_Flying/o_barrl_bio.w3d": {
+  "CYLINDER": {
+   "meshes": 1,
+   "verts": 38,
+   "textures": {
+    "19_barel_bio.tga": 1
+   }
+  },
+  "OBJECT": {
+   "meshes": 2,
+   "verts": 38,
+   "textures": {
+    "19_barel_bio.tga": 2
+   }
+  }
+ },
+ "C&C_Glacier_Flying/o_barrl_bio_sid.w3d": {
+  "CYLINDER": {
+   "meshes": 1,
+   "verts": 38,
+   "textures": {
+    "19_barel_bio.tga": 1
+   }
+  },
+  "OBJECT": {
+   "meshes": 2,
+   "verts": 38,
+   "textures": {
+    "19_barel_bio.tga": 2
+   }
+  }
+ },
+ "C&C_Glacier_Flying/o_barrl_fuel.w3d": {
+  "CYLINDER": {
+   "meshes": 1,
+   "verts": 38,
+   "textures": {
+    "19_barel_fuel1.tga": 1
+   }
+  },
+  "OBJECT": {
+   "meshes": 2,
+   "verts": 38,
+   "textures": {
+    "19_barel_fuel1.tga": 2
+   }
+  }
+ },
+ "C&C_Glacier_Flying/o_barrl_ful_sid.w3d": {
+  "CYLINDER": {
+   "meshes": 1,
+   "verts": 38,
+   "textures": {
+    "19_barel_fuel1.tga": 1
+   }
+  },
+  "OBJECT": {
+   "meshes": 2,
+   "verts": 38,
+   "textures": {
+    "19_barel_fuel1.tga": 2
+   }
+  }
+ },
+ "C&C_Glacier_Flying/o_barrl_toxic.w3d": {
+  "CYLINDER": {
+   "meshes": 1,
+   "verts": 38,
+   "textures": {
+    "19_barel_toxc.tga": 1
+   }
+  },
+  "OBJECT": {
+   "meshes": 2,
+   "verts": 38,
+   "textures": {
+    "19_barel_toxc.tga": 2
+   }
+  }
+ },
+ "C&C_Glacier_Flying/o_barrl_tox_sid.w3d": {
+  "CYLINDER": {
+   "meshes": 1,
+   "verts": 38,
+   "textures": {
+    "19_barel_toxc.tga": 1
+   }
+  },
+  "OBJECT": {
+   "meshes": 2,
+   "verts": 38,
+   "textures": {
+    "19_barel_toxc.tga": 2
+   }
+  }
+ },
+ "C&C_Glacier_Flying/propellers.w3d": {
+  "PROP": {
+   "meshes": 2,
+   "verts": 146,
+   "textures": {
+    "lava000.tga": 2,
+    "18_lv3_pln1.tga": 2
+   }
+  }
+ },
+ "C&C_Hourglass/mp_hrglas.w3d": {
+  "?": {
+   "meshes": 14,
+   "verts": 371,
+   "textures": {
+    "CC_mnt1.tga": 14,
+    "L07_dedgrs.tga": 12,
+    "L03_wetdrt.tga": 1,
+    "L05_gravel.tga": 1
+   }
+  },
+  "POO": {
+   "meshes": 16,
+   "verts": 731,
+   "textures": {
+    "CC_mnt1.tga": 16,
+    "L05_gravel.tga": 2
+   }
+  },
+  "MGPWR": {
+   "meshes": 6,
+   "verts": 684,
+   "textures": {
+    "pwr_band.tga": 1,
+    "gd_metl.tga": 1,
+    "gdi_gold.tga": 1,
+    "Con_windw.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "gdi_trim.tga": 1
+   }
+  },
+  "MGBAR": {
+   "meshes": 12,
+   "verts": 853,
+   "textures": {
+    "ref_corg.tga": 4,
+    "ref_gdilogo.tga": 1,
+    "ref_cemnt.tga": 1,
+    "gdi_trim.tga": 2,
+    "Hpad_bolt.tga": 2,
+    "emp_bags.tga": 2
+   }
+  },
+  "GRND": {
+   "meshes": 2,
+   "verts": 114,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L03_wetdrt.tga": 2,
+    "L05_gravel.tga": 1
+   }
+  },
+  "MGWEP": {
+   "meshes": 13,
+   "verts": 673,
+   "textures": {
+    "ref_gdilogo.tga": 3,
+    "ref_pipe.tga": 1,
+    "ob_ribs.tga": 1,
+    "hnd_cndt.tga": 1,
+    "gd_metl.tga": 2,
+    "gdi_con.tga": 3,
+    "gdi_base.tga": 2,
+    "pwr_mtl_beam01.tga": 1,
+    "gdi_trim.tga": 2,
+    "atr_metal02.tga": 1
+   }
+  },
+  "MGAGD": {
+   "meshes": 6,
+   "verts": 494,
+   "textures": {
+    "gd_top2.tga": 5,
+    "ref_cemnt.tga": 1,
+    "gdi_cmnt.tga": 2,
+    "gdi_slt.tga": 2
+   }
+  },
+  "MNAGD": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "SML": {
+   "meshes": 16,
+   "verts": 455,
+   "textures": {
+    "CC_mnt1.tga": 16
+   }
+  },
+  "EXIT": {
+   "meshes": 2,
+   "verts": 162,
+   "textures": {
+    "Hpad_bolt.tga": 2,
+    "gdi_base.tga": 1,
+    "Con_01.tga": 1
+   }
+  },
+  "MED": {
+   "meshes": 6,
+   "verts": 156,
+   "textures": {
+    "CC_mnt1.tga": 6
+   }
+  },
+  "INNERHALL": {
+   "meshes": 4,
+   "verts": 283,
+   "textures": {
+    "L03_rock02.tga": 4,
+    "L02_hauswd02.tga": 4,
+    "hnd_cndt.tga": 2,
+    "ref_oven.tga": 2
+   }
+  },
+  "BEAM": {
+   "meshes": 7,
+   "verts": 112,
+   "textures": {
+    "L02_hauswd02.tga": 7
+   }
+  },
+  "TIBER": {
+   "meshes": 1,
+   "verts": 63,
+   "textures": {
+    "L03_wetdrt.tga": 1,
+    "L03_tibgrnd.tga": 1
+   }
+  },
+  "TIBERBLND": {
+   "meshes": 2,
+   "verts": 101,
+   "textures": {
+    "L03_wetdrt.tga": 2,
+    "L03_tibgrnd.tga": 2
+   }
+  },
+  "INNERROOM": {
+   "meshes": 1,
+   "verts": 107,
+   "textures": {
+    "Hpad_bolt.tga": 1,
+    "ref_oven.tga": 1,
+    "L02_hauswd02.tga": 1
+   }
+  },
+  "INNERBLND": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {
+    "L03_rock02.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "LRG": {
+   "meshes": 6,
+   "verts": 150,
+   "textures": {
+    "CC_mnt1.tga": 6
+   }
+  },
+  "FALLS": {
+   "meshes": 2,
+   "verts": 64,
+   "textures": {
+    "L03_wtrfall.tga": 2
+   }
+  },
+  "ENTER": {
+   "meshes": 2,
+   "verts": 104,
+   "textures": {
+    "ref_oven.tga": 2
+   }
+  },
+  "FALL": {
+   "meshes": 1,
+   "verts": 32,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L05_gravel.tga": 1
+   }
+  },
+  "SIDERUN": {
+   "meshes": 2,
+   "verts": 116,
+   "textures": {
+    "CC_mnt1.tga": 2,
+    "L03_wetdrt.tga": 2
+   }
+  },
+  "FG": {
+   "meshes": 1,
+   "verts": 11,
+   "textures": {
+    "L03_rock02.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "TII": {
+   "meshes": 1,
+   "verts": 32,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "WERW": {
+   "meshes": 1,
+   "verts": 48,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "MNOBL": {
+   "meshes": 7,
+   "verts": 477,
+   "textures": {
+    "ob_tube.tga": 2,
+    "ref_reflect2.tga": 2,
+    "ob_tile3.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "ob_crystal2.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 16,
+   "verts": 1130,
+   "textures": {
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 1,
+    "hnd_grill.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_cemnt.tga": 2,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "hnd_window.tga": 7,
+    "ref_side.tga": 1,
+    "pwr_base.tga": 1,
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1
+   }
+  },
+  "FRNTBLCK": {
+   "meshes": 2,
+   "verts": 268,
+   "textures": {
+    "Hpad_bolt.tga": 2,
+    "Con_01.tga": 2
+   }
+  },
+  "MNREF": {
+   "meshes": 13,
+   "verts": 998,
+   "textures": {
+    "ref_side.tga": 3,
+    "ref_roll.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_red.tga": 1,
+    "ref_win4.tga": 2,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_cemnt.tga": 1
+   }
+  },
+  "TW": {
+   "meshes": 1,
+   "verts": 42,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "MNPWR": {
+   "meshes": 6,
+   "verts": 682,
+   "textures": {
+    "pwr_red.tga": 1,
+    "gd_metl.tga": 1,
+    "Con_windw.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "pwr_base.tga": 1,
+    "pwr_band.tga": 1
+   }
+  },
+  "JDDE": {
+   "meshes": 1,
+   "verts": 38,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 12,
+   "verts": 545,
+   "textures": {
+    "Stp_arrow.tga": 2,
+    "ref_reflect2.tga": 6,
+    "pwr_red.tga": 2,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "atr_metal.tga": 1,
+    "Stp_tarmak.tga": 1
+   }
+  },
+  "BLNDY": {
+   "meshes": 1,
+   "verts": 123,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "IJ": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "L03_rock02.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "SIDES": {
+   "meshes": 1,
+   "verts": 572,
+   "textures": {
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "YO": {
+   "meshes": 1,
+   "verts": 22,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "JHTJEH": {
+   "meshes": 1,
+   "verts": 24,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "FOOTBLCK": {
+   "meshes": 2,
+   "verts": 274,
+   "textures": {
+    "Hpad_bolt.tga": 2,
+    "gdi_base.tga": 2
+   }
+  },
+  "MGREF": {
+   "meshes": 13,
+   "verts": 985,
+   "textures": {
+    "gdi_cmnt.tga": 3,
+    "ref_gdilogo.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "gdi_slt.tga": 1,
+    "ref_win4.tga": 2,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "GNNNM": {
+   "meshes": 1,
+   "verts": 19,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L07_dedgrs.tga": 1
+   }
+  }
+ },
+ "C&C_Hourglass/mp_hrglas_emis.w3d": {
+  "CRYSTAL": {
+   "meshes": 55,
+   "verts": 2420,
+   "textures": {
+    "L03_tibcrys.tga": 55
+   }
+  },
+  "BARBCOLL": {
+   "meshes": 1,
+   "verts": 40,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "B": {
+   "meshes": 1,
+   "verts": 184,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "?": {
+   "meshes": 3,
+   "verts": 15,
+   "textures": {}
+  },
+  "T": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {}
+  },
+  "BOX": {
+   "meshes": 13,
+   "verts": 184,
+   "textures": {}
+  },
+  "FOOTVEH": {
+   "meshes": 4,
+   "verts": 24,
+   "textures": {}
+  },
+  "COLL": {
+   "meshes": 3,
+   "verts": 134,
+   "textures": {}
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 114,
+   "textures": {}
+  },
+  "OBJECT": {
+   "meshes": 43,
+   "verts": 181,
+   "textures": {
+    "L03_wetdrt.tga": 29,
+    "L07_dedgrs.tga": 14
+   }
+  },
+  "FGDS": {
+   "meshes": 1,
+   "verts": 4,
+   "textures": {
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "MESH": {
+   "meshes": 1,
+   "verts": 4,
+   "textures": {
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "VVVV": {
+   "meshes": 1,
+   "verts": 4,
+   "textures": {
+    "L07_dedgrs.tga": 1
+   }
+  },
+  "VIS": {
+   "meshes": 161,
+   "verts": 867,
+   "textures": {}
+  }
+ },
+ "C&C_Islands/mp_islands_sun.w3d": {
+  "OUTSAND": {
+   "meshes": 4,
+   "verts": 73,
+   "textures": {
+    "snd.tga": 4
+   }
+  },
+  "MAIN": {
+   "meshes": 9,
+   "verts": 353,
+   "textures": {
+    "snd.tga": 9
+   }
+  },
+  "MNATR": {
+   "meshes": 12,
+   "verts": 535,
+   "textures": {
+    "ref_nodlogo.tga": 1,
+    "ref_reflect2.tga": 6,
+    "pwr_red.tga": 2,
+    "atr_metal.tga": 1,
+    "ref_cemnt.tga": 2,
+    "Stp_tarmak.tga": 1,
+    "Stp_arrow.tga": 2
+   }
+  },
+  "MNHND": {
+   "meshes": 16,
+   "verts": 1043,
+   "textures": {
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 1,
+    "hnd_grill.tga": 1,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "hnd_window.tga": 7,
+    "ref_side.tga": 1,
+    "pwr_base.tga": 1,
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1
+   }
+  },
+  "VECOL": {
+   "meshes": 22,
+   "verts": 198,
+   "textures": {}
+  },
+  "SMWALL": {
+   "meshes": 8,
+   "verts": 160,
+   "textures": {
+    "L03_cann02.tga": 8
+   }
+  },
+  "ND": {
+   "meshes": 5,
+   "verts": 1076,
+   "textures": {
+    "L03_cann02.tga": 2,
+    "ref_ramp.tga": 1,
+    "L03_lvrock.tga": 3,
+    "nod_mnt05.tga": 2,
+    "grn_rck2.tga": 1,
+    "L03_lvtree.tga": 1
+   }
+  },
+  "COLMESH": {
+   "meshes": 1,
+   "verts": 240,
+   "textures": {}
+  },
+  "OCRCK": {
+   "meshes": 3,
+   "verts": 269,
+   "textures": {
+    "grn_rck2.tga": 3,
+    "nod_mnt05.tga": 3
+   }
+  },
+  "U": {
+   "meshes": 1,
+   "verts": 6,
+   "textures": {
+    "ref_ramp.tga": 1
+   }
+  },
+  "GDI": {
+   "meshes": 3,
+   "verts": 662,
+   "textures": {
+    "L03_cann02.tga": 1,
+    "ref_ramp.tga": 1,
+    "snd.tga": 1,
+    "grnd1.tga": 1,
+    "L03_lvrock.tga": 1
+   }
+  },
+  "SMRCK": {
+   "meshes": 4,
+   "verts": 224,
+   "textures": {
+    "L03_lvrock.tga": 4,
+    "L03_lvtree.tga": 3
+   }
+  },
+  "INF": {
+   "meshes": 2,
+   "verts": 407,
+   "textures": {
+    "L03_cann02.tga": 2,
+    "ref_ramp.tga": 2,
+    "Stp_tarmak.tga": 2
+   }
+  },
+  "COVRCK": {
+   "meshes": 1,
+   "verts": 491,
+   "textures": {
+    "nod_mnt05.tga": 1,
+    "grn_rck2.tga": 1
+   }
+  },
+  "MGWEP": {
+   "meshes": 13,
+   "verts": 667,
+   "textures": {
+    "ref_gdilogo.tga": 3,
+    "gdi_trim.tga": 2,
+    "atr_metal02.tga": 1,
+    "gdi_con.tga": 3,
+    "gdi_base.tga": 2,
+    "pwr_mtl_beam01.tga": 1,
+    "gd_metl.tga": 2,
+    "ob_ribs.tga": 1,
+    "hnd_cndt.tga": 1,
+    "ref_pipe.tga": 1
+   }
+  },
+  "BLEND": {
+   "meshes": 6,
+   "verts": 326,
+   "textures": {
+    "grnd1.tga": 4,
+    "snd.tga": 4,
+    "grn2.tga": 2,
+    "mtn.tga": 2
+   }
+  },
+  "MGBAR": {
+   "meshes": 12,
+   "verts": 823,
+   "textures": {
+    "ref_corg.tga": 4,
+    "ref_gdilogo.tga": 1,
+    "ref_cemnt.tga": 1,
+    "gdi_trim.tga": 2,
+    "Hpad_bolt.tga": 2,
+    "emp_bags.tga": 2
+   }
+  },
+  "MGREF": {
+   "meshes": 13,
+   "verts": 954,
+   "textures": {
+    "gdi_cmnt.tga": 3,
+    "ref_win4.tga": 2,
+    "gdi_slt.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 114,
+   "textures": {}
+  },
+  "BLENDEND": {
+   "meshes": 1,
+   "verts": 17,
+   "textures": {
+    "grnd1.tga": 1,
+    "snd.tga": 1
+   }
+  },
+  "CRYSTAL": {
+   "meshes": 8,
+   "verts": 352,
+   "textures": {
+    "L03_tibcrys.tga": 8
+   }
+  },
+  "TIB": {
+   "meshes": 2,
+   "verts": 14,
+   "textures": {
+    "L03_tibgrnd.tga": 2
+   }
+  },
+  "BLND": {
+   "meshes": 1,
+   "verts": 31,
+   "textures": {
+    "grnd1.tga": 1,
+    "L03_tibgrnd.tga": 1
+   }
+  },
+  "BK": {
+   "meshes": 10,
+   "verts": 758,
+   "textures": {
+    "mtn.tga": 8,
+    "grn2.tga": 8,
+    "grn_rck2.tga": 2,
+    "nod_mnt05.tga": 2
+   }
+  },
+  "MNSND": {
+   "meshes": 1,
+   "verts": 24,
+   "textures": {
+    "snd.tga": 1
+   }
+  },
+  "BR": {
+   "meshes": 32,
+   "verts": 704,
+   "textures": {
+    "bunkr.tga": 16,
+    "L03_cann02.tga": 16
+   }
+  },
+  "BP": {
+   "meshes": 14,
+   "verts": 280,
+   "textures": {
+    "bunkr.tga": 14
+   }
+  },
+  "BRIDGE": {
+   "meshes": 4,
+   "verts": 68,
+   "textures": {
+    "ref_ramp.tga": 4
+   }
+  },
+  "NI": {
+   "meshes": 4,
+   "verts": 361,
+   "textures": {
+    "L03_lvrock.tga": 1,
+    "L03_lvtree.tga": 1,
+    "L03_bushes.tga": 1,
+    "grn_rck2.tga": 2,
+    "nod_mnt05.tga": 1,
+    "mtn.tga": 1,
+    "grn2.tga": 1
+   }
+  },
+  "GDISL": {
+   "meshes": 1,
+   "verts": 168,
+   "textures": {
+    "snd.tga": 1,
+    "grnd1.tga": 1
+   }
+  },
+  "BNKR": {
+   "meshes": 2,
+   "verts": 119,
+   "textures": {
+    "bunkr.tga": 2
+   }
+  },
+  "SI": {
+   "meshes": 4,
+   "verts": 436,
+   "textures": {
+    "nod_mnt05.tga": 2,
+    "grn_rck2.tga": 2,
+    "L03_lvrock.tga": 1,
+    "L03_bushes.tga": 1,
+    "snd.tga": 1,
+    "mtn.tga": 1,
+    "grn2.tga": 1
+   }
+  },
+  "COLMSH": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {}
+  },
+  "COL": {
+   "meshes": 3,
+   "verts": 90,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "WATER": {
+   "meshes": 2,
+   "verts": 479,
+   "textures": {
+    "Water_caustic_gridmike.tga": 1,
+    "wtr1.tga": 1,
+    "water_texture.tga": 1
+   }
+  },
+  "OCNOUTWAL": {
+   "meshes": 1,
+   "verts": 32,
+   "textures": {}
+  },
+  "COLL": {
+   "meshes": 1,
+   "verts": 20,
+   "textures": {}
+  },
+  "NDILD": {
+   "meshes": 2,
+   "verts": 416,
+   "textures": {
+    "snd.tga": 2,
+    "grnd1.tga": 2,
+    "ref_ramp.tga": 1
+   }
+  },
+  "?": {
+   "meshes": 1,
+   "verts": 81,
+   "textures": {
+    "L03_lvrock.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 13,
+   "verts": 959,
+   "textures": {
+    "ref_side.tga": 3,
+    "ref_win4.tga": 2,
+    "ref_red.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "ITB": {
+   "meshes": 1,
+   "verts": 41,
+   "textures": {
+    "grnd1.tga": 1,
+    "L03_tibgrnd.tga": 1
+   }
+  },
+  "B": {
+   "meshes": 1,
+   "verts": 184,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "SAND": {
+   "meshes": 1,
+   "verts": 82,
+   "textures": {
+    "L03_lvrock.tga": 1,
+    "snd.tga": 1
+   }
+  }
+ },
+ "C&C_Islands/mp_islands_vis.w3d": {
+  "MP": {
+   "meshes": 190,
+   "verts": 1417,
+   "textures": {
+    "nod_mnt05.tga": 1
+   }
+  }
+ },
+ "C&C_Islands/tunnels_lm.w3d": {
+  "TUN": {
+   "meshes": 14,
+   "verts": 952,
+   "textures": {
+    "lv8_djam.tga": 14
+   }
+  },
+  "INTUN": {
+   "meshes": 10,
+   "verts": 1041,
+   "textures": {
+    "ref_ramp.tga": 10,
+    "WallBase.tga": 10,
+    "L10_alienmtl.tga": 10,
+    "Stp_tarmak.tga": 6,
+    "L01-concrete01.TGA": 6
+   }
+  },
+  "OUTUN": {
+   "meshes": 13,
+   "verts": 567,
+   "textures": {
+    "Stp_tarmak.tga": 13
+   }
+  },
+  "CAU": {
+   "meshes": 1,
+   "verts": 92,
+   "textures": {
+    "Water_caustic_gridmike.tga": 1
+   }
+  }
+ },
+ "C&C_Mesa/mp_mesa_lm.w3d": {
+  "OBJECT": {
+   "meshes": 204,
+   "verts": 1068,
+   "textures": {
+    "Stp_tarmak.tga": 2
+   }
+  },
+  "GRND": {
+   "meshes": 21,
+   "verts": 1184,
+   "textures": {
+    "L02_snow.tga": 21
+   }
+  },
+  "MGREF": {
+   "meshes": 13,
+   "verts": 993,
+   "textures": {
+    "ref_roll.tga": 1,
+    "ref_cemnt.tga": 1,
+    "tpl_side.tga": 1,
+    "gdi_cmnt.tga": 3,
+    "gdi_slt.tga": 1,
+    "ref_win4.tga": 2,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 114,
+   "textures": {}
+  },
+  "LRG": {
+   "meshes": 20,
+   "verts": 942,
+   "textures": {
+    "L02_snow.tga": 16,
+    "L10_cliff1.tga": 16,
+    "L10_botcliff.tga": 4,
+    "L11_gravel.tga": 4
+   }
+  },
+  "MGBAR": {
+   "meshes": 12,
+   "verts": 844,
+   "textures": {
+    "emp_bags.tga": 2,
+    "ref_corg.tga": 4,
+    "Hpad_bolt.tga": 2,
+    "gdi_trim.tga": 2,
+    "ref_cemnt.tga": 1,
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "B": {
+   "meshes": 1,
+   "verts": 184,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "BARBCOLL": {
+   "meshes": 1,
+   "verts": 40,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "MGAGD": {
+   "meshes": 6,
+   "verts": 494,
+   "textures": {
+    "gd_top2.tga": 5,
+    "gdi_cmnt.tga": 2,
+    "gdi_slt.tga": 2,
+    "ref_cemnt.tga": 1
+   }
+  },
+  "MNAGD": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "MGWEP": {
+   "meshes": 13,
+   "verts": 673,
+   "textures": {
+    "ref_pipe.tga": 1,
+    "ref_gdilogo.tga": 3,
+    "atr_metal02.tga": 1,
+    "gdi_trim.tga": 2,
+    "gdi_con.tga": 3,
+    "gdi_base.tga": 2,
+    "gd_metl.tga": 2,
+    "ob_ribs.tga": 1,
+    "hnd_cndt.tga": 1,
+    "pwr_mtl_beam01.tga": 1
+   }
+  },
+  "TER": {
+   "meshes": 94,
+   "verts": 2706,
+   "textures": {
+    "L02_snow.tga": 47,
+    "L10_cliff1.tga": 81,
+    "L10_botcliff.tga": 13,
+    "L11_gravel.tga": 3
+   }
+  },
+  "FOOTBLCK": {
+   "meshes": 10,
+   "verts": 605,
+   "textures": {
+    "Hpad_bolt.tga": 8,
+    "gdi_base.tga": 6,
+    "gd_top2.tga": 2,
+    "Con_01.tga": 2
+   }
+  },
+  "HOG": {
+   "meshes": 14,
+   "verts": 1120,
+   "textures": {
+    "L03_cann02.tga": 14
+   }
+  },
+  "COLL": {
+   "meshes": 14,
+   "verts": 336,
+   "textures": {}
+  },
+  "SNW": {
+   "meshes": 3,
+   "verts": 14,
+   "textures": {
+    "L02_snow.tga": 3,
+    "L11_gravel.tga": 3
+   }
+  },
+  "GATEWAY": {
+   "meshes": 6,
+   "verts": 322,
+   "textures": {
+    "L02_hauswd02.tga": 6
+   }
+  },
+  "CAVE": {
+   "meshes": 21,
+   "verts": 245,
+   "textures": {
+    "L10_botcliff.tga": 21,
+    "L11_gravel.tga": 16
+   }
+  },
+  "TUN": {
+   "meshes": 4,
+   "verts": 73,
+   "textures": {
+    "L10_botcliff.tga": 4,
+    "L11_gravel.tga": 2
+   }
+  },
+  "EMIS": {
+   "meshes": 4,
+   "verts": 28,
+   "textures": {
+    "L11_gravel.tga": 4
+   }
+  },
+  "CONE": {
+   "meshes": 4,
+   "verts": 212,
+   "textures": {
+    "L02_road01.tga": 4
+   }
+  },
+  "STILAG": {
+   "meshes": 8,
+   "verts": 205,
+   "textures": {
+    "L10_botcliff.tga": 8,
+    "L11_gravel.tga": 5
+   }
+  },
+  "CRYSTAL": {
+   "meshes": 7,
+   "verts": 343,
+   "textures": {
+    "L03_tibcrys.tga": 7
+   }
+  },
+  "TIB": {
+   "meshes": 4,
+   "verts": 186,
+   "textures": {
+    "L03_tibgrnd.tga": 3,
+    "L11_gravel.tga": 3
+   }
+  },
+  "BRDGE": {
+   "meshes": 1,
+   "verts": 134,
+   "textures": {
+    "L02_road01.tga": 1,
+    "L02_hauswd02.tga": 1
+   }
+  },
+  "SNOW": {
+   "meshes": 2,
+   "verts": 20,
+   "textures": {
+    "L02_snow.tga": 2,
+    "L11_gravel.tga": 2
+   }
+  },
+  "MNPWR": {
+   "meshes": 6,
+   "verts": 668,
+   "textures": {
+    "pwr_red.tga": 1,
+    "gd_metl.tga": 1,
+    "Con_windw.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "pwr_base.tga": 1,
+    "pwr_band.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 12,
+   "verts": 545,
+   "textures": {
+    "ref_nodlogo.tga": 1,
+    "ref_reflect2.tga": 6,
+    "pwr_red.tga": 2,
+    "ref_cemnt.tga": 2,
+    "atr_metal.tga": 1,
+    "Stp_tarmak.tga": 1,
+    "Stp_arrow.tga": 2
+   }
+  },
+  "MNOBL": {
+   "meshes": 7,
+   "verts": 477,
+   "textures": {
+    "ob_tube.tga": 2,
+    "ref_reflect2.tga": 2,
+    "ob_tile3.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "ob_crystal2.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 16,
+   "verts": 1135,
+   "textures": {
+    "hnd_window.tga": 7,
+    "ref_cemnt.tga": 2,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_side.tga": 1,
+    "pwr_base.tga": 1,
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 1,
+    "hnd_grill.tga": 1,
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1
+   }
+  },
+  "VIS": {
+   "meshes": 1,
+   "verts": 4,
+   "textures": {}
+  },
+  "ROOF": {
+   "meshes": 1,
+   "verts": 34,
+   "textures": {
+    "L10_botcliff.tga": 1
+   }
+  },
+  "MGPWR": {
+   "meshes": 6,
+   "verts": 690,
+   "textures": {
+    "gdi_trim.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "Con_windw.tga": 1,
+    "gdi_gold.tga": 1,
+    "gd_metl.tga": 1,
+    "pwr_band.tga": 1
+   }
+  },
+  "VEHIC": {
+   "meshes": 6,
+   "verts": 44,
+   "textures": {}
+  },
+  "BUNK": {
+   "meshes": 2,
+   "verts": 343,
+   "textures": {
+    "Stp_tarmak.tga": 2,
+    "gdi_base.tga": 1,
+    "Con_01.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 13,
+   "verts": 984,
+   "textures": {
+    "tpl_side.tga": 1,
+    "ref_side.tga": 3,
+    "ref_red.tga": 1,
+    "ref_win4.tga": 2,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_roll.tga": 1,
+    "ref_cemnt.tga": 1
+   }
+  }
+ },
+ "C&C_Volcano/mp_volcano.w3d": {
+  "MNT": {
+   "meshes": 29,
+   "verts": 1199,
+   "textures": {
+    "CC_mnt1.tga": 26,
+    "L03_tibgrnd.tga": 1,
+    "CC_lavarck.tga": 7,
+    "L03_wetdrt.tga": 1,
+    "CC_grass1.tga": 1
+   }
+  },
+  "UWNBS": {
+   "meshes": 1,
+   "verts": 22,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "UWUTU": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "GRND": {
+   "meshes": 18,
+   "verts": 666,
+   "textures": {
+    "L03_wetdrt.tga": 17,
+    "CC_lavarck.tga": 2
+   }
+  },
+  "BUTT": {
+   "meshes": 7,
+   "verts": 140,
+   "textures": {
+    "gd_top2.tga": 7,
+    "gd_metl.tga": 7
+   }
+  },
+  "HOG": {
+   "meshes": 21,
+   "verts": 1680,
+   "textures": {
+    "L03_cann02.tga": 21
+   }
+  },
+  "GRSSPASS": {
+   "meshes": 1,
+   "verts": 19,
+   "textures": {
+    "CC_lavarck.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "JWVB": {
+   "meshes": 1,
+   "verts": 18,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 12,
+   "verts": 538,
+   "textures": {
+    "ref_reflect2.tga": 6,
+    "pwr_red.tga": 2,
+    "atr_metal.tga": 1,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "Stp_tarmak.tga": 1,
+    "Stp_arrow.tga": 2
+   }
+  },
+  "YTRYR": {
+   "meshes": 1,
+   "verts": 15,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 16,
+   "verts": 1130,
+   "textures": {
+    "pwr_base.tga": 1,
+    "ref_side.tga": 1,
+    "hnd_window.tga": 7,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "hnd_grill.tga": 1,
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 1,
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1
+   }
+  },
+  "TETE": {
+   "meshes": 1,
+   "verts": 17,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "GGFD": {
+   "meshes": 1,
+   "verts": 14,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "POST": {
+   "meshes": 3,
+   "verts": 507,
+   "textures": {
+    "Hpad_floor1.tga": 3,
+    "Hpad_bolt.tga": 3,
+    "ref_oven.tga": 3
+   }
+  },
+  "POIHJG": {
+   "meshes": 1,
+   "verts": 28,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "YTUT": {
+   "meshes": 1,
+   "verts": 11,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "MNPWR": {
+   "meshes": 6,
+   "verts": 678,
+   "textures": {
+    "pwr_base.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "Con_windw.tga": 1,
+    "pwr_red.tga": 1,
+    "gd_metl.tga": 1,
+    "pwr_band.tga": 1
+   }
+  },
+  "ETE": {
+   "meshes": 1,
+   "verts": 4,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "SANDY": {
+   "meshes": 2,
+   "verts": 46,
+   "textures": {
+    "emp_bags.tga": 2
+   }
+  },
+  "COLLAR": {
+   "meshes": 5,
+   "verts": 240,
+   "textures": {
+    "gd_metl.tga": 5,
+    "cht_Steel_5.tga": 5
+   }
+  },
+  "VOLTUN": {
+   "meshes": 4,
+   "verts": 203,
+   "textures": {
+    "gd_top2.tga": 3,
+    "gd_metl.tga": 4,
+    "Hpad_floor1.tga": 4
+   }
+  },
+  "HKF": {
+   "meshes": 1,
+   "verts": 56,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "BDRGBIT": {
+   "meshes": 2,
+   "verts": 352,
+   "textures": {
+    "gd_metl.tga": 2,
+    "cht_Steel_5.tga": 1
+   }
+  },
+  "RTRE": {
+   "meshes": 1,
+   "verts": 9,
+   "textures": {
+    "L03_tibgrnd.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "WERW": {
+   "meshes": 1,
+   "verts": 9,
+   "textures": {
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "GH": {
+   "meshes": 1,
+   "verts": 17,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "FDNN": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "?": {
+   "meshes": 6,
+   "verts": 68,
+   "textures": {
+    "CC_mnt1.tga": 5,
+    "CC_lavarck.tga": 3,
+    "CC_grass1.tga": 2,
+    "L03_lav001.tga": 1
+   }
+  },
+  "NEST": {
+   "meshes": 4,
+   "verts": 488,
+   "textures": {
+    "gd_top2.tga": 2,
+    "gd_metl.tga": 4,
+    "Hpad_floor1.tga": 4,
+    "cht_Steel_5.tga": 4
+   }
+  },
+  "SUPPORTS": {
+   "meshes": 4,
+   "verts": 128,
+   "textures": {
+    "cht_Steel_5.tga": 4
+   }
+  },
+  "GDF": {
+   "meshes": 1,
+   "verts": 21,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 13,
+   "verts": 980,
+   "textures": {
+    "ref_win4.tga": 2,
+    "ref_side.tga": 3,
+    "ref_cemnt.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_red.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "YYTREE": {
+   "meshes": 1,
+   "verts": 18,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "LKLJ": {
+   "meshes": 1,
+   "verts": 14,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "TUNNEL": {
+   "meshes": 9,
+   "verts": 469,
+   "textures": {
+    "gd_top2.tga": 9,
+    "gd_metl.tga": 9,
+    "Hpad_floor1.tga": 9
+   }
+  },
+  "MGREF": {
+   "meshes": 13,
+   "verts": 980,
+   "textures": {
+    "gdi_cmnt.tga": 3,
+    "ref_win4.tga": 2,
+    "gdi_slt.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "TERTBX": {
+   "meshes": 1,
+   "verts": 17,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "VCTE": {
+   "meshes": 1,
+   "verts": 13,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "GSDG": {
+   "meshes": 1,
+   "verts": 17,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "GS": {
+   "meshes": 2,
+   "verts": 35,
+   "textures": {
+    "CC_mnt1.tga": 2,
+    "CC_lavarck.tga": 1,
+    "CC_grass1.tga": 1
+   }
+  },
+  "TW": {
+   "meshes": 1,
+   "verts": 13,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "HH": {
+   "meshes": 1,
+   "verts": 70,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "GRV": {
+   "meshes": 1,
+   "verts": 18,
+   "textures": {
+    "CC_lavarck.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "SDFSHJ": {
+   "meshes": 1,
+   "verts": 12,
+   "textures": {
+    "CC_lavarck.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "DFGVX": {
+   "meshes": 1,
+   "verts": 9,
+   "textures": {
+    "CC_lavarck.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "YRNC": {
+   "meshes": 1,
+   "verts": 23,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "FORT": {
+   "meshes": 3,
+   "verts": 260,
+   "textures": {
+    "gd_top2.tga": 3,
+    "gd_metl.tga": 3,
+    "Hpad_floor1.tga": 2,
+    "cht_Steel_5.tga": 1
+   }
+  },
+  "MWMRT": {
+   "meshes": 1,
+   "verts": 19,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "JASS": {
+   "meshes": 1,
+   "verts": 28,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "BRDG": {
+   "meshes": 2,
+   "verts": 251,
+   "textures": {
+    "CC_grass1.tga": 2,
+    "gd_metl.tga": 2,
+    "Hpad_floor1.tga": 2,
+    "cht_Steel_5.tga": 2
+   }
+  },
+  "MESH": {
+   "meshes": 2,
+   "verts": 19,
+   "textures": {
+    "CC_grass1.tga": 2,
+    "CC_mnt1.tga": 2
+   }
+  },
+  "DFGYE": {
+   "meshes": 1,
+   "verts": 22,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "MGWEP": {
+   "meshes": 13,
+   "verts": 667,
+   "textures": {
+    "gdi_con.tga": 3,
+    "gdi_base.tga": 2,
+    "gd_metl.tga": 2,
+    "ob_ribs.tga": 1,
+    "hnd_cndt.tga": 1,
+    "pwr_mtl_beam01.tga": 1,
+    "gdi_trim.tga": 2,
+    "atr_metal02.tga": 1,
+    "ref_gdilogo.tga": 3,
+    "ref_pipe.tga": 1
+   }
+  },
+  "ERTBBV": {
+   "meshes": 1,
+   "verts": 17,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "MGBAR": {
+   "meshes": 12,
+   "verts": 845,
+   "textures": {
+    "emp_bags.tga": 2,
+    "ref_corg.tga": 4,
+    "Hpad_bolt.tga": 2,
+    "gdi_trim.tga": 2,
+    "ref_cemnt.tga": 1,
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "KJDAS": {
+   "meshes": 1,
+   "verts": 9,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "BCDSS": {
+   "meshes": 1,
+   "verts": 21,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "MGPWR": {
+   "meshes": 6,
+   "verts": 691,
+   "textures": {
+    "gdi_trim.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "Con_windw.tga": 1,
+    "gdi_gold.tga": 1,
+    "gd_metl.tga": 1,
+    "pwr_band.tga": 1
+   }
+  },
+  "OYUI": {
+   "meshes": 1,
+   "verts": 11,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "KH": {
+   "meshes": 1,
+   "verts": 25,
+   "textures": {
+    "CC_lavarck.tga": 1
+   }
+  },
+  "YYTRE": {
+   "meshes": 1,
+   "verts": 10,
+   "textures": {
+    "L03_tibgrnd.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "JFGJ": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "HGBVC": {
+   "meshes": 1,
+   "verts": 16,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "RWEDFS": {
+   "meshes": 1,
+   "verts": 19,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "GRTT": {
+   "meshes": 1,
+   "verts": 21,
+   "textures": {
+    "L03_lav001.tga": 1
+   }
+  },
+  "YRTHF": {
+   "meshes": 1,
+   "verts": 10,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  },
+  "SSS": {
+   "meshes": 1,
+   "verts": 15,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "L03_wetdrt.tga": 1
+   }
+  },
+  "MNBF": {
+   "meshes": 1,
+   "verts": 9,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "HSZXV": {
+   "meshes": 1,
+   "verts": 34,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "KS": {
+   "meshes": 1,
+   "verts": 39,
+   "textures": {
+    "CC_grass1.tga": 1,
+    "CC_mnt1.tga": 1
+   }
+  },
+  "SDFS": {
+   "meshes": 1,
+   "verts": 15,
+   "textures": {
+    "CC_mnt1.tga": 1,
+    "CC_lavarck.tga": 1
+   }
+  }
+ },
+ "C&C_Volcano/mp_volcano_emis.w3d": {
+  "LAVAFLOW": {
+   "meshes": 2,
+   "verts": 64,
+   "textures": {
+    "L03_lav001.tga": 2
+   }
+  },
+  "CRYSTAL": {
+   "meshes": 13,
+   "verts": 572,
+   "textures": {
+    "L03_tibcrys.tga": 13
+   }
+  },
+  "?": {
+   "meshes": 3,
+   "verts": 44,
+   "textures": {
+    "CC_mnt1.tga": 3,
+    "L03_tibgrnd.tga": 1
+   }
+  },
+  "SGSA": {
+   "meshes": 2,
+   "verts": 12,
+   "textures": {}
+  },
+  "WER": {
+   "meshes": 1,
+   "verts": 8,
+   "textures": {
+    "gd_top2.tga": 1
+   }
+  },
+  "WWW": {
+   "meshes": 4,
+   "verts": 56,
+   "textures": {
+    "gd_metl.tga": 4,
+    "cht_Steel_5.tga": 4
+   }
+  },
+  "B": {
+   "meshes": 9,
+   "verts": 1048,
+   "textures": {
+    "RazorW.tga": 9
+   }
+  },
+  "ABATIS": {
+   "meshes": 2,
+   "verts": 48,
+   "textures": {}
+  },
+  "BARBCOLL": {
+   "meshes": 1,
+   "verts": 40,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "YYTRE": {
+   "meshes": 1,
+   "verts": 26,
+   "textures": {}
+  },
+  "VOLRIV": {
+   "meshes": 1,
+   "verts": 35,
+   "textures": {}
+  },
+  "VEH": {
+   "meshes": 3,
+   "verts": 48,
+   "textures": {}
+  },
+  "V": {
+   "meshes": 5,
+   "verts": 102,
+   "textures": {}
+  },
+  "HOGGUARD": {
+   "meshes": 1,
+   "verts": 78,
+   "textures": {}
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 114,
+   "textures": {}
+  },
+  "GTEGUARD": {
+   "meshes": 1,
+   "verts": 74,
+   "textures": {}
+  },
+  "COLL": {
+   "meshes": 21,
+   "verts": 504,
+   "textures": {}
+  },
+  "OBJECT": {
+   "meshes": 15,
+   "verts": 61,
+   "textures": {
+    "CC_mnt1.tga": 15
+   }
+  },
+  "VIS": {
+   "meshes": 238,
+   "verts": 1109,
+   "textures": {
+    "CC_grass1.tga": 159,
+    "L03_tibgrnd.tga": 18,
+    "gd_top2.tga": 62
+   }
+  }
+ },
+ "C&C_Volcano/smokevol.w3d": {},
+ "C&C_Walls/mp_walls.w3d": {
+  "V": {
+   "meshes": 24,
+   "verts": 681,
+   "textures": {
+    "CC_road3.tga": 8,
+    "L10_sandruff.tga": 13,
+    "L10_botcliff.tga": 11,
+    "L10_cliff1.tga": 11,
+    "L03_tibgrnd.tga": 4,
+    "L10_sandsmth.tga": 1
+   }
+  },
+  "POST": {
+   "meshes": 10,
+   "verts": 1628,
+   "textures": {
+    "Hpad_floor1.tga": 10,
+    "Hpad_bolt.tga": 10,
+    "ref_oven.tga": 10
+   }
+  },
+  "BASE": {
+   "meshes": 12,
+   "verts": 700,
+   "textures": {
+    "CC_road3.tga": 10,
+    "Stp_tarmak.tga": 2,
+    "gdi_base.tga": 1,
+    "Hpad_floor1.tga": 2,
+    "L10_sandruff.tga": 2,
+    "Con_01.tga": 1
+   }
+  },
+  "MGPWR": {
+   "meshes": 6,
+   "verts": 684,
+   "textures": {
+    "gdi_trim.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "Con_windw.tga": 1,
+    "gdi_gold.tga": 1,
+    "gd_metl.tga": 1,
+    "pwr_band.tga": 1
+   }
+  },
+  "MGBAR": {
+   "meshes": 12,
+   "verts": 853,
+   "textures": {
+    "ref_corg.tga": 4,
+    "ref_gdilogo.tga": 1,
+    "ref_cemnt.tga": 1,
+    "gdi_trim.tga": 2,
+    "Hpad_bolt.tga": 2,
+    "emp_bags.tga": 2
+   }
+  },
+  "MGREF": {
+   "meshes": 13,
+   "verts": 987,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "tpl_side.tga": 1,
+    "gdi_cmnt.tga": 3,
+    "gdi_slt.tga": 1,
+    "ref_win4.tga": 2,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_gdilogo.tga": 1,
+    "ref_roll.tga": 1
+   }
+  },
+  "MNT": {
+   "meshes": 12,
+   "verts": 434,
+   "textures": {
+    "L10_cliff1.tga": 12
+   }
+  },
+  "MGWEP": {
+   "meshes": 13,
+   "verts": 673,
+   "textures": {
+    "ref_pipe.tga": 1,
+    "ref_gdilogo.tga": 3,
+    "atr_metal02.tga": 1,
+    "gdi_trim.tga": 2,
+    "gdi_con.tga": 3,
+    "gd_metl.tga": 2,
+    "ob_ribs.tga": 1,
+    "hnd_cndt.tga": 1,
+    "gdi_base.tga": 2,
+    "pwr_mtl_beam01.tga": 1
+   }
+  },
+  "WALL": {
+   "meshes": 10,
+   "verts": 566,
+   "textures": {
+    "Stp_tarmak.tga": 10,
+    "gdirender.tga": 1,
+    "gdi_base.tga": 3,
+    "Hpad_floor1.tga": 10,
+    "ref_cemnt.tga": 10,
+    "CC_road3.tga": 2,
+    "nodrender.tga": 1,
+    "Con_01.tga": 3
+   }
+  },
+  "FLOOR": {
+   "meshes": 9,
+   "verts": 302,
+   "textures": {
+    "Stp_tarmak.tga": 4,
+    "gdi_base.tga": 1,
+    "Hpad_floor1.tga": 4,
+    "L10_sandruff.tga": 7,
+    "L10_sandsmth.tga": 2,
+    "Con_01.tga": 1
+   }
+  },
+  "LRG": {
+   "meshes": 10,
+   "verts": 238,
+   "textures": {
+    "L10_botcliff.tga": 10
+   }
+  },
+  "TB": {
+   "meshes": 4,
+   "verts": 30,
+   "textures": {
+    "L03_tibgrnd.tga": 4
+   }
+  },
+  "MED": {
+   "meshes": 20,
+   "verts": 490,
+   "textures": {
+    "L10_botcliff.tga": 20
+   }
+  },
+  "TUN": {
+   "meshes": 6,
+   "verts": 237,
+   "textures": {
+    "L10_botcliff.tga": 4,
+    "L11_tmb2.tga": 2,
+    "L10_wall1.tga": 2
+   }
+  },
+  "OBJECT": {
+   "meshes": 1,
+   "verts": 31,
+   "textures": {
+    "L10_sandsmth.tga": 1
+   }
+  },
+  "BOX": {
+   "meshes": 2,
+   "verts": 100,
+   "textures": {
+    "L11_tmb2.tga": 1,
+    "L10_wall1.tga": 1
+   }
+  },
+  "WALKS": {
+   "meshes": 1,
+   "verts": 112,
+   "textures": {
+    "L10_wall1.tga": 1
+   }
+  },
+  "CNTR": {
+   "meshes": 4,
+   "verts": 234,
+   "textures": {
+    "L10_botcliff.tga": 1,
+    "L11_tmb2.tga": 1,
+    "L11_tmb1.tga": 1,
+    "L10_cliff1.tga": 3
+   }
+  },
+  "TOP": {
+   "meshes": 1,
+   "verts": 28,
+   "textures": {
+    "L10_cliff1.tga": 1
+   }
+  },
+  "SNIPE": {
+   "meshes": 2,
+   "verts": 36,
+   "textures": {
+    "L10_sandruff.tga": 2,
+    "L11_tmb2.tga": 2
+   }
+  },
+  "GRNF": {
+   "meshes": 1,
+   "verts": 40,
+   "textures": {
+    "L10_sandruff.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 12,
+   "verts": 545,
+   "textures": {
+    "ref_reflect2.tga": 6,
+    "ref_cemnt.tga": 2,
+    "pwr_red.tga": 2,
+    "atr_metal.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "Stp_arrow.tga": 2,
+    "Stp_tarmak.tga": 1
+   }
+  },
+  "MNPWR": {
+   "meshes": 6,
+   "verts": 682,
+   "textures": {
+    "pwr_base.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "Con_windw.tga": 1,
+    "pwr_red.tga": 1,
+    "gd_metl.tga": 1,
+    "pwr_band.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 13,
+   "verts": 996,
+   "textures": {
+    "ref_win4.tga": 2,
+    "ref_side.tga": 3,
+    "ref_red.tga": 1,
+    "tpl_side.tga": 1,
+    "ref_cemnt.tga": 1,
+    "ref_roll.tga": 1,
+    "ref_nodlogo.tga": 1,
+    "ref_corg.tga": 1,
+    "ref_pipe.tga": 1,
+    "ref_reflect2.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 16,
+   "verts": 1130,
+   "textures": {
+    "hnd_window.tga": 7,
+    "tpl_front.tga": 1,
+    "rep_glow.tga": 1,
+    "ref_cemnt.tga": 2,
+    "ref_nodlogo.tga": 1,
+    "ref_side.tga": 1,
+    "pwr_base.tga": 1,
+    "hnd_grill.tga": 1,
+    "gd_flor.tga": 1,
+    "gd_metl.tga": 1,
+    "hnd_globe.tga": 1,
+    "ref_reflect2.tga": 1
+   }
+  }
+ },
+ "C&C_Walls/mp_walls_emis.w3d": {
+  "VIS": {
+   "meshes": 263,
+   "verts": 1274,
+   "textures": {
+    "L10_sandruff.tga": 184,
+    "ref_cemnt.tga": 29,
+    "Stp_tarmak.tga": 48,
+    "L10_cliff1.tga": 4
+   }
+  },
+  "CRYSTAL": {
+   "meshes": 24,
+   "verts": 1056,
+   "textures": {
+    "L03_tibcrys.tga": 24
+   }
+  },
+  "TR": {
+   "meshes": 2,
+   "verts": 88,
+   "textures": {}
+  },
+  "B": {
+   "meshes": 1,
+   "verts": 184,
+   "textures": {
+    "RazorW.tga": 1
+   }
+  },
+  "BARBCOLL": {
+   "meshes": 1,
+   "verts": 40,
+   "textures": {
+    "ref_cemnt.tga": 1
+   }
+  },
+  "CNTRHID": {
+   "meshes": 10,
+   "verts": 120,
+   "textures": {}
+  },
+  "VEH": {
+   "meshes": 10,
+   "verts": 160,
+   "textures": {}
+  },
+  "HIDE": {
+   "meshes": 2,
+   "verts": 114,
+   "textures": {}
+  },
+  "VEHCOLL": {
+   "meshes": 3,
+   "verts": 24,
+   "textures": {
+    "L10_cliff1.tga": 3
+   }
+  }
+ },
+ "C&C_Walls_Flying/mpwalls_airfix.w3d": {
+  "REFFIX": {
+   "meshes": 2,
+   "verts": 48,
+   "textures": {
+    "ref_side.tga": 1,
+    "gdi_cmnt.tga": 1
+   }
+  },
+  "BOX": {
+   "meshes": 4,
+   "verts": 80,
+   "textures": {}
+  },
+  "TURD": {
+   "meshes": 2,
+   "verts": 9,
+   "textures": {
+    "L10_cliff1.tga": 2
+   }
+  },
+  "VEHI": {
+   "meshes": 8,
+   "verts": 260,
+   "textures": {}
+  },
+  "R": {
+   "meshes": 22,
+   "verts": 102,
+   "textures": {}
+  },
+  "PHYS": {
+   "meshes": 7,
+   "verts": 451,
+   "textures": {}
+  }
+ },
+ "C&C_Walls_Flying/mp_wall_add.w3d": {
+  "VEHI": {
+   "meshes": 12,
+   "verts": 994,
+   "textures": {}
+  },
+  "VIS": {
+   "meshes": 842,
+   "verts": 6230,
+   "textures": {}
+  },
+  "PHYS": {
+   "meshes": 8,
+   "verts": 575,
+   "textures": {}
+  }
+ },
+ "C&C_Walls_Flying/wallfly_ramp.w3d": {
+  "MGPWR": {
+   "meshes": 1,
+   "verts": 529,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "gd_metl.tga": 1,
+    "gdi_gold.tga": 1,
+    "pwr_band.tga": 1,
+    "gdi_trim.tga": 1,
+    "emp_bags.tga": 1
+   }
+  },
+  "MGBAR": {
+   "meshes": 1,
+   "verts": 585,
+   "textures": {
+    "ref_corg.tga": 1,
+    "gdi_trim.tga": 1,
+    "ref_cemnt.tga": 1,
+    "Hpad_bolt.tga": 1,
+    "ref_gdilogo.tga": 1
+   }
+  },
+  "MGWEP": {
+   "meshes": 1,
+   "verts": 511,
+   "textures": {
+    "gdi_base.tga": 1,
+    "gd_metl.tga": 1,
+    "gdi_con.tga": 1,
+    "atr_metal02.tga": 1,
+    "ob_ribs.tga": 1
+   }
+  },
+  "MGREF": {
+   "meshes": 2,
+   "verts": 1478,
+   "textures": {
+    "gdi_slt.tga": 1,
+    "gdi_cmnt.tga": 1,
+    "ref_corg.tga": 1,
+    "grill_128.tga": 1
+   }
+  },
+  "ADD": {
+   "meshes": 2,
+   "verts": 829,
+   "textures": {
+    "Hpad_floor1.tga": 2,
+    "ref_corg.tga": 2,
+    "L10_wall1.tga": 2,
+    "ref_oven.tga": 2,
+    "Hpad_bolt.tga": 2,
+    "20_GDI_concrt01.tga": 1,
+    "gdi_cmnt.tga": 1,
+    "Ob_N-wall01.tga": 1,
+    "ref_side.tga": 1
+   }
+  },
+  "MNHND": {
+   "meshes": 1,
+   "verts": 1213,
+   "textures": {
+    "hnd_grill.tga": 1,
+    "ref_side.tga": 1,
+    "pwr_base.tga": 1,
+    "ref_cemnt.tga": 1,
+    "gd_metl.tga": 1,
+    "emp_bags.tga": 1
+   }
+  },
+  "MNATR": {
+   "meshes": 1,
+   "verts": 512,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "atr_metal.tga": 1,
+    "pwr_red.tga": 1,
+    "emp_bags.tga": 1
+   }
+  },
+  "MNPWR": {
+   "meshes": 1,
+   "verts": 527,
+   "textures": {
+    "ref_cemnt.tga": 1,
+    "gd_metl.tga": 1,
+    "pwr_red.tga": 1,
+    "pwr_band.tga": 1,
+    "pwr_base.tga": 1,
+    "emp_bags.tga": 1
+   }
+  },
+  "MNREF": {
+   "meshes": 2,
+   "verts": 1484,
+   "textures": {
+    "grill_128.tga": 1,
+    "ref_red.tga": 1,
+    "ref_side.tga": 1,
+    "ref_corg.tga": 1
+   }
+  }
+ }
+}

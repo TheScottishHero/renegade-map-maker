@@ -1,0 +1,11 @@
+{
+ "title": "ai footbridge crossing",
+ "kind": "shape ai-footbridge-crossing",
+ "site": "north",
+ "use": "infantry walk across the bridge and take cover underneath",
+ "numbers": {},
+ "idea": true,
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bunker-head-tower",
+ "kind": "buildings",
+ "title": "Nod: open-roof ladder tower inside a walled yard",
+ "radius": 28,
+ "minRadius": 28,
+ "parts": [
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "m01-gate-6",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": []
+}

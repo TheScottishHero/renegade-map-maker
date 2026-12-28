@@ -1,0 +1,7 @@
+{
+ "about": "Cover kits per theme: kit name used in design advice -> {group, map} of the stock structure-kit library. Used by apply-design-advice.mjs (make-theme-maps.mjs has the same table inline).",
+ "desert": { "rock": { "group": "ROCK", "map": "Canyon", "sink": 1.5 }, "rock2": { "group": "LRG", "map": "Walls" }, "block": { "group": "FOOTBLCK", "map": "Mesa" }, "bunker": { "group": "BUNK", "map": "Mesa" }, "low": { "group": "HEDGHOG", "map": "Canyon" }, "barricade": { "group": "BARR", "map": "City" } },
+ "snow": { "rock": { "group": "LRG", "map": "Under" }, "rock2": { "group": "MED", "map": "Under" }, "block": { "group": "FOOTBLCK", "map": "Under" }, "bunker": { "group": "BUNK", "map": "Under" }, "low": { "group": "HEDGHOG", "map": "City" }, "barricade": { "group": "BARR", "map": "City" } },
+ "green": { "rock": { "group": "LRG", "map": "Field" }, "rock2": { "group": "MED", "map": "Field" }, "block": { "group": "FOOTBLCK", "map": "Field" }, "bunker": { "group": "BUNK", "map": "Field" }, "low": { "group": "SMRCK", "map": "Islands" }, "barricade": { "group": "BARR", "map": "City" } },
+ "city": { "rock": { "group": "POST", "map": "City" }, "rock2": { "group": "BARR", "map": "City" }, "block": { "group": "FOOTBLCK", "map": "Under" }, "bunker": { "group": "BUNK", "map": "Under" }, "low": { "group": "SANDBAG", "map": "City" }, "barricade": { "group": "BARR", "map": "City" } }
+}

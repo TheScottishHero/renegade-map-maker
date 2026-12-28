@@ -1,0 +1,35 @@
+# game files and built maps stay on this machine only
+/data/
+# the paths of this computer
+/config.json
+/output/
+/logs/
+*.dds
+*.tga
+!/textures/*.dds
+!/textures/*.tga
+*.w3d
+*.mix
+*.dat
+*.dbs
+.DS_Store
+# links made by "node map.mjs setup"
+/source/tools/game-data
+/source/tools/map-system/stock
+/source/updateforclaude/research
+/source/tools/map-system/out
+/source/InstallDisk
+/source/LevelEdit
+
+# trial and test leftovers
+_*.mjs
+source/tools/renegade-builder/designs/_*
+source/tools/renegade-builder/recipes/dry-*
+source/tools/renegade-builder/results/dry-*
+source/tools/renegade-builder/designs/ai-task-8.design.json
+
+_*.sh
+_*.py
+
+# layouts of your own maps. The ones that belong to the package are in git already; add another one with: git add -f <file>
+source/tools/renegade-builder/designs/*.design.json

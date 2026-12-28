@@ -1,0 +1,252 @@
+{
+ "_about": "Rule cards: the numbers a design must respect, per feature. Sources: stock map dataset (features-summary.md, design-rules.json) and rules proven in game (BUILDING_PRESETS.md). design-gen uses the defaults, design-check enforces the limits. Edit here to tighten or loosen a rule; no code change needed. 22 Nov 2026.",
+ "tunnel": {
+  "source": "stock tunnels (49 groups, 8 maps): footprint median 29 m (90% 48 m), height median 9 m, 55% fully underground",
+  "width": {
+   "default": 12,
+   "min_vehicle": 8,
+   "min_infantry": 4
+  },
+  "height": {
+   "default": 7,
+   "min": 5,
+   "max": 12
+  },
+  "ground_above_min": 5,
+  "ramp_slope_max_deg": 15,
+  "cover": {
+   "every_m": 14,
+   "size": [
+    2.5,
+    2.5,
+    1.6
+   ],
+   "lane_min": 8,
+   "texture": "l03_cargo.tga",
+   "note": "alternating sides; leave a vehicle lane"
+  },
+  "textures": {
+   "floor": "l03_wetdrt.tga",
+   "wall": "l10_botcliff.tga",
+   "ceiling": "l10_botcliff.tga"
+  },
+  "grid_note": "v1 generator: axis-aligned path segments, path points on the 4 m grid, width 12 (or 4n+... keeps the cut on grid cells: half-width must be 2 mod 4, e.g. 12 or 20)",
+  "kinds": {
+   "vehicle": {
+    "width": 12,
+    "height": 7,
+    "note": "default"
+   },
+   "infantry": {
+    "width": 4,
+    "height": 4,
+    "note": "narrow; put crate blockers (scenery crates, not powerup crates) at both mouths so vehicles cannot enter"
+   }
+  },
+  "styles": {
+   "under_rock": {
+    "floor": "l03_wetdrt.tga",
+    "ceiling": "l01-rock2.tga",
+    "wall": "l01-rock2.tga",
+    "source": "Under V_TUN: l02_snow / l01-rock2"
+   },
+   "mesa_cave": {
+    "floor": "l11_gravel.tga",
+    "ceiling": "l10_botcliff.tga",
+    "wall": "l10_botcliff.tga",
+    "source": "Mesa CAVE"
+   },
+   "field_rock": {
+    "floor": "l03_wetdrt.tga",
+    "ceiling": "l03_lvrock.tga",
+    "wall": "l03_lvrock.tga",
+    "source": "Field TUNS"
+   },
+   "nod_bunker": {
+    "floor": "stp_tarmak.tga",
+    "ceiling": "ref_wall.tga",
+    "wall": "ref_wall.tga",
+    "source": "Canyon NODTUNNEL"
+   }
+  }
+ },
+ "hill": {
+  "source": "stock heights: Hourglass hill to 76 m, Volcano to 99 m; median slopes 18-38 deg",
+  "height": {
+   "min": 10,
+   "max": 75
+  },
+  "drive_slope_max_deg": 35,
+  "flat_top_if_used": true,
+  "textures": {
+   "snow": "l02_snow.tga",
+   "desert": "l10_sandruff.tga",
+   "grass": "l03_mossrock.tga",
+   "volcanic": "cc_lavarck.tga"
+  }
+ },
+ "ramp": {
+  "slope_max_deg": 20,
+  "width_min": 12,
+  "source": "base exit ramps; vehicles climb comfortably under 20 deg"
+ },
+ "tiberium": {
+  "source": "stock fields: 30-45 m across, rise 3-4 m, 100-230 m from the nearest Refinery; surface type 16",
+  "radius": {
+   "default": 22,
+   "min": 12,
+   "max": 30
+  },
+  "refinery_distance": {
+   "min": 30,
+   "stock_min": 100,
+   "stock_max": 230,
+   "max": 250
+  },
+  "surface_type": 16,
+  "layouts": {
+   "note": "user design options (22 Nov)",
+   "private_behind_ref": "one field per team behind its Refinery: steady credits, hard to raid; needs per-Refinery fields (tiberium_fields, not yet supported)",
+   "shared_lower_level": "one shared field down a path / tunnel on a lower level; both harvesters go there, so killing the enemy harvester on the way is an advantage; harvester_via waypoints lead it down the ramp"
+  }
+ },
+ "airstrip": {
+  "flight_clear_each_way_m": 130,
+  "flight_clear_half_width_m": 12,
+  "source": "C-130 anim m_cargo-drop_sm: 33 m up at 87 m out"
+ },
+ "refinery": {
+  "dock_clear_m": 20,
+  "tiberium_on_dock_side": true,
+  "source": "DockTM: dock 7 m before REF_TIB_DUMP, entrance 10 m further out"
+ },
+ "base": {
+  "gap_min": 3,
+  "gap_stock_median": 6,
+  "gap_stock_p90": 14,
+  "gap_warn_over": 40,
+  "radius_stock": [
+   33,
+   62
+  ]
+ },
+ "spawn": {
+  "building_clear_m": 14
+ },
+ "cover_box": {
+  "size": [
+   2.5,
+   2.5,
+   1.6
+  ],
+  "texture": "l03_cargo.tga",
+  "spacing_m": 14
+ },
+ "bridge": {
+  "span_stock_median": 26,
+  "deck_thickness": 1,
+  "width_min": 12
+ },
+ "bunker": {
+  "footprint_stock_median": 10,
+  "height_stock_median": 5
+ },
+ "wall_barrier": {
+  "piece_stock_median": 12,
+  "height_stock_median": 3.5
+ },
+ "blocker": {
+  "source": "user rule 22 Nov: scenery crates stop vehicles but let infantry through",
+  "use": "infantry-only tunnels, alleys, base back doors",
+  "gap_for_infantry_m": 1.5
+ },
+ "ladder": {
+  "source": "single-player missions: 31 ladders (62 Transition objects, class 0x40124, presets 959 Ladder Bottom / 960 Ladder Top) in M00, M01, M02, M03, M06, M10; none in the multiplayer maps",
+  "status": "to decode: copy a mission ladder pair (zone records) like the script zones; ladder model / texture ladder.dds",
+  "use": "roof access, sniper towers, cliffs"
+ },
+ "structure": {
+  "source": "City-style blocks (user request 22 Nov); learn more from City / City_Flying next",
+  "height": {
+   "min": 3,
+   "max": 20
+  },
+  "ramp_slope_deg": 20,
+  "ramp_width": 6,
+  "textures": {
+   "wall": "ref_concrt.tga",
+   "roof": "stp_tarmak.tga",
+   "ramp": "hpad_floor1.tga"
+  },
+  "roof_solid": true,
+  "note": "roof is a sniper point; reach it by ramp or ladder",
+  "texture_note": "shared-archive textures only (cc_conc* live in City's own package; copying a package texture into our .mix is the way to use those)"
+ },
+ "ladder_geometry": {
+  "width": 0.7,
+  "rail": 0.08,
+  "rung_every": 0.35,
+  "off_wall": 0.15,
+  "climb_height": {
+   "min": 1.4,
+   "max": 6.4
+  },
+  "note": "mission ladders: top object straight above bottom, same facing, 1.4-6.4 m higher"
+ },
+ "balance": {
+  "source": "map-dynamics.mjs over the 10 stock maps (MAP_BALANCE_RULES.md)",
+  "symmetry": [
+   "point",
+   "mirror"
+  ],
+  "openings_per_base": {
+   "min": 2,
+   "main_covered_min_pct": 70,
+   "side_hidden_min": 1
+  },
+  "hidden_attack_pct": [
+   30,
+   80
+  ],
+  "base_to_base_m": {
+   "small": [
+    140,
+    200
+   ],
+   "medium": [
+    200,
+    280
+   ],
+   "large": [
+    280,
+    null
+   ],
+   "note": "user 22 Nov: size class chosen per map; no upper limit for large maps"
+  },
+  "infantry_route_per_base": true,
+  "map_kinds": {
+   "defended": [
+    "Under",
+    "City",
+    "Field",
+    "Hourglass",
+    "Mesa"
+   ],
+   "undefended": [
+    "Canyon",
+    "Complex",
+    "Islands",
+    "Volcano",
+    "Walls"
+   ]
+  }
+ },
+ "closed_off": {
+  "source": "user test 22 Nov (test-twobase-v1): gaps at tunnel mouths showed the hollow under the ground",
+  "rule": "every generated surface edge that borders the hollow space under the ground must be closed by a wall: tunnel mouths get portal walls between ceiling and ground lid; wall linings skip only where another passage opens (bend inner side, junctions); closed ends that overlap another tunnel carry no walls",
+  "status": "generator applies it for tunnels; a geometric open-edge check is still to be written"
+ },
+ "road": {
+  "uv": "across = u (one tile per road width), along = v (cc_road2 lane markings run along v)"
+ }
+}

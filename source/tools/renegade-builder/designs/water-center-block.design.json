@@ -1,0 +1,29 @@
+{
+  "name": "Water Center Block",
+  "note": "Small design-only water test: paired compact bases flank a central water strip. Geometry and stock map references need offline build/render validation.",
+  "grid_cell": 4,
+  "extent": { "x": 180, "y": 120 },
+  "wall_top_z": 28,
+  "floor": { "z": -5, "texture": "l03_wetdrt.tga", "uv": 16 },
+  "water": { "z": -2, "half_x": 24, "texture": "water_texture.tga", "uv": 16 },
+  "base": {
+    "top_z": 9, "top_texture": "cc_grass1.tga", "skirt_texture": "l01-rock2.tga", "uv": 16,
+    "mirror": true,
+    "shapes": [
+      { "type": "circle", "c": [-92, 0], "r": 25 },
+      { "type": "rect", "min": [-92, -25], "max": [-48, 25] }
+    ],
+    "ramp": { "x": -70, "y_from": -40, "y_to": -56, "width": 12, "texture": "l01-rock2.tga" }
+  },
+  "bridge": { "x_end": 24, "width": 12, "thickness": 4, "crest_z": 18, "crest_half_length": 8, "texture": "con_01.tga", "segments": 12, "uv": 8 },
+  "tunnels": [],
+  "pads": {
+    "GDI_Power_Plant": [-98, 10], "GDI_Refinery": [-98, -10],
+    "GDI_Barracks": [-72, 10], "GDI_War_Factory": [-72, -10],
+    "GDI_Advanced_Guard_Tower": [-48, 0],
+    "Nod_Power_Plant": [98, 10], "Nod_Refinery": [98, -10],
+    "Hand_of_Nod": [72, 10], "Nod_Airstrip": [72, -10],
+    "Nod_Obelisk": [48, 0]
+  },
+  "spawn_area": { "x": [-112, -48], "y": [-22, 22], "centre": [-78, 0] }
+}

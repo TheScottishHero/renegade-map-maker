@@ -1,0 +1,17 @@
+{
+  "GDI": {
+    "name": "GDI guard tower (machine gun)",
+    "map": "C&C_Glacier_Flying", "file": "c&c_glacier_flying.ldd", "node": 100236,
+    "height": 7.15, "rotation": [1, 0, 0, 0, 1, 0, 0, 0, 1], "team": 1,
+    "model_files": ["gd_tower.w3d"],
+    "drop_scripts": ["M00_Disable_Transition"],
+    "why_drop": "With this script on our copy, shooting the tower crashed the game (the owner, 3 Dec 2026). Without it the tower fires and can be shot."
+  },
+  "NOD": {
+    "name": "Nod turret (cannon)",
+    "map": "C&C_Field", "file": "c&c_field.ldd", "node": 1500093,
+    "height": 0.25, "rotation": [-1, 0, 0, 0, -1, 0, 0, 0, 1], "team": 0,
+    "model_files": [],
+    "drop_scripts": []
+  }
+}

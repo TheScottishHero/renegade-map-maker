@@ -1,0 +1,300 @@
+{
+  "baseMapDirectory": "Mix Base maps",
+  "m0Directory": "tools/game-data/Renegade-install/Data",
+  "gameInstallPath": "NOT FOUND in readable project metadata; checked-in install image used as proxy",
+  "maps": [
+    {
+      "name": "C&C_Canyon",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Canyon.mix",
+      "bytes": 9995689,
+      "terrain": "desert"
+    },
+    {
+      "name": "C&C_City",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_City.mix",
+      "bytes": 9991784,
+      "terrain": "other"
+    },
+    {
+      "name": "C&C_City_Flying",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_City_Flying.mix",
+      "bytes": 7830909,
+      "terrain": "other"
+    },
+    {
+      "name": "C&C_Complex",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Complex.mix",
+      "bytes": 6296313,
+      "terrain": "other"
+    },
+    {
+      "name": "C&C_Field",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Field.mix",
+      "bytes": 6096775,
+      "terrain": "other"
+    },
+    {
+      "name": "C&C_Glacier_Flying",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Glacier_Flying.mix",
+      "bytes": 11488442,
+      "terrain": "snow"
+    },
+    {
+      "name": "C&C_Hourglass",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Hourglass.mix",
+      "bytes": 7261252,
+      "terrain": "desert"
+    },
+    {
+      "name": "C&C_Islands",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Islands.mix",
+      "bytes": 9459039,
+      "terrain": "other"
+    },
+    {
+      "name": "C&C_Mesa",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Mesa.mix",
+      "bytes": 9027812,
+      "terrain": "desert"
+    },
+    {
+      "name": "C&C_Under",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Under.mix",
+      "bytes": 2458705,
+      "terrain": "other"
+    },
+    {
+      "name": "C&C_Volcano",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Volcano.mix",
+      "bytes": 7900720,
+      "terrain": "other"
+    },
+    {
+      "name": "C&C_Walls",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Walls.mix",
+      "bytes": 6528756,
+      "terrain": "desert"
+    },
+    {
+      "name": "C&C_Walls_Flying",
+      "source": "base game",
+      "path": "Mix Base maps/C&C_Walls_Flying.mix",
+      "bytes": 5116734,
+      "terrain": "desert"
+    },
+    {
+      "name": "M00_Tutorial",
+      "source": "base game",
+      "path": "Mix Base maps/M00_Tutorial.mix",
+      "bytes": 5802816,
+      "terrain": "other"
+    },
+    {
+      "name": "M01",
+      "source": "base game",
+      "path": "Mix Base maps/M01.mix",
+      "bytes": 19649062,
+      "terrain": "other"
+    },
+    {
+      "name": "M02",
+      "source": "base game",
+      "path": "Mix Base maps/M02.mix",
+      "bytes": 32792212,
+      "terrain": "other"
+    },
+    {
+      "name": "M03",
+      "source": "base game",
+      "path": "Mix Base maps/M03.mix",
+      "bytes": 24827214,
+      "terrain": "other"
+    },
+    {
+      "name": "M04",
+      "source": "base game",
+      "path": "Mix Base maps/M04.mix",
+      "bytes": 19876027,
+      "terrain": "other"
+    },
+    {
+      "name": "M05",
+      "source": "base game",
+      "path": "Mix Base maps/M05.mix",
+      "bytes": 19465027,
+      "terrain": "other"
+    },
+    {
+      "name": "M06",
+      "source": "base game",
+      "path": "Mix Base maps/M06.mix",
+      "bytes": 14935779,
+      "terrain": "other"
+    },
+    {
+      "name": "M07",
+      "source": "base game",
+      "path": "Mix Base maps/M07.mix",
+      "bytes": 24371382,
+      "terrain": "other"
+    },
+    {
+      "name": "M08",
+      "source": "base game",
+      "path": "Mix Base maps/M08.mix",
+      "bytes": 47286469,
+      "terrain": "other"
+    },
+    {
+      "name": "M09",
+      "source": "base game",
+      "path": "Mix Base maps/M09.mix",
+      "bytes": 30721980,
+      "terrain": "other"
+    },
+    {
+      "name": "M10",
+      "source": "base game",
+      "path": "Mix Base maps/M10.mix",
+      "bytes": 17140974,
+      "terrain": "other"
+    },
+    {
+      "name": "M11",
+      "source": "base game",
+      "path": "Mix Base maps/M11.mix",
+      "bytes": 14303231,
+      "terrain": "other"
+    },
+    {
+      "name": "M13",
+      "source": "base game",
+      "path": "Mix Base maps/M13.mix",
+      "bytes": 13188633,
+      "terrain": "other"
+    },
+    {
+      "name": "Skirmish00",
+      "source": "base game",
+      "path": "Mix Base maps/Skirmish00.mix",
+      "bytes": 1912948,
+      "terrain": "other"
+    },
+    {
+      "name": "M00_Tutorial",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M00_Tutorial.mix",
+      "bytes": 5802816,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M01",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M01.mix",
+      "bytes": 19649062,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M02",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M02.mix",
+      "bytes": 32792212,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M03",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M03.mix",
+      "bytes": 24827214,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M04",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M04.mix",
+      "bytes": 19876027,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M05",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M05.mix",
+      "bytes": 19465027,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M06",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M06.mix",
+      "bytes": 14935779,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M07",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M07.mix",
+      "bytes": 24371382,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M08",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M08.mix",
+      "bytes": 47286469,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M09",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M09.mix",
+      "bytes": 0,
+      "terrain": "other",
+      "readable": false
+    },
+    {
+      "name": "M10",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M10.mix",
+      "bytes": 17140974,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M11",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M11.mix",
+      "bytes": 14303231,
+      "terrain": "other",
+      "readable": true
+    },
+    {
+      "name": "M13",
+      "source": "M0 mission",
+      "path": "tools/game-data/Renegade-install/Data/M13.mix",
+      "bytes": 13188633,
+      "terrain": "other",
+      "readable": true
+    }
+  ]
+}

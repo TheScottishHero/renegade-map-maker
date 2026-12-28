@@ -1,0 +1,1 @@
+- 2026-12-08 job 02: `it has -?[0-9]` (needed 0 times) -> shape-expand.mjs tidy(): a single number is read as a length; test shape-repair.test.mjs

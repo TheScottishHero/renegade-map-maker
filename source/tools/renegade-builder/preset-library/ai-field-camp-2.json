@@ -1,0 +1,658 @@
+{
+ "id": "ai-field-camp-2",
+ "kind": "buildings",
+ "title": "field hospital camp",
+ "tags": [
+  "invented"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "spec": {
+  "title": "field hospital camp",
+  "edge": "wood",
+  "back": [
+   "house",
+   "pallets",
+   "barrier"
+  ],
+  "left": [
+   "table",
+   "logs",
+   "drums"
+  ],
+  "right": [
+   "table",
+   "logs",
+   "drums"
+  ],
+  "entrance": [
+   "barrier"
+  ],
+  "corners": [
+   "tower"
+  ]
+ },
+ "score": 10,
+ "left_out": [
+  "tower moved to corners",
+  "container moved to left",
+  "sandbags moved to right",
+  "container left off the left, no room",
+  "sandbags left off the right, no room"
+ ],
+ "parts": [
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -16,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -12,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -18,
+    -12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    18,
+    -12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -8,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -18,
+    -8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    18,
+    -8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -8,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -4,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -18,
+    -4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    18,
+    -4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    0,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -18,
+    0
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    18,
+    0
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    4,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -18,
+    4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    18,
+    4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    8,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -18,
+    8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    18,
+    8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    8,
+    -18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    12,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -18,
+    12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    18,
+    12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    16,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -18,
+    16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    18,
+    16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "l01-f_house",
+   "offset": [
+    -6.58,
+    12.37
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    9.92,
+    15.4
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "log-pile",
+   "offset": [
+    -14.91,
+    -5.74
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "log-pile",
+   "offset": [
+    -14.91,
+    -2.54
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "log-pile",
+   "offset": [
+    14.91,
+    3.1
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "log-pile",
+   "offset": [
+    14.91,
+    -0.1
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -6,
+    -13
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -13.4,
+    -17.5
+   ],
+   "yaw": 3
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    0.93,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    3.33,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    5.73,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_table",
+   "offset": [
+    -14.1,
+    -9.44
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_chair",
+   "offset": [
+    -12.7,
+    -9.44
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_chair",
+   "offset": [
+    -15.5,
+    -9.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    0.34
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    1.64
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    2.94
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    4.24
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    0.34
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    1.64
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    2.94
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    4.24
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    6.38
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    7.68
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    8.98
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    10.28
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    6.38
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    7.68
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    8.98
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    10.28
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    13.94,
+    -6.92
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    13.94,
+    -8.32
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    13.94,
+    -9.72
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    15.24,
+    -8.32
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_table",
+   "offset": [
+    14.1,
+    -3.8
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_chair",
+   "offset": [
+    12.7,
+    -3.8
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_chair",
+   "offset": [
+    15.5,
+    -3.8
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    9.86
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    8.56
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    7.26
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    13.75,
+    5.96
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    9.86
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    8.56
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    7.26
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    15.35,
+    5.96
+   ],
+   "deg": 270
+  }
+ ]
+}

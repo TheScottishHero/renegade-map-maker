@@ -1,0 +1,7 @@
+{
+  "street_lamps": {
+    "base_radius_m": 28,
+    "groups": ["LAMP"],
+    "names": "(?:^|[:_])(?:street_?(?:lamp|light)|lamp(?:post)?|lightpole)(?:[0-9_@.:]|$)"
+  }
+}

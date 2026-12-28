@@ -1,0 +1,9 @@
+{
+ "title": "research cave",
+ "kind": "open cave",
+ "site": "north",
+ "dress": "military",
+ "room": "room-cave-lab",
+ "use": "a Tiberium lab built into a cave, tanks pass its door",
+ "numbers": {}
+}

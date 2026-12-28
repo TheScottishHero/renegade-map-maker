@@ -1,0 +1,29 @@
+{
+ "id": "old-mine-drift",
+ "wish": "the way into an old mine",
+ "by": "Qwen on the Mac",
+ "status": "kept",
+ "made": "2026-12-08",
+ "tries": 1,
+ "title": "Old Mine Drift",
+ "style": "timber",
+ "width": 11,
+ "height": 5.5,
+ "post": 0.7,
+ "lean": 0.5,
+ "lamps": "both",
+ "dress": [
+  {
+   "thing": "drum",
+   "side": "left",
+   "off": 9,
+   "out": 3
+  },
+  {
+   "thing": "sandbags",
+   "side": "right",
+   "off": 10,
+   "out": 2.5
+  }
+ ]
+}

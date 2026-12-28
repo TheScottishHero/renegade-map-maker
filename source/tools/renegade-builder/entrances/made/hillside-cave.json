@@ -1,0 +1,29 @@
+{
+ "id": "hillside-cave",
+ "wish": "the mouth of a natural cave in a wild hillside",
+ "by": "Qwen on the Mac",
+ "status": "kept",
+ "made": "2026-12-08",
+ "tries": 1,
+ "title": "Hillside Cave",
+ "style": "bare",
+ "width": 14,
+ "height": 7.6,
+ "post": 0,
+ "lean": 0,
+ "lamps": "none",
+ "dress": [
+  {
+   "thing": "boulder",
+   "side": "left",
+   "off": 10,
+   "out": 3.5
+  },
+  {
+   "thing": "boulder",
+   "side": "right",
+   "off": 11,
+   "out": 2.5
+  }
+ ]
+}

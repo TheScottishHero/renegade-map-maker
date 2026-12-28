@@ -1,0 +1,7 @@
+import { KIT_ROOT } from './kit-root.mjs';
+// prune-lamps.mjs: removes auto lamps (and their Nod twins) that design-check reports as blocking a harvester route / lane. Usage: node prune-lamps.mjs <design name> [more]
+import { readFileSync, writeFileSync } from 'node:fs'; import { spawnSync } from 'node:child_process';
+for (const name of process.argv.slice(2)) { const f = (KIT_ROOT + '/tools/renegade-builder/designs/') + name + '.design.json'; let removed = 0;
+  for (let it = 0; it < 6; it++) { const r = spawnSync(process.execPath, ['design-check.mjs', 'designs/' + name + '.design.json'], { encoding: 'utf8', cwd: (KIT_ROOT + '/tools/renegade-builder') }); const bad = [...(r.stdout + r.stderr).matchAll(/ERROR prop LAMP at \((-?[\d.]+),(-?[\d.]+)\)/g)].map((m) => [+m[1], +m[2]]); if (!bad.length) break;
+    const d = JSON.parse(readFileSync(f, 'utf8').replace(/^\uFEFF/, '')); const before = d.props.length; d.props = d.props.filter((p) => !(p.group === 'LAMP' && p.lamp === 'auto' && bad.some(([x, y]) => (Math.abs(p.at[0] - x) < 0.6 || Math.abs(p.at[0] + x) < 0.6) && Math.abs(p.at[1] - y) < 0.6))); removed += before - d.props.length; if (d.props.length === before) break; writeFileSync(f, JSON.stringify(d, null, 2)); }
+  const r2 = spawnSync(process.execPath, ['design-check.mjs', 'designs/' + name + '.design.json'], { encoding: 'utf8', cwd: (KIT_ROOT + '/tools/renegade-builder') }); console.log(name + ': removed ' + removed + ' blocking lamps; ' + ((r2.stdout.match(/=> .*/) || [''])[0])); }

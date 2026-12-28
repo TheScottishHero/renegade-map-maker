@@ -1,0 +1,13 @@
+import { KIT_ROOT } from './kit-root.mjs';
+// fix-smoke.mjs (27 Nov 2026, the owner: the smoke here is out of place): the dust/smoke emitters e_19_smoke1 / e_19_smoke2 stood 48-59 m from any wreck (free floating clouds at cliff bases). Smoke belongs on burning wrecks.
+// For each design: every smoke model farther than 6 m from a cht_fire is moved onto the nearest cht_fire that has no smoke within 3 m (GDI half x < 0, the Nod twin mirrored). If no free fire is left it is removed. Backup designs/<name>.design.json.bak-smoke.
+// Usage: node fix-smoke.mjs <design name> [more]   (or: node fix-smoke.mjs --all)
+import { readFileSync, writeFileSync, copyFileSync, existsSync, readdirSync } from 'node:fs';
+const D = (KIT_ROOT + '/tools/renegade-builder/designs/'); let names = process.argv.slice(2); if (names[0] === '--all') names = readdirSync(D).filter((f) => /\.design\.json$/.test(f) && !/-x[a-z]+\d/.test(f)).map((f) => f.replace('.design.json', ''));
+let total = 0; for (const name of names) { const f = D + name + '.design.json'; let d; try { d = JSON.parse(readFileSync(f, 'utf8').replace(/^\uFEFF/, '')); } catch { continue; } const ms = d.models || []; const smokes = ms.filter((m) => /^e_19_smoke/i.test(m.model)), fires = ms.filter((m) => /^cht_fire/i.test(m.model)); if (!smokes.length || !fires.length) continue; let changed = 0; const dist = (a, b) => Math.hypot(a.at[0] - b.at[0], a.at[1] - b.at[1]);
+  const isNear = (s) => fires.some((q) => dist(s, q) <= 6); const bad = smokes.filter((s) => s.at[0] < 0 && !isNear(s));
+  for (const s of bad) { const free = fires.filter((q) => q.at[0] < 0 && !smokes.some((o) => o !== s && o.at[0] < 0 && dist(o, q) < 3)).sort((a, b) => dist(s, a) - dist(s, b))[0]; const tw = smokes.find((o) => o !== s && Math.abs(o.at[0] + s.at[0]) < 0.6 && Math.abs(o.at[1] - s.at[1]) < 0.6);
+    if (free) { s.at = [free.at[0], free.at[1]]; if (tw) tw.at = [-free.at[0], free.at[1]]; } else { ms.splice(ms.indexOf(s), 1); if (tw) ms.splice(ms.indexOf(tw), 1); } changed++; }
+  const left = smokes.filter((s) => ms.includes(s) && s.at[0] > 0 && !isNear(s)); for (const s of left) { const tw = smokes.find((o) => o !== s && ms.includes(o) && Math.abs(o.at[0] + s.at[0]) < 0.6); if (!tw) { const free = fires.filter((q) => q.at[0] > 0).sort((a, b) => dist(s, a) - dist(s, b))[0]; if (free) { s.at = [free.at[0], free.at[1]]; changed++; } } }
+  if (changed) { if (!existsSync(f + '.bak-smoke')) copyFileSync(f, f + '.bak-smoke'); d.models = ms; writeFileSync(f, JSON.stringify(d, null, 2)); total += changed; console.log(name + ': ' + changed + ' smoke emitters moved onto wrecks/fires'); } }
+console.log('total moved ' + total);

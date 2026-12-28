@@ -1,0 +1,1354 @@
+{
+ "preset": "Nod_Refinery",
+ "source_map": "C&C_Under",
+ "origin_building_record": [
+  -50.0251,
+  143.0486,
+  2.0406
+ ],
+ "box_rel": {
+  "min": [
+   -22.757,
+   -13.62,
+   -12.186
+  ],
+  "max": [
+   28.745,
+   22.858,
+   34.685
+  ]
+ },
+ "margin_m": 6,
+ "note": "All positions are relative to the building record. Raw chunks are byte-exact copies from the stock map; pasting needs: move by transform, fresh ids (cloneRaw / ldd-add-zones logic).",
+ "terrain": [
+  {
+   "name": "FOOTBLCK_SNG_09",
+   "file": "terrain/0_FOOTBLCK_SNG_09.bin",
+   "centre_rel": [
+    23.456,
+    -5.47,
+    -5.428
+   ],
+   "size": [
+    9.37,
+    3,
+    2
+   ],
+   "shell": false
+  },
+  {
+   "name": "MNREF^11",
+   "file": "terrain/1_MNREF^11.bin",
+   "centre_rel": [
+    16.862,
+    10.974,
+    -1.414
+   ],
+   "size": [
+    11.77,
+    11.77,
+    8.01
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^02",
+   "file": "terrain/2_MNREF^02.bin",
+   "centre_rel": [
+    16.862,
+    10.974,
+    4.162
+   ],
+   "size": [
+    11.77,
+    11.77,
+    3.14
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^04",
+   "file": "terrain/3_MNREF^04.bin",
+   "centre_rel": [
+    8.214,
+    7.025,
+    3.321
+   ],
+   "size": [
+    25.77,
+    16.37,
+    7.35
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^03",
+   "file": "terrain/4_MNREF^03.bin",
+   "centre_rel": [
+    4.926,
+    6.195,
+    8.507
+   ],
+   "size": [
+    35.64,
+    21.32,
+    23.46
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^05",
+   "file": "terrain/5_MNREF^05.bin",
+   "centre_rel": [
+    1.494,
+    3.298,
+    8.213
+   ],
+   "size": [
+    34.81,
+    21.83,
+    28.8
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^01",
+   "file": "terrain/6_MNREF^01.bin",
+   "centre_rel": [
+    -0.182,
+    0.176,
+    -3.268
+   ],
+   "size": [
+    8.98,
+    0.01,
+    5.83
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^08",
+   "file": "terrain/7_MNREF^08.bin",
+   "centre_rel": [
+    2.994,
+    4.62,
+    -3.269
+   ],
+   "size": [
+    39.5,
+    24.48,
+    5.83
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^06",
+   "file": "terrain/8_MNREF^06.bin",
+   "centre_rel": [
+    3.624,
+    1.136,
+    8.214
+   ],
+   "size": [
+    16.59,
+    16.63,
+    28.8
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^10",
+   "file": "terrain/9_MNREF^10.bin",
+   "centre_rel": [
+    0.504,
+    5.327,
+    7.833
+   ],
+   "size": [
+    9.43,
+    12.89,
+    16.23
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^2PASS",
+   "file": "terrain/10_MNREF^2PASS.bin",
+   "centre_rel": [
+    6.831,
+    3.008,
+    8.624
+   ],
+   "size": [
+    20.25,
+    9.18,
+    26.06
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^09",
+   "file": "terrain/11_MNREF^09.bin",
+   "centre_rel": [
+    -11.107,
+    -2.558,
+    17.126
+   ],
+   "size": [
+    3.58,
+    3.81,
+    20.96
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^12",
+   "file": "terrain/12_MNREF^12.bin",
+   "centre_rel": [
+    -11.095,
+    -2.559,
+    15.39
+   ],
+   "size": [
+    3.61,
+    3.82,
+    26.59
+   ],
+   "shell": true
+  },
+  {
+   "name": "MNREF^07",
+   "file": "terrain/13_MNREF^07.bin",
+   "centre_rel": [
+    -15.912,
+    4.342,
+    -3.811
+   ],
+   "size": [
+    0,
+    9,
+    2.81
+   ],
+   "shell": true
+  }
+ ],
+ "statics": [
+  {
+   "name": "MNREF_AG_1",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/0_MNREF_AG_1.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 149
+  },
+  {
+   "name": "MNREF_AG_2",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/1_MNREF_AG_2.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 149
+  },
+  {
+   "name": "MNREF_AG_4",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/2_MNREF_AG_4.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 149
+  },
+  {
+   "name": "MPDR_0B",
+   "class": "DoorPhys",
+   "file": "statics/3_MPDR_0B.bin",
+   "pos_rel": [
+    7.211,
+    -3.917,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 154
+  },
+  {
+   "name": "MPDR_0",
+   "class": "DoorPhys",
+   "file": "statics/4_MPDR_0.bin",
+   "pos_rel": [
+    -11.771,
+    11.495,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 153
+  },
+  {
+   "name": "MNREF_MCT",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/5_MNREF_MCT.bin",
+   "pos_rel": [
+    -2.923,
+    8.49,
+    -5.156
+   ],
+   "rotation": [
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 148
+  },
+  {
+   "name": "MNREF_LT",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/6_MNREF_LT.bin",
+   "pos_rel": [
+    3.694,
+    5.587,
+    -2.027
+   ],
+   "rotation": [
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 147
+  },
+  {
+   "name": "MNREF_LT",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/7_MNREF_LT.bin",
+   "pos_rel": [
+    -7.499,
+    7.498,
+    -2.027
+   ],
+   "rotation": [
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 147
+  },
+  {
+   "name": "MNREF_INT_N.MNREF#000",
+   "class": "StaticPhys",
+   "file": "statics/8_MNREF_INT_N.MNREF#000.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_INT_N.MNREF#006",
+   "class": "StaticPhys",
+   "file": "statics/9_MNREF_INT_N.MNREF#006.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_INT_N.MNREF#007",
+   "class": "StaticPhys",
+   "file": "statics/10_MNREF_INT_N.MNREF#007.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_INT_N.MNREF#011",
+   "class": "StaticPhys",
+   "file": "statics/11_MNREF_INT_N.MNREF#011.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_INT_N.MNREF#013",
+   "class": "StaticPhys",
+   "file": "statics/12_MNREF_INT_N.MNREF#013.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_INT_N.MNREF#019",
+   "class": "StaticPhys",
+   "file": "statics/13_MNREF_INT_N.MNREF#019.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_INT_N.MNREF#LT",
+   "class": "StaticPhys",
+   "file": "statics/14_MNREF_INT_N.MNREF#LT.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 137
+  },
+  {
+   "name": "MNREF_INT_N.MNREF#LT01",
+   "class": "StaticPhys",
+   "file": "statics/15_MNREF_INT_N.MNREF#LT01.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 139
+  },
+  {
+   "name": "MNREF_VISX.MNREF_V01",
+   "class": "StaticPhys",
+   "file": "statics/16_MNREF_VISX.MNREF_V01.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 137
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX001",
+   "class": "StaticPhys",
+   "file": "statics/17_MNREF_VISX.MNREF_VISX001.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX002",
+   "class": "StaticPhys",
+   "file": "statics/18_MNREF_VISX.MNREF_VISX002.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX003",
+   "class": "StaticPhys",
+   "file": "statics/19_MNREF_VISX.MNREF_VISX003.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX004",
+   "class": "StaticPhys",
+   "file": "statics/20_MNREF_VISX.MNREF_VISX004.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX005",
+   "class": "StaticPhys",
+   "file": "statics/21_MNREF_VISX.MNREF_VISX005.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX006",
+   "class": "StaticPhys",
+   "file": "statics/22_MNREF_VISX.MNREF_VISX006.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX007",
+   "class": "StaticPhys",
+   "file": "statics/23_MNREF_VISX.MNREF_VISX007.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX008",
+   "class": "StaticPhys",
+   "file": "statics/24_MNREF_VISX.MNREF_VISX008.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX009",
+   "class": "StaticPhys",
+   "file": "statics/25_MNREF_VISX.MNREF_VISX009.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS02",
+   "class": "StaticPhys",
+   "file": "statics/26_MNREF_VIS.MNREF_VIS02.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS03",
+   "class": "StaticPhys",
+   "file": "statics/27_MNREF_VIS.MNREF_VIS03.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS04",
+   "class": "StaticPhys",
+   "file": "statics/28_MNREF_VIS.MNREF_VIS04.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS05",
+   "class": "StaticPhys",
+   "file": "statics/29_MNREF_VIS.MNREF_VIS05.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS06",
+   "class": "StaticPhys",
+   "file": "statics/30_MNREF_VIS.MNREF_VIS06.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VISX02",
+   "class": "StaticPhys",
+   "file": "statics/31_MNREF_VIS.MNREF_VISX02.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 139
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VISX01",
+   "class": "StaticPhys",
+   "file": "statics/32_MNREF_VIS.MNREF_VISX01.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 139
+  },
+  {
+   "name": "REF_TIB_DUMP",
+   "class": "DecorationPhys/other",
+   "file": "statics/33_REF_TIB_DUMP.bin",
+   "pos_rel": [
+    0.601,
+    1.264,
+    -6.184
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 143
+  }
+ ],
+ "dynamic": [
+  {
+   "cls": "0x40137",
+   "preset": 491540002,
+   "preset_name": "mp_Nod_Refinery",
+   "node": 1563416,
+   "pos_rel": [
+    0.052,
+    -5.797,
+    -6.184
+   ],
+   "pos_offset_in_record": 370,
+   "pos_layout": "matrix 3x4",
+   "size": 406,
+   "file": "dynamic/0_0x40137_491540002.bin",
+   "phys_file": null
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960135,
+   "preset_name": "pct_zone_nod",
+   "node": 1500007,
+   "model": "PCT_ZONE",
+   "pos_rel": [
+    -13.926,
+    4.237,
+    -5.668
+   ],
+   "rotation": [
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/1_0x4010a_81960135.bin",
+   "phys_file": "dynamic/1_0x4010a_81960135_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960135,
+   "preset_name": "pct_zone_nod",
+   "node": 1500009,
+   "model": "PCT_ZONE",
+   "pos_rel": [
+    -0.147,
+    5.979,
+    -5.725
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/2_0x4010a_81960135.bin",
+   "phys_file": "dynamic/2_0x4010a_81960135_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100236,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -16.349,
+    -7.073,
+    -4.746
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/3_0x4010a_81960209.bin",
+   "phys_file": "dynamic/3_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100238,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -3.453,
+    -9.207,
+    -4.605
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/4_0x4010a_81960209.bin",
+   "phys_file": "dynamic/4_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100240,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    12.105,
+    -5.174,
+    -4.719
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/5_0x4010a_81960209.bin",
+   "phys_file": "dynamic/5_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100242,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    22.811,
+    11.677,
+    -4.147
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/6_0x4010a_81960209.bin",
+   "phys_file": "dynamic/6_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100244,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -1.64,
+    14.058,
+    -4.575
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/7_0x4010a_81960209.bin",
+   "phys_file": "dynamic/7_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100246,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -17.092,
+    11.675,
+    -4.4
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/8_0x4010a_81960209.bin",
+   "phys_file": "dynamic/8_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100249,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -13.876,
+    4.869,
+    -3.263
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/9_0x4010a_81960209.bin",
+   "phys_file": "dynamic/9_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100251,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -0.629,
+    5.994,
+    -2.512
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/10_0x4010a_81960209.bin",
+   "phys_file": "dynamic/10_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100253,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -3.777,
+    8.164,
+    -3.887
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/11_0x4010a_81960209.bin",
+   "phys_file": "dynamic/11_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100255,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    0.868,
+    -1.632,
+    1.355
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/12_0x4010a_81960209.bin",
+   "phys_file": "dynamic/12_0x4010a_81960209_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960209,
+   "preset_name": "SFX.Arrows_Nod_Refinery",
+   "node": 100256,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -3.56,
+    5.809,
+    -2.513
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/13_0x4010a_81960209.bin",
+   "phys_file": "dynamic/13_0x4010a_81960209_phys.bin"
+  }
+ ]
+}

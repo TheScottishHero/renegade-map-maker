@@ -1,0 +1,10 @@
+{
+ "title": "ai team ledge",
+ "kind": "firing ledge",
+ "site": "south of middle",
+ "use": "height and a view over the enemy",
+ "numbers": {
+  "length": 60,
+  "width": 12
+ }
+}

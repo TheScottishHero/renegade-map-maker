@@ -1,0 +1,2045 @@
+{
+  "name": "mb-faultline-net-2",
+  "note": "Frostfang Pass (3 Dec 2026): tunnels first (network-map.mjs), terrain joined to them. Written by frost-design.mjs - edit that, not this file.",
+  "extent": {
+    "x": 420,
+    "y": 220
+  },
+  "terrain": {
+    "yard_cover": false,
+    "cell": 4,
+    "tile": 8,
+    "floor_z": 0,
+    "wall_h": 24,
+    "wall_run": 12,
+    "terrace": 0,
+    "wobble": 0,
+    "bumps": 0,
+    "seed": 107703064,
+    "mirror": true,
+    "open": [
+      {
+        "ellipse": {
+          "c": [
+            0,
+            0
+          ],
+          "r": [
+            600,
+            320
+          ]
+        }
+      }
+    ],
+    "mounds": [],
+    "rocks": [],
+    "roads": [],
+    "tunnels": [],
+    "keep_out": [
+      {
+        "path": [
+          [
+            -80,
+            -84
+          ],
+          [
+            -330,
+            -84
+          ]
+        ],
+        "w": 30,
+        "why": "C-130 flight corridor"
+      }
+    ],
+    "layers": {
+      "ground": "l10_sandsmth.tga",
+      "rock": "l10_cliff1.tga"
+    },
+    "flat": [
+      {
+        "key": "GDI_Refinery",
+        "min": [
+          -332.2,
+          -23.8
+        ],
+        "max": [
+          -307.8,
+          15.8
+        ]
+      },
+      {
+        "key": "GDI_Power_Plant",
+        "min": [
+          -329.2,
+          27.5
+        ],
+        "max": [
+          -294.8,
+          52.5
+        ]
+      },
+      {
+        "key": "GDI_Barracks",
+        "min": [
+          -284.1,
+          30.8
+        ],
+        "max": [
+          -259.9,
+          69.2
+        ]
+      },
+      {
+        "key": "GDI_War_Factory",
+        "min": [
+          -326.1,
+          -74.4
+        ],
+        "max": [
+          -293.9,
+          -45.6
+        ]
+      },
+      {
+        "key": "GDI_Advanced_Guard_Tower",
+        "min": [
+          -244.7,
+          -8
+        ],
+        "max": [
+          -227.3,
+          8
+        ]
+      },
+      {
+        "key": "Nod_Refinery",
+        "min": [
+          307.8,
+          -23.8
+        ],
+        "max": [
+          332.2,
+          15.8
+        ]
+      },
+      {
+        "key": "Nod_Power_Plant",
+        "min": [
+          294.8,
+          27.5
+        ],
+        "max": [
+          329.2,
+          52.5
+        ]
+      },
+      {
+        "key": "Hand_of_Nod",
+        "min": [
+          263,
+          27.9
+        ],
+        "max": [
+          281,
+          72.1
+        ]
+      },
+      {
+        "key": "Nod_Airstrip",
+        "min": [
+          268,
+          -92.2
+        ],
+        "max": [
+          372,
+          -43.8
+        ]
+      },
+      {
+        "key": "Nod_Obelisk",
+        "min": [
+          231.1,
+          -6
+        ],
+        "max": [
+          240.9,
+          6
+        ]
+      },
+      {
+        "key": "tib",
+        "min": [
+          -262,
+          -62
+        ],
+        "max": [
+          -226,
+          -26
+        ]
+      },
+      {
+        "key": "spawn",
+        "min": [
+          -372,
+          -10
+        ],
+        "max": [
+          -348,
+          24
+        ]
+      }
+    ],
+    "network": {
+      "snow_light": 0.8,
+      "patches": 0.55,
+      "floor": -9,
+      "tunnels": {
+        "kinds": {
+          "tank": {
+            "h": 7
+          },
+          "foot": {
+            "h": 4
+          }
+        },
+        "caves": {
+          "h": 5,
+          "halls": [
+            {
+              "kind": "cave",
+              "min": [
+                -134,
+                150
+              ],
+              "max": [
+                -104,
+                158
+              ]
+            },
+            {
+              "kind": "cave",
+              "min": [
+                -142,
+                150
+              ],
+              "max": [
+                -134,
+                170
+              ]
+            },
+            {
+              "kind": "cave",
+              "min": [
+                -188,
+                162
+              ],
+              "max": [
+                -142,
+                170
+              ]
+            }
+          ],
+          "mouths": [
+            {
+              "kind": "mouth",
+              "min": [
+                -104,
+                150
+              ],
+              "max": [
+                -90,
+                158
+              ]
+            },
+            {
+              "kind": "mouth",
+              "min": [
+                -212,
+                162
+              ],
+              "max": [
+                -188,
+                170
+              ]
+            }
+          ]
+        },
+        "halls": [
+          {
+            "kind": "tank",
+            "min": [
+              -170,
+              24
+            ],
+            "max": [
+              -120,
+              36
+            ]
+          }
+        ],
+        "ramps": [
+          {
+            "kind": "tank",
+            "min": [
+              -206,
+              24
+            ],
+            "max": [
+              -170,
+              36
+            ],
+            "down": "+x",
+            "cover": true
+          },
+          {
+            "kind": "tank",
+            "min": [
+              -120,
+              24
+            ],
+            "max": [
+              -84,
+              36
+            ],
+            "down": "-x",
+            "cover": true
+          }
+        ]
+      },
+      "lookouts": [
+        {
+          "c": [
+            -78,
+            80
+          ],
+          "r": 8,
+          "h": 8,
+          "ways": [
+            [
+              -108,
+              90
+            ]
+          ]
+        },
+        {
+          "c": [
+            -66,
+            -46
+          ],
+          "r": 8,
+          "h": 7,
+          "ways": [
+            [
+              -98,
+              -40
+            ]
+          ]
+        },
+        {
+          "c": [
+            -145,
+            60
+          ],
+          "r": 8,
+          "h": 8,
+          "ways": [
+            [
+              -180,
+              60
+            ]
+          ]
+        },
+        {
+          "c": [
+            -145,
+            -28
+          ],
+          "r": 8,
+          "h": 8,
+          "ways": [
+            [
+              -180,
+              -28
+            ]
+          ]
+        }
+      ],
+      "ridges": [
+        {
+          "path": [
+            [
+              -222,
+              90
+            ],
+            [
+              -300,
+              100
+            ],
+            [
+              -366,
+              90
+            ],
+            [
+              -392,
+              30
+            ],
+            [
+              -392,
+              -28
+            ]
+          ],
+          "r": 22,
+          "h": 14
+        },
+        {
+          "path": [
+            [
+              -392,
+              -108
+            ],
+            [
+              -352,
+              -116
+            ],
+            [
+              -222,
+              -102
+            ]
+          ],
+          "r": 22,
+          "h": 14
+        }
+      ],
+      "rocks": [
+        {
+          "c": [
+            -114,
+            -6
+          ],
+          "r": 5,
+          "h": 4
+        },
+        {
+          "c": [
+            -104,
+            55
+          ],
+          "r": 4,
+          "h": 3
+        },
+        {
+          "c": [
+            -55,
+            105
+          ],
+          "r": 5,
+          "h": 4
+        },
+        {
+          "c": [
+            -28,
+            -20
+          ],
+          "r": 5,
+          "h": 4
+        },
+        {
+          "c": [
+            -22,
+            24
+          ],
+          "r": 4,
+          "h": 3
+        },
+        {
+          "c": [
+            -108,
+            -108
+          ],
+          "r": 7,
+          "h": 6
+        },
+        {
+          "c": [
+            -82,
+            -12
+          ],
+          "r": 4,
+          "h": 3
+        },
+        {
+          "c": [
+            -190,
+            -100
+          ],
+          "r": 6,
+          "h": 5
+        },
+        {
+          "c": [
+            -60,
+            -112
+          ],
+          "r": 4,
+          "h": 3
+        },
+        {
+          "c": [
+            -15,
+            -140
+          ],
+          "r": 6,
+          "h": 5
+        },
+        {
+          "c": [
+            -34,
+            30
+          ],
+          "r": 3,
+          "h": 2.5
+        },
+        {
+          "c": [
+            -125,
+            -140
+          ],
+          "r": 5,
+          "h": 4
+        }
+      ],
+      "clear": [
+        {
+          "path": [
+            [
+              -80,
+              -68
+            ],
+            [
+              -420,
+              -68
+            ]
+          ],
+          "w": 0
+        },
+        {
+          "path": [
+            [
+              -195,
+              -131
+            ],
+            [
+              -120,
+              -88
+            ],
+            [
+              -40,
+              -112
+            ]
+          ],
+          "w": 24
+        },
+        {
+          "path": [
+            [
+              -262,
+              10
+            ],
+            [
+              -222,
+              30
+            ],
+            [
+              -206,
+              30
+            ]
+          ],
+          "w": 14
+        },
+        {
+          "path": [
+            [
+              -84,
+              30
+            ],
+            [
+              -50,
+              14
+            ],
+            [
+              -36,
+              0
+            ]
+          ],
+          "w": 12
+        },
+        {
+          "path": [
+            [
+              -250,
+              -64
+            ],
+            [
+              -190,
+              -94
+            ],
+            [
+              -120,
+              -92
+            ],
+            [
+              -60,
+              -108
+            ],
+            [
+              0,
+              -64
+            ]
+          ],
+          "w": 12
+        },
+        {
+          "path": [
+            [
+              -300,
+              180
+            ],
+            [
+              -300,
+              50
+            ],
+            [
+              -272,
+              50
+            ]
+          ],
+          "w": 16
+        }
+      ],
+      "tracks": [],
+      "snow_piles": []
+    }
+  },
+  "pads": {
+    "GDI_Refinery": [
+      -320,
+      -4
+    ],
+    "GDI_Power_Plant": [
+      -312,
+      40
+    ],
+    "GDI_Barracks": [
+      -272,
+      50
+    ],
+    "GDI_War_Factory": [
+      -310,
+      -60
+    ],
+    "GDI_Advanced_Guard_Tower": [
+      -236,
+      0
+    ],
+    "Nod_Refinery": [
+      320,
+      -4
+    ],
+    "Nod_Power_Plant": [
+      312,
+      40
+    ],
+    "Hand_of_Nod": [
+      272,
+      50
+    ],
+    "Nod_Airstrip": [
+      320,
+      -68
+    ],
+    "Nod_Obelisk": [
+      236,
+      0
+    ]
+  },
+  "yaw": {
+    "GDI_Refinery": 1,
+    "Nod_Refinery": 3
+  },
+  "tiberium": [
+    -244,
+    -44,
+    0
+  ],
+  "tiberium_radius": 13,
+  "harvester_via": {
+    "GDI_Refinery": [],
+    "Nod_Refinery": []
+  },
+  "spawn_area": {
+    "x": [
+      -368,
+      -354
+    ],
+    "y": [
+      -4,
+      18
+    ],
+    "centre": [
+      -361,
+      6
+    ]
+  },
+  "spawn_nod": [
+    361,
+    6
+  ],
+  "props": [
+    {
+      "group": "BUNK",
+      "map": "Under",
+      "at": [
+        -194,
+        -62
+      ],
+      "yaw": 0,
+      "kit": "Under:BUNK@-20,-137"
+    },
+    {
+      "group": "BUNK",
+      "map": "Under",
+      "at": [
+        194,
+        -62
+      ],
+      "yaw": 180,
+      "kit": "Under:BUNK@61,-90"
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -42,
+        -14
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        42,
+        -14
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        -70,
+        -72
+      ],
+      "yaw": 20
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        70,
+        -72
+      ],
+      "yaw": 160
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -56,
+        -20
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        56,
+        -20
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -22,
+        -72
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        22,
+        -72
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -58,
+        16
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        58,
+        16
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -350,
+        40
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        350,
+        40
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        -100,
+        -37
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        100,
+        -37
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        -100,
+        -43
+      ],
+      "yaw": 40
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        100,
+        -43
+      ],
+      "yaw": 140
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        -41,
+        3
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        41,
+        3
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        -41,
+        -3
+      ],
+      "yaw": 40
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "City",
+      "at": [
+        41,
+        -3
+      ],
+      "yaw": 140
+    },
+    {
+      "group": "MED",
+      "map": "Under",
+      "at": [
+        -207.5,
+        120
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "MED",
+      "map": "Under",
+      "at": [
+        207.5,
+        120
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "MED",
+      "map": "Under",
+      "at": [
+        -20,
+        78
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "MED",
+      "map": "Under",
+      "at": [
+        20,
+        78
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -234,
+        66
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        234,
+        66
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -234,
+        -78
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        234,
+        -78
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -214,
+        -10
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        214,
+        -10
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -149,
+        64
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        149,
+        64
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        -149,
+        -32
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "City",
+      "at": [
+        149,
+        -32
+      ],
+      "yaw": 180
+    }
+  ],
+  "models": [
+    {
+      "model": "dsp_rock1",
+      "at": [
+        -204,
+        -28
+      ],
+      "deg": 0
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        204,
+        -28
+      ],
+      "deg": 180
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        -104,
+        6
+      ],
+      "deg": 90
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        104,
+        6
+      ],
+      "deg": 90
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        -52,
+        -32
+      ],
+      "deg": 200
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        52,
+        -32
+      ],
+      "deg": 340
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        -14,
+        -44
+      ],
+      "deg": 120,
+      "z": -0.0007691383361816406
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        14,
+        -44
+      ],
+      "deg": 60,
+      "z": -0.0007691383361816406
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        -126,
+        -78
+      ],
+      "deg": 30
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        126,
+        -78
+      ],
+      "deg": 150
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        -84,
+        -100
+      ],
+      "deg": 250,
+      "z": -0.0007691383361816406
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        84,
+        -100
+      ],
+      "deg": 290,
+      "z": -0.0007691383361816406
+    },
+    {
+      "model": "VDX_GDI_HUMVEE",
+      "at": [
+        -66,
+        24
+      ],
+      "deg": 60,
+      "sink": 0.5,
+      "z": 1.3801396837234496
+    },
+    {
+      "model": "VDX_GDI_HUMVEE",
+      "at": [
+        66,
+        24
+      ],
+      "deg": 120,
+      "sink": 0.5,
+      "z": 1.3791396837234497
+    },
+    {
+      "model": "e_19_smoke1",
+      "at": [
+        -64.8,
+        25.2
+      ],
+      "deg": 0
+    },
+    {
+      "model": "e_19_smoke1",
+      "at": [
+        64.8,
+        25.2
+      ],
+      "deg": 180
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -359,
+        -46
+      ],
+      "deg": 296
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -108,
+        98
+      ],
+      "deg": 324
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -244,
+        55
+      ],
+      "deg": 120
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        -290,
+        16
+      ],
+      "deg": 6
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        290,
+        16
+      ],
+      "deg": 174
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -288,
+        4
+      ],
+      "deg": 70
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        -346,
+        -44
+      ],
+      "deg": 158,
+      "z": -0.0007691383361816406
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        346,
+        -44
+      ],
+      "deg": 22,
+      "z": -0.0007691383361816406
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -359,
+        -65
+      ],
+      "deg": 286
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        -330,
+        -92
+      ],
+      "deg": 326
+    },
+    {
+      "model": "dsp_rock1",
+      "at": [
+        330,
+        -92
+      ],
+      "deg": 214
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -272,
+        -86
+      ],
+      "deg": 164
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        -227,
+        54
+      ],
+      "deg": 40,
+      "keep": true,
+      "z": -0.0007691383361816406
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        227,
+        54
+      ],
+      "deg": 140,
+      "keep": true,
+      "z": -0.0007691383361816406
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        -214,
+        -86
+      ],
+      "deg": 40,
+      "keep": true,
+      "z": 1.2902308616638183
+    },
+    {
+      "model": "dsp_rock2",
+      "at": [
+        214,
+        -86
+      ],
+      "deg": 140,
+      "keep": true,
+      "z": 1.2902308616638183
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        -215.5,
+        -164.2
+      ],
+      "deg": 261,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        215.5,
+        -164.2
+      ],
+      "deg": 279,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -188.7,
+        -12.5
+      ],
+      "deg": 62
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        -184.2,
+        -19.5
+      ],
+      "deg": 299,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        184.2,
+        -19.5
+      ],
+      "deg": 241,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -175.4,
+        58.4
+      ],
+      "deg": 324
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        175.4,
+        58.4
+      ],
+      "deg": 216
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -174.3,
+        94.7
+      ],
+      "deg": 213
+    },
+    {
+      "model": "dsp_firelog",
+      "at": [
+        -165.8,
+        72.2
+      ],
+      "deg": 265
+    },
+    {
+      "model": "dsp_firelog",
+      "at": [
+        165.8,
+        72.2
+      ],
+      "deg": 275
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        -145.3,
+        -171.3
+      ],
+      "deg": 339,
+      "z": 0.013795018196105957
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        145.3,
+        -171.3
+      ],
+      "deg": 201,
+      "z": 0.013795018196105957
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -150.2,
+        -148.5
+      ],
+      "deg": 38
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -139.1,
+        -55.4
+      ],
+      "deg": 49
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -163.1,
+        6.8
+      ],
+      "deg": 39
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        -143.6,
+        -4.7
+      ],
+      "deg": 99,
+      "z": 0.23479501819610596
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        143.6,
+        -4.7
+      ],
+      "deg": 81,
+      "z": 0.23479501819610596
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -128.4,
+        80.5
+      ],
+      "deg": 157
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        -155.9,
+        78.5
+      ],
+      "deg": 233,
+      "z": 0.893795018196106
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        155.9,
+        78.5
+      ],
+      "deg": 307,
+      "z": 0.893795018196106
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -129.5,
+        -163.7
+      ],
+      "deg": 153
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        -123,
+        -169.7
+      ],
+      "deg": 111,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        123,
+        -169.7
+      ],
+      "deg": 69,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -139.2,
+        19.1
+      ],
+      "deg": 153
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        139.2,
+        19.1
+      ],
+      "deg": 27
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -118.1,
+        42.8
+      ],
+      "deg": 81
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        118.1,
+        42.8
+      ],
+      "deg": 99
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -112.4,
+        85
+      ],
+      "deg": 301
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        -119.9,
+        107.1
+      ],
+      "deg": 246,
+      "z": 0.12579501819610595
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        119.9,
+        107.1
+      ],
+      "deg": 294,
+      "z": 0.12579501819610595
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -85.6,
+        -112.4
+      ],
+      "deg": 328
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        -86.6,
+        -126.4
+      ],
+      "deg": 353,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        86.6,
+        -126.4
+      ],
+      "deg": 187,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -91.7,
+        -60.5
+      ],
+      "deg": 284
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        -94.7,
+        -65.5
+      ],
+      "deg": 275,
+      "z": 0.013795018196105957
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        94.7,
+        -65.5
+      ],
+      "deg": 265,
+      "z": 0.013795018196105957
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -69.2,
+        -167.7
+      ],
+      "deg": 69
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        -70.2,
+        -170.7
+      ],
+      "deg": 150,
+      "z": 0.013795018196105957
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        70.2,
+        -170.7
+      ],
+      "deg": 30,
+      "z": 0.013795018196105957
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        -63.8,
+        97.4
+      ],
+      "deg": 138,
+      "z": 0.16249635124206543
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        63.8,
+        97.4
+      ],
+      "deg": 42,
+      "z": 0.16249635124206543
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -47.2,
+        -51.1
+      ],
+      "deg": 114
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        47.2,
+        -51.1
+      ],
+      "deg": 66
+    },
+    {
+      "model": "dsp_firelog",
+      "at": [
+        -55.2,
+        28.5
+      ],
+      "deg": 113
+    },
+    {
+      "model": "dsp_firelog",
+      "at": [
+        55.2,
+        28.5
+      ],
+      "deg": 67
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -47.6,
+        57.6
+      ],
+      "deg": 329
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        -44.1,
+        47.1
+      ],
+      "deg": 68,
+      "z": 0.013795018196105957
+    },
+    {
+      "model": "dsp_rock4",
+      "at": [
+        44.1,
+        47.1
+      ],
+      "deg": 112,
+      "z": 0.013795018196105957
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -26.2,
+        147.9
+      ],
+      "deg": 55
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        -26.7,
+        129.9
+      ],
+      "deg": 68,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        26.7,
+        129.9
+      ],
+      "deg": 112,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -12.1,
+        -159.9
+      ],
+      "deg": 247
+    },
+    {
+      "model": "dsp_firelog",
+      "at": [
+        -15.1,
+        -162.9
+      ],
+      "deg": 200
+    },
+    {
+      "model": "dsp_firelog",
+      "at": [
+        15.1,
+        -162.9
+      ],
+      "deg": 340
+    },
+    {
+      "model": "dsp_firelog",
+      "at": [
+        -10.5,
+        -89.8
+      ],
+      "deg": 41
+    },
+    {
+      "model": "dsp_firelog",
+      "at": [
+        10.5,
+        -89.8
+      ],
+      "deg": 139
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -12.9,
+        -54.4
+      ],
+      "deg": 149
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -15.600000000000001,
+        -37.8
+      ],
+      "deg": 33
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        -13.1,
+        -44.3
+      ],
+      "deg": 72,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_rock3",
+      "at": [
+        13.1,
+        -44.3
+      ],
+      "deg": 108,
+      "z": 0.06349635124206543
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        -1.1,
+        139.1
+      ],
+      "deg": 200
+    },
+    {
+      "model": "dsp_dead_bush",
+      "at": [
+        1.1,
+        139.1
+      ],
+      "deg": 340
+    },
+    {
+      "model": "dsp_palletbox2",
+      "deg": 90,
+      "yaw": 1,
+      "at": [
+        -363.9,
+        80.7
+      ]
+    },
+    {
+      "model": "dsp_palletbox2",
+      "deg": 90,
+      "yaw": 1,
+      "at": [
+        363.9,
+        80.7
+      ]
+    },
+    {
+      "model": "dsp_palletbox2",
+      "deg": 90,
+      "yaw": 1,
+      "at": [
+        -363.9,
+        83.2
+      ]
+    },
+    {
+      "model": "dsp_palletbox2",
+      "deg": 90,
+      "yaw": 1,
+      "at": [
+        363.9,
+        83.2
+      ]
+    },
+    {
+      "model": "dsp_palletbox2",
+      "deg": 90,
+      "yaw": 1,
+      "at": [
+        -366.4,
+        80.7
+      ]
+    },
+    {
+      "model": "dsp_palletbox2",
+      "deg": 90,
+      "yaw": 1,
+      "at": [
+        366.4,
+        80.7
+      ]
+    }
+  ],
+  "spawn_inside": {
+    "GDI": "GDI_Barracks",
+    "Nod": "Hand_of_Nod"
+  },
+  "spawners": [
+    {
+      "preset": "CnC_Spawner_Cannon_Emplacement",
+      "at": [
+        -141,
+        60
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Rocket_Emplacement",
+      "at": [
+        -141,
+        -28
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Cannon_Emplacement",
+      "at": [
+        -78,
+        84
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Rocket_Emplacement",
+      "at": [
+        -78,
+        76
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Rocket_Emplacement",
+      "at": [
+        -68,
+        -49
+      ]
+    },
+    {
+      "preset": "MP_Health+050_Spawner",
+      "at": [
+        -78,
+        80
+      ]
+    },
+    {
+      "preset": "MP_Armor+050_Spawner",
+      "at": [
+        -64,
+        -44
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Crate",
+      "at": [
+        0,
+        0
+      ],
+      "mirror": false
+    },
+    {
+      "preset": "CnC_Spawner_Crate_Weapon",
+      "at": [
+        -56,
+        76
+      ],
+      "points": [
+        [
+          -70,
+          100
+        ],
+        [
+          -40,
+          90
+        ]
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Cannon_Emplacement",
+      "at": [
+        -149,
+        60
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Rocket_Emplacement",
+      "at": [
+        -145,
+        -32
+      ]
+    }
+  ],
+  "pickups": [
+    [
+      -100,
+      8
+    ],
+    [
+      -60,
+      58
+    ],
+    [
+      -20,
+      -100
+    ],
+    [
+      -130,
+      140
+    ],
+    [
+      -44,
+      -70
+    ],
+    [
+      -188,
+      -118
+    ]
+  ],
+  "npc_spawners": [
+    {
+      "on": "Nod_Obelisk",
+      "script": "dp88_randomWeather",
+      "params": "30,60,100,120,160,400,600,100,0,0,0,0,0,0,0.2,0.4,0.2,0.8,0.4,1,0,359,0.1,1,0,359,0,1,0.1,0.3"
+    }
+  ],
+  "harvest_offset": 6,
+  "building_lift": {
+    "GDI_Power_Plant": 0.19,
+    "Nod_Power_Plant": 0.08
+  },
+  "interior_floor_audit": true,
+  "turrets": [
+    [
+      -210,
+      -10
+    ],
+    [
+      -226,
+      -78
+    ]
+  ],
+  "tiberium_mirror": true,
+  "pickups_off": [
+    "VoltAutoRifle",
+    "TiberiumFlechetteGun",
+    "TiberiumAutoRifle",
+    "ChemSprayer",
+    "Shotgun",
+    "_AutoRifle",
+    "FlameThrower",
+    "C4Remote"
+  ],
+  "tunnelSet": "metal",
+  "weather": "clear",
+  "setting": "A desert map by day",
+  "mapMaker": {
+    "backDoor": true
+  },
+  "look": {
+    "theme": "desert",
+    "time": "day"
+  },
+  "theme": "desert",
+  "generator": "snow-network+desert"
+}

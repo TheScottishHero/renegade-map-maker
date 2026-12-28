@@ -1,0 +1,14 @@
+{
+  "source": "game-data/Archive/always (dds files)",
+  "tags": {
+    "grass":  ["cc_grass1.dds", "d_tk_grass.dds", "desergrass1.dds", "l05_grass.dds"],
+    "sand":   ["d_bh_s_sand1.dds", "d_tk_sand.dds", "l10_sandsmth.dds", "lv8_sand3.dds"],
+    "dirt":   ["d_bh_s_dirt1.dds", "d_tk_dirt.dds", "l01-harddirt.dds", "lv8_dirt2.dds"],
+    "mud":    ["d_bh_s_mud1.dds", "l03_mud.dds"],
+    "snow":   ["l02_snow.dds", "d_bh_s_snow1.dds", "havoc_snow.dds", "pine_snow.dds"],
+    "gravel": ["l05_gravel.dds", "l11_gravel.dds"],
+    "pavement": ["stp_tarmak.dds", "cc_road3.dds", "l02_road01.dds", "cement5.dds"],
+    "concrete": ["ref_concrt.dds", "l01-cement.dds"],
+    "rock":   ["l01-rock2.dds", "l03_rock02.dds"]
+  }
+}

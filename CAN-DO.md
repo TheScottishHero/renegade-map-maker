@@ -1,0 +1,32 @@
+# What it can do
+
+| You want | Command |
+|---|---|
+| Set it up from your own copy of the game | `node map.mjs setup game="<folder>"` |
+| A new map from a sentence | `node map.mjs make "snowy pass with a lab" name=snowlab` |
+| A free AI on your own computer that does the whole job | `node map.mjs ask "make me two desert maps for tanks"` |
+| Only the layout, quickly | `node map.mjs design "<wish>"`, later `node map.mjs build <name>` |
+| Change one of the game's own maps (only Hourglass so far) | `node map.mjs edit hourglass name=<new name>` |
+| Test a finished map: 34 or 35 checks | `node map.mjs check <name>` |
+| Know why a map failed and what to do | `node map.mjs explain <name>` |
+| Review pictures of every tunnel and scene | `node map.mjs pictures <name>` |
+| See how tanks get across the map | `node map.mjs tanks <name>` |
+| See what there is to choose from | `themes`, `shapes`, `places`, `structures`, `pieces`, `ideas`, `cards` |
+| Let the local AI make something new: an object, a scene, a ground, an outline | `node map.mjs workshop <kind> "..."` |
+| Practise and mark the local AI | `node map.mjs workshop drills`, `node map.mjs foreman` |
+| Your own textures, presets and rules | `guides/ADDING-THINGS.md` |
+| Check that nothing private or of the game goes up | `node map.mjs ready`, then `guides/UPDATING.md` |
+| Test the program itself | `node map.mjs test` (main tests), `node map.mjs test tools` (the single tools) |
+
+In stock: 14 themes, 32 ground plans, 102 big places, 605 ready scenes and rooms, 102 map ideas, 8 kinds of tunnel mouth.
+
+## What the checks look for
+
+Holes and gaps, floating objects, objects in the rock, places a player gets stuck, blocked doors, harvester roads, tunnels that do not join, unfair halves, missing textures, spawn points, stretched textures, things that do not fit the theme, too much to draw.
+
+## What it cannot do
+
+- It cannot play the map. **A map is done only after a person has played it.**
+- It does not hold the game. You need your own copy of C&C Renegade. The game's code was made public by EA; its art, sounds and maps were not.
+- It makes base maps for the Command & Conquer mode, not missions with a story.
+- Another of the game's own maps than Hourglass needs a new edit written first: `guides/EDIT-A-MAP.md`.

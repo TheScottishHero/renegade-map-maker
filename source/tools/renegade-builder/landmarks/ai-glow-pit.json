@@ -1,0 +1,14 @@
+{
+ "title": "ai glow pit",
+ "kind": "tiberium crater",
+ "site": "south middle",
+ "use": "fight in open ground with many crystals",
+ "numbers": {
+  "radius": 32,
+  "rim": 6,
+  "depth": 3,
+  "juts": 4,
+  "crystals": 14,
+  "trees": 0
+ }
+}

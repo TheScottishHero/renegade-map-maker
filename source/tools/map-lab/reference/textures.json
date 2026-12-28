@@ -1,0 +1,3851 @@
+{
+  "basis": "W3D terrain slot texture assignments and existing reviewed texture-use notes; names/counts only, no pixels.",
+  "reviewedUseNotes": {
+    "l02_mnt02.tga": {
+      "status": "use",
+      "uses": [
+        "cliff-edge"
+      ],
+      "note": "good for snow running to the edge of a cliff"
+    },
+    "ref_cemnt.tga": {
+      "status": "use",
+      "uses": [
+        "base-wall",
+        "base-building"
+      ],
+      "note": "base building things such as a wall"
+    },
+    "gd_top2.tga": {
+      "status": "use",
+      "uses": [
+        "base-wall-side",
+        "bunker"
+      ],
+      "note": "side of a wall or a bunker, much like ref_cemnt"
+    },
+    "cc_road3.tga": {
+      "status": "needs-rule",
+      "uses": [],
+      "note": "a small square of road; the repeating squares do not make sense as a road"
+    },
+    "l05_cbble02.tga": {
+      "status": "unused",
+      "uses": [],
+      "note": "no idea where it would be used"
+    },
+    "cc_road2.tga": {
+      "status": "use-needed",
+      "uses": [
+        "main-road",
+        "marked-road",
+        "bridge"
+      ],
+      "note": "the owner 3 Dec: the main road wanted. Dashed line up the middle, yellow edges. Must be laid along the road direction; it cannot be tiled like ground"
+    },
+    "l05_gravel.tga": {
+      "status": "use",
+      "uses": [
+        "infantry-path-in-cliffs",
+        "base-road",
+        "tank-path-round-base"
+      ],
+      "note": "base road, changing to dirt as it leaves the base"
+    },
+    "l02_road01.tga": {
+      "status": "use",
+      "uses": [
+        "road",
+        "bridge"
+      ],
+      "note": "the owner 3 Dec: plain dark road, second choice to cc_road2"
+    }
+  },
+  "maps": [
+    {
+      "map": "C&C_Canyon",
+      "terrain": "desert",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "L10_botcliff.tga",
+          "count": 41,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "0204StneWall.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L07_dedgrs.tga",
+          "count": 38,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_cliff1.tga",
+          "count": 41,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_sandruff.tga",
+          "count": 41,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "church_rck.tga",
+          "count": 15,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 23,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_sandsmth.tga",
+          "count": 19,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 72,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Ob_N-wall01.tga",
+          "count": 41,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L01-harddirt.tga",
+          "count": 27,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibgrnd.tga",
+          "count": 8,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_01.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_top2.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 18,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "lv8_nodlab.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "DeadTree1.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_wall.tga",
+          "count": 67,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_oven.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 10,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "0202Cavetx.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gate1.tga",
+          "count": 30,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Ob_wall01.tga",
+          "count": 47,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "WP_wall01.tga",
+          "count": 53,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_barrel.tga",
+          "count": 70,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "qht-flr_lites01.tga",
+          "count": 32,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "20_GDI_concrt01.tga",
+          "count": 19,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 13,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "grill_128.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_wall.tga",
+          "count": 13,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "20_GDI_runway1.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdflor-gdi.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_cann02.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "DeserGrass1.tga",
+          "count": 18,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "DeserGrass2.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "DeadTree.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "RazorW.tga",
+          "count": 18,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Cactus.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Bush2.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Bush4a.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Bush4b.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Bush1.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Bush3.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Joshua3.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Joshua2.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "1.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Foxtail.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_cargo.tga",
+          "count": 18,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CactusD.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "lv8_djam.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "18_console.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "com_pipeing.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "runway1.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_floor1.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_City",
+      "terrain": "other",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "CC_bldg4.tga",
+          "count": 13,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_bldg3.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 55,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 57,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_road2.tga",
+          "count": 13,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_conc1.tga",
+          "count": 19,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_conc2.tga",
+          "count": 40,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_conc3.tga",
+          "count": 18,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_floor1.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_oven.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 14,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_gold.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_windw.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_band.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_road3.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_grass1.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_grate.tga",
+          "count": 8,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 19,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_top2.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_bldg2.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_cann02.tga",
+          "count": 20,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_conc4.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_bldg1.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_barrel.tga",
+          "count": 18,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_rdsign.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tube.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tile3.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_crystal2.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibgrnd.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_City_Flying",
+      "terrain": "other",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "ref_cemnt.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 8,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_gold.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_band.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 8,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_conc3.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "20_GDI_concrt01.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_bldg2.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_conc2.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Ob_N-wall01.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "grill_128.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_Complex",
+      "terrain": "other",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "L07_dedgrs.tga",
+          "count": 67,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_mnt1.tga",
+          "count": 106,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L01-Cavetx.tga",
+          "count": 87,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_sandruff.tga",
+          "count": 15,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L01-Tibgrnd.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L01-tib-water1.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "0201tarmak.tga",
+          "count": 22,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "17_ramp_floor.tga",
+          "count": 13,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "21_raw_cement.tga",
+          "count": 13,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "UG_GDI.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibgrnd.tga",
+          "count": 10,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "UG_NOD.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_top2.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_Field",
+      "terrain": "other",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "L05_wood03.tga",
+          "count": 23,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L02_drtconc.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 30,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 23,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_lvrock.tga",
+          "count": 34,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L11_gravel.tga",
+          "count": 14,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibgrnd.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L05_creek.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_bushes.tga",
+          "count": 17,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_mossrock.tga",
+          "count": 17,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L01-bail_cap.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L01-bail5.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L01-WoodPlanks.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L01-redbarn.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L01-shingle02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L05_wood01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_wetdrt.tga",
+          "count": 28,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 8,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_01.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_wtrfall.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_top2.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tube.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tile3.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_crystal2.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "mnt_bckdrp1.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_Glacier_Flying",
+      "terrain": "snow",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "l02_ice.tga",
+          "count": 89,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 47,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 14,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 14,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 30,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "l02_mnt02.tga",
+          "count": 65,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hpad_floor1.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ti_mtl1.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 8,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_top2.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "dsp_signs.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_syms.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Reflect3.tga",
+          "count": 13,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 13,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "l03_tibgrnd.tga",
+          "count": 13,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hpad_bolt.tga",
+          "count": 16,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "l01-tib-water1.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "helipad.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_windw.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_band.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdI_gold.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "runway.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "l03_wetdrt.tga",
+          "count": 10,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_oven.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "shp_table.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "wep_gdi_runlight.tga",
+          "count": 10,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep^NOD_pad.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep^gdi_pad.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_pln02.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "l03_pln03.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "l03_pln01.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_cargo.tga",
+          "count": 16,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "FWallPnl2.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "shp_wall5.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "grill_128.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tile3.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_crystal2.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tube.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_botcliff.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "l01-cavetx.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "RazorW.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_barrel.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CNPOST.TGA",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_wall.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_cann02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibcrys.tga",
+          "count": 107,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_Hourglass",
+      "terrain": "desert",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "CC_mnt1.tga",
+          "count": 70,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L07_dedgrs.tga",
+          "count": 18,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_wetdrt.tga",
+          "count": 14,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L05_gravel.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_band.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_gold.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_windw.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 10,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_top2.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_01.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_rock02.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L02_hauswd02.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_oven.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibgrnd.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_wtrfall.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tube.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tile3.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_crystal2.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_Islands",
+      "terrain": "other",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "snd.tga",
+          "count": 25,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 8,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_cann02.tga",
+          "count": 29,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_ramp.tga",
+          "count": 10,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_lvrock.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "nod_mnt05.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "grn_rck2.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_lvtree.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "grnd1.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "grn2.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "mtn.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibcrys.tga",
+          "count": 8,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibgrnd.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "bunkr.tga",
+          "count": 32,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_bushes.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Water_caustic_gridmike.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "wtr1.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "water_texture.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "RazorW.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_Mesa",
+      "terrain": "desert",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L02_snow.tga",
+          "count": 89,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 11,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_cliff1.tga",
+          "count": 97,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_botcliff.tga",
+          "count": 51,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L11_gravel.tga",
+          "count": 42,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 10,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "RazorW.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_top2.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_01.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_cann02.tga",
+          "count": 14,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L02_hauswd02.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L02_road01.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibcrys.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibgrnd.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_windw.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_band.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tube.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_tile3.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_crystal2.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_gold.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_Under",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "C&C_Volcano",
+      "terrain": "other",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "CC_mnt1.tga",
+          "count": 57,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibgrnd.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_lavarck.tga",
+          "count": 30,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_wetdrt.tga",
+          "count": 41,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "CC_grass1.tga",
+          "count": 32,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_top2.tga",
+          "count": 24,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 41,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_cann02.tga",
+          "count": 21,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_floor1.tga",
+          "count": 24,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_oven.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_windw.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_band.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "cht_Steel_5.tga",
+          "count": 17,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_lav001.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_gold.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_Walls",
+      "terrain": "desert",
+      "lighting": null,
+      "textures": [
+        {
+          "name": "CC_road3.tga",
+          "count": 20,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_sandruff.tga",
+          "count": 25,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_botcliff.tga",
+          "count": 46,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_cliff1.tga",
+          "count": 27,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L03_tibgrnd.tga",
+          "count": 8,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_sandsmth.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_floor1.tga",
+          "count": 26,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Hpad_bolt.tga",
+          "count": 12,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_oven.tga",
+          "count": 10,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_tarmak.tga",
+          "count": 17,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_base.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_01.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_trim.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_cemnt.tga",
+          "count": 19,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_gdilogo.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Con_windw.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_gold.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_metl.tga",
+          "count": 5,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_band.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_corg.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "emp_bags.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_side.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_cmnt.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_slt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_win4.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_pipe.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_reflect2.tga",
+          "count": 9,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_roll.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal02.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdi_con.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ob_ribs.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_cndt.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_mtl_beam01.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gdirender.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "nodrender.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L11_tmb2.tga",
+          "count": 6,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L10_wall1.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "L11_tmb1.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_red.tga",
+          "count": 3,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "atr_metal.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_nodlogo.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "Stp_arrow.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "pwr_base.tga",
+          "count": 2,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_side.tga",
+          "count": 4,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "ref_red.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_window.tga",
+          "count": 7,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "tpl_front.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "rep_glow.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_grill.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "gd_flor.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        },
+        {
+          "name": "hnd_globe.tga",
+          "count": 1,
+          "surface": "terrain mesh; subtype unknown",
+          "lighting": null
+        }
+      ]
+    },
+    {
+      "map": "C&C_Walls_Flying",
+      "terrain": "desert",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M00_Tutorial",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M01",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M02",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M03",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M04",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M05",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M06",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M07",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M08",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M09",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M10",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M11",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "M13",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    },
+    {
+      "map": "Skirmish00",
+      "terrain": "other",
+      "lighting": null,
+      "textures": []
+    }
+  ]
+}

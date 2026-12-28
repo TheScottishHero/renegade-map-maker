@@ -1,0 +1,32 @@
+{
+  "name": "M13",
+  "source": "base game",
+  "terrain": "other",
+  "terrainFiles": [],
+  "terrainW3d": null,
+  "terrainTextures": {},
+  "textureNames": [],
+  "modelNames": {},
+  "modelCountsByFamily": {
+    "tunnels": null,
+    "buildings": 0,
+    "defences": null,
+    "trees": null,
+    "rocks": null,
+    "props": 0
+  },
+  "spawnAndBasePads": {
+    "status": "not decoded in indexed placement data",
+    "items": []
+  },
+  "harvesterFields": {
+    "status": "not decoded in indexed placement data"
+  },
+  "lighting": {
+    "status": "WLT/light settings not indexed"
+  },
+  "sourceEvidence": {
+    "terrainSlots": "tools/game-data/catalog/terrain-slots.json",
+    "structureKits": "tools/game-data/catalog/structure-kits.json"
+  }
+}

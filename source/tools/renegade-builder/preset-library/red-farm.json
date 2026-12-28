@@ -1,0 +1,5 @@
+{ "id": "red-farm", "kind": "buildings", "title": "Red farm: barn with red-boarded houses", "radius": 24, "minRadius": 20,
+  "parts": [
+    { "from": "M01", "model": "barn001", "offset": [0, 12], "yaw": 0 },
+    { "from": "M01", "model": "l01-f_house", "skin": "red", "offset": [-13, -8], "yaw": 1 },
+    { "from": "M01", "model": "cabin001", "skin": "red", "offset": [12, -8], "yaw": 0 } ] }

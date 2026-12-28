@@ -1,0 +1,113 @@
+{
+ "name": "C&C_TestSpawn",
+ "source": "C:/CHATGPT/Projects/Renegade/tools/map-system/newmap/C&C_TestSpawn",
+ "work": "C:/CHATGPT/Projects/Renegade/tools/map-system/newmap/C&C_TestSpawn/builds/hon-build",
+ "terrain": null,
+ "spawners": [
+  {
+   "node": 100063,
+   "x": -41.9073,
+   "y": 69.8556,
+   "z_ref": -3.2425
+  },
+  {
+   "node": 100062,
+   "x": -39.142,
+   "y": 75.2017,
+   "z_ref": -3.242
+  },
+  {
+   "node": 100061,
+   "x": -37.9838,
+   "y": 69.4684,
+   "z_ref": -3.2425
+  },
+  {
+   "node": 100060,
+   "x": -48.4206,
+   "y": 69.9968,
+   "z_ref": -3.036
+  },
+  {
+   "node": 100059,
+   "x": -52.2048,
+   "y": 74.746,
+   "z_ref": -3.036
+  },
+  {
+   "node": 100058,
+   "x": -52.9861,
+   "y": 69.4807,
+   "z_ref": -3.036
+  },
+  {
+   "node": 100057,
+   "x": -54.3105,
+   "y": 64.3815,
+   "z_ref": 0.8355
+  },
+  {
+   "node": 100056,
+   "x": -50.3178,
+   "y": 61.1611,
+   "z_ref": 0.8355
+  },
+  {
+   "node": 100055,
+   "x": -56.2972,
+   "y": 60.0767,
+   "z_ref": 0.8355
+  },
+  {
+   "node": 100054,
+   "x": -38.6161,
+   "y": 64.8693,
+   "z_ref": 0.908
+  },
+  {
+   "node": 100053,
+   "x": -40.0965,
+   "y": 60.3207,
+   "z_ref": 0.9081
+  },
+  {
+   "node": 100052,
+   "x": -35.4042,
+   "y": 60.2984,
+   "z_ref": 0.9081
+  },
+  {
+   "node": 1500024,
+   "x": -38.5386,
+   "y": 72.3612,
+   "z_ref": -3.2425
+  },
+  {
+   "node": 1500022,
+   "x": -52.6532,
+   "y": 72.0232,
+   "z_ref": -3.036
+  },
+  {
+   "node": 1500020,
+   "x": -57.8078,
+   "y": 54.3615,
+   "z_ref": 0.8355
+  },
+  {
+   "node": 1500018,
+   "x": -33.8505,
+   "y": 54.9614,
+   "z_ref": 0.9081
+  }
+ ],
+ "buildings": null,
+ "mix": "C:/CHATGPT/Projects/Renegade/tools/map-system/newmap/C&C_TestSpawn/builds/hon-build/C&C_TestSpawn.mix",
+ "terrain_w3d": "C:/CHATGPT/Projects/Renegade/tools/game-data/Archive/always/mp_under.w3d",
+ "textures": {},
+ "ground": {
+  "terrain": "C:/CHATGPT/Projects/Renegade/tools/game-data/Archive/always/mp_under.w3d",
+  "pick": "nearest",
+  "lift": 0.5
+ }
+}

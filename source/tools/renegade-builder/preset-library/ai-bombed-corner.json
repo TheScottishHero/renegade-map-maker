@@ -1,0 +1,363 @@
+{
+ "id": "ai-bombed-corner",
+ "kind": "buildings",
+ "title": "Bombed Street Corner",
+ "tags": [
+  "invented"
+ ],
+ "radius": 30,
+ "minRadius": 30,
+ "spec": {
+  "title": "Bombed Street Corner",
+  "edge": "walls",
+  "back": [
+   "house",
+   "pallets"
+  ],
+  "left": [
+   "crates",
+   "drums",
+   "sandbags"
+  ],
+  "right": [
+   "container",
+   "machine",
+   "table"
+  ],
+  "entrance": [
+   "barrier"
+  ],
+  "corners": [
+   "tower"
+  ]
+ },
+ "score": 10,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    14,
+    14
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-corner",
+   "offset": [
+    -14,
+    14
+   ],
+   "yaw": 3
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    -5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.5,
+    5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "l01-f_house",
+   "offset": [
+    -6.6,
+    12.37
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "barrier-low",
+   "offset": [
+    -6,
+    -13
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -13.4,
+    -17.5
+   ],
+   "yaw": 3
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    0.92,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    3.32,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    5.72,
+    14.44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    8.52,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9.92,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    11.32,
+    13.94
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    9.92,
+    15.24
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -13.94,
+    -8.57
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -13.94,
+    -7.17
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -13.94,
+    -5.77
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_srcrate",
+   "offset": [
+    -15.24,
+    -7.17
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    -3.48
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    -2.18
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    -0.88
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -13.75,
+    0.42
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    -3.48
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    -2.18
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    -0.88
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -15.35,
+    0.42
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -15.35,
+    3.47
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -15.35,
+    5.87
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -15.35,
+    8.27
+   ],
+   "deg": 180
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    14.16,
+    -4.05
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibmachine",
+   "offset": [
+    13.94,
+    3.65
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_table",
+   "offset": [
+    14.1,
+    7.6
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_chair",
+   "offset": [
+    12.7,
+    7.6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_chair",
+   "offset": [
+    15.5,
+    7.6
+   ],
+   "deg": 180
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "title": "spilled shipment",
+ "kind": "spill site",
+ "site": "south middle",
+ "use": "A wrecked Tiberium shipment to fight round",
+ "numbers": {
+  "radius": 16
+ }
+}

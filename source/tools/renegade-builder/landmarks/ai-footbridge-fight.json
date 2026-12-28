@@ -1,0 +1,11 @@
+{
+ "title": "ai footbridge fight",
+ "kind": "shape ai-footbridge-fight",
+ "site": "north",
+ "use": "infantry fight inside a two-level bridge",
+ "numbers": {},
+ "idea": true,
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new"
+}

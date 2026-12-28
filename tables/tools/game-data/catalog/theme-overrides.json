@@ -1,0 +1,68 @@
+{
+    "about":  "Reviewed rules that beat the automatic ones. Add entries here after review (the owner or a reviewed local-AI proposal).",
+    "textures":  {
+
+                 },
+    "models":  {
+                   "palm_a":  {
+                                  "allowed":  [
+                                                  "green"
+                                              ],
+                                  "why":  "the owner: palms are not in snow maps; stock uses palm_a on green/tropical maps"
+                              },
+                   "palm_b":  {
+                                  "allowed":  [
+                                                  "green"
+                                              ],
+                                  "why":  "the owner: palms are not in snow maps; mission static, tropical"
+                              },
+                   "palm_c-l":  {
+                                    "allowed":  [
+                                                    "green",
+                                                    "desert"
+                                                ],
+                                    "why":  "the owner: palms are not in snow maps; stock MP maps use it on green and desert"
+                                },
+                   "pine_sno":  {
+                                    "allowed":  [
+                                                    "snow"
+                                                ],
+                                    "why":  "snow pine"
+                                },
+                   "pine_dsno":  {
+                                     "allowed":  [
+                                                     "snow"
+                                                 ],
+                                     "why":  "snow pine"
+                                 },
+                   "pine_grn":  {
+                                    "allowed":  [
+                                                    "green"
+                                                ],
+                                    "why":  "green pine"
+                                },
+                   "jtree":  {
+                                 "allowed":  [
+                                                 "desert",
+                                                 "green"
+                                             ],
+                                 "why":  "Joshua tree, mission static (M01/M02/M10); UNVERIFIED theme"
+                             },
+                   "dsp_large_bush":  {
+                                          "allowed":  [
+                                                          "green",
+                                                          "desert",
+                                                          "industrial"
+                                                      ],
+                                          "why":  "generic bush, used in the Canyon v6 design; no stock usage data. UNVERIFIED theme (Claude 25 Nov)"
+                                      },
+                   "dsp_small_bush":  {
+                                          "allowed":  [
+                                                          "green",
+                                                          "desert",
+                                                          "industrial"
+                                                      ],
+                                          "why":  "generic bush, used in the Canyon v6 design; no stock usage data. UNVERIFIED theme (Claude 25 Nov)"
+                                      }
+               }
+}

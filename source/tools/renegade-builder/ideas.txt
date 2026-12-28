@@ -1,0 +1,9 @@
+# one idea a line: node idea.mjs --file ideas.txt
+a ruined watch tower you can climb
+a small two room bunker with a firing platform on top
+a loading dock with a wide ramp for jeeps and stacked crates
+a footbridge infantry walk across and also pass under
+a broken wall maze for infantry fights
+a Tiberium research pen: low walls round crystals with a viewing walkway
+a sniper nest on stilts with a long ramp
+a checkpoint with a guard hut and barriers

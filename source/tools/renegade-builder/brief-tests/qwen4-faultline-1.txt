@@ -1,0 +1,39 @@
+RECIPE:
+```json
+{
+  "name": "faultline",
+  "terrain": "desert",
+  "symmetry": "mirrored",
+  "hills": 4,
+  "tunnels": "many",
+  "trees": "sparse",
+  "tunnelSet": "metal",
+  "seed": 380300,
+  "options": {
+    "backDoor": true,
+    "extraTowers": true,
+    "extraObelisk": true,
+    "baseDefences": "full"
+  }
+}
+```
+
+GAPS:
+- 180-degree rotational symmetry cannot be expressed; builder only supports "mirrored".
+- Map footprint 380x300 m and "medium" map size are not specifiable.
+- Base footprint 100x85 m per base is not specifiable.
+- Player count range 8-40 is not specifiable.
+- Terrain theme: industrial/rocky fractured mountain, quarry, flooded canyon cannot be expressed (only snow/desert/grass).
+- Three specific vehicle routes (west road, east road, central bridge) and their placement cannot be expressed.
+- Two interconnected underground infantry routes cannot be expressed beyond a generic "many" tunnel density.
+- Four elevation levels, including negative levels (-10 m tunnels, -25 m cavern), cannot be expressed; hills only cover 0-6 positive elevations.
+- Quarry 25 m depth and 15 m bridge elevation cannot be expressed.
+- Three Tiberium fields (two home, one contested cavern) and their placement cannot be expressed.
+- Flying vehicles enabled cannot be expressed.
+- Late afternoon, overcast, light fog lighting/weather cannot be expressed.
+- Specific base defence types (AGT / Obelisk) cannot be expressed beyond "full"/"none".
+- Central railway bridge 18x85 m over flooded canyon, rail wagons, cranes cannot be expressed.
+- 4 sniper bunkers (2 elevated) cannot be expressed beyond a generic "extraTowers" flag.
+- 4 neutral guns and neutral tower count/placement cannot be expressed.
+- 4 stunt ramps at 10-15 degrees cannot be expressed.
+- Cliffs blocking base-to-base defence fire cannot be expressed

@@ -1,0 +1,385 @@
+{
+ "name": "mb entrance trial",
+ "note": "trial: one entrance-first tunnel in the middle of a flat snow field",
+ "extent": {
+  "x": 328,
+  "y": 160
+ },
+ "terrain": {
+  "cell": 4,
+  "tile": 8,
+  "floor_z": 0,
+  "wall_h": 24,
+  "wall_run": 12,
+  "terrace": 0,
+  "wobble": 0,
+  "bumps": 0,
+  "seed": 7,
+  "mirror": false,
+  "entrance_trial": true,
+  "open": [
+   {
+    "ellipse": {
+     "c": [
+      0,
+      0
+     ],
+     "r": [
+      460,
+      230
+     ]
+    }
+   }
+  ],
+  "mounds": [],
+  "rocks": [],
+  "roads": [],
+  "flat": [
+   {
+    "key": "GDI_Refinery",
+    "min": [
+     -209.8,
+     -32.2
+    ],
+    "max": [
+     -170.2,
+     -7.8
+    ]
+   },
+   {
+    "key": "GDI_Power_Plant",
+    "min": [
+     -217.2,
+     37.5
+    ],
+    "max": [
+     -182.8,
+     62.5
+    ]
+   },
+   {
+    "key": "GDI_Barracks",
+    "min": [
+     -162.1,
+     40.8
+    ],
+    "max": [
+     -137.9,
+     79.2
+    ]
+   },
+   {
+    "key": "GDI_War_Factory",
+    "min": [
+     -176.1,
+     -84.4
+    ],
+    "max": [
+     -143.9,
+     -55.6
+    ]
+   },
+   {
+    "key": "GDI_Advanced_Guard_Tower",
+    "min": [
+     -128.7,
+     2
+    ],
+    "max": [
+     -111.3,
+     18
+    ]
+   },
+   {
+    "key": "Nod_Refinery",
+    "min": [
+     170.2,
+     -32.2
+    ],
+    "max": [
+     209.8,
+     -7.8
+    ]
+   },
+   {
+    "key": "Nod_Power_Plant",
+    "min": [
+     182.8,
+     37.5
+    ],
+    "max": [
+     217.2,
+     62.5
+    ]
+   },
+   {
+    "key": "Hand_of_Nod",
+    "min": [
+     141,
+     27.9
+    ],
+    "max": [
+     159,
+     72.1
+    ]
+   },
+   {
+    "key": "Nod_Airstrip",
+    "min": [
+     138,
+     -114.2
+    ],
+    "max": [
+     242,
+     -65.8
+    ]
+   },
+   {
+    "key": "Nod_Obelisk",
+    "min": [
+     115.1,
+     4
+    ],
+    "max": [
+     124.9,
+     16
+    ]
+   }
+  ],
+  "keep_out": [
+   {
+    "path": [
+     [
+      -80,
+      -84
+     ],
+     [
+      -330,
+      -84
+     ]
+    ],
+    "w": 30,
+    "why": "C-130 flight corridor"
+   }
+  ],
+  "tunnels": [],
+  "layers": {
+   "ground": "l02_snow.tga",
+   "rock": "l02_mnt02.tga",
+   "accent2": "l02_drtconc.tga"
+  }
+ },
+ "pads": {
+  "GDI_Refinery": [
+   -190,
+   -20
+  ],
+  "GDI_Power_Plant": [
+   -200,
+   50
+  ],
+  "GDI_Barracks": [
+   -150,
+   60
+  ],
+  "GDI_War_Factory": [
+   -160,
+   -70
+  ],
+  "GDI_Advanced_Guard_Tower": [
+   -120,
+   10
+  ],
+  "Nod_Refinery": [
+   190,
+   -20
+  ],
+  "Nod_Power_Plant": [
+   200,
+   50
+  ],
+  "Hand_of_Nod": [
+   150,
+   50
+  ],
+  "Nod_Airstrip": [
+   190,
+   -90
+  ],
+  "Nod_Obelisk": [
+   120,
+   10
+  ]
+ },
+ "yaw": {
+  "GDI_Refinery": 0,
+  "Nod_Refinery": 0,
+  "Nod_Airstrip": 1
+ },
+ "tiberium": [
+  0,
+  -72,
+  0
+ ],
+ "tiberium_radius": 20,
+ "harvester_via": {
+  "GDI_Refinery": [
+   [
+    -120,
+    -55
+   ],
+   [
+    -40,
+    -72
+   ]
+  ],
+  "Nod_Refinery": [
+   [
+    120,
+    -55
+   ],
+   [
+    40,
+    -72
+   ]
+  ]
+ },
+ "spawn_area": {
+  "x": [
+   -250,
+   -236
+  ],
+  "y": [
+   -6,
+   18
+  ],
+  "centre": [
+   -243,
+   6
+  ]
+ },
+ "spawn_nod": [
+  60,
+  0
+ ],
+ "props": [],
+ "models": [],
+ "spawners": [
+  {
+   "preset": "CnC_Spawner_Crate_Weapon",
+   "at": [
+    -50,
+    18
+   ],
+   "points": [
+    [
+     -30,
+     4
+    ],
+    [
+     -72,
+     22
+    ]
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Crate_Weapon",
+   "at": [
+    -62,
+    96
+   ],
+   "points": [
+    [
+     -45,
+     108
+    ],
+    [
+     -80,
+     82
+    ]
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Crate_Weapon",
+   "at": [
+    -40,
+    -95
+   ],
+   "points": [
+    [
+     -25,
+     -108
+    ],
+    [
+     -60,
+     -88
+    ]
+   ]
+  },
+  {
+   "preset": "MP_Health+050_Spawner",
+   "at": [
+    -225,
+    30
+   ]
+  },
+  {
+   "preset": "MP_Armor+050_Spawner",
+   "at": [
+    -225,
+    -60
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Crate",
+   "at": [
+    0,
+    6
+   ],
+   "mirror": false
+  },
+  {
+   "preset": "CnC_Spawner_Rocket_Emplacement",
+   "at": [
+    -110,
+    30
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Rocket_Emplacement",
+   "at": [
+    -26,
+    100
+   ]
+  },
+  {
+   "preset": "CnC_Spawner_Cannon_Emplacement",
+   "at": [
+    -70,
+    -95
+   ]
+  }
+ ],
+ "pickups": [
+  [
+   -90,
+   60
+  ],
+  [
+   -90,
+   -60
+  ],
+  [
+   90,
+   60
+  ],
+  [
+   90,
+   -60
+  ]
+ ],
+ "spawn_gdi": [
+  -60,
+  0
+ ]
+}

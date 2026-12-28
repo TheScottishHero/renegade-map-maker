@@ -1,0 +1,34 @@
+# canyon: how its pieces are placed
+
+- canyon: terrain_2pass used 49 times, 41.4 m wide, 4.7 m high, about 16.5 m from the next one.
+- canyon: mtlightg used 43 times, 0.3 m wide, 0.5 m high, about 6 m from the next one.
+- canyon: terrain_1pass used 41 times, 57.7 m wide, 13.2 m high, about 21.3 m from the next one.
+- canyon: mtlightgb used 38 times, 0.2 m wide, 0.3 m high, about 5.9 m from the next one.
+- canyon: mtlightnb used 34 times, 0.1 m wide, 0.4 m high, about 6.1 m from the next one.
+- canyon: mtlightn used 34 times, 0.2 m wide, 0.5 m high, about 6.1 m from the next one.
+- canyon: mtsup used 24 times, 6.1 m wide, 5.6 m high, about 10.5 m from the next one.
+- canyon: gdiwalltop used 24 times, 0.3 m wide, 3.7 m high, about 8.2 m from the next one.
+- canyon: nodtunnel used 23 times, 17.3 m wide, 9.7 m high, about 10.3 m from the next one.
+- canyon: desergrass used 18 times, 1 m wide, 1.1 m high, about 2.7 m from the next one.
+- canyon: mt1pass used 14 times, 33.3 m wide, 11.6 m high, about 14.1 m from the next one.
+- canyon: nodtunlig used 13 times, 5.4 m wide, 0.1 m high, about 8.2 m from the next one.
+- canyon: mt2pass used 12 times, 41.1 m wide, 6.4 m high, about 10.4 m from the next one.
+- canyon: gdibank used 11 times, 4.8 m wide, 1.3 m high, about 23 m from the next one.
+- canyon: bush used 11 times, 1.5 m wide, 2.1 m high, about 13.6 m from the next one.
+- canyon: mtlightnt used 10 times, 0.3 m wide, 0.3 m high, about 5 m from the next one.
+- canyon: gtsup used 10 times, 2.1 m wide, 7.8 m high, about 8 m from the next one.
+- canyon: ghiupsup used 10 times, 1.1 m wide, 4.2 m high, about 8.6 m from the next one.
+- canyon: gdicargo used 9 times, 9 m wide, 3 m high, about 3.2 m from the next one.
+- canyon: nodcargo used 9 times, 8.9 m wide, 3 m high, about 3 m from the next one.
+- canyon: nodwalltop used 8 times, 20.6 m wide, 2 m high, about 16.1 m from the next one.
+- canyon: nodwalltopb used 8 times, 47.8 m wide, 0.3 m high, about 0.3 m from the next one.
+- canyon: mtlightgt used 7 times, 1.2 m wide, 0.4 m high, about 5.6 m from the next one.
+- canyon: cactus used 6 times, 1.9 m wide, 5.8 m high, about 63.2 m from the next one.
+- canyon: nodwalllight used 6 times, 1.6 m wide, 4.2 m high, about 30 m from the next one.
+- canyon: gdiwalllight used 5 times, 1.7 m wide, 2.9 m high, about 35.2 m from the next one.
+- canyon: gdiwall used 5 times, 30.2 m wide, 9.7 m high, about 40.9 m from the next one.
+- canyon: gdiwallwire used 4 times, 48.2 m wide, 3.1 m high, about 45.3 m from the next one.
+- canyon: gdibunker used 4 times, 15.9 m wide, 5.6 m high, about 11.2 m from the next one.
+- canyon: gdirampup used 4 times, 25.8 m wide, 5.1 m high, about 21.3 m from the next one.
+- canyon: joshuas used 4 times, 2.2 m wide, 4.1 m high, about 87.3 m from the next one.
+- canyon: nodwall used 4 times, 49.8 m wide, 7.5 m high, about 38.6 m from the next one.

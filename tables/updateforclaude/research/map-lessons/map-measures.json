@@ -1,0 +1,1490 @@
+[
+ {
+  "map": "canyon_rxd",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 8,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 1
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 157,
+   "y": 243
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 31.1,
+  "baseApartM": 200,
+  "props": 2,
+  "indoorPct": 0
+ },
+ {
+  "map": "city_u1",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 340,
+   "y": 521
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 29.1,
+  "baseApartM": 328,
+  "props": 2,
+  "indoorPct": 0
+ },
+ {
+  "map": "complex_hd",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.01,
+    "measured": 13,
+    "attempted": 24,
+    "buildings": 4,
+    "missingFootprints": 1,
+    "buildingsMeasured": 2
+   },
+   "Nod": {
+    "heightM": 0.04,
+    "measured": 9,
+    "attempted": 24,
+    "buildings": 4,
+    "missingFootprints": 1,
+    "buildingsMeasured": 2
+   }
+  },
+  "baseHeightDifferenceM": 0.03,
+  "extentM": {
+   "x": 256,
+   "y": 465
+  },
+  "sidePropRatio": 0.78,
+  "heightRangeM": 40.8,
+  "baseApartM": 237,
+  "props": 231,
+  "indoorPct": 20
+ },
+ {
+  "map": "crevasse",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 3,
+    "attempted": 8,
+    "buildings": 1,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 8,
+    "buildings": 1,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 73,
+   "y": 199
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 36.8,
+  "baseApartM": 105,
+  "props": 0,
+  "indoorPct": null
+ },
+ {
+  "map": "dethriver_hd",
+  "baseGround": {
+   "GDI": {
+    "heightM": -5.48,
+    "measured": 27,
+    "attempted": 40,
+    "buildings": 6,
+    "missingFootprints": 1,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": -5.49,
+    "measured": 19,
+    "attempted": 40,
+    "buildings": 6,
+    "missingFootprints": 1,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.01,
+  "extentM": {
+   "x": 408,
+   "y": 463
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 65.2,
+  "baseApartM": 223,
+  "props": 34,
+  "indoorPct": 6
+ },
+ {
+  "map": "deth_river",
+  "baseGround": {
+   "GDI": {
+    "heightM": -5.46,
+    "measured": 17,
+    "attempted": 32,
+    "buildings": 5,
+    "missingFootprints": 1,
+    "buildingsMeasured": 3
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 11,
+    "attempted": 32,
+    "buildings": 5,
+    "missingFootprints": 1,
+    "buildingsMeasured": 2
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 404,
+   "y": 382
+  },
+  "sidePropRatio": 0.97,
+  "heightRangeM": 46,
+  "baseApartM": 205,
+  "props": 57,
+  "indoorPct": 30
+ },
+ {
+  "map": "glacier_flying",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.11,
+    "measured": 32,
+    "attempted": 48,
+    "buildings": 6,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   },
+   "Nod": {
+    "heightM": 0.02,
+    "measured": 27,
+    "attempted": 48,
+    "buildings": 6,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   }
+  },
+  "baseHeightDifferenceM": 0.09,
+  "extentM": {
+   "x": 318,
+   "y": 359
+  },
+  "sidePropRatio": 0.75,
+  "heightRangeM": 66.9,
+  "baseApartM": 227,
+  "props": 28,
+  "indoorPct": 100
+ },
+ {
+  "map": "glacier_flying_hd",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.03,
+    "measured": 31,
+    "attempted": 48,
+    "buildings": 7,
+    "missingFootprints": 1,
+    "buildingsMeasured": 5
+   },
+   "Nod": {
+    "heightM": 0.02,
+    "measured": 24,
+    "attempted": 48,
+    "buildings": 7,
+    "missingFootprints": 1,
+    "buildingsMeasured": 4
+   }
+  },
+  "baseHeightDifferenceM": 0.01,
+  "extentM": {
+   "x": 318,
+   "y": 359
+  },
+  "sidePropRatio": 0.45,
+  "heightRangeM": 40.6,
+  "baseApartM": 229,
+  "props": 110,
+  "indoorPct": 55
+ },
+ {
+  "map": "glacier_flying_u1",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.12,
+    "measured": 24,
+    "attempted": 40,
+    "buildings": 6,
+    "missingFootprints": 1,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": 0.02,
+    "measured": 19,
+    "attempted": 40,
+    "buildings": 6,
+    "missingFootprints": 1,
+    "buildingsMeasured": 4
+   }
+  },
+  "baseHeightDifferenceM": 0.1,
+  "extentM": {
+   "x": 318,
+   "y": 359
+  },
+  "sidePropRatio": 0.75,
+  "heightRangeM": 66.9,
+  "baseApartM": 227,
+  "props": 28,
+  "indoorPct": 100
+ },
+ {
+  "map": "islands_complex",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.02,
+    "measured": 13,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 2
+   },
+   "Nod": {
+    "heightM": 0.02,
+    "measured": 9,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 2
+   }
+  },
+  "baseHeightDifferenceM": 0,
+  "extentM": {
+   "x": 621,
+   "y": 625
+  },
+  "sidePropRatio": 0.77,
+  "heightRangeM": 50.6,
+  "baseApartM": 197,
+  "props": 23,
+  "indoorPct": 39
+ },
+ {
+  "map": "islands_u1",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 101,
+   "y": 24
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 0,
+  "baseApartM": 195,
+  "props": 2,
+  "indoorPct": 0
+ },
+ {
+  "map": "land_hd",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.53,
+    "measured": 24,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": 1.6,
+    "measured": 16,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 1.07,
+  "extentM": {
+   "x": 400,
+   "y": 351
+  },
+  "sidePropRatio": 0.81,
+  "heightRangeM": 24.7,
+  "baseApartM": 229,
+  "props": 49,
+  "indoorPct": 20
+ },
+ {
+  "map": "snow_xl",
+  "baseGround": {
+   "GDI": {
+    "heightM": -0.03,
+    "measured": 29,
+    "attempted": 32,
+    "buildings": 5,
+    "missingFootprints": 1,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 16,
+    "attempted": 32,
+    "buildings": 5,
+    "missingFootprints": 1,
+    "buildingsMeasured": 2
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 548,
+   "y": 548
+  },
+  "sidePropRatio": 0.95,
+  "heightRangeM": 33.2,
+  "baseApartM": 197,
+  "props": 82,
+  "indoorPct": 95
+ },
+ {
+  "map": "testhills",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 512,
+   "y": 512
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 27,
+  "baseApartM": null,
+  "props": 0,
+  "indoorPct": null
+ },
+ {
+  "map": "tomb",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0,
+    "measured": 32,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": 0,
+    "measured": 32,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 4
+   }
+  },
+  "baseHeightDifferenceM": 0,
+  "extentM": {
+   "x": 317,
+   "y": 325
+  },
+  "sidePropRatio": 0.78,
+  "heightRangeM": 31.2,
+  "baseApartM": 167,
+  "props": 57,
+  "indoorPct": 25
+ },
+ {
+  "map": "under_rxd",
+  "baseGround": {
+   "GDI": {
+    "heightM": -3.23,
+    "measured": 24,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": -3.7,
+    "measured": 16,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.47,
+  "extentM": {
+   "x": 442,
+   "y": 423
+  },
+  "sidePropRatio": 0.5,
+  "heightRangeM": 34.2,
+  "baseApartM": 167,
+  "props": 6,
+  "indoorPct": 33
+ },
+ {
+  "map": "uphill",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.41,
+    "measured": 18,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   },
+   "Nod": {
+    "heightM": 0.21,
+    "measured": 14,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.2,
+  "extentM": {
+   "x": 402,
+   "y": 359
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 50.2,
+  "baseApartM": 214,
+  "props": 2,
+  "indoorPct": 100
+ },
+ {
+  "map": "uphill_rxd",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.41,
+    "measured": 18,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   },
+   "Nod": {
+    "heightM": 0.21,
+    "measured": 14,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.2,
+  "extentM": {
+   "x": 402,
+   "y": 359
+  },
+  "sidePropRatio": 0.75,
+  "heightRangeM": 50.2,
+  "baseApartM": 214,
+  "props": 7,
+  "indoorPct": 100
+ },
+ {
+  "map": "volcano_rxd",
+  "baseGround": {
+   "GDI": {
+    "heightM": -3.63,
+    "measured": 18,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   },
+   "Nod": {
+    "heightM": -3.52,
+    "measured": 14,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.11,
+  "extentM": {
+   "x": 664,
+   "y": 664
+  },
+  "sidePropRatio": 0.89,
+  "heightRangeM": 90.5,
+  "baseApartM": 170,
+  "props": 17,
+  "indoorPct": 18
+ },
+ {
+  "map": "walls_flying_hd",
+  "baseGround": {
+   "GDI": {
+    "heightM": -3.54,
+    "measured": 18,
+    "attempted": 32,
+    "buildings": 5,
+    "missingFootprints": 1,
+    "buildingsMeasured": 3
+   },
+   "Nod": {
+    "heightM": -3.49,
+    "measured": 14,
+    "attempted": 32,
+    "buildings": 5,
+    "missingFootprints": 1,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.05,
+  "extentM": {
+   "x": 453,
+   "y": 801
+  },
+  "sidePropRatio": 0.99,
+  "heightRangeM": 110.6,
+  "baseApartM": 320,
+  "props": 298,
+  "indoorPct": 4
+ },
+ {
+  "map": "m00_tutorial",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.57,
+    "measured": 24,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 231,
+   "y": 228
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 27.6,
+  "baseApartM": null,
+  "props": 5,
+  "indoorPct": 0
+ },
+ {
+  "map": "m01",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 684,
+   "y": 872
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 61.9,
+  "baseApartM": null,
+  "props": 72,
+  "indoorPct": 60
+ },
+ {
+  "map": "m03",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 461,
+   "y": 429
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 41.5,
+  "baseApartM": null,
+  "props": 106,
+  "indoorPct": 33
+ },
+ {
+  "map": "m04",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 32,
+   "y": 154
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 17.5,
+  "baseApartM": null,
+  "props": 269,
+  "indoorPct": 0
+ },
+ {
+  "map": "m06",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 136,
+   "y": 189
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 23.9,
+  "baseApartM": null,
+  "props": 4,
+  "indoorPct": 25
+ },
+ {
+  "map": "m07",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 726,
+   "y": 550
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 44.7,
+  "baseApartM": null,
+  "props": 12,
+  "indoorPct": 8
+ },
+ {
+  "map": "m08",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 249,
+   "y": 168
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 29.4,
+  "baseApartM": null,
+  "props": 113,
+  "indoorPct": 18
+ },
+ {
+  "map": "m09",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 177,
+   "y": 129
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 8.8,
+  "baseApartM": null,
+  "props": 101,
+  "indoorPct": 27
+ },
+ {
+  "map": "m11",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 287,
+   "y": 275
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 88.9,
+  "baseApartM": null,
+  "props": 71,
+  "indoorPct": 96
+ },
+ {
+  "map": "m13",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 598,
+   "y": 520
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 44.9,
+  "baseApartM": null,
+  "props": 4,
+  "indoorPct": 0
+ },
+ {
+  "map": "ours_mb-labfps",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.01,
+    "measured": 40,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   },
+   "Nod": {
+    "heightM": 0,
+    "measured": 40,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   }
+  },
+  "baseHeightDifferenceM": 0.01,
+  "extentM": {
+   "x": 840,
+   "y": 440
+  },
+  "sidePropRatio": 0.97,
+  "heightRangeM": 45.5,
+  "baseApartM": 585,
+  "props": 250,
+  "indoorPct": 2
+ },
+ {
+  "map": "canyon",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0,
+    "measured": 13,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 2
+   },
+   "Nod": {
+    "heightM": -0.28,
+    "measured": 12,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 2
+   }
+  },
+  "baseHeightDifferenceM": 0.28,
+  "extentM": {
+   "x": 247,
+   "y": 338
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 36.6,
+  "baseApartM": 200,
+  "props": 2,
+  "indoorPct": 100
+ },
+ {
+  "map": "canyonmelt",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.01,
+    "measured": 40,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   },
+   "Nod": {
+    "heightM": 0,
+    "measured": 40,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   }
+  },
+  "baseHeightDifferenceM": 0.01,
+  "extentM": {
+   "x": 660,
+   "y": 320
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 43.5,
+  "baseApartM": 342,
+  "props": 30,
+  "indoorPct": 7
+ },
+ {
+  "map": "city",
+  "baseGround": {
+   "GDI": {
+    "heightM": -3.52,
+    "measured": 24,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": -3.51,
+    "measured": 16,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.01,
+  "extentM": {
+   "x": 385,
+   "y": 563
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 49.4,
+  "baseApartM": 328,
+  "props": 2,
+  "indoorPct": 100
+ },
+ {
+  "map": "city_flying",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 340,
+   "y": 521
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 29.1,
+  "baseApartM": 328,
+  "props": 2,
+  "indoorPct": 0
+ },
+ {
+  "map": "complex",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.08,
+    "measured": 13,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 2
+   },
+   "Nod": {
+    "heightM": -0.03,
+    "measured": 9,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 2
+   }
+  },
+  "baseHeightDifferenceM": 0.11,
+  "extentM": {
+   "x": 265,
+   "y": 465
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 41.8,
+  "baseApartM": 253,
+  "props": 2,
+  "indoorPct": 100
+ },
+ {
+  "map": "field",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0,
+    "measured": 19,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   },
+   "Nod": {
+    "heightM": -0.02,
+    "measured": 11,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 2
+   }
+  },
+  "baseHeightDifferenceM": 0.02,
+  "extentM": {
+   "x": 394,
+   "y": 400
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 47.7,
+  "baseApartM": 142,
+  "props": 2,
+  "indoorPct": 100
+ },
+ {
+  "map": "hourglass",
+  "baseGround": {
+   "GDI": {
+    "heightM": -3.53,
+    "measured": 24,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": -3.51,
+    "measured": 16,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.02,
+  "extentM": {
+   "x": 317,
+   "y": 513
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 53.2,
+  "baseApartM": 318,
+  "props": 2,
+  "indoorPct": 100
+ },
+ {
+  "map": "islands",
+  "baseGround": {
+   "GDI": {
+    "heightM": -0.9,
+    "measured": 24,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   },
+   "Nod": {
+    "heightM": -1.22,
+    "measured": 24,
+    "attempted": 24,
+    "buildings": 3,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.32,
+  "extentM": {
+   "x": 621,
+   "y": 625
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 36,
+  "baseApartM": 195,
+  "props": 2,
+  "indoorPct": 100
+ },
+ {
+  "map": "mesa",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0,
+    "measured": 24,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 4
+   },
+   "Nod": {
+    "heightM": -0.02,
+    "measured": 16,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.02,
+  "extentM": {
+   "x": 391,
+   "y": 373
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 28.9,
+  "baseApartM": 166,
+  "props": 2,
+  "indoorPct": 100
+ },
+ {
+  "map": "volcano",
+  "baseGround": {
+   "GDI": {
+    "heightM": -3.63,
+    "measured": 18,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   },
+   "Nod": {
+    "heightM": -3.52,
+    "measured": 14,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.11,
+  "extentM": {
+   "x": 457,
+   "y": 431
+  },
+  "sidePropRatio": 0.8,
+  "heightRangeM": 66.8,
+  "baseApartM": 170,
+  "props": 18,
+  "indoorPct": 17
+ },
+ {
+  "map": "walls",
+  "baseGround": {
+   "GDI": {
+    "heightM": -3.57,
+    "measured": 18,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   },
+   "Nod": {
+    "heightM": -3.52,
+    "measured": 14,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 3
+   }
+  },
+  "baseHeightDifferenceM": 0.05,
+  "extentM": {
+   "x": 378,
+   "y": 674
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 44.9,
+  "baseApartM": 341,
+  "props": 14,
+  "indoorPct": 14
+ },
+ {
+  "map": "walls_flying",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 32,
+    "buildings": 4,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 95,
+   "y": 425
+  },
+  "sidePropRatio": 1,
+  "heightRangeM": 27.1,
+  "baseApartM": 341,
+  "props": 14,
+  "indoorPct": 0
+ },
+ {
+  "map": "m02",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 1073,
+   "y": 1282
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 106.9,
+  "baseApartM": null,
+  "props": 15,
+  "indoorPct": 0
+ },
+ {
+  "map": "m05",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 726,
+   "y": 550
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 44.7,
+  "baseApartM": null,
+  "props": 14,
+  "indoorPct": 14
+ },
+ {
+  "map": "m10",
+  "baseGround": {
+   "GDI": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   },
+   "Nod": {
+    "heightM": null,
+    "measured": 0,
+    "attempted": 0,
+    "buildings": 0,
+    "missingFootprints": 0,
+    "buildingsMeasured": 0
+   }
+  },
+  "baseHeightDifferenceM": null,
+  "extentM": {
+   "x": 635,
+   "y": 766
+  },
+  "sidePropRatio": null,
+  "heightRangeM": 50.2,
+  "baseApartM": null,
+  "props": 21,
+  "indoorPct": 43
+ },
+ {
+  "map": "ours_mb-labfps-f39",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.01,
+    "measured": 40,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   },
+   "Nod": {
+    "heightM": 0,
+    "measured": 40,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   }
+  },
+  "baseHeightDifferenceM": 0.01,
+  "extentM": {
+   "x": 840,
+   "y": 440
+  },
+  "sidePropRatio": 0.97,
+  "heightRangeM": 45.5,
+  "baseApartM": 585,
+  "props": 250,
+  "indoorPct": 2
+ },
+ {
+  "map": "ours_mb-labfps-metrics1204001055",
+  "baseGround": {
+   "GDI": {
+    "heightM": 0.01,
+    "measured": 40,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   },
+   "Nod": {
+    "heightM": 0,
+    "measured": 40,
+    "attempted": 40,
+    "buildings": 5,
+    "missingFootprints": 0,
+    "buildingsMeasured": 5
+   }
+  },
+  "baseHeightDifferenceM": 0.01,
+  "extentM": {
+   "x": 840,
+   "y": 440
+  },
+  "sidePropRatio": 0.97,
+  "heightRangeM": 45.5,
+  "baseApartM": 585,
+  "props": 250,
+  "indoorPct": 2
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "name": "C&C_TestSpawn",
+ "source": "C:/CHATGPT/Projects/Renegade/tools/map-system/newmap/C&C_TestSpawn",
+ "work": "C:/CHATGPT/Projects/Renegade/tools/map-system/newmap/C&C_TestSpawn/builds/tex-grass2",
+ "terrain": null,
+ "terrain_w3d": "C:/CHATGPT/Projects/Renegade/tools/game-data/Archive/always/mp_under.w3d",
+ "textures": {
+  "l03_wetdrt.dds": "grass",
+  "L01-rock2.dds": "grass"
+ },
+ "spawners": [],
+ "buildings": null,
+ "mix": "C:/CHATGPT/Projects/Renegade/tools/map-system/newmap/C&C_TestSpawn/builds/tex-grass2/C&C_TestSpawn.mix"
+}

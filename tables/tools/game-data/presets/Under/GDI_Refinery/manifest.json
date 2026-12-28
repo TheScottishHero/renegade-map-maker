@@ -1,0 +1,1396 @@
+{
+ "preset": "GDI_Refinery",
+ "source_map": "C&C_Under",
+ "origin_building_record": [
+  -180.2904,
+  -4.3855,
+  4.0643
+ ],
+ "box_rel": {
+  "min": [
+   -22.724,
+   -13.721,
+   -13.415
+  ],
+  "max": [
+   28.778,
+   22.757,
+   33.456
+  ]
+ },
+ "margin_m": 6,
+ "note": "All positions are relative to the building record. Raw chunks are byte-exact copies from the stock map; pasting needs: move by transform, fresh ids (cloneRaw / ldd-add-zones logic).",
+ "terrain": [
+  {
+   "name": "MGREF^011",
+   "file": "terrain/0_MGREF^011.bin",
+   "centre_rel": [
+    -11.062,
+    -2.66,
+    14.161
+   ],
+   "size": [
+    3.61,
+    3.82,
+    26.59
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^008",
+   "file": "terrain/1_MGREF^008.bin",
+   "centre_rel": [
+    -11.074,
+    -2.659,
+    15.897
+   ],
+   "size": [
+    3.58,
+    3.81,
+    20.96
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^009",
+   "file": "terrain/2_MGREF^009.bin",
+   "centre_rel": [
+    0.537,
+    5.226,
+    6.604
+   ],
+   "size": [
+    9.43,
+    12.89,
+    16.23
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^005",
+   "file": "terrain/3_MGREF^005.bin",
+   "centre_rel": [
+    3.657,
+    1.035,
+    6.985
+   ],
+   "size": [
+    16.59,
+    16.63,
+    28.8
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^2PASS",
+   "file": "terrain/4_MGREF^2PASS.bin",
+   "centre_rel": [
+    6.864,
+    2.907,
+    7.395
+   ],
+   "size": [
+    20.25,
+    9.18,
+    26.06
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^002",
+   "file": "terrain/5_MGREF^002.bin",
+   "centre_rel": [
+    4.959,
+    6.094,
+    7.278
+   ],
+   "size": [
+    35.64,
+    21.32,
+    23.46
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^003",
+   "file": "terrain/6_MGREF^003.bin",
+   "centre_rel": [
+    8.247,
+    6.924,
+    2.092
+   ],
+   "size": [
+    25.77,
+    16.37,
+    7.35
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^004",
+   "file": "terrain/7_MGREF^004.bin",
+   "centre_rel": [
+    1.527,
+    3.196,
+    6.984
+   ],
+   "size": [
+    34.81,
+    21.83,
+    28.8
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^000",
+   "file": "terrain/8_MGREF^000.bin",
+   "centre_rel": [
+    -0.149,
+    0.075,
+    -4.497
+   ],
+   "size": [
+    8.98,
+    0.01,
+    5.83
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^007",
+   "file": "terrain/9_MGREF^007.bin",
+   "centre_rel": [
+    3.027,
+    4.519,
+    -4.498
+   ],
+   "size": [
+    39.5,
+    24.48,
+    5.83
+   ],
+   "shell": true
+  },
+  {
+   "name": "LAMP_17",
+   "file": "terrain/10_LAMP_17.bin",
+   "centre_rel": [
+    11.725,
+    -9.235,
+    -2.077
+   ],
+   "size": [
+    2.86,
+    1.51,
+    11.05
+   ],
+   "shell": false
+  },
+  {
+   "name": "MGREF^010",
+   "file": "terrain/11_MGREF^010.bin",
+   "centre_rel": [
+    16.895,
+    10.873,
+    -2.643
+   ],
+   "size": [
+    11.77,
+    11.77,
+    8.01
+   ],
+   "shell": true
+  },
+  {
+   "name": "MGREF^001",
+   "file": "terrain/12_MGREF^001.bin",
+   "centre_rel": [
+    16.895,
+    10.873,
+    2.933
+   ],
+   "size": [
+    11.77,
+    11.77,
+    3.14
+   ],
+   "shell": true
+  },
+  {
+   "name": "LAMP_16",
+   "file": "terrain/13_LAMP_16.bin",
+   "centre_rel": [
+    -8.049,
+    14.974,
+    -2.077
+   ],
+   "size": [
+    2.68,
+    2.17,
+    11.05
+   ],
+   "shell": false
+  },
+  {
+   "name": "MGREF^006",
+   "file": "terrain/14_MGREF^006.bin",
+   "centre_rel": [
+    -15.878,
+    4.241,
+    -5.04
+   ],
+   "size": [
+    0,
+    9,
+    2.81
+   ],
+   "shell": true
+  }
+ ],
+ "statics": [
+  {
+   "name": "MGREF_AG_1",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/0_MGREF_AG_1.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 149
+  },
+  {
+   "name": "MGREF_AG_2",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/1_MGREF_AG_2.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 149
+  },
+  {
+   "name": "MGREF_AG_3N",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/2_MGREF_AG_3N.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 150
+  },
+  {
+   "name": "MGREF_AG_4",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/3_MGREF_AG_4.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 149
+  },
+  {
+   "name": "MPGDR_0",
+   "class": "DoorPhys",
+   "file": "statics/4_MPGDR_0.bin",
+   "pos_rel": [
+    7.34,
+    -4.018,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 154
+  },
+  {
+   "name": "MPGDR_0",
+   "class": "DoorPhys",
+   "file": "statics/5_MPGDR_0.bin",
+   "pos_rel": [
+    -11.7,
+    11.393,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 154
+  },
+  {
+   "name": "MGREF_MCT",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/6_MGREF_MCT.bin",
+   "pos_rel": [
+    -2.887,
+    8.782,
+    -6.377
+   ],
+   "rotation": [
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 148
+  },
+  {
+   "name": "MGREF_LT",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/7_MGREF_LT.bin",
+   "pos_rel": [
+    3.696,
+    5.478,
+    -3.235
+   ],
+   "rotation": [
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 147
+  },
+  {
+   "name": "MGREF_LT",
+   "class": "StaticAnimPhys (animated part)",
+   "file": "statics/8_MGREF_LT.bin",
+   "pos_rel": [
+    -7.508,
+    7.163,
+    -3.235
+   ],
+   "rotation": [
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 147
+  },
+  {
+   "name": "MGREF_INT_N.MGREF#000",
+   "class": "StaticPhys",
+   "file": "statics/9_MGREF_INT_N.MGREF#000.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MGREF_INT_N.MGREF#005",
+   "class": "StaticPhys",
+   "file": "statics/10_MGREF_INT_N.MGREF#005.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MGREF_INT_N.MGREF#006",
+   "class": "StaticPhys",
+   "file": "statics/11_MGREF_INT_N.MGREF#006.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MGREF_INT_N.MGREF#010",
+   "class": "StaticPhys",
+   "file": "statics/12_MGREF_INT_N.MGREF#010.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MGREF_INT_N.MGREF#012",
+   "class": "StaticPhys",
+   "file": "statics/13_MGREF_INT_N.MGREF#012.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MGREF_INT_N.MGREF#018",
+   "class": "StaticPhys",
+   "file": "statics/14_MGREF_INT_N.MGREF#018.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MGREF_INT_N.MGREF#LT",
+   "class": "StaticPhys",
+   "file": "statics/15_MGREF_INT_N.MGREF#LT.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 137
+  },
+  {
+   "name": "MGREF_INT_N.MGREF#LT01",
+   "class": "StaticPhys",
+   "file": "statics/16_MGREF_INT_N.MGREF#LT01.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 139
+  },
+  {
+   "name": "MNREF_VISX.MNREF_V01",
+   "class": "StaticPhys",
+   "file": "statics/17_MNREF_VISX.MNREF_V01.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 137
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX001",
+   "class": "StaticPhys",
+   "file": "statics/18_MNREF_VISX.MNREF_VISX001.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX002",
+   "class": "StaticPhys",
+   "file": "statics/19_MNREF_VISX.MNREF_VISX002.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX003",
+   "class": "StaticPhys",
+   "file": "statics/20_MNREF_VISX.MNREF_VISX003.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX004",
+   "class": "StaticPhys",
+   "file": "statics/21_MNREF_VISX.MNREF_VISX004.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX005",
+   "class": "StaticPhys",
+   "file": "statics/22_MNREF_VISX.MNREF_VISX005.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX006",
+   "class": "StaticPhys",
+   "file": "statics/23_MNREF_VISX.MNREF_VISX006.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX007",
+   "class": "StaticPhys",
+   "file": "statics/24_MNREF_VISX.MNREF_VISX007.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX008",
+   "class": "StaticPhys",
+   "file": "statics/25_MNREF_VISX.MNREF_VISX008.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VISX.MNREF_VISX009",
+   "class": "StaticPhys",
+   "file": "statics/26_MNREF_VISX.MNREF_VISX009.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 141
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS02",
+   "class": "StaticPhys",
+   "file": "statics/27_MNREF_VIS.MNREF_VIS02.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS03",
+   "class": "StaticPhys",
+   "file": "statics/28_MNREF_VIS.MNREF_VIS03.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS04",
+   "class": "StaticPhys",
+   "file": "statics/29_MNREF_VIS.MNREF_VIS04.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS05",
+   "class": "StaticPhys",
+   "file": "statics/30_MNREF_VIS.MNREF_VIS05.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VIS06",
+   "class": "StaticPhys",
+   "file": "statics/31_MNREF_VIS.MNREF_VIS06.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 138
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VISX02",
+   "class": "StaticPhys",
+   "file": "statics/32_MNREF_VIS.MNREF_VISX02.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 139
+  },
+  {
+   "name": "MNREF_VIS.MNREF_VISX01",
+   "class": "StaticPhys",
+   "file": "statics/33_MNREF_VIS.MNREF_VISX01.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 139
+  },
+  {
+   "name": "REF_TIB_DUMP",
+   "class": "DecorationPhys/other",
+   "file": "statics/34_REF_TIB_DUMP.bin",
+   "pos_rel": [
+    0.634,
+    1.163,
+    -7.413
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "transform_offset_in_record": 143
+  }
+ ],
+ "dynamic": [
+  {
+   "cls": "0x40137",
+   "preset": 491540001,
+   "preset_name": "mp_GDI_Refinery",
+   "node": 1559646,
+   "pos_rel": [
+    0,
+    4.386,
+    -4.064
+   ],
+   "pos_offset_in_record": 244,
+   "pos_layout": "matrix 3x4",
+   "size": 406,
+   "file": "dynamic/0_0x40137_491540001.bin",
+   "phys_file": null
+  },
+  {
+   "cls": "0x40141",
+   "preset": 491590001,
+   "preset_name": "mp_GDI_War_Factory",
+   "node": 1563414,
+   "pos_rel": [
+    -5.088,
+    4.386,
+    -4.064
+   ],
+   "pos_offset_in_record": 252,
+   "pos_layout": "matrix 3x4",
+   "size": 366,
+   "file": "dynamic/1_0x40141_491590001.bin",
+   "phys_file": null
+  },
+  {
+   "cls": "0x40122",
+   "preset": 82060005,
+   "preset_name": "Vehicle_Construction",
+   "node": 1500001,
+   "pos_rel": [
+    -13.845,
+    8.014,
+    -4.064
+   ],
+   "pos_offset_in_record": 155,
+   "pos_layout": "matrix 3x4",
+   "size": 193,
+   "file": "dynamic/2_0x40122_82060005.bin",
+   "phys_file": null
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960131,
+   "preset_name": "pct_zone_gdi",
+   "node": 1500047,
+   "model": "PCT_ZONE",
+   "pos_rel": [
+    -13.809,
+    4.295,
+    -7.046
+   ],
+   "rotation": [
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/3_0x4010a_81960131.bin",
+   "phys_file": "dynamic/3_0x4010a_81960131_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960131,
+   "preset_name": "pct_zone_gdi",
+   "node": 1500048,
+   "model": "PCT_ZONE",
+   "pos_rel": [
+    -13.807,
+    8.629,
+    -7.046
+   ],
+   "rotation": [
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/4_0x4010a_81960131.bin",
+   "phys_file": "dynamic/4_0x4010a_81960131_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100167,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    13.195,
+    -5.793,
+    -6.049
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/5_0x4010a_81960241.bin",
+   "phys_file": "dynamic/5_0x4010a_81960241_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100169,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    2.176,
+    -6.852,
+    -4.394
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/6_0x4010a_81960241.bin",
+   "phys_file": "dynamic/6_0x4010a_81960241_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100171,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -16.386,
+    -6.682,
+    -5.891
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/7_0x4010a_81960241.bin",
+   "phys_file": "dynamic/7_0x4010a_81960241_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100173,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -16.827,
+    11.579,
+    -5.668
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/8_0x4010a_81960241.bin",
+   "phys_file": "dynamic/8_0x4010a_81960241_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100175,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -1.507,
+    13.894,
+    -5.61
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/9_0x4010a_81960241.bin",
+   "phys_file": "dynamic/9_0x4010a_81960241_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100177,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    19.662,
+    17.215,
+    -5.725
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/10_0x4010a_81960241.bin",
+   "phys_file": "dynamic/10_0x4010a_81960241_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100178,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    1.211,
+    -1.352,
+    -0.185
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/11_0x4010a_81960241.bin",
+   "phys_file": "dynamic/11_0x4010a_81960241_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100180,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -14.009,
+    6.28,
+    -3.814
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/12_0x4010a_81960241.bin",
+   "phys_file": "dynamic/12_0x4010a_81960241_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100182,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -3.854,
+    8.368,
+    -5.047
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/13_0x4010a_81960241.bin",
+   "phys_file": "dynamic/13_0x4010a_81960241_phys.bin"
+  },
+  {
+   "cls": "0x4010a",
+   "preset": 81960241,
+   "preset_name": "SFX.Arrows_GDI_Refinery",
+   "node": 100183,
+   "model": "O_DAVESARROW",
+   "pos_rel": [
+    -9.549,
+    3.728,
+    -4.244
+   ],
+   "rotation": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "pos_layout": "physics entry",
+   "size": 299,
+   "file": "dynamic/14_0x4010a_81960241.bin",
+   "phys_file": "dynamic/14_0x4010a_81960241_phys.bin"
+  }
+ ]
+}

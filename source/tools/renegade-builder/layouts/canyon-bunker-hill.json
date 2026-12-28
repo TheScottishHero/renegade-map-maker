@@ -1,0 +1,12 @@
+{
+  "installed": "C:/Program Files/EA Games/Renegade/Data",
+  "maps": [
+    { "map": "C&C_Canyon", "terrain": "mp_canyon.w3d",
+      "ground_file": "C:/CHATGPT/Projects/Renegade/tools/map-system/stock/C&C_Canyon/mp_canyon.w3d",
+      "ground_groups": ["TERRAIN"],
+      "objects": [
+        { "name": "GDI bunker on the hill", "meshes": ["GDIBUNKER01", "GDIBUNKER02", "GDIBUNKER03", "GDIBUNKER04", "GDIBUNKERLIGHT"],
+          "anchor": "GDIBUNKER02", "to": { "x": -90, "y": 20 }, "mode": "rigid" }
+      ] }
+  ]
+}

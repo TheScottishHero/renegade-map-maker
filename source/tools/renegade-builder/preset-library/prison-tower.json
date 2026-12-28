@@ -1,0 +1,5 @@
+{ "id": "prison-tower", "kind": "buildings", "title": "Grey watchtower with ladder inside a walled yard", "radius": 28, "minRadius": 28,
+  "parts": [
+    { "from": "M01", "model": "prison-tower", "offset": [0, 0], "yaw": 0, "skin": "grey" },
+    { "from": "M01", "model": "m01-gate-6", "offset": [0, 0], "yaw": 0 } ],
+  "props": [] }

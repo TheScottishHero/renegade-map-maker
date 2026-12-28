@@ -1,0 +1,225 @@
+{
+  "version": "1.0.21",
+  "history": [
+    {
+      "version": "1.0.21",
+      "date": "2026-12-13T22:17:30.609Z",
+      "by": "desktop-d11hoil",
+      "note": "fix-library recipes: wall-degenerate-side-guard (1.0.19), brief-loop-all-seeds-fail-record (1.0.20)",
+      "files": [
+        "tools/fix-library/recipes/recipes.json"
+      ]
+    },
+    {
+      "version": "1.0.20",
+      "date": "2026-12-13T22:12:33.685Z",
+      "by": "desktop-d11hoil",
+      "note": "brief-loop: record build failure instead of ENOENT when all seeds fail (Frontier E261213220796) + regression test",
+      "files": [
+        "tools/brief-pipeline/brief-loop.mjs",
+        "tools/brief-pipeline/brief-pipeline.test.mjs"
+      ]
+    },
+    {
+      "version": "1.0.19",
+      "date": "2026-12-13T21:14:53.150Z",
+      "by": "desktop-d11hoil",
+      "note": "cinderforge: wall() skips degenerate quads when a side has no level in the band instead of crashing on undefined",
+      "files": [
+        "tools/renegade-builder/network-map.mjs"
+      ]
+    },
+    {
+      "version": "1.0.18",
+      "date": "2026-12-13T20:41:29.051Z",
+      "by": "desktop-d11hoil",
+      "note": "cinderforge: repairSpec maps tiberium owner phrases to GDI/Nod/contested",
+      "files": [
+        "tools/brief-pipeline/auto-answer.mjs",
+        "tools/brief-pipeline/brief-pipeline.test.mjs",
+        "tools/fix-library/recipes/recipes.json"
+      ]
+    },
+    {
+      "version": "1.0.17",
+      "date": "2026-12-13T19:50:37.631Z",
+      "by": "desktop-d11hoil",
+      "note": "Ironridge fix: fix-library recipe pc-fixer-stale-run-recipe-step11",
+      "files": [
+        "tools/fix-library/recipes/recipes.json"
+      ]
+    },
+    {
+      "version": "1.0.16",
+      "date": "2026-12-13T19:50:18.360Z",
+      "by": "desktop-d11hoil",
+      "note": "Ironridge fix: pc-fixer syncs run-folder recipe.json to final build recipe so auto-run step 11 stops building stale designs",
+      "files": [
+        "tools/brief-pipeline/pc-fixer.mjs"
+      ]
+    },
+    {
+      "version": "1.0.15",
+      "date": "2026-12-13T07:09:08.060Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec (Renegade-PC, Dunewatch): cave-dress props tagged decor; closed-surface checks skip only decor; regression test keeps terrain holes caught",
+      "files": [
+        "tools/renegade-builder/network-map.mjs",
+        "tools/renegade-builder/map-score.mjs",
+        "tools/renegade-builder/network-map.test.mjs"
+      ]
+    },
+    {
+      "version": "1.0.14",
+      "date": "2026-12-13T04:39:29.887Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: escalate.mjs topics - Renegade framing and project only for Renegade asks; general otherwise",
+      "files": [
+        "tools/kit/escalate.mjs"
+      ]
+    },
+    {
+      "version": "1.0.13",
+      "date": "2026-12-13T04:30:05.615Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: escalate.mjs points Frontier at the project (PC copy or shared kit) and the hub",
+      "files": [
+        "tools/kit/escalate.mjs"
+      ]
+    },
+    {
+      "version": "1.0.12",
+      "date": "2026-12-13T04:27:43.954Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: escalate.mjs runs from paths with spaces (Mac share)",
+      "files": [
+        "tools/kit/escalate.mjs"
+      ]
+    },
+    {
+      "version": "1.0.11",
+      "date": "2026-12-13T04:27:10.933Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: escalate.mjs (logged Frontier escalations, hub/ESCALATIONS.md) + three-tries rule in hub/BUILD-FLOW.md",
+      "files": [
+        "tools/kit/escalate.mjs",
+        "updateforclaude/hub/BUILD-FLOW.md"
+      ]
+    },
+    {
+      "version": "1.0.10",
+      "date": "2026-12-13T04:24:31.951Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: three-tries rule + frontier-pc/frontier-mac escalation",
+      "files": [
+        "updateforclaude/BUILD-FLOW.md"
+      ]
+    },
+    {
+      "version": "1.0.9",
+      "date": "2026-12-13T04:06:01.884Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: dress-map adds 2 mirrored landmarks (desert favours craters/ruins); brief step 11 logs attack check",
+      "files": [
+        "tools/renegade-builder/dress-map.mjs",
+        "tools/brief-pipeline/auto-run.mjs",
+        "tools/renegade-builder/designs/mb-faultline-dressed-4.design.json"
+      ]
+    },
+    {
+      "version": "1.0.8",
+      "date": "2026-12-13T04:00:46.138Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: dress-map stage (cave/tunnel styles, mirrored library places on levelled sites, key card bunkers) in brief step 11; apply-preset level option + clear of rocks/lookouts/ridges; ladder object ID fix; flat check inset",
+      "files": [
+        "tools/renegade-builder/dress-map.mjs",
+        "tools/renegade-builder/dress-map.test.mjs",
+        "tools/renegade-builder/apply-preset.mjs",
+        "tools/renegade-builder/ldd-ladders.mjs",
+        "tools/renegade-builder/check-object-placement.mjs",
+        "tools/brief-pipeline/auto-run.mjs",
+        "tools/renegade-builder/designs/mb-faultline-dressed-1.design.json"
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "date": "2026-12-13T03:23:35.666Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: base-not-flat rule (building pads flat to 0.3 m)",
+      "files": [
+        "tools/renegade-builder/check-object-placement.mjs"
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "date": "2026-12-13T02:48:49.364Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: desert recipes build with the network generator + desert dress (mesa-legacy only with legacy:true); legacy-tunnels rule in check-object-placement; Faultline network design",
+      "files": [
+        "tools/renegade-builder/map-recipe.mjs",
+        "tools/renegade-builder/map-recipe.test.mjs",
+        "tools/renegade-builder/check-object-placement.mjs",
+        "tools/renegade-builder/designs/mb-faultline-net-1.design.json",
+        "tools/renegade-builder/designs/mb-faultline-net-2.design.json"
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "date": "2026-12-13T01:58:28.917Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: defences-face-off check + declutter step 1c (GDI tower / Nod turret 60 m apart fired at load, crash); Faultline design",
+      "files": [
+        "tools/renegade-builder/check-object-placement.mjs",
+        "tools/renegade-builder/declutter-design.mjs",
+        "tools/renegade-builder/designs/mb-faultline-20261212t2034-1.design.json"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "date": "2026-12-13T01:07:35.630Z",
+      "by": "desktop-d11hoil",
+      "note": "13 Dec: tunnels built for brief designs (usesNetwork - empty terrain.network no longer skips terrain.tunnels); declutter slope step 6 from terrain heights; prop-scatter keeps Tiberium fields clear; Faultline design",
+      "files": [
+        "tools/renegade-builder/terrain-field.mjs",
+        "tools/renegade-builder/placement-quality.mjs",
+        "tools/renegade-builder/prop-metrics.mjs",
+        "tools/renegade-builder/declutter-design.mjs",
+        "tools/renegade-builder/prop-scatter.mjs",
+        "tools/renegade-builder/designs/mb-faultline-20261212t2034-1.design.json"
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "date": "2026-12-12T22:51:15.211Z",
+      "by": "desktop-d11hoil",
+      "note": "12 Dec: guns out of defence range + neutral only; step 11 counts report-only warnings; audit",
+      "files": [
+        "tools/renegade-builder/check-object-placement.mjs",
+        "tools/renegade-builder/declutter-design.mjs",
+        "tools/brief-pipeline/auto-run.mjs",
+        "updateforclaude/hub/RULES-NOT-ENFORCED.md"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "date": "2026-12-12T21:12:58.037Z",
+      "by": "desktop-d11hoil",
+      "note": "12 Dec: step 11 pulls the kit, builds from the local copy with RENEGADE_KIT=local",
+      "files": [
+        "tools/brief-pipeline/auto-run.mjs"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-12-12T21:02:13.682Z",
+      "by": "desktop-d11hoil",
+      "note": "12 Dec: hub logs newer on PC (fix log, handover, watch log)",
+      "files": [
+        "updateforclaude/hub/FIX-LOG.md",
+        "updateforclaude/hub/HERMES-RENEGADE-MASTER-HANDOVER.md",
+        "updateforclaude/hub/WATCH-LOG.md"
+      ]
+    }
+  ],
+  "date": "2026-12-13T22:17:30.609Z"
+}

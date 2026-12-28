@@ -1,0 +1,41 @@
+{
+ "id": "checkpoint-gate",
+ "wish": "a guarded checkpoint tunnel on the way to the base",
+ "by": "Qwen on the Mac",
+ "status": "binned",
+ "made": "2026-12-08",
+ "tries": 1,
+ "title": "Checkpoint Gate",
+ "style": "concrete",
+ "width": 11,
+ "height": 5.5,
+ "post": 1.5,
+ "lean": 0.2,
+ "lamps": "both",
+ "dress": [
+  {
+   "thing": "boulder",
+   "side": "left",
+   "off": 9,
+   "out": 3
+  },
+  {
+   "thing": "boulder",
+   "side": "right",
+   "off": 9,
+   "out": 3
+  },
+  {
+   "thing": "sandbags",
+   "side": "left",
+   "off": 10,
+   "out": 5
+  },
+  {
+   "thing": "sandbags",
+   "side": "right",
+   "off": 10,
+   "out": 5
+  }
+ ]
+}

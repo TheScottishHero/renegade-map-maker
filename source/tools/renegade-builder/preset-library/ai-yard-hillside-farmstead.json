@@ -1,0 +1,1481 @@
+{
+ "id": "ai-yard-hillside-farmstead",
+ "kind": "yard",
+ "title": "Hillside Farmstead",
+ "tags": [
+  "local-ai"
+ ],
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new",
+ "asked": "a farm with a church beside it and a few trees",
+ "items": [
+  {
+   "use": "farm-yard",
+   "x": -22,
+   "y": 30,
+   "turn": 0
+  },
+  {
+   "use": "church-yard",
+   "x": 22,
+   "y": 30,
+   "turn": 0
+  },
+  {
+   "use": "barn001",
+   "x": -22,
+   "y": 14,
+   "turn": 0
+  },
+  {
+   "use": "l01-church02",
+   "x": 22,
+   "y": 14,
+   "turn": 0
+  },
+  {
+   "use": "pine_grn",
+   "x": -38,
+   "y": -30,
+   "turn": 0
+  },
+  {
+   "use": "pine_grn",
+   "x": 38,
+   "y": -30,
+   "turn": 0
+  },
+  {
+   "use": "pine_grn",
+   "x": -38,
+   "y": 5,
+   "turn": 0
+  },
+  {
+   "use": "pine_grn",
+   "x": 38,
+   "y": 5,
+   "turn": 0
+  },
+  {
+   "use": "dsp_haybail",
+   "x": -14,
+   "y": 14,
+   "turn": 0
+  },
+  {
+   "use": "dsp_haybail2",
+   "x": -10,
+   "y": 14,
+   "turn": 0
+  },
+  {
+   "use": "log-pile",
+   "x": -30,
+   "y": 14,
+   "turn": 0
+  },
+  {
+   "use": "dsp_bench",
+   "x": 22,
+   "y": 14,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -40,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -36,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -32,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -28,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -24,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -20,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -16,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -12,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -8,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -4,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 0,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 4,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 8,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 12,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 16,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 20,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 24,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 28,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 32,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 36,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 40,
+   "y": -42,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -40,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -36,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -32,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -28,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -24,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -20,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -16,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -12,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -8,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": -4,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 0,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 4,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 8,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 12,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 16,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 20,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 24,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 28,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 32,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 36,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -44,
+   "y": 40,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -40,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -36,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -32,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -28,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -24,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -20,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -16,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -12,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -8,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": -4,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 0,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 4,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 8,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 12,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 16,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 20,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 24,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 28,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 32,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 36,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": 44,
+   "y": 40,
+   "turn": 90
+  },
+  {
+   "use": "fence-wood",
+   "x": -40,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -36,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -32,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -28,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -24,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -20,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -16,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -12,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -8,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": -4,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 0,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 4,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 8,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 12,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 16,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 20,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 24,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 28,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 32,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 36,
+   "y": 44,
+   "turn": 0
+  },
+  {
+   "use": "fence-wood",
+   "x": 40,
+   "y": 44,
+   "turn": 0
+  }
+ ],
+ "radius": 70,
+ "minRadius": 70,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "l01-f_house",
+   "offset": [
+    -35.19,
+    38.54
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "cabin001",
+   "offset": [
+    -10.19,
+    37.54
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "barn001",
+   "offset": [
+    -22.19,
+    16.54
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "l01-church02",
+   "offset": [
+    22,
+    30
+   ],
+   "yaw": 0,
+   "solid": false
+  },
+  {
+   "from": "M01",
+   "model": "l01-church02",
+   "offset": [
+    22,
+    -1.5
+   ],
+   "yaw": 0,
+   "solid": false
+  },
+  {
+   "from": "M01",
+   "model": "pine_grn",
+   "offset": [
+    -36,
+    -30
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "pine_grn",
+   "offset": [
+    36.15,
+    -29.23
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "pine_grn",
+   "offset": [
+    -36.28,
+    0.84
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "barn001",
+   "offset": [
+    -18.17,
+    4.76
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "log-pile",
+   "offset": [
+    -26.56,
+    5.69
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -40,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -36,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -32,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -28,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -24,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -20,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -16,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -12,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -8,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -4,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    4,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    4.46,
+    -41.81
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    8,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    12,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    16,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    20,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    24,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    28,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    32,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    36,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    40,
+    -42
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44.71,
+    -39.29
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44.71,
+    -35.29
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44.71,
+    -31.29
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44.71,
+    -27.29
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44.71,
+    -23.29
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -43.62,
+    -19.08
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    -16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    -12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -43.04,
+    -10.31
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -41.51,
+    -10.01
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -39.79,
+    -10.16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -42.47,
+    11.7
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -43.5,
+    12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    20
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    24
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    28
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    32
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    36
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -44,
+    40
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    -40
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44.77,
+    -34.15
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44.77,
+    -30.15
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44.77,
+    -26.15
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44.77,
+    -22.15
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    -18.5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44.5,
+    -16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    -12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    -8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    -4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    0
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    4
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    8
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    12
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    16
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    20
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    24
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    28
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    32
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    36
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    44,
+    40
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -42.5,
+    44
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -1.5,
+    44
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -1.52,
+    36.35
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -1.68,
+    38.07
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -1.84,
+    39.79
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -1.53,
+    41.32
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    -1.69,
+    43.04
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    0.46,
+    44.19
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    4,
+    44
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    7.29,
+    44.71
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    7.38,
+    42.09
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    7.22,
+    40.36
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    7.07,
+    38.64
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    37,
+    44
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    36.78,
+    40.36
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    36.62,
+    42.09
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    36.92,
+    44.38
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "fence-wood",
+   "offset": [
+    40.46,
+    44.19
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_bench",
+   "offset": [
+    11,
+    22
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_bench",
+   "offset": [
+    11,
+    30
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_bench",
+   "offset": [
+    33,
+    22
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_bench",
+   "offset": [
+    33,
+    30
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_flag",
+   "offset": [
+    31,
+    44
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_haybail",
+   "offset": [
+    -9.05,
+    9.05
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_haybail2",
+   "offset": [
+    -5.05,
+    9.05
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_bench",
+   "offset": [
+    13.69,
+    10.56
+   ],
+   "deg": 90
+  }
+ ]
+}

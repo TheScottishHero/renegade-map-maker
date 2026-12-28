@@ -1,0 +1,14 @@
+{
+ "title": "walled harvest",
+ "kind": "harvest crater",
+ "site": "south",
+ "use": "The team's Tiberium field in a rimmed crater by the road gate; the harvester drives in",
+ "numbers": {
+  "radius": 36,
+  "rim": 5,
+  "depth": 2,
+  "juts": 3,
+  "crystals": 8,
+  "trees": 1
+ }
+}

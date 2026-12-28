@@ -1,0 +1,19 @@
+{
+ "id": "field-bunker",
+ "title": "Field bunker",
+ "single": true,
+ "radius": 8,
+ "minRadius": 8,
+ "parts": [
+  {
+   "from": "C&C_FIELD",
+   "model": "field-bunker",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": []
+}

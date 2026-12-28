@@ -1,0 +1,8 @@
+{ "id": "research-compound", "kind": "buildings", "title": "Research facility: lab hut with tanks, vats, generators and hazard signs", "radius": 27, "minRadius": 26,
+  "parts": [ { "from": "M03", "model": "q_hut002", "offset": [0, 0], "yaw": 0, "solid": false } ],
+  "props": [
+    { "model": "dsp_cryobig", "offset": [-20, 6], "deg": 0 }, { "model": "dsp_cryobig", "offset": [-20, -2], "deg": 0 },
+    { "model": "dsp_tibvat", "offset": [20, 6], "deg": 0 }, { "model": "dsp_genrtr", "offset": [-10, 19], "deg": 0 }, 
+    { "model": "dsp_container", "offset": [10, 19], "deg": 90 }, { "model": "dsp_container2", "offset": [-10, -19], "deg": 90 },
+     
+    { "model": "dsp_drumstack1", "offset": [12, -18], "deg": 0 } ] }

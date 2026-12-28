@@ -1,0 +1,84 @@
+{
+ "name": "C&C_TestSpawn",
+ "source": "C:/CHATGPT/Projects/Renegade/tools/map-system/newmap/C&C_TestSpawn",
+ "work": "C:/CHATGPT/Projects/Renegade/tools/map-system/newmap/C&C_TestSpawn/builds/pp-move",
+ "terrain": null,
+ "terrain_w3d": "C:/CHATGPT/Projects/Renegade/tools/game-data/Archive/always/mp_under.w3d",
+ "spawners": [
+  {
+   "node": 100102,
+   "x": -115.656,
+   "y": 6.5528,
+   "z": 1.971
+  },
+  {
+   "node": 100101,
+   "x": -116.1007,
+   "y": 3.7022,
+   "z": 1.971
+  },
+  {
+   "node": 100100,
+   "x": -118.0254,
+   "y": 4.078,
+   "z": 1.971
+  },
+  {
+   "node": 100099,
+   "x": -97.6183,
+   "y": 3.7437,
+   "z": 2.3825
+  },
+  {
+   "node": 100098,
+   "x": -97.5215,
+   "y": 6.7125,
+   "z": 2.3825
+  },
+  {
+   "node": 100097,
+   "x": -95.3406,
+   "y": 3.5864,
+   "z": 2.3825
+  },
+  {
+   "node": 100095,
+   "x": -97.5736,
+   "y": 10.4879,
+   "z": 2.3825
+  },
+  {
+   "node": 100094,
+   "x": -95.3926,
+   "y": 9.4613,
+   "z": 2.3825
+  },
+  {
+   "node": 1500046,
+   "x": -118.1416,
+   "y": 6.7799,
+   "z": 1.971
+  },
+  {
+   "node": 1500044,
+   "x": -94.9204,
+   "y": 6.627,
+   "z": 2.3825
+  },
+  {
+   "node": 1500043,
+   "x": -95.6118,
+   "y": 12.2046,
+   "z": 2.3825
+  }
+ ],
+ "buildings": [
+  {
+   "node": 1559647,
+   "x": -106.5619,
+   "y": 3.8465,
+   "z": 12.3604
+  }
+ ],
+ "mix": "C:/CHATGPT/Projects/Renegade/tools/map-system/newmap/C&C_TestSpawn/builds/pp-move/C&C_TestSpawn.mix"
+}

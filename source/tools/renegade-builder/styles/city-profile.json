@@ -1,0 +1,16 @@
+{
+  "base": "mb-round-snow-single-1-1",
+  "centres": [-42, -126, -208],
+  "outerCentres": [-286, -365],
+  "outerMinY": 115,
+  "borderRun": 20,
+  "crossStreets": [-84, -167],
+  "lamp": { "from": "C&C_City", "model": "streetlamp" },
+  "cover": "dsp_sandbags",
+  "furniture": [
+    { "model": "dsp_desk", "along": -2.5, "depth": 7, "yaw": 0 },
+    { "model": "dsp_deskchair", "along": -2.5, "depth": 5, "yaw": 180 },
+    { "model": "dsp_filecablg", "along": 2.5, "depth": 8, "yaw": 0 }
+  ],
+  "avenueSpacing": 44
+}

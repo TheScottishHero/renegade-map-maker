@@ -1,0 +1,1632 @@
+{
+ "_about": "Places the studio can put on a map, made by source/tools/map-studio/catalogue.mjs. Do not edit by hand: run it again.",
+ "places": {
+  "tiberium-crater-small": {
+   "title": "tiberium crater (small)",
+   "kind": "tiberium crater",
+   "use": "an impact crater with a rocky rim, spurs of rock jutting inside and Tiberium crystals on a sunken floor; cover and a fight in the open ground",
+   "numbers": {
+    "radius": 30,
+    "rim": 5,
+    "depth": 2,
+    "juts": 3,
+    "crystals": 8,
+    "trees": 1
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "tiberium-crater-usual": {
+   "title": "tiberium crater (usual)",
+   "kind": "tiberium crater",
+   "use": "an impact crater with a rocky rim, spurs of rock jutting inside and Tiberium crystals on a sunken floor; cover and a fight in the open ground",
+   "numbers": {
+    "radius": 30,
+    "rim": 6,
+    "depth": 3,
+    "juts": 4,
+    "crystals": 10,
+    "trees": 1
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "tiberium-crater-grand": {
+   "title": "tiberium crater (grand)",
+   "kind": "tiberium crater",
+   "use": "an impact crater with a rocky rim, spurs of rock jutting inside and Tiberium crystals on a sunken floor; cover and a fight in the open ground",
+   "numbers": {
+    "radius": 35,
+    "rim": 7,
+    "depth": 4,
+    "juts": 5,
+    "crystals": 15,
+    "trees": 3
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "harvest-crater-small": {
+   "title": "harvest crater (small)",
+   "kind": "harvest crater",
+   "use": "the team's own Tiberium field moved into a crater with a rim, so the harvester drives in and out; only at the south site, near the road gate",
+   "numbers": {
+    "radius": 35,
+    "rim": 5,
+    "depth": 1.3,
+    "juts": 2,
+    "crystals": 7,
+    "trees": 0
+   },
+   "site": "south",
+   "sites": [
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "harvest-crater-usual": {
+   "title": "harvest crater (usual)",
+   "kind": "harvest crater",
+   "use": "the team's own Tiberium field moved into a crater with a rim, so the harvester drives in and out; only at the south site, near the road gate",
+   "numbers": {
+    "radius": 36,
+    "rim": 5,
+    "depth": 2,
+    "juts": 3,
+    "crystals": 8,
+    "trees": 1
+   },
+   "site": "south",
+   "sites": [
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "harvest-crater-grand": {
+   "title": "harvest crater (grand)",
+   "kind": "harvest crater",
+   "use": "the team's own Tiberium field moved into a crater with a rim, so the harvester drives in and out; only at the south site, near the road gate",
+   "numbers": {
+    "radius": 37,
+    "rim": 7,
+    "depth": 2.3,
+    "juts": 4,
+    "crystals": 11,
+    "trees": 2
+   },
+   "site": "south",
+   "sites": [
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "raised-road-small": {
+   "title": "raised road (small)",
+   "kind": "raised road",
+   "use": "a dirt causeway that climbs, runs high and comes down: tanks get a view and infantry get cover under its sides",
+   "numbers": {
+    "length": 66,
+    "height": 4
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "raised-road-usual": {
+   "title": "raised road (usual)",
+   "kind": "raised road",
+   "use": "a dirt causeway that climbs, runs high and comes down: tanks get a view and infantry get cover under its sides",
+   "numbers": {
+    "length": 80,
+    "height": 5
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "raised-road-grand": {
+   "title": "raised road (grand)",
+   "kind": "raised road",
+   "use": "a dirt causeway that climbs, runs high and comes down: tanks get a view and infantry get cover under its sides",
+   "numbers": {
+    "length": 86,
+    "height": 6
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "sunken-road-small": {
+   "title": "sunken road (small)",
+   "kind": "sunken road",
+   "use": "a dirt road cut down between banks: a hidden way across open ground, easy to mine and to ambush from above",
+   "numbers": {
+    "length": 66,
+    "depth": 4,
+    "bank": 3
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "sunken-road-usual": {
+   "title": "sunken road (usual)",
+   "kind": "sunken road",
+   "use": "a dirt road cut down between banks: a hidden way across open ground, easy to mine and to ambush from above",
+   "numbers": {
+    "length": 80,
+    "depth": 4,
+    "bank": 4
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "sunken-road-grand": {
+   "title": "sunken road (grand)",
+   "kind": "sunken road",
+   "use": "a dirt road cut down between banks: a hidden way across open ground, easy to mine and to ambush from above",
+   "numbers": {
+    "length": 86,
+    "depth": 6,
+    "bank": 5
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "rolling-road-small": {
+   "title": "rolling road (small)",
+   "kind": "rolling road",
+   "use": "a dirt road with a rise, a dip and a rise, bending as it goes, so no one sees its whole length",
+   "numbers": {
+    "length": 84,
+    "height": 2,
+    "bend": 10
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "rolling-road-usual": {
+   "title": "rolling road (usual)",
+   "kind": "rolling road",
+   "use": "a dirt road with a rise, a dip and a rise, bending as it goes, so no one sees its whole length",
+   "numbers": {
+    "length": 90,
+    "height": 3,
+    "bend": 12
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "rolling-road-grand": {
+   "title": "rolling road (grand)",
+   "kind": "rolling road",
+   "use": "a dirt road with a rise, a dip and a rise, bending as it goes, so no one sees its whole length",
+   "numbers": {
+    "length": 97,
+    "height": 4,
+    "bend": 15
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "ridge-road-small": {
+   "title": "ridge road (small)",
+   "kind": "ridge road",
+   "use": "a high road across the middle: each team drives up from its own end and shoots down from the top; a raised lip along both edges stops anyone slipping off, a tank must ram over it",
+   "numbers": {
+    "length": 122,
+    "height": 5,
+    "width": 11,
+    "lip": 0.8
+   },
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "ridge-road-usual": {
+   "title": "ridge road (usual)",
+   "kind": "ridge road",
+   "use": "a high road across the middle: each team drives up from its own end and shoots down from the top; a raised lip along both edges stops anyone slipping off, a tank must ram over it",
+   "numbers": {
+    "length": 150,
+    "height": 6,
+    "width": 12,
+    "lip": 1
+   },
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "ridge-road-grand": {
+   "title": "ridge road (grand)",
+   "kind": "ridge road",
+   "use": "a high road across the middle: each team drives up from its own end and shoots down from the top; a raised lip along both edges stops anyone slipping off, a tank must ram over it",
+   "numbers": {
+    "length": 161,
+    "height": 7,
+    "width": 13,
+    "lip": 1.3
+   },
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "firing-ledge-small": {
+   "title": "firing ledge (small)",
+   "kind": "firing ledge",
+   "use": "each team's own road up to a high firing deck beside the middle, looking at the enemy side, lipped all round the top; the teams cannot drive into each other's",
+   "numbers": {
+    "length": 61,
+    "height": 5,
+    "width": 11,
+    "lip": 0.8
+   },
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "firing-ledge-usual": {
+   "title": "firing ledge (usual)",
+   "kind": "firing ledge",
+   "use": "each team's own road up to a high firing deck beside the middle, looking at the enemy side, lipped all round the top; the teams cannot drive into each other's",
+   "numbers": {
+    "length": 70,
+    "height": 6,
+    "width": 12,
+    "lip": 1
+   },
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "firing-ledge-grand": {
+   "title": "firing ledge (grand)",
+   "kind": "firing ledge",
+   "use": "each team's own road up to a high firing deck beside the middle, looking at the enemy side, lipped all round the top; the teams cannot drive into each other's",
+   "numbers": {
+    "length": 81,
+    "height": 7,
+    "width": 13,
+    "lip": 1.3
+   },
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "winding-tunnel-small": {
+   "title": "winding tunnel (small)",
+   "kind": "winding tunnel",
+   "use": "a vehicle-wide tunnel through a mountain that drops, turns twice and climbs out again, so neither end can see the other",
+   "numbers": {
+    "dip": 2,
+    "bend": 12,
+    "mountain": 9
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "winding-tunnel-usual": {
+   "title": "winding tunnel (usual)",
+   "kind": "winding tunnel",
+   "use": "a vehicle-wide tunnel through a mountain that drops, turns twice and climbs out again, so neither end can see the other",
+   "numbers": {
+    "dip": 3,
+    "bend": 16,
+    "mountain": 11
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "winding-tunnel-grand": {
+   "title": "winding tunnel (grand)",
+   "kind": "winding tunnel",
+   "use": "a vehicle-wide tunnel through a mountain that drops, turns twice and climbs out again, so neither end can see the other",
+   "numbers": {
+    "dip": 4,
+    "bend": 20,
+    "mountain": 13
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cliff-overlook-small": {
+   "title": "cliff overlook (small)",
+   "kind": "cliff overlook",
+   "use": "a high flat-topped rock with a bunker and sandbags looking towards the enemy, one path up from the own side (after Volcano)",
+   "numbers": {
+    "height": 8,
+    "top": 11
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cliff-overlook-usual": {
+   "title": "cliff overlook (usual)",
+   "kind": "cliff overlook",
+   "use": "a high flat-topped rock with a bunker and sandbags looking towards the enemy, one path up from the own side (after Volcano)",
+   "numbers": {
+    "height": 10,
+    "top": 11
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cliff-overlook-grand": {
+   "title": "cliff overlook (grand)",
+   "kind": "cliff overlook",
+   "use": "a high flat-topped rock with a bunker and sandbags looking towards the enemy, one path up from the own side (after Volcano)",
+   "numbers": {
+    "height": 11,
+    "top": 13
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "tiberium-grove-small": {
+   "title": "tiberium grove (small)",
+   "kind": "tiberium grove",
+   "use": "Tiberium trees and crystals on stained ground: a landmark in an empty stretch",
+   "numbers": {
+    "radius": 18,
+    "crystals": 8,
+    "trees": 2
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "tiberium-grove-usual": {
+   "title": "tiberium grove (usual)",
+   "kind": "tiberium grove",
+   "use": "Tiberium trees and crystals on stained ground: a landmark in an empty stretch",
+   "numbers": {
+    "radius": 20,
+    "crystals": 9,
+    "trees": 2
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "tiberium-grove-grand": {
+   "title": "tiberium grove (grand)",
+   "kind": "tiberium grove",
+   "use": "Tiberium trees and crystals on stained ground: a landmark in an empty stretch",
+   "numbers": {
+    "radius": 25,
+    "crystals": 13,
+    "trees": 4
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "spill-site-small": {
+   "title": "spill site (small)",
+   "kind": "spill site",
+   "use": "a wrecked Tiberium shipment: a container, split drums, spilled Tiberium and warning cones",
+   "numbers": {
+    "radius": 14
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "spill-site-usual": {
+   "title": "spill site (usual)",
+   "kind": "spill site",
+   "use": "a wrecked Tiberium shipment: a container, split drums, spilled Tiberium and warning cones",
+   "numbers": {
+    "radius": 15
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "spill-site-grand": {
+   "title": "spill site (grand)",
+   "kind": "spill site",
+   "use": "a wrecked Tiberium shipment: a container, split drums, spilled Tiberium and warning cones",
+   "numbers": {
+    "radius": 19
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "pipeline-small": {
+   "title": "pipeline (small)",
+   "kind": "pipeline",
+   "use": "a run of big pipes on stained ground beside a dirt track: long low cover that reads as industry",
+   "numbers": {
+    "length": 29
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "pipeline-usual": {
+   "title": "pipeline (usual)",
+   "kind": "pipeline",
+   "use": "a run of big pipes on stained ground beside a dirt track: long low cover that reads as industry",
+   "numbers": {
+    "length": 34
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "pipeline-grand": {
+   "title": "pipeline (grand)",
+   "kind": "pipeline",
+   "use": "a run of big pipes on stained ground beside a dirt track: long low cover that reads as industry",
+   "numbers": {
+    "length": 44
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "ruined-post-small": {
+   "title": "ruined post (small)",
+   "kind": "ruined post",
+   "use": "broken concrete walls, rubble and a campfire where a forward post used to be: cover for infantry",
+   "numbers": {
+    "radius": 11
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "ruined-post-usual": {
+   "title": "ruined post (usual)",
+   "kind": "ruined post",
+   "use": "broken concrete walls, rubble and a campfire where a forward post used to be: cover for infantry",
+   "numbers": {
+    "radius": 12
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "ruined-post-grand": {
+   "title": "ruined post (grand)",
+   "kind": "ruined post",
+   "use": "broken concrete walls, rubble and a campfire where a forward post used to be: cover for infantry",
+   "numbers": {
+    "radius": 15
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "roadblock-small": {
+   "title": "roadblock (small)",
+   "kind": "roadblock",
+   "use": "staggered concrete blocks and sandbags across a dirt track: cover for infantry, a slow bend for tanks",
+   "numbers": {
+    "length": 36
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "roadblock-usual": {
+   "title": "roadblock (usual)",
+   "kind": "roadblock",
+   "use": "staggered concrete blocks and sandbags across a dirt track: cover for infantry, a slow bend for tanks",
+   "numbers": {
+    "length": 44
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "roadblock-grand": {
+   "title": "roadblock (grand)",
+   "kind": "roadblock",
+   "use": "staggered concrete blocks and sandbags across a dirt track: cover for infantry, a slow bend for tanks",
+   "numbers": {
+    "length": 56
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "city-street-usual": {
+   "title": "city street (usual)",
+   "kind": "city street",
+   "use": "a city street like Metropolis: a road with pavements and street lamps between tall lit office blocks, with gaps infantry use and the road open for tanks",
+   "numbers": {},
+   "site": "north",
+   "sites": [
+    "north",
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "waterfall-small": {
+   "title": "waterfall (small)",
+   "kind": "waterfall",
+   "use": "the Fjords look: a tall wet cliff with a waterfall into a shallow pool, and a thick pine wood each side that hides infantry",
+   "numbers": {
+    "height": 30
+   },
+   "site": "north",
+   "sites": [
+    "north"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "waterfall-usual": {
+   "title": "waterfall (usual)",
+   "kind": "waterfall",
+   "use": "the Fjords look: a tall wet cliff with a waterfall into a shallow pool, and a thick pine wood each side that hides infantry",
+   "numbers": {
+    "height": 32
+   },
+   "site": "north",
+   "sites": [
+    "north"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "waterfall-grand": {
+   "title": "waterfall (grand)",
+   "kind": "waterfall",
+   "use": "the Fjords look: a tall wet cliff with a waterfall into a shallow pool, and a thick pine wood each side that hides infantry",
+   "numbers": {
+    "height": 35
+   },
+   "site": "north",
+   "sites": [
+    "north"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "open-tunnel-usual": {
+   "title": "open tunnel (usual)",
+   "kind": "open tunnel",
+   "use": "a very wide cavern tanks can fight in: thick rock pillars to hide behind, roof beams, hanging lamps, green Tiberium ground and a green glow, open wide at both ends",
+   "numbers": {},
+   "site": "north",
+   "sites": [
+    "north",
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "mountain-base-usual": {
+   "title": "mountain base (usual)",
+   "kind": "mountain base",
+   "use": "a steel base hall inside a rock mountain: tanks drive in through an arch, girder pillars and Tiberium liquid line the lane, and infantry fight from a raised deck each side",
+   "numbers": {},
+   "site": "north",
+   "sites": [
+    "north",
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cliff-pass-small": {
+   "title": "cliff pass (small)",
+   "kind": "cliff pass",
+   "use": "a rounded rock ridge with ragged faces, an arch through it for tanks, a bunker on top and one ramp up from the own side",
+   "numbers": {
+    "height": 9
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "south",
+    "north middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cliff-pass-usual": {
+   "title": "cliff pass (usual)",
+   "kind": "cliff pass",
+   "use": "a rounded rock ridge with ragged faces, an arch through it for tanks, a bunker on top and one ramp up from the own side",
+   "numbers": {
+    "height": 10
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "south",
+    "north middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cliff-pass-grand": {
+   "title": "cliff pass (grand)",
+   "kind": "cliff pass",
+   "use": "a rounded rock ridge with ragged faces, an arch through it for tanks, a bunker on top and one ramp up from the own side",
+   "numbers": {
+    "height": 11
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "south",
+    "north middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "tower-bridge-usual": {
+   "title": "tower bridge (usual)",
+   "kind": "tower bridge",
+   "use": "a defended bridge across the middle: two towers and their walls guard each ramp, the deck looks out from above, and tanks can still pass underneath",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "bridge-usual": {
+   "title": "bridge (usual)",
+   "kind": "bridge",
+   "use": "a bridge across the middle: each team drives up its own ramp and shoots from the deck, and the way underneath stays open for tanks",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "high-bridge-usual": {
+   "title": "high bridge (usual)",
+   "kind": "high bridge",
+   "use": "a steel bridge high over the middle between two raised points: each team drives up its own road to it, fights across the deck, and tanks pass far below",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "canyon-crossing-usual": {
+   "title": "canyon crossing (usual)",
+   "kind": "canyon crossing",
+   "use": "an open canyon after Volcano: rock walls both sides, a fitted-out tunnel through each wall that opens into it, stores along its floor, and a steel bridge from one top to the other",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "dam-usual": {
+   "title": "dam (usual)",
+   "kind": "dam",
+   "use": "a concrete dam across the middle: each team drives up to the road along its top, a lake lies behind it and spills down its middle, tanks pass at its dry foot, and infantry fight through the machine room inside",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "crashed-ship-usual": {
+   "title": "crashed ship (usual)",
+   "kind": "crashed ship",
+   "use": "a crashed starship across the middle, broken in two: tanks drive through the break, infantry fight through the laboratory in its nose, and a wing on each side is a walk up to shoot from",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "temple-usual": {
+   "title": "temple (usual)",
+   "kind": "temple",
+   "use": "a sandstone temple: tanks drive through its gate, a crypt beside the road, stairs to a shrine on top",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "radio-dish-usual": {
+   "title": "radio dish (usual)",
+   "kind": "radio dish",
+   "use": "a giant radio dish: tanks drive under it, a control room with world maps, ramps to the deck",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "forge-usual": {
+   "title": "forge (usual)",
+   "kind": "forge",
+   "use": "a foundry: tanks pass a channel of molten metal, a gallery above and a control room below it",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "castle-usual": {
+   "title": "castle (usual)",
+   "kind": "castle",
+   "use": "a stone castle: tanks drive through its gate, an undercroft beside the road, battlements and a great hall on top",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "reactor-usual": {
+   "title": "reactor (usual)",
+   "kind": "reactor",
+   "use": "a Tiberium reactor: tanks drive under a glowing core, a control room beside the road, ramps to the deck",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "station-usual": {
+   "title": "station (usual)",
+   "kind": "station",
+   "use": "a railway station: tanks drive down the track under a glass vault, a ticket hall, a gallery, a waiting train",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "launch-pad-usual": {
+   "title": "launch pad (usual)",
+   "kind": "launch pad",
+   "use": "a rocket on its launch pad across the middle: tanks drive through the flame trench under it, infantry fight through the control room, and ramps go up to the deck",
+   "numbers": {},
+   "site": "north of middle",
+   "sites": [
+    "north of middle",
+    "south of middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "waterfall-lake-usual": {
+   "title": "waterfall lake (usual)",
+   "kind": "waterfall lake",
+   "use": "a lake valley between the bases: two road bridges, waterfalls with a balcony behind the water, a pillared hall under the lake",
+   "numbers": {},
+   "site": "lake valley",
+   "sites": [
+    "lake valley"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "tiberium-cavern-small": {
+   "title": "tiberium cavern (small)",
+   "kind": "tiberium cavern",
+   "use": "a roofed cavern under a mountain that tanks drive through, full of glowing Tiberium: a hidden way forward and a place to be ambushed",
+   "numbers": {
+    "length": 26,
+    "width": 19,
+    "mountain": 10,
+    "crystals": 8
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "tiberium-cavern-usual": {
+   "title": "tiberium cavern (usual)",
+   "kind": "tiberium cavern",
+   "use": "a roofed cavern under a mountain that tanks drive through, full of glowing Tiberium: a hidden way forward and a place to be ambushed",
+   "numbers": {
+    "length": 28,
+    "width": 20,
+    "mountain": 11,
+    "crystals": 10
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "tiberium-cavern-grand": {
+   "title": "tiberium cavern (grand)",
+   "kind": "tiberium cavern",
+   "use": "a roofed cavern under a mountain that tanks drive through, full of glowing Tiberium: a hidden way forward and a place to be ambushed",
+   "numbers": {
+    "length": 31,
+    "width": 23,
+    "mountain": 13,
+    "crystals": 13
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-abandoned-digging-mine": {
+   "title": "an abandoned digging with things left outside, with mine inside",
+   "kind": "open cave",
+   "use": "a mine track, props and spoil, behind an abandoned digging with things left outside",
+   "numbers": {},
+   "front": "abandoned-digging",
+   "dress": "mine",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-abandoned-digging-stores": {
+   "title": "an abandoned digging with things left outside, with stores inside",
+   "kind": "open cave",
+   "use": "army stores along the walls, behind an abandoned digging with things left outside",
+   "numbers": {},
+   "front": "abandoned-digging",
+   "dress": "military",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-ammunition-store-mouth-2-checkpoint": {
+   "title": "the way into an army ammunition store, with checkpoint inside",
+   "kind": "open cave",
+   "use": "a guarded wall and gate across the cave, barbed wire and sandbags, behind the way into an army ammunition store",
+   "numbers": {},
+   "front": "ammunition-store-mouth-2",
+   "inside": "ai-cave-cave-checkpoint",
+   "dress": "mine",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-ammunition-store-mouth-2-stores": {
+   "title": "the way into an army ammunition store, with stores inside",
+   "kind": "open cave",
+   "use": "army stores along the walls, behind the way into an army ammunition store",
+   "numbers": {},
+   "front": "ammunition-store-mouth-2",
+   "dress": "military",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-checkpoint-tunnel-checkpoint": {
+   "title": "a guarded checkpoint tunnel on the way to the base, with checkpoint inside",
+   "kind": "open cave",
+   "use": "a guarded wall and gate across the cave, barbed wire and sandbags, behind a guarded checkpoint tunnel on the way to the base",
+   "numbers": {},
+   "front": "checkpoint-tunnel",
+   "inside": "ai-cave-cave-checkpoint",
+   "dress": "mine",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-checkpoint-tunnel-stores": {
+   "title": "a guarded checkpoint tunnel on the way to the base, with stores inside",
+   "kind": "open cave",
+   "use": "army stores along the walls, behind a guarded checkpoint tunnel on the way to the base",
+   "numbers": {},
+   "front": "checkpoint-tunnel",
+   "dress": "military",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-hillside-cave-mine": {
+   "title": "the mouth of a natural cave in a wild hillside, with mine inside",
+   "kind": "open cave",
+   "use": "a mine track, props and spoil, behind the mouth of a natural cave in a wild hillside",
+   "numbers": {},
+   "front": "hillside-cave",
+   "dress": "mine",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-hillside-cave-stores": {
+   "title": "the mouth of a natural cave in a wild hillside, with stores inside",
+   "kind": "open cave",
+   "use": "army stores along the walls, behind the mouth of a natural cave in a wild hillside",
+   "numbers": {},
+   "front": "hillside-cave",
+   "dress": "military",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-old-mine-drift-mine": {
+   "title": "the way into an old mine, with mine inside",
+   "kind": "open cave",
+   "use": "a mine track, props and spoil, behind the way into an old mine",
+   "numbers": {},
+   "front": "old-mine-drift",
+   "dress": "mine",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-old-mine-drift-stores": {
+   "title": "the way into an old mine, with stores inside",
+   "kind": "open cave",
+   "use": "army stores along the walls, behind the way into an old mine",
+   "numbers": {},
+   "front": "old-mine-drift",
+   "dress": "military",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-smugglers-cave-mine": {
+   "title": "a smugglers cave, with mine inside",
+   "kind": "open cave",
+   "use": "a mine track, props and spoil, behind a smugglers cave",
+   "numbers": {},
+   "front": "smugglers-cave",
+   "dress": "mine",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-smugglers-cave-stores": {
+   "title": "a smugglers cave, with stores inside",
+   "kind": "open cave",
+   "use": "army stores along the walls, behind a smugglers cave",
+   "numbers": {},
+   "front": "smugglers-cave",
+   "dress": "military",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-tiberium-power-intake-laboratory": {
+   "title": "the entrance to an underground power plant, with laboratory inside",
+   "kind": "open cave",
+   "use": "a Tiberium research room against one wall, tanks pass its door, behind the entrance to an underground power plant",
+   "numbers": {},
+   "front": "tiberium-power-intake",
+   "room": "room-cave-lab",
+   "dress": "military",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-tiberium-power-intake-checkpoint": {
+   "title": "the entrance to an underground power plant, with checkpoint inside",
+   "kind": "open cave",
+   "use": "a guarded wall and gate across the cave, barbed wire and sandbags, behind the entrance to an underground power plant",
+   "numbers": {},
+   "front": "tiberium-power-intake",
+   "inside": "ai-cave-cave-checkpoint",
+   "dress": "mine",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-tiberium-research-lab-entrance-laboratory": {
+   "title": "the way into a Tiberium research laboratory, with laboratory inside",
+   "kind": "open cave",
+   "use": "a Tiberium research room against one wall, tanks pass its door, behind the way into a Tiberium research laboratory",
+   "numbers": {},
+   "front": "tiberium-research-lab-entrance",
+   "room": "room-cave-lab",
+   "dress": "military",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cave-tiberium-research-lab-entrance-checkpoint": {
+   "title": "the way into a Tiberium research laboratory, with checkpoint inside",
+   "kind": "open cave",
+   "use": "a guarded wall and gate across the cave, barbed wire and sandbags, behind the way into a Tiberium research laboratory",
+   "numbers": {},
+   "front": "tiberium-research-lab-entrance",
+   "inside": "ai-cave-cave-checkpoint",
+   "dress": "mine",
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cliff-gallery-usual": {
+   "title": "cliff gallery (usual)",
+   "kind": "cliff gallery",
+   "use": "a road cut into a cliff three metres up, its side open to the field between rock pillars; behind it two passages go down into the rock to a chamber with daylight falling through a shaft",
+   "numbers": {
+    "height": 3,
+    "depth": 2
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cliff-gallery-small": {
+   "title": "cliff gallery (small)",
+   "kind": "cliff gallery",
+   "use": "a road cut into a cliff three metres up, its side open to the field between rock pillars; behind it two passages go down into the rock to a chamber with daylight falling through a shaft",
+   "numbers": {
+    "height": 2,
+    "depth": 2
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "cliff-gallery-grand": {
+   "title": "cliff gallery (grand)",
+   "kind": "cliff gallery",
+   "use": "a road cut into a cliff three metres up, its side open to the field between rock pillars; behind it two passages go down into the rock to a chamber with daylight falling through a shaft",
+   "numbers": {
+    "height": 4,
+    "depth": 4
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "south"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "sunken-crossing-usual": {
+   "title": "sunken crossing (usual)",
+   "kind": "sunken crossing",
+   "use": "a tank road that dives into the ground, runs under the field through a sunken court open to the sky, and comes up on the far side; a foot passage leads from the court to a buried room and its own way out",
+   "numbers": {
+    "depth": 6
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "south",
+    "north middle",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "sunken-crossing-grand": {
+   "title": "sunken crossing (grand)",
+   "kind": "sunken crossing",
+   "use": "a tank road that dives into the ground, runs under the field through a sunken court open to the sky, and comes up on the far side; a foot passage leads from the court to a buried room and its own way out",
+   "numbers": {
+    "depth": 7
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "south",
+    "north middle",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "joined-caves-usual": {
+   "title": "joined caves (usual)",
+   "kind": "joined caves",
+   "use": "three ways into one mountain that meet in a deep hall: two for tanks and one for infantry, with a ring of side passages cut into the walls round the hall",
+   "numbers": {
+    "depth": 4,
+    "mountain": 13
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "joined-caves-small": {
+   "title": "joined caves (small)",
+   "kind": "joined caves",
+   "use": "three ways into one mountain that meet in a deep hall: two for tanks and one for infantry, with a ring of side passages cut into the walls round the hall",
+   "numbers": {
+    "depth": 3,
+    "mountain": 12
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "joined-caves-grand": {
+   "title": "joined caves (grand)",
+   "kind": "joined caves",
+   "use": "three ways into one mountain that meet in a deep hall: two for tanks and one for infantry, with a ring of side passages cut into the walls round the hall",
+   "numbers": {
+    "depth": 5,
+    "mountain": 14
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "sunken-crossing-small": {
+   "title": "sunken crossing (small)",
+   "kind": "sunken crossing",
+   "use": "a tank road that dives into the ground, runs under the field through a sunken court open to the sky, and comes up on the far side; a foot passage leads from the court to a buried room and its own way out",
+   "numbers": {
+    "depth": 6
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "south",
+    "north middle",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "twin-tunnel-small": {
+   "title": "twin tunnel (small)",
+   "kind": "twin tunnel",
+   "use": "two wide tank tunnels side by side through one mountain, a road for each direction; in the middle both open into a court under the sky where a tank can change over or turn back, and two foot passages join them",
+   "numbers": {
+    "depth": 1,
+    "mountain": 13
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "twin-tunnel-usual": {
+   "title": "twin tunnel (usual)",
+   "kind": "twin tunnel",
+   "use": "two wide tank tunnels side by side through one mountain, a road for each direction; in the middle both open into a court under the sky where a tank can change over or turn back, and two foot passages join them",
+   "numbers": {
+    "depth": 2,
+    "mountain": 14
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "twin-tunnel-grand": {
+   "title": "twin tunnel (grand)",
+   "kind": "twin tunnel",
+   "use": "two wide tank tunnels side by side through one mountain, a road for each direction; in the middle both open into a court under the sky where a tank can change over or turn back, and two foot passages join them",
+   "numbers": {
+    "depth": 2,
+    "mountain": 15
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "roundabout-tunnel-small": {
+   "title": "roundabout tunnel (small)",
+   "kind": "roundabout tunnel",
+   "use": "an underground crossroads: three tank tunnels (from the base, from the field and from the middle of the map) meet in a wide ring road round a core of rock; daylight falls on one corner and a small guard post with two doors is cut into the core",
+   "numbers": {
+    "depth": 2,
+    "mountain": 14
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "roundabout-tunnel-usual": {
+   "title": "roundabout tunnel (usual)",
+   "kind": "roundabout tunnel",
+   "use": "an underground crossroads: three tank tunnels (from the base, from the field and from the middle of the map) meet in a wide ring road round a core of rock; daylight falls on one corner and a small guard post with two doors is cut into the core",
+   "numbers": {
+    "depth": 3,
+    "mountain": 15
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "roundabout-tunnel-grand": {
+   "title": "roundabout tunnel (grand)",
+   "kind": "roundabout tunnel",
+   "use": "an underground crossroads: three tank tunnels (from the base, from the field and from the middle of the map) meet in a wide ring road round a core of rock; daylight falls on one corner and a small guard post with two doors is cut into the core",
+   "numbers": {
+    "depth": 4,
+    "mountain": 16
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "overpass-tunnel-small": {
+   "title": "overpass tunnel (small)",
+   "kind": "overpass tunnel",
+   "use": "a road on two levels that passes over itself: a tank tunnel dives deep into the mountain, turns twice, climbs a long ramp and comes out in a narrow cut right over its own roof; a second way in on each level and a guard post between them",
+   "numbers": {
+    "depth": 7,
+    "mountain": 14
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "overpass-tunnel-usual": {
+   "title": "overpass tunnel (usual)",
+   "kind": "overpass tunnel",
+   "use": "a road on two levels that passes over itself: a tank tunnel dives deep into the mountain, turns twice, climbs a long ramp and comes out in a narrow cut right over its own roof; a second way in on each level and a guard post between them",
+   "numbers": {
+    "depth": 7.5,
+    "mountain": 15
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  },
+  "overpass-tunnel-grand": {
+   "title": "overpass tunnel (grand)",
+   "kind": "overpass tunnel",
+   "use": "a road on two levels that passes over itself: a tank tunnel dives deep into the mountain, turns twice, climbs a long ramp and comes out in a narrow cut right over its own roof; a second way in on each level and a guard post between them",
+   "numbers": {
+    "depth": 8,
+    "mountain": 16
+   },
+   "site": "north",
+   "sites": [
+    "north",
+    "north middle",
+    "south",
+    "south middle"
+   ],
+   "status": "fits (checked by code, not yet seen in game)"
+  }
+ }
+}

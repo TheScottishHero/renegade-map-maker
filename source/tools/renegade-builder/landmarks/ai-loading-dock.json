@@ -1,0 +1,11 @@
+{
+ "title": "ai loading dock",
+ "kind": "shape ai-loading-dock",
+ "site": "north",
+ "use": "load and unload vehicles, fight around stacked crates",
+ "numbers": {},
+ "idea": true,
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new"
+}

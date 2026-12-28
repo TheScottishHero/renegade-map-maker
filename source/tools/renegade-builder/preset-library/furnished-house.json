@@ -1,0 +1,87 @@
+{
+ "id": "furnished-house",
+ "kind": "buildings",
+ "title": "l01-f_house furnished as house",
+ "tags": [
+  "furnished",
+  "house"
+ ],
+ "radius": 10,
+ "minRadius": 10,
+ "parts": [
+  {
+   "from": "M01",
+   "model": "l01-f_house",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_couch",
+   "offset": [
+    -2.31,
+    -2.21
+   ],
+   "deg": 90,
+   "up": 0.02
+  },
+  {
+   "model": "dsp_cofeetable",
+   "offset": [
+    -2.31,
+    -0.76
+   ],
+   "deg": 0,
+   "up": 0.02
+  },
+  {
+   "model": "dsp_cofeetable",
+   "offset": [
+    -2.31,
+    0.84
+   ],
+   "deg": 180,
+   "up": 0.02
+  },
+  {
+   "model": "dsp_tvmonitor",
+   "offset": [
+    -2.31,
+    0.81
+   ],
+   "deg": 180,
+   "up": 0.52
+  },
+  {
+   "model": "dsp_bookshelf",
+   "offset": [
+    -4.12,
+    2.34
+   ],
+   "deg": 270,
+   "up": 0.02
+  },
+  {
+   "model": "dsp_lazychair",
+   "offset": [
+    -4.15,
+    1.14
+   ],
+   "deg": 0,
+   "up": 0.02
+  },
+  {
+   "model": "dsp_potplant1",
+   "offset": [
+    4.51,
+    0.63
+   ],
+   "deg": 180,
+   "up": 0.02
+  }
+ ]
+}

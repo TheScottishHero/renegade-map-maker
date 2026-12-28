@@ -1,0 +1,2399 @@
+{
+ "M01:m01-gate-1": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "BASEWALL-G",
+  "category": "gate-wall",
+  "size": [
+   3.3,
+   3.9,
+   3
+  ],
+  "tris": 41,
+  "meshes": [
+   "BASEWALL-G"
+  ]
+ },
+ "M01:m01-gate-2": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "BASEWALL-F",
+  "category": "gate-wall",
+  "size": [
+   3,
+   3.2,
+   3
+  ],
+  "tris": 40,
+  "meshes": [
+   "BASEWALL-F"
+  ]
+ },
+ "M01:m01-gate-3": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "GATE",
+  "category": "gate-wall",
+  "size": [
+   29.9,
+   9.4,
+   3
+  ],
+  "tris": 96,
+  "meshes": [
+   "GATE02"
+  ]
+ },
+ "M01:m01-house-1": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "AR1-E_SHACK",
+  "category": "house",
+  "size": [
+   9.8,
+   9.9,
+   5.8
+  ],
+  "tris": 175,
+  "meshes": [
+   "AR1-E_SHACK01",
+   "AR1-E_SHACK06",
+   "AR1-E_SHACK04",
+   "AR1-E_SHACK02",
+   "AR1-E_SHACK00",
+   "AR1-E_SHACK05",
+   "AR1-E_SHACK03"
+  ]
+ },
+ "M01:m01-house-2": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "AR4-CABIN",
+  "category": "house",
+  "size": [
+   14.9,
+   12.7,
+   5.9
+  ],
+  "tris": 232,
+  "meshes": [
+   "AR4-CABIN07",
+   "AR4-CABIN002",
+   "AR4-CABIN08",
+   "AR4-CABIN001",
+   "AR4-CABIN15",
+   "AR4-CABIN14",
+   "AR4-CABIN006",
+   "AR4-CABIN000",
+   "AR4-CABIN13",
+   "AR4-CABIN12",
+   "AR4-CABIN005",
+   "AR4-CABIN003",
+   "AR4-CABIN11",
+   "AR4-CABIN10",
+   "AR4-CABIN004",
+   "AR4-CABIN09"
+  ]
+ },
+ "M01:m01-stairs-1": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "CH-E_STAIRS",
+  "category": "stairs",
+  "size": [
+   10.2,
+   5.2,
+   1.5
+  ],
+  "tris": 64,
+  "meshes": [
+   "CH-E_STAIRS"
+  ]
+ },
+ "M01:m01-gate-4": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "CH-E_WALL",
+  "category": "gate-wall",
+  "size": [
+   12.4,
+   29,
+   11
+  ],
+  "tris": 481,
+  "meshes": [
+   "CH-E_WALL13",
+   "CH-E_WALL8",
+   "CH-E_WALL4",
+   "CH-E_WALL5",
+   "CH-E_WALL6",
+   "CH-E_WALL11",
+   "CH-E_WALL12",
+   "CH-E_WALL7",
+   "CH-E_WALL2",
+   "CH-E_WALL9",
+   "CH-E_WALL1",
+   "CH-E_WALL10",
+   "CH-E_WALL3",
+   "CH-E_WALL14"
+  ]
+ },
+ "M01:m01-stairs-2": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "AR4STAIRS",
+  "category": "stairs",
+  "size": [
+   5.6,
+   6.8,
+   2.4
+  ],
+  "tris": 125,
+  "meshes": [
+   "AR4STAIRS"
+  ]
+ },
+ "M01:m01-house-3": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "AR2-E_SHACK",
+  "category": "house",
+  "size": [
+   8.4,
+   8.1,
+   5.8
+  ],
+  "tris": 201,
+  "meshes": [
+   "AR2-E_SHACK01",
+   "AR2-E_SHACK02",
+   "AR2-E_SHACK00",
+   "AR2-E_SHACK08",
+   "AR2-E_SHACK04",
+   "AR2-E_SHACK07",
+   "AR2-E_SHACK05",
+   "AR2-E_SHACK03"
+  ]
+ },
+ "M01:m01-house-4": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "AR2-E_BARN",
+  "category": "house",
+  "size": [
+   14.2,
+   11.4,
+   8.9
+  ],
+  "tris": 212,
+  "meshes": [
+   "AR2-E_BARN011",
+   "AR2-E_BARN005",
+   "AR2-E_BARN004",
+   "AR2-E_BARN010",
+   "AR2-E_BARN003",
+   "AR2-E_BARN012",
+   "AR2-E_BARN006",
+   "AR2-E_BARN007",
+   "AR2-E_BARN008",
+   "AR2-E_BARN009",
+   "AR2-E_BARN000",
+   "AR2-E_BARN002",
+   "AR2-E_BARN001"
+  ]
+ },
+ "M01:m01-gate-5": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "AR2-WALL",
+  "category": "gate-wall",
+  "size": [
+   30,
+   33.4,
+   1.9
+  ],
+  "tris": 192,
+  "meshes": [
+   "AR2-WALL"
+  ]
+ },
+ "M01:m01-bridge-1": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "AR3-BRIDGE",
+  "category": "bridge",
+  "size": [
+   23.8,
+   24.8,
+   3.9
+  ],
+  "tris": 117,
+  "meshes": [
+   "AR3-BRIDGE03",
+   "AR3-BRIDGE01",
+   "AR3-BRIDGE02",
+   "AR3-BRIDGE05",
+   "AR3-BRIDGE04"
+  ]
+ },
+ "M01:m01-gate-6": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "PRSN-WALLS",
+  "category": "gate-wall",
+  "size": [
+   53.2,
+   51.6,
+   3
+  ],
+  "tris": 410,
+  "meshes": [
+   "PRSN-WALLS02",
+   "PRSN-WALLS04",
+   "PRSN-WALLS07",
+   "PRSN-WALLS10"
+  ]
+ },
+ "M01:m01-gate-7": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "PRSN-WALLS",
+  "category": "gate-wall",
+  "size": [
+   10.4,
+   13.8,
+   3
+  ],
+  "tris": 74,
+  "meshes": [
+   "PRSN-WALLS01"
+  ]
+ },
+ "M01:m01-tower-1": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "family": "PRSN-GTOWER",
+  "category": "tower",
+  "size": [
+   9.3,
+   9.8,
+   8.3
+  ],
+  "tris": 92,
+  "meshes": [
+   "PRSN-GTOWER",
+   "PRSN-GTOWER2"
+  ]
+ },
+ "M03:m03-bunker-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "BUNKER",
+  "category": "bunker",
+  "size": [
+   6,
+   6,
+   3.6
+  ],
+  "tris": 116,
+  "meshes": [
+   "BUNKER01"
+  ]
+ },
+ "M03:m03-vehicle-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_PLANE-WING",
+  "category": "vehicle",
+  "size": [
+   19.8,
+   6.8,
+   6.4
+  ],
+  "tris": 34,
+  "meshes": [
+   "3_PLANE-WING2"
+  ]
+ },
+ "M03:m03-vehicle-2": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_PLANE_BACK",
+  "category": "vehicle",
+  "size": [
+   6.6,
+   17.9,
+   6.7
+  ],
+  "tris": 796,
+  "meshes": [
+   "3_PLANE_BACK"
+  ]
+ },
+ "M03:m03-cave-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "CAVEFILL",
+  "category": "cave",
+  "size": [
+   7.1,
+   10.9,
+   8.6
+  ],
+  "tris": 45,
+  "meshes": [
+   "CAVEFILL"
+  ]
+ },
+ "M03:m03-dock-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_BRDG-RAIL",
+  "category": "dock-pipe",
+  "size": [
+   15.7,
+   21.2,
+   0.8
+  ],
+  "tris": 112,
+  "meshes": [
+   "3_BRDG-RAIL2"
+  ]
+ },
+ "M03:m03-bridge-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_BRIDGE",
+  "category": "bridge",
+  "size": [
+   21,
+   21.1,
+   4.2
+  ],
+  "tris": 41,
+  "meshes": [
+   "3_BRIDGE01"
+  ]
+ },
+ "M03:m03-bridge-2": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_BRIDGE",
+  "category": "bridge",
+  "size": [
+   16.7,
+   21.8,
+   0.8
+  ],
+  "tris": 39,
+  "meshes": [
+   "3_BRIDGE02"
+  ]
+ },
+ "M03:m03-gate-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_BASEWALL",
+  "category": "gate-wall",
+  "size": [
+   7.6,
+   9.6,
+   3
+  ],
+  "tris": 88,
+  "meshes": [
+   "3_BASEWALL003"
+  ]
+ },
+ "M03:m03-gate-2": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_BASEWALL",
+  "category": "gate-wall",
+  "size": [
+   11,
+   11.2,
+   3.2
+  ],
+  "tris": 64,
+  "meshes": [
+   "3_BASEWALL000"
+  ]
+ },
+ "M03:m03-gate-3": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_BASEWALL",
+  "category": "gate-wall",
+  "size": [
+   13.9,
+   21.9,
+   3.1
+  ],
+  "tris": 112,
+  "meshes": [
+   "3_BASEWALL004"
+  ]
+ },
+ "M03:m03-gate-4": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_BASEWALL",
+  "category": "gate-wall",
+  "size": [
+   8.1,
+   8.9,
+   3
+  ],
+  "tris": 88,
+  "meshes": [
+   "3_BASEWALL002"
+  ]
+ },
+ "M03:m03-gate-5": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_BASEWALL",
+  "category": "gate-wall",
+  "size": [
+   20.5,
+   16.3,
+   5.5
+  ],
+  "tris": 56,
+  "meshes": [
+   "3_BASEWALL005"
+  ]
+ },
+ "M03:m03-dock-2": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_PIPE-MOUNTAIN",
+  "category": "dock-pipe",
+  "size": [
+   32.9,
+   11.8,
+   11.1
+  ],
+  "tris": 140,
+  "meshes": [
+   "3_PIPE-MOUNTAIN"
+  ]
+ },
+ "M03:m03-dock-3": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_PIPE_SUPPORT",
+  "category": "dock-pipe",
+  "size": [
+   2.8,
+   4.8,
+   10.7
+  ],
+  "tris": 56,
+  "meshes": [
+   "3_PIPE_SUPPORT"
+  ]
+ },
+ "M03:m03-stairs-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_CVLIFT",
+  "category": "stairs",
+  "size": [
+   6.2,
+   7,
+   6.9
+  ],
+  "tris": 48,
+  "meshes": [
+   "3_CVLIFT002",
+   "3_CVLIFT001",
+   "3_CVLIFT000",
+   "3_CVLIFT003"
+  ]
+ },
+ "M03:m03-cave-2": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "CAVE_ROOF",
+  "category": "cave",
+  "size": [
+   17.9,
+   18.1,
+   1.4
+  ],
+  "tris": 29,
+  "meshes": [
+   "CAVE_ROOF"
+  ]
+ },
+ "M03:m03-stairs-2": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "LIFT_FLOOR",
+  "category": "stairs",
+  "size": [
+   26.9,
+   14.3,
+   1.6
+  ],
+  "tris": 24,
+  "meshes": [
+   "LIFT_FLOOR"
+  ]
+ },
+ "M03:m03-stairs-3": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "LIFT_BUILD",
+  "category": "stairs",
+  "size": [
+   27.2,
+   14.9,
+   6.1
+  ],
+  "tris": 94,
+  "meshes": [
+   "LIFT_BUILD"
+  ]
+ },
+ "M03:m03-gate-6": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "QHT_VIS_WALL",
+  "category": "gate-wall",
+  "size": [
+   2.9,
+   28.3,
+   5.8
+  ],
+  "tris": 26,
+  "meshes": [
+   "QHT_VIS_WALL05"
+  ]
+ },
+ "M03:m03-gate-7": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "QHT_VIS_WALL",
+  "category": "gate-wall",
+  "size": [
+   28.3,
+   2.9,
+   5.8
+  ],
+  "tris": 26,
+  "meshes": [
+   "QHT_VIS_WALL03"
+  ]
+ },
+ "M03:m03-gate-8": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "QHT_VIS_WALL",
+  "category": "gate-wall",
+  "size": [
+   28.3,
+   7.1,
+   5.8
+  ],
+  "tris": 52,
+  "meshes": [
+   "QHT_VIS_WALL02",
+   "QHT_VIS_WALL04"
+  ]
+ },
+ "M03:m03-gate-9": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "REF^FRNT_WALLS",
+  "category": "gate-wall",
+  "size": [
+   9.4,
+   16.5,
+   6.9
+  ],
+  "tris": 27,
+  "meshes": [
+   "REF^FRNT_WALLS"
+  ]
+ },
+ "M03:m03-dock-4": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "REF^BIG_PIPES",
+  "category": "dock-pipe",
+  "size": [
+   4.8,
+   9.1,
+   21.1
+  ],
+  "tris": 84,
+  "meshes": [
+   "REF^BIG_PIPES"
+  ]
+ },
+ "M03:m03-tower-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "REF^SILO",
+  "category": "tower",
+  "size": [
+   13.9,
+   13.9,
+   15.9
+  ],
+  "tris": 86,
+  "meshes": [
+   "REF^SILO"
+  ]
+ },
+ "M03:m03-dock-5": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "REF^PIPES",
+  "category": "dock-pipe",
+  "size": [
+   8.1,
+   6.6,
+   6.4
+  ],
+  "tris": 168,
+  "meshes": [
+   "REF^PIPES"
+  ]
+ },
+ "M03:m03-contain-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_CARGOBOX",
+  "category": "container",
+  "size": [
+   29.1,
+   14.2,
+   6
+  ],
+  "tris": 86,
+  "meshes": [
+   "3_CARGOBOX013",
+   "3_CARGOBOX010",
+   "3_CARGOBOX014",
+   "3_CARGOBOX009",
+   "3_CARGOBOX008",
+   "3_CARGOBOX012",
+   "3_CARGOBOX005",
+   "3_CARGOBOX006"
+  ]
+ },
+ "M03:m03-contain-2": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_CARGOBOX",
+  "category": "container",
+  "size": [
+   20.7,
+   15.6,
+   6
+  ],
+  "tris": 52,
+  "meshes": [
+   "3_CARGOBOX004",
+   "3_CARGOBOX011",
+   "3_CARGOBOX003",
+   "3_CARGOBOX001",
+   "3_CARGOBOX000"
+  ]
+ },
+ "M03:m03-contain-3": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_CARGOBOX",
+  "category": "container",
+  "size": [
+   9.9,
+   17.4,
+   6
+  ],
+  "tris": 32,
+  "meshes": [
+   "3_CARGOBOX19",
+   "3_CARGOBOX18",
+   "3_CARGOBOX20"
+  ]
+ },
+ "M03:m03-dock-6": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_PIER",
+  "category": "dock-pipe",
+  "size": [
+   53.7,
+   19.1,
+   7.5
+  ],
+  "tris": 422,
+  "meshes": [
+   "3_PIER003",
+   "3_PIER002",
+   "3_PIER014",
+   "3_PIER001",
+   "3_PIER013",
+   "3_PIER004",
+   "3_PIER000",
+   "3_PIER005",
+   "3_PIER011",
+   "3_PIER006",
+   "3_PIER007",
+   "3_PIER008",
+   "3_PIER012",
+   "3_PIER009",
+   "3_PIER010"
+  ]
+ },
+ "M03:m03-contain-4": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "O_CRATE_LG",
+  "category": "container",
+  "size": [
+   6.7,
+   7,
+   2
+  ],
+  "tris": 36,
+  "meshes": [
+   "O_CRATE_LG05",
+   "O_CRATE_LG04",
+   "O_CRATE_LG03"
+  ]
+ },
+ "M03:m03-house-1": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "B_3PIERSHACK",
+  "category": "house",
+  "size": [
+   7.1,
+   5.9,
+   4
+  ],
+  "tris": 52,
+  "meshes": [
+   "B_3PIERSHACK"
+  ]
+ },
+ "M03:m03-vehicle-3": {
+  "from": "M03",
+  "file": "l03.w3d",
+  "family": "3_PLANE_WING",
+  "category": "vehicle",
+  "size": [
+   17.1,
+   28,
+   4.6
+  ],
+  "tris": 107,
+  "meshes": [
+   "3_PLANE_WING"
+  ]
+ },
+ "M04:m04-stairs-1": {
+  "from": "M04",
+  "file": "l4_ext02.w3d",
+  "family": "SHP-LIFT01A",
+  "category": "stairs",
+  "size": [
+   3.3,
+   3.9,
+   3
+  ],
+  "tris": 92,
+  "meshes": [
+   "SHP-LIFT01A03",
+   "SHP-LIFT01A04"
+  ]
+ },
+ "M05:m05-gate-1": {
+  "from": "M05",
+  "file": "l05.w3d",
+  "family": "WALLBLOCK",
+  "category": "gate-wall",
+  "size": [
+   16.4,
+   2.6,
+   18
+  ],
+  "tris": 24,
+  "meshes": [
+   "WALLBLOCK01"
+  ]
+ },
+ "M05:m05-gate-2": {
+  "from": "M05",
+  "file": "l05.w3d",
+  "family": "HOT-WALL",
+  "category": "gate-wall",
+  "size": [
+   16.1,
+   42,
+   1.8
+  ],
+  "tris": 76,
+  "meshes": [
+   "HOT-WALL01"
+  ]
+ },
+ "M05:m05-furnitu-1": {
+  "from": "M05",
+  "file": "l05_ints.w3d",
+  "family": "1/4 TABLE",
+  "category": "furniture",
+  "size": [
+   5.2,
+   4.9,
+   1.4
+  ],
+  "tris": 48,
+  "meshes": [
+   "1/4 TABLE",
+   "1/4 TABLE03"
+  ]
+ },
+ "M05:m05-house-1": {
+  "from": "M05",
+  "file": "l05_ints.w3d",
+  "family": "CATH-FLOOR",
+  "category": "house",
+  "size": [
+   63.5,
+   38.1,
+   1.1
+  ],
+  "tris": 77,
+  "meshes": [
+   "CATH-FLOOR030",
+   "CATH-FLOOR029",
+   "CATH-FLOOR028",
+   "CATH-FLOOR025",
+   "CATH-FLOOR026",
+   "CATH-FLOOR027",
+   "CATH-FLOOR023",
+   "CATH-FLOOR022",
+   "CATH-FLOOR018",
+   "CATH-FLOOR019",
+   "CATH-FLOOR021",
+   "CATH-FLOOR020",
+   "CATH-FLOOR024",
+   "CATH-FLOOR033",
+   "CATH-FLOOR032",
+   "CATH-FLOOR031",
+   "CATH-FLOOR035"
+  ]
+ },
+ "M05:m05-house-2": {
+  "from": "M05",
+  "file": "l05_ints.w3d",
+  "family": "CATH-SEATS",
+  "category": "house",
+  "size": [
+   5.2,
+   15,
+   1.3
+  ],
+  "tris": 104,
+  "meshes": [
+   "CATH-SEATS-1"
+  ]
+ },
+ "M05:m05-house-3": {
+  "from": "M05",
+  "file": "l05_ints.w3d",
+  "family": "CATH-SEATS",
+  "category": "house",
+  "size": [
+   1.1,
+   15,
+   1.3
+  ],
+  "tris": 52,
+  "meshes": [
+   "CATH-SEATS-6"
+  ]
+ },
+ "M05:m05-house-4": {
+  "from": "M05",
+  "file": "l05_ints.w3d",
+  "family": "CATH-STAIRS",
+  "category": "house",
+  "size": [
+   4.1,
+   4.8,
+   2.6
+  ],
+  "tris": 34,
+  "meshes": [
+   "CATH-STAIRS-2"
+  ]
+ },
+ "M05:m05-house-5": {
+  "from": "M05",
+  "file": "l05_ints.w3d",
+  "family": "CATH-STAIRS",
+  "category": "house",
+  "size": [
+   11.4,
+   4.1,
+   6.1
+  ],
+  "tris": 78,
+  "meshes": [
+   "CATH-STAIRS-1"
+  ]
+ },
+ "M05:m05-house-6": {
+  "from": "M05",
+  "file": "l05_ints.w3d",
+  "family": "CATH-STAIRS",
+  "category": "house",
+  "size": [
+   4.4,
+   26.3,
+   0.9
+  ],
+  "tris": 42,
+  "meshes": [
+   "CATH-STAIRS-6",
+   "CATH-STAIRS-4",
+   "CATH-STAIRS-5"
+  ]
+ },
+ "M05:m05-house-7": {
+  "from": "M05",
+  "file": "l05_ints.w3d",
+  "family": "CATH-PEU",
+  "category": "house",
+  "size": [
+   1,
+   4.1,
+   1.2
+  ],
+  "tris": 42,
+  "meshes": [
+   "CATH-PEU-2"
+  ]
+ },
+ "M06:m06-gate-1": {
+  "from": "M06",
+  "file": "cht_ext_lm004.w3d",
+  "family": "L6-E-GATESTART",
+  "category": "gate-wall",
+  "size": [
+   3.8,
+   22,
+   3
+  ],
+  "tris": 90,
+  "meshes": [
+   "L6-E-GATESTART"
+  ]
+ },
+ "M06:m06-vehicle-1": {
+  "from": "M06",
+  "file": "cht_ext_lm004.w3d",
+  "family": "HELI^PAD",
+  "category": "vehicle",
+  "size": [
+   20,
+   14.2,
+   1
+  ],
+  "tris": 110,
+  "meshes": [
+   "HELI^PAD"
+  ]
+ },
+ "M06:m06-gate-2": {
+  "from": "M06",
+  "file": "cht_ext_lm004.w3d",
+  "family": "WALL",
+  "category": "gate-wall",
+  "size": [
+   42.5,
+   33.5,
+   16.9
+  ],
+  "tris": 94,
+  "meshes": [
+   "WALL001",
+   "WALL002",
+   "WALL000"
+  ]
+ },
+ "M06:m06-gate-3": {
+  "from": "M06",
+  "file": "cht_ext_lm004.w3d",
+  "family": "L6-E-WALL",
+  "category": "gate-wall",
+  "size": [
+   26,
+   38.3,
+   16.6
+  ],
+  "tris": 64,
+  "meshes": [
+   "L6-E-WALL01"
+  ]
+ },
+ "M06:m06-tower-1": {
+  "from": "M06",
+  "file": "cht_ext_lm004.w3d",
+  "family": "GD_TOWER_EXT",
+  "category": "tower",
+  "size": [
+   8.9,
+   8.4,
+   8.3
+  ],
+  "tris": 197,
+  "meshes": [
+   "GD_TOWER_EXT"
+  ]
+ },
+ "M06:m06-furnitu-1": {
+  "from": "M06",
+  "file": "cht_int008.w3d",
+  "family": "WOOD_TABLES",
+  "category": "furniture",
+  "size": [
+   17.9,
+   10.5,
+   1
+  ],
+  "tris": 828,
+  "meshes": [
+   "WOOD_TABLES"
+  ]
+ },
+ "M06:m06-furnitu-2": {
+  "from": "M06",
+  "file": "cht_int008.w3d",
+  "family": "BUNKS",
+  "category": "furniture",
+  "size": [
+   13.4,
+   2.8,
+   2
+  ],
+  "tris": 332,
+  "meshes": [
+   "BUNKS01",
+   "BUNKS04"
+  ]
+ },
+ "M06:m06-furnitu-3": {
+  "from": "M06",
+  "file": "cht_int008.w3d",
+  "family": "BUNKS",
+  "category": "furniture",
+  "size": [
+   2.7,
+   13.3,
+   2
+  ],
+  "tris": 332,
+  "meshes": [
+   "BUNKS",
+   "BUNKS03"
+  ]
+ },
+ "M06:m06-furnitu-4": {
+  "from": "M06",
+  "file": "cht_int008.w3d",
+  "family": "BUNKS",
+  "category": "furniture",
+  "size": [
+   9.7,
+   2.8,
+   2
+  ],
+  "tris": 264,
+  "meshes": [
+   "BUNKS02"
+  ]
+ },
+ "M06:m06-furnitu-5": {
+  "from": "M06",
+  "file": "cht_int008.w3d",
+  "family": "TABLE_MTL",
+  "category": "furniture",
+  "size": [
+   3.5,
+   10,
+   0.8
+  ],
+  "tris": 276,
+  "meshes": [
+   "TABLE_MTL"
+  ]
+ },
+ "M06:m06-furnitu-6": {
+  "from": "M06",
+  "file": "cht_int008.w3d",
+  "family": "SCI_BUNK",
+  "category": "furniture",
+  "size": [
+   2.7,
+   4.8,
+   2
+  ],
+  "tris": 176,
+  "meshes": [
+   "SCI_BUNK03",
+   "SCI_BUNK02"
+  ]
+ },
+ "M07:m07-gate-1": {
+  "from": "M07",
+  "file": "l07.w3d",
+  "family": "LV7-WALL",
+  "category": "gate-wall",
+  "size": [
+   7.8,
+   37.4,
+   10.8
+  ],
+  "tris": 30,
+  "meshes": [
+   "LV7-WALL"
+  ]
+ },
+ "M08:m08-cave-1": {
+  "from": "M08",
+  "file": "l08_cave_lm.w3d",
+  "family": "CAVE SHAFT",
+  "category": "cave",
+  "size": [
+   4.1,
+   4.1,
+   15.2
+  ],
+  "tris": 66,
+  "meshes": [
+   "CAVE SHAFT30"
+  ]
+ },
+ "M08:m08-cave-2": {
+  "from": "M08",
+  "file": "l08_cave_lm.w3d",
+  "family": "CAVE SHAFT",
+  "category": "cave",
+  "size": [
+   4.4,
+   4.3,
+   22.4
+  ],
+  "tris": 90,
+  "meshes": [
+   "CAVE SHAFT31"
+  ]
+ },
+ "M08:m08-furnitu-1": {
+  "from": "M08",
+  "file": "l08_dome_lm.w3d",
+  "family": "DESK",
+  "category": "furniture",
+  "size": [
+   3,
+   3,
+   1.2
+  ],
+  "tris": 54,
+  "meshes": [
+   "DESK"
+  ]
+ },
+ "M08:m08-laborat-1": {
+  "from": "M08",
+  "file": "l08_dome_lm.w3d",
+  "family": "LAB",
+  "category": "laboratory",
+  "size": [
+   12.2,
+   12.1,
+   3.1
+  ],
+  "tris": 26,
+  "meshes": [
+   "LAB_103"
+  ]
+ },
+ "M08:m08-laborat-2": {
+  "from": "M08",
+  "file": "l08_dome_lm.w3d",
+  "family": "LAB",
+  "category": "laboratory",
+  "size": [
+   6.6,
+   6.4,
+   3.1
+  ],
+  "tris": 26,
+  "meshes": [
+   "LAB_99"
+  ]
+ },
+ "M08:m08-laborat-3": {
+  "from": "M08",
+  "file": "l08_dome_lm.w3d",
+  "family": "LAB",
+  "category": "laboratory",
+  "size": [
+   22,
+   10.7,
+   6.4
+  ],
+  "tris": 130,
+  "meshes": [
+   "LAB_95",
+   "LAB_94",
+   "LAB_98",
+   "LAB_97",
+   "LAB_96"
+  ]
+ },
+ "M08:m08-laborat-4": {
+  "from": "M08",
+  "file": "l08_dome_lm.w3d",
+  "family": "LAB",
+  "category": "laboratory",
+  "size": [
+   14.1,
+   13.9,
+   3.1
+  ],
+  "tris": 52,
+  "meshes": [
+   "LAB_91",
+   "LAB_93"
+  ]
+ },
+ "M08:m08-contain-1": {
+  "from": "M08",
+  "file": "l08_dome_lm.w3d",
+  "family": "CARGO_CNTR",
+  "category": "container",
+  "size": [
+   9.2,
+   5.4,
+   2.8
+  ],
+  "tris": 30,
+  "meshes": [
+   "CARGO_CNTR06",
+   "CARGO_CNTR05",
+   "CARGO_CNTR04"
+  ]
+ },
+ "M08:m08-laborat-5": {
+  "from": "M08",
+  "file": "l08_dome_lm.w3d",
+  "family": "LAB_P",
+  "category": "laboratory",
+  "size": [
+   56.1,
+   55.5,
+   35.5
+  ],
+  "tris": 367,
+  "meshes": [
+   "LAB_P13",
+   "LAB_P01",
+   "LAB_P08",
+   "LAB_P11",
+   "LAB_P12",
+   "LAB_P04",
+   "LAB_P10",
+   "LAB_P14"
+  ]
+ },
+ "M08:m08-laborat-6": {
+  "from": "M08",
+  "file": "l08_dome_lm.w3d",
+  "family": "LAB PRS",
+  "category": "laboratory",
+  "size": [
+   55.7,
+   54.7,
+   12.1
+  ],
+  "tris": 200,
+  "meshes": [
+   "LAB PRS01",
+   "LAB PRS",
+   "LAB PRS03",
+   "LAB PRS04"
+  ]
+ },
+ "M08:m08-furnitu-2": {
+  "from": "M08",
+  "file": "l08_dome_lm.w3d",
+  "family": "UP_BUNKS",
+  "category": "furniture",
+  "size": [
+   55.1,
+   30.8,
+   4.4
+  ],
+  "tris": 288,
+  "meshes": [
+   "UP_BUNKS"
+  ]
+ },
+ "M08:m08-furnitu-3": {
+  "from": "M08",
+  "file": "l08_l_lab_lm02.w3d",
+  "family": "EXAM TABLE",
+  "category": "furniture",
+  "size": [
+   3,
+   2,
+   1.8
+  ],
+  "tris": 156,
+  "meshes": [
+   "EXAM TABLE07"
+  ]
+ },
+ "M08:m08-furnitu-4": {
+  "from": "M08",
+  "file": "l08_l_lab_lm02.w3d",
+  "family": "LAB DESK",
+  "category": "furniture",
+  "size": [
+   2,
+   8.7,
+   2.6
+  ],
+  "tris": 96,
+  "meshes": [
+   "LAB DESK01"
+  ]
+ },
+ "M08:m08-laborat-7": {
+  "from": "M08",
+  "file": "l08_s_lab_lm01.w3d",
+  "family": "SLAB_BENCHES",
+  "category": "laboratory",
+  "size": [
+   61.7,
+   60.6,
+   2
+  ],
+  "tris": 208,
+  "meshes": [
+   "SLAB_BENCHES"
+  ]
+ },
+ "M08:m08-furnitu-5": {
+  "from": "M08",
+  "file": "l08_s_lab_lm01.w3d",
+  "family": "BUNKS",
+  "category": "furniture",
+  "size": [
+   65.2,
+   55.7,
+   2.3
+  ],
+  "tris": 256,
+  "meshes": [
+   "BUNKS"
+  ]
+ },
+ "M08:m08-dock-1": {
+  "from": "M08",
+  "file": "l08_s_lab_lm01.w3d",
+  "family": "PIPES",
+  "category": "dock-pipe",
+  "size": [
+   7,
+   5.4,
+   13.9
+  ],
+  "tris": 96,
+  "meshes": [
+   "PIPES"
+  ]
+ },
+ "M08:m08-furnitu-6": {
+  "from": "M08",
+  "file": "l08_s_lab_lm01.w3d",
+  "family": "LAB DESK",
+  "category": "furniture",
+  "size": [
+   8.7,
+   2,
+   2.6
+  ],
+  "tris": 96,
+  "meshes": [
+   "LAB DESK03"
+  ]
+ },
+ "M08:m08-house-1": {
+  "from": "M08",
+  "file": "terr_sun_lm02.w3d",
+  "family": "BIGTENT",
+  "category": "house",
+  "size": [
+   9.7,
+   7.8,
+   3.7
+  ],
+  "tris": 78,
+  "meshes": [
+   "BIGTENT03"
+  ]
+ },
+ "M08:m08-house-2": {
+  "from": "M08",
+  "file": "terr_sun_lm02.w3d",
+  "family": "BIGTENT",
+  "category": "house",
+  "size": [
+   10.2,
+   8.7,
+   3.7
+  ],
+  "tris": 78,
+  "meshes": [
+   "BIGTENT01"
+  ]
+ },
+ "M08:m08-house-3": {
+  "from": "M08",
+  "file": "terr_sun_lm02.w3d",
+  "family": "BIGTENT",
+  "category": "house",
+  "size": [
+   11.4,
+   11.5,
+   3.7
+  ],
+  "tris": 78,
+  "meshes": [
+   "BIGTENT02"
+  ]
+ },
+ "M10:m10-house-1": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "_RUIN",
+  "category": "house",
+  "size": [
+   30.6,
+   22.1,
+   36.1
+  ],
+  "tris": 66,
+  "meshes": [
+   "_RUIN006"
+  ]
+ },
+ "M10:m10-house-2": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "_RUIN",
+  "category": "house",
+  "size": [
+   23.5,
+   50.3,
+   30.3
+  ],
+  "tris": 70,
+  "meshes": [
+   "_RUIN10"
+  ]
+ },
+ "M10:m10-house-3": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "_RUIN",
+  "category": "house",
+  "size": [
+   11.8,
+   10.4,
+   38.6
+  ],
+  "tris": 78,
+  "meshes": [
+   "_RUIN09"
+  ]
+ },
+ "M10:m10-house-4": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BLOK_RUIN",
+  "category": "house",
+  "size": [
+   44.3,
+   25.7,
+   15.7
+  ],
+  "tris": 54,
+  "meshes": [
+   "BLOK_RUIN000"
+  ]
+ },
+ "M10:m10-house-5": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BLOK_RUIN",
+  "category": "house",
+  "size": [
+   53.3,
+   26.3,
+   14.9
+  ],
+  "tris": 64,
+  "meshes": [
+   "BLOK_RUIN05"
+  ]
+ },
+ "M10:m10-house-6": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BLOK_RUIN",
+  "category": "house",
+  "size": [
+   25.7,
+   44.3,
+   15.7
+  ],
+  "tris": 54,
+  "meshes": [
+   "BLOK_RUIN03"
+  ]
+ },
+ "M10:m10-house-7": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BLOK_RUIN",
+  "category": "house",
+  "size": [
+   25.7,
+   54.9,
+   15.7
+  ],
+  "tris": 64,
+  "meshes": [
+   "BLOK_RUIN04"
+  ]
+ },
+ "M10:m10-house-8": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BLOK_RUIN",
+  "category": "house",
+  "size": [
+   25.7,
+   23.5,
+   14.2
+  ],
+  "tris": 44,
+  "meshes": [
+   "BLOK_RUIN06"
+  ]
+ },
+ "M10:m10-house-9": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BLOK_RUIN",
+  "category": "house",
+  "size": [
+   25.7,
+   15.6,
+   15.7
+  ],
+  "tris": 34,
+  "meshes": [
+   "BLOK_RUIN07"
+  ]
+ },
+ "M10:m10-house-10": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BLOK_RUIN",
+  "category": "house",
+  "size": [
+   42.1,
+   25.9,
+   24.7
+  ],
+  "tris": 44,
+  "meshes": [
+   "BLOK_RUIN02"
+  ]
+ },
+ "M10:m10-gate-1": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BASEWALL-G",
+  "category": "gate-wall",
+  "size": [
+   25.7,
+   2.2,
+   3
+  ],
+  "tris": 80,
+  "meshes": [
+   "BASEWALL-G"
+  ]
+ },
+ "M10:m10-gate-2": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BASEWALL-G",
+  "category": "gate-wall",
+  "size": [
+   26.7,
+   2.2,
+   3
+  ],
+  "tris": 80,
+  "meshes": [
+   "BASEWALL-G05"
+  ]
+ },
+ "M10:m10-gate-3": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "BASEWALL-G",
+  "category": "gate-wall",
+  "size": [
+   2.2,
+   25.5,
+   3
+  ],
+  "tris": 80,
+  "meshes": [
+   "BASEWALL-G04"
+  ]
+ },
+ "M10:m10-house-11": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "RUINS",
+  "category": "house",
+  "size": [
+   33.4,
+   21.4,
+   15.9
+  ],
+  "tris": 80,
+  "meshes": [
+   "RUINS_002"
+  ]
+ },
+ "M10:m10-house-12": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "RUINS",
+  "category": "house",
+  "size": [
+   28.3,
+   63.9,
+   15.9
+  ],
+  "tris": 80,
+  "meshes": [
+   "RUINS_10"
+  ]
+ },
+ "M10:m10-gate-4": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "TEMPLEGATE",
+  "category": "gate-wall",
+  "size": [
+   14.3,
+   21.8,
+   20
+  ],
+  "tris": 34,
+  "meshes": [
+   "TEMPLEGATE01"
+  ]
+ },
+ "M10:m10-dock-1": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "REF^PIPES",
+  "category": "dock-pipe",
+  "size": [
+   6.6,
+   8.1,
+   6.4
+  ],
+  "tris": 168,
+  "meshes": [
+   "REF^PIPES"
+  ]
+ },
+ "M10:m10-dock-2": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "REF^BIG_PIPES",
+  "category": "dock-pipe",
+  "size": [
+   9.1,
+   4.8,
+   21.1
+  ],
+  "tris": 84,
+  "meshes": [
+   "REF^BIG_PIPES"
+  ]
+ },
+ "M10:m10-gate-5": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "REF^FRNT_WALLS",
+  "category": "gate-wall",
+  "size": [
+   16.5,
+   9.4,
+   6.9
+  ],
+  "tris": 27,
+  "meshes": [
+   "REF^FRNT_WALLS"
+  ]
+ },
+ "M10:m10-gate-6": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "WALL_BLOCK",
+  "category": "gate-wall",
+  "size": [
+   62.5,
+   63.4,
+   2.4
+  ],
+  "tris": 140,
+  "meshes": [
+   "WALL_BLOCK05"
+  ]
+ },
+ "M10:m10-vehicle-1": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "HELI^BPAD",
+  "category": "vehicle",
+  "size": [
+   14.2,
+   20,
+   1
+  ],
+  "tris": 110,
+  "meshes": [
+   "HELI^BPAD01"
+  ]
+ },
+ "M10:m10-tower-1": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "SILO^PIPE",
+  "category": "tower",
+  "size": [
+   6.2,
+   6.9,
+   1.2
+  ],
+  "tris": 96,
+  "meshes": [
+   "SILO^PIPE"
+  ]
+ },
+ "M10:m10-tower-2": {
+  "from": "M10",
+  "file": "l10.w3d",
+  "family": "SILO^",
+  "category": "tower",
+  "size": [
+   18.3,
+   25,
+   5.5
+  ],
+  "tris": 208,
+  "meshes": [
+   "SILO^01"
+  ]
+ },
+ "M10:m10-stairs-1": {
+  "from": "M10",
+  "file": "l10_ints.w3d",
+  "family": "AL_RAMP",
+  "category": "stairs",
+  "size": [
+   17.4,
+   28.1,
+   8.1
+  ],
+  "tris": 30,
+  "meshes": [
+   "AL_RAMP"
+  ]
+ },
+ "M11:m11-house-1": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "RUINS",
+  "category": "house",
+  "size": [
+   63.9,
+   28.3,
+   15.9
+  ],
+  "tris": 80,
+  "meshes": [
+   "RUINS_10"
+  ]
+ },
+ "M11:m11-house-2": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "BLOK_RUIN",
+  "category": "house",
+  "size": [
+   25.9,
+   25.7,
+   13.3
+  ],
+  "tris": 44,
+  "meshes": [
+   "BLOK_RUIN02"
+  ]
+ },
+ "M11:m11-house-3": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "_RUIN",
+  "category": "house",
+  "size": [
+   10.4,
+   11.8,
+   38.6
+  ],
+  "tris": 78,
+  "meshes": [
+   "_RUIN09"
+  ]
+ },
+ "M11:m11-house-4": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "_RUIN",
+  "category": "house",
+  "size": [
+   8.9,
+   10.9,
+   28.5
+  ],
+  "tris": 60,
+  "meshes": [
+   "_RUIN10"
+  ]
+ },
+ "M11:m11-stairs-1": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L3_STAIR",
+  "category": "stairs",
+  "size": [
+   5.8,
+   19,
+   13
+  ],
+  "tris": 40,
+  "meshes": [
+   "L3_STAIR2"
+  ]
+ },
+ "M11:m11-furnitu-1": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L5_SETHDESK",
+  "category": "furniture",
+  "size": [
+   3.2,
+   6.9,
+   1
+  ],
+  "tris": 67,
+  "meshes": [
+   "L5_SETHDESK01"
+  ]
+ },
+ "M11:m11-furnitu-2": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L5_KANEDESK",
+  "category": "furniture",
+  "size": [
+   2.1,
+   6.5,
+   1
+  ],
+  "tris": 36,
+  "meshes": [
+   "L5_KANEDESK"
+  ]
+ },
+ "M11:m11-dock-1": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L6_RAIL",
+  "category": "dock-pipe",
+  "size": [
+   13.8,
+   14.3,
+   1
+  ],
+  "tris": 133,
+  "meshes": [
+   "L6_RAIL4"
+  ]
+ },
+ "M11:m11-stairs-2": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L7_RAMP",
+  "category": "stairs",
+  "size": [
+   32,
+   19.2,
+   4
+  ],
+  "tris": 36,
+  "meshes": [
+   "L7_RAMP1"
+  ]
+ },
+ "M11:m11-furnitu-3": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L5_WARDESK",
+  "category": "furniture",
+  "size": [
+   10.6,
+   2.7,
+   1.3
+  ],
+  "tris": 332,
+  "meshes": [
+   "L5_WARDESK03",
+   "L5_WARDESK1",
+   "L5_WARDESK2"
+  ]
+ },
+ "M11:m11-furnitu-4": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L5_WARDESK",
+  "category": "furniture",
+  "size": [
+   15.8,
+   4.7,
+   1.3
+  ],
+  "tris": 528,
+  "meshes": [
+   "L5_WARDESK04",
+   "L5_WARDESK05",
+   "L5_WARDESK07",
+   "L5_WARDESK06"
+  ]
+ },
+ "M11:m11-gate-1": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L3_WALL",
+  "category": "gate-wall",
+  "size": [
+   25,
+   42.2,
+   5.4
+  ],
+  "tris": 48,
+  "meshes": [
+   "L3_WALL1"
+  ]
+ },
+ "M11:m11-furnitu-5": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L5_METALTABLE",
+  "category": "furniture",
+  "size": [
+   13.5,
+   1.8,
+   0.9
+  ],
+  "tris": 318,
+  "meshes": [
+   "L5_METALTABLE02",
+   "L5_METALTABLE03",
+   "L5_METALTABLE04"
+  ]
+ },
+ "M11:m11-dock-2": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L4_PIPES",
+  "category": "dock-pipe",
+  "size": [
+   33,
+   24.9,
+   2
+  ],
+  "tris": 176,
+  "meshes": [
+   "L4_PIPES"
+  ]
+ },
+ "M11:m11-gate-2": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L3_BACKWALL",
+  "category": "gate-wall",
+  "size": [
+   25,
+   5.3,
+   6.5
+  ],
+  "tris": 29,
+  "meshes": [
+   "L3_BACKWALL"
+  ]
+ },
+ "M11:m11-stairs-3": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L2_STAIRTOP",
+  "category": "stairs",
+  "size": [
+   34.9,
+   4.3,
+   5
+  ],
+  "tris": 44,
+  "meshes": [
+   "L2_STAIRTOP"
+  ]
+ },
+ "M11:m11-gate-3": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L2_BACKWALL",
+  "category": "gate-wall",
+  "size": [
+   25,
+   9.5,
+   9
+  ],
+  "tris": 33,
+  "meshes": [
+   "L2_BACKWALL"
+  ]
+ },
+ "M11:m11-stairs-4": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L3_STAIRTOP",
+  "category": "stairs",
+  "size": [
+   5.9,
+   4.3,
+   5
+  ],
+  "tris": 32,
+  "meshes": [
+   "L3_STAIRTOP2"
+  ]
+ },
+ "M11:m11-furnitu-6": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L2_NETTABLE",
+  "category": "furniture",
+  "size": [
+   7.9,
+   1.3,
+   0.9
+  ],
+  "tris": 44,
+  "meshes": [
+   "L2_NETTABLE"
+  ]
+ },
+ "M11:m11-gate-4": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L3_FRNTWALL",
+  "category": "gate-wall",
+  "size": [
+   25,
+   4.4,
+   6.5
+  ],
+  "tris": 30,
+  "meshes": [
+   "L3_FRNTWALL"
+  ]
+ },
+ "M11:m11-gate-5": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L7_CRYOWALL",
+  "category": "gate-wall",
+  "size": [
+   42,
+   44.9,
+   5.3
+  ],
+  "tris": 91,
+  "meshes": [
+   "L7_CRYOWALL1",
+   "L7_CRYOWALL3",
+   "L7_CRYOWALL2"
+  ]
+ },
+ "M11:m11-tower-1": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L7_SILO",
+  "category": "tower",
+  "size": [
+   42,
+   29.7,
+   10.9
+  ],
+  "tris": 115,
+  "meshes": [
+   "L7_SILO"
+  ]
+ },
+ "M11:m11-tower-2": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L5_SILO",
+  "category": "tower",
+  "size": [
+   14.5,
+   14.5,
+   4.7
+  ],
+  "tris": 76,
+  "meshes": [
+   "L5_SILO"
+  ]
+ },
+ "M11:m11-tower-3": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L3_SILO",
+  "category": "tower",
+  "size": [
+   14.5,
+   14.5,
+   8.5
+  ],
+  "tris": 76,
+  "meshes": [
+   "L3_SILO"
+  ]
+ },
+ "M11:m11-tower-4": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L2_SILO",
+  "category": "tower",
+  "size": [
+   14.5,
+   14.5,
+   10
+  ],
+  "tris": 76,
+  "meshes": [
+   "L2_SILO"
+  ]
+ },
+ "M11:m11-tower-5": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L1_SILO",
+  "category": "tower",
+  "size": [
+   21.1,
+   18.3,
+   24.9
+  ],
+  "tris": 184,
+  "meshes": [
+   "L1_SILO"
+  ]
+ },
+ "M11:m11-stairs-5": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L4_STAIR",
+  "category": "stairs",
+  "size": [
+   5,
+   15,
+   11.5
+  ],
+  "tris": 34,
+  "meshes": [
+   "L4_STAIR1"
+  ]
+ },
+ "M11:m11-laborat-1": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L6_LABWALL",
+  "category": "laboratory",
+  "size": [
+   13.6,
+   17,
+   3.8
+  ],
+  "tris": 30,
+  "meshes": [
+   "L6_LABWALL2"
+  ]
+ },
+ "M11:m11-gate-6": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L9_COREWALL",
+  "category": "gate-wall",
+  "size": [
+   26.2,
+   31.4,
+   23.3
+  ],
+  "tris": 286,
+  "meshes": [
+   "L9_COREWALL5",
+   "L9_COREWALL3",
+   "L9_COREWALL2",
+   "L9_COREWALL1"
+  ]
+ },
+ "M11:m11-tunnel-1": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L8_TUNN",
+  "category": "tunnel",
+  "size": [
+   56,
+   34.6,
+   12.1
+  ],
+  "tris": 389,
+  "meshes": [
+   "L8_TUNN1",
+   "L8_TUNN5",
+   "L8_TUNN4",
+   "L8_TUNN3",
+   "L8_TUNN2"
+  ]
+ },
+ "M11:m11-laborat-2": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L8_ABELSLAB",
+  "category": "laboratory",
+  "size": [
+   2.3,
+   5.3,
+   1
+  ],
+  "tris": 26,
+  "meshes": [
+   "L8_ABELSLAB"
+  ]
+ },
+ "M11:m11-gate-7": {
+  "from": "M11",
+  "file": "l11.w3d",
+  "family": "L8_WALL",
+  "category": "gate-wall",
+  "size": [
+   58.9,
+   46.9,
+   5
+  ],
+  "tris": 178,
+  "meshes": [
+   "L8_WALL1",
+   "L8_WALL2",
+   "L8_WALL4",
+   "L8_WALL3"
+  ]
+ },
+ "M13:m13-tower-1": {
+  "from": "M13",
+  "file": "l00.w3d",
+  "family": "AR_01_TOWER",
+  "category": "tower",
+  "size": [
+   3.1,
+   1.7,
+   5.5
+  ],
+  "tris": 40,
+  "meshes": [
+   "AR_01_TOWER"
+  ]
+ },
+ "M01:cut-db112099": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "meshes": [
+   "GD^GDI14",
+   "GD^GDI06",
+   "GD^GDI13"
+  ]
+ },
+ "M01:cut-0522693a": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "meshes": [
+   "AR1-E_SHACK01",
+   "AR1-E_SHACK06",
+   "AR1-E_SHACK04",
+   "AR1-E_SHACK02",
+   "AR1-E_SHACK00",
+   "AR1-E_SHACK05",
+   "AR1-E_SHACK03"
+  ]
+ },
+ "M01:cut-6fd684cd": {
+  "from": "M01",
+  "file": "lvl_01_ext011.w3d",
+  "meshes": [
+   "AR4-BENCH01",
+   "AR4-BENCH02"
+  ]
+ },
+ "M08:cut-2eb44e5b": {
+  "from": "M08",
+  "file": "terr_sun_lm02.w3d",
+  "meshes": [
+   "BIGTENT03"
+  ]
+ }
+}

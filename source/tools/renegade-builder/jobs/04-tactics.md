@@ -1,0 +1,12 @@
+Military placement rules (written by the local AI from Wikipedia, reviewed 8 Dec). Follow them where they fit.
+- Defenders get the height: towers and raised places overlook the ways in.
+- Attackers need ways to come from above or from the side: never let one tower see every approach.
+- Bunkers and sandbags stand along the defender's front, so their fields of fire overlap and no gap is unwatched.
+- Layer the defence: cover outside the wall, then the wall and gate, then a second line of cover inside.
+- A gate goes where the ground narrows, so both sides must pass through it.
+- Angle walls so one gun cannot fire along the whole length of a wall from the end.
+- Leave attackers cover to advance behind: rocks, dips or wrecks on the way in.
+- Watch the flanks: a tower or bunker on each side, not only in front.
+- Buildings and stores worth defending go at the back, with room for defenders to move behind them.
+- Every defended place can still be attacked: at least one way in for infantry that a tower cannot see all of.
+- Both teams get the same chances.

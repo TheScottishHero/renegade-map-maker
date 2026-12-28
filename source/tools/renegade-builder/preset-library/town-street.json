@@ -1,0 +1,27 @@
+{
+ "id": "town-street",
+ "kind": "buildings",
+ "title": "Old town street: two terraces of closed houses, 12 m apart",
+ "radius": 28,
+ "minRadius": 24,
+ "parts": [
+  {
+   "from": "M07",
+   "model": "town-row-a",
+   "offset": [
+    0,
+    10
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M07",
+   "model": "town-row-b",
+   "offset": [
+    0,
+    -10
+   ],
+   "yaw": 0
+  }
+ ]
+}

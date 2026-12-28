@@ -1,0 +1,1112 @@
+{
+ "C&C_Under": {
+  "meshes": 293,
+  "ground_meshes": 188,
+  "triangles": 4450,
+  "extent": {
+   "x": [
+    -266,
+    176
+   ],
+   "y": [
+    -254,
+    168
+   ],
+   "z": [
+    -39,
+    70
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -3.9,
+   8.5,
+   28.1
+  ],
+  "slope_area_pct": {
+   "flat": 24,
+   "walk": 20,
+   "steep": 30,
+   "cliff": 26
+  },
+  "water": null,
+  "top_textures_by_area_pct": [
+   "l01-rock2 38",
+   "l02_snow 31",
+   "l02_bckdrop01 20",
+   "l03_wetdrt 7",
+   "pwr_mtl_beam01 2",
+   "hpad_bolt 1",
+   "ref_grate 0",
+   "stp_tarmak 0"
+  ],
+  "bases": {
+   "gdi_centre": [
+    -156,
+    -42,
+    7
+   ],
+   "nod_centre": [
+    -40,
+    82,
+    0
+   ],
+   "distance": 170,
+   "gdi_spread": 91,
+   "nod_spread": 107,
+   "height_difference": 6.9,
+   "gdi": [
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": -185.3788,
+     "y": -53.6875,
+     "z": 7.2699
+    },
+    {
+     "type": "mp_GDI_Advanced_Guard_Tower",
+     "x": -139.502,
+     "y": -86.1238,
+     "z": 15.3244
+    },
+    {
+     "type": "mp_GDI_Barracks",
+     "x": -141.9887,
+     "y": -58.1327,
+     "z": 0.0797
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": -180.2904,
+     "y": -4.3855,
+     "z": 4.0643
+    },
+    {
+     "type": "mp_GDI_Power_Plant",
+     "x": -131.5619,
+     "y": -6.1535,
+     "z": 6.8904
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": -7.9881,
+     "y": 106.7401,
+     "z": -1.8899
+    },
+    {
+     "type": "mp_Nod_Refinery",
+     "x": -50.0251,
+     "y": 143.0486,
+     "z": 2.0406
+    },
+    {
+     "type": "mp_Nod_Power_Plant",
+     "x": -84.796,
+     "y": 66.7174,
+     "z": 5.31
+    },
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": -46.0068,
+     "y": 51.7559,
+     "z": 7.7269
+    },
+    {
+     "type": "mp_Nod_Obelisk",
+     "x": -11.18,
+     "y": 43.591,
+     "z": -14
+    }
+   ]
+  }
+ },
+ "C&C_Canyon": {
+  "meshes": 629,
+  "ground_meshes": 550,
+  "triangles": 15417,
+  "extent": {
+   "x": [
+    -118,
+    129
+   ],
+   "y": [
+    -175,
+    164
+   ],
+   "z": [
+    -10,
+    35
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -3.5,
+   1.3,
+   31.9
+  ],
+  "slope_area_pct": {
+   "flat": 36,
+   "walk": 18,
+   "steep": 11,
+   "cliff": 35
+  },
+  "water": null,
+  "top_textures_by_area_pct": [
+   "l10_cliff1 27",
+   "l10_sandsmth 16",
+   "l10_sandruff 12",
+   "ref_cemnt 6",
+   "l01-harddirt 6",
+   "l10_botcliff 6",
+   "ob_wall01 6",
+   "church_rck 4"
+  ],
+  "bases": {
+   "gdi_centre": [
+    -8,
+    96,
+    5
+   ],
+   "nod_centre": [
+    -24,
+    -92,
+    6
+   ],
+   "distance": 189,
+   "gdi_spread": 87,
+   "nod_spread": 91,
+   "height_difference": -0.9,
+   "gdi": [
+    {
+     "type": "mp_GDI_Barracks",
+     "x": 34.1813,
+     "y": 96.3072,
+     "z": 2.9636
+    },
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": -7.8671,
+     "y": 77.4985,
+     "z": 5.1744
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": -50.5617,
+     "y": 114.1358,
+     "z": 6.9497
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": 2.5095,
+     "y": -93.9805,
+     "z": 0.8554
+    },
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": -7.785,
+     "y": -56.5167,
+     "z": 9.8117
+    },
+    {
+     "type": "mp_Nod_Refinery",
+     "x": -66.6159,
+     "y": -126.0666,
+     "z": 7.1025
+    }
+   ]
+  }
+ },
+ "C&C_City": {
+  "meshes": 302,
+  "ground_meshes": 197,
+  "triangles": 7689,
+  "extent": {
+   "x": [
+    -194,
+    191
+   ],
+   "y": [
+    -277,
+    286
+   ],
+   "z": [
+    -16,
+    92
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -3.6,
+   -2.5,
+   51.7
+  ],
+  "slope_area_pct": {
+   "flat": 30,
+   "walk": 4,
+   "steep": 0,
+   "cliff": 65
+  },
+  "water": null,
+  "top_textures_by_area_pct": [
+   "cc_bldg4 23",
+   "cc_road2 15",
+   "cc_conc4 15",
+   "cc_conc2 13",
+   "cc_bldg3 11",
+   "cc_road3 8",
+   "cc_grass1 5",
+   "cc_conc3 4"
+  ],
+  "bases": {
+   "gdi_centre": [
+    -1,
+    -164,
+    6
+   ],
+   "nod_centre": [
+    4,
+    170,
+    0
+   ],
+   "distance": 334,
+   "gdi_spread": 97,
+   "nod_spread": 115,
+   "height_difference": 6.1,
+   "gdi": [
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": 20.238,
+     "y": -141.849,
+     "z": 6.7289
+    },
+    {
+     "type": "mp_GDI_Advanced_Guard_Tower",
+     "x": 0.054,
+     "y": -115.5328,
+     "z": 14.7853
+    },
+    {
+     "type": "mp_GDI_Barracks",
+     "x": -21.7571,
+     "y": -148.5489,
+     "z": -1.4332
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": 25.0386,
+     "y": -207.3155,
+     "z": 4.4775
+    },
+    {
+     "type": "mp_GDI_Power_Plant",
+     "x": -28.6152,
+     "y": -208.1955,
+     "z": 4.5685
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Nod_Refinery",
+     "x": -25.6807,
+     "y": 217.0694,
+     "z": 4.5074
+    },
+    {
+     "type": "mp_Nod_Power_Plant",
+     "x": 22.6207,
+     "y": 220.6001,
+     "z": 3.0042
+    },
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": 36.5884,
+     "y": 167.7905,
+     "z": -1.3651
+    },
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": -12.2671,
+     "y": 135.7761,
+     "z": 6.553
+    },
+    {
+     "type": "mp_Nod_Obelisk",
+     "x": 0.2004,
+     "y": 107.5123,
+     "z": -14
+    }
+   ]
+  }
+ },
+ "C&C_Complex": {
+  "meshes": 300,
+  "ground_meshes": 221,
+  "triangles": 3823,
+  "extent": {
+   "x": [
+    -161,
+    104
+   ],
+   "y": [
+    -216,
+    249
+   ],
+   "z": [
+    -12,
+    45
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -8,
+   0.4,
+   33.9
+  ],
+  "slope_area_pct": {
+   "flat": 36,
+   "walk": 23,
+   "steep": 17,
+   "cliff": 23
+  },
+  "water": {
+   "triangles": 27,
+   "z_median": -3
+  },
+  "top_textures_by_area_pct": [
+   "l01-cavetx 36",
+   "l10_sandruff 20",
+   "cc_mnt1 18",
+   "l07_dedgrs 8",
+   "0201tarmak 6",
+   "17_ramp_floor 3",
+   "21_raw_cement 3",
+   "l03_tibgrnd 2"
+  ],
+  "bases": {
+   "gdi_centre": [
+    -41,
+    130,
+    5
+   ],
+   "nod_centre": [
+    -16,
+    -115,
+    9
+   ],
+   "distance": 246,
+   "gdi_spread": 64,
+   "nod_spread": 57,
+   "height_difference": -3.3,
+   "gdi": [
+    {
+     "type": "mp_GDI_Barracks",
+     "x": -75.7077,
+     "y": 125.9815,
+     "z": 2.9976
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": -19.3454,
+     "y": 156.4254,
+     "z": 7.0836
+    },
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": -28.077,
+     "y": 107.9075,
+     "z": 5.8168
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": 12.6004,
+     "y": -98.9528,
+     "z": 4.4509
+    },
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": -44.4961,
+     "y": -104.8792,
+     "z": 13.5893
+    },
+    {
+     "type": "mp_Nod_Refinery",
+     "x": -15.9054,
+     "y": -141.1944,
+     "z": 7.7653
+    }
+   ]
+  }
+ },
+ "C&C_Field": {
+  "meshes": 240,
+  "ground_meshes": 147,
+  "triangles": 4308,
+  "extent": {
+   "x": [
+    -236,
+    158
+   ],
+   "y": [
+    -250,
+    150
+   ],
+   "z": [
+    -30,
+    48
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -15.9,
+   0,
+   23.5
+  ],
+  "slope_area_pct": {
+   "flat": 20,
+   "walk": 13,
+   "steep": 9,
+   "cliff": 58
+  },
+  "water": {
+   "triangles": 84,
+   "z_median": 16.7
+  },
+  "top_textures_by_area_pct": [
+   "mnt_bckdrp1 46",
+   "l03_bushes 16",
+   "l03_mossrock 15",
+   "l03_wetdrt 10",
+   "l11_gravel 8",
+   "l05_creek 1",
+   "l03_tibgrnd 1",
+   "l03_lvrock 1"
+  ],
+  "bases": {
+   "gdi_centre": [
+    52,
+    -46,
+    8
+   ],
+   "nod_centre": [
+    -51,
+    53,
+    2
+   ],
+   "distance": 143,
+   "gdi_spread": 72,
+   "nod_spread": 76,
+   "height_difference": 6.1,
+   "gdi": [
+    {
+     "type": "mp_GDI_Barracks",
+     "x": 90.8417,
+     "y": -30.7269,
+     "z": 2.4038
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": 33.4827,
+     "y": -20.6381,
+     "z": 6.8493
+    },
+    {
+     "type": "mp_GDI_Advanced_Guard_Tower",
+     "x": 26.5317,
+     "y": -62.5371,
+     "z": 18.1804
+    },
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": 58.2908,
+     "y": -71.0894,
+     "z": 4.8401
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Nod_Refinery",
+     "x": -27.949,
+     "y": 31.186,
+     "z": 7.3744
+    },
+    {
+     "type": "mp_Nod_Obelisk",
+     "x": -58.22,
+     "y": 43.012,
+     "z": -11
+    },
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": -86.2574,
+     "y": 40.6116,
+     "z": 9.4547
+    },
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": -33.0833,
+     "y": 95.584,
+     "z": 1.9691
+    }
+   ]
+  }
+ },
+ "C&C_Hourglass": {
+  "meshes": 205,
+  "ground_meshes": 100,
+  "triangles": 2390,
+  "extent": {
+   "x": [
+    -161,
+    156
+   ],
+   "y": [
+    -254,
+    259
+   ],
+   "z": [
+    -4,
+    76
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -3.6,
+   7.1,
+   68.3
+  ],
+  "slope_area_pct": {
+   "flat": 22,
+   "walk": 26,
+   "steep": 29,
+   "cliff": 24
+  },
+  "water": null,
+  "top_textures_by_area_pct": [
+   "cc_mnt1 81",
+   "l03_wetdrt 12",
+   "l03_rock02 3",
+   "hpad_bolt 2",
+   "l03_wtrfall 2",
+   "l02_hauswd02 0",
+   "ref_oven 0"
+  ],
+  "bases": {
+   "gdi_centre": [
+    -2,
+    -159,
+    6
+   ],
+   "nod_centre": [
+    5,
+    166,
+    0
+   ],
+   "distance": 326,
+   "gdi_spread": 83,
+   "nod_spread": 106,
+   "height_difference": 5.9,
+   "gdi": [
+    {
+     "type": "mp_GDI_Barracks",
+     "x": -22.047,
+     "y": -148.4678,
+     "z": -0.852
+    },
+    {
+     "type": "mp_GDI_Power_Plant",
+     "x": -28.7092,
+     "y": -191.1587,
+     "z": 8.2792
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": 24.7336,
+     "y": -190.9883,
+     "z": 4.5111
+    },
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": 16.7038,
+     "y": -152.6354,
+     "z": 3.941
+    },
+    {
+     "type": "mp_GDI_Advanced_Guard_Tower",
+     "x": 0.0257,
+     "y": -113.7011,
+     "z": 14.7047
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Nod_Refinery",
+     "x": -25.3393,
+     "y": 206.4559,
+     "z": 3.2334
+    },
+    {
+     "type": "mp_Nod_Power_Plant",
+     "x": 22.8517,
+     "y": 211.2757,
+     "z": 6.3825
+    },
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": 38.3426,
+     "y": 171.175,
+     "z": -0.5443
+    },
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": -11.9643,
+     "y": 135.5304,
+     "z": 5.9148
+    },
+    {
+     "type": "mp_Nod_Obelisk",
+     "x": -0.3389,
+     "y": 107.6258,
+     "z": -14
+    }
+   ]
+  }
+ },
+ "C&C_Islands": {
+  "meshes": 248,
+  "ground_meshes": 168,
+  "triangles": 5301,
+  "extent": {
+   "x": [
+    -345,
+    275
+   ],
+   "y": [
+    -368,
+    256
+   ],
+   "z": [
+    -53,
+    40
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -41.1,
+   -22.4,
+   0
+  ],
+  "slope_area_pct": {
+   "flat": 13,
+   "walk": 44,
+   "steep": 5,
+   "cliff": 38
+  },
+  "water": {
+   "triangles": 196,
+   "z_median": -1.7
+  },
+  "top_textures_by_area_pct": [
+   "water_texture 27",
+   "snd 25",
+   "water_caustic_gridmike 24",
+   "none 13",
+   "mtn 3",
+   "ref_ramp 2",
+   "l03_lvrock 2",
+   "nod_mnt05 1"
+  ],
+  "bases": {
+   "gdi_centre": [
+    -98,
+    42,
+    4
+   ],
+   "nod_centre": [
+    -96,
+    -159,
+    6
+   ],
+   "distance": 201,
+   "gdi_spread": 67,
+   "nod_spread": 79,
+   "height_difference": -1.3,
+   "gdi": [
+    {
+     "type": "mp_GDI_Barracks",
+     "x": -123.555,
+     "y": 19.878,
+     "z": 2.4479
+    },
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": -78.3158,
+     "y": 27.039,
+     "z": 4.2203
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": -92.6349,
+     "y": 78.8727,
+     "z": 6.8006
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": -88.7844,
+     "y": -121.4257,
+     "z": 10.1837
+    },
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": -102.6468,
+     "y": -157.0166,
+     "z": 0.5367
+    },
+    {
+     "type": "mp_Nod_Refinery",
+     "x": -97.8529,
+     "y": -199.5242,
+     "z": 6.7723
+    }
+   ]
+  }
+ },
+ "C&C_Mesa": {
+  "meshes": 560,
+  "ground_meshes": 455,
+  "triangles": 5719,
+  "extent": {
+   "x": [
+    -162,
+    229
+   ],
+   "y": [
+    -198,
+    175
+   ],
+   "z": [
+    -2,
+    33
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -1.4,
+   6.7,
+   25.8
+  ],
+  "slope_area_pct": {
+   "flat": 61,
+   "walk": 13,
+   "steep": 5,
+   "cliff": 20
+  },
+  "water": null,
+  "top_textures_by_area_pct": [
+   "l02_snow 50",
+   "none 26",
+   "l10_cliff1 12",
+   "l10_botcliff 6",
+   "l11_gravel 2",
+   "l02_hauswd02 1",
+   "l02_road01 1",
+   "l03_tibgrnd 1"
+  ],
+  "bases": {
+   "gdi_centre": [
+    -59,
+    -39,
+    10
+   ],
+   "nod_centre": [
+    61,
+    80,
+    4
+   ],
+   "distance": 170,
+   "gdi_spread": 83,
+   "nod_spread": 89,
+   "height_difference": 5.7,
+   "gdi": [
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": -17.5383,
+     "y": -59.6128,
+     "z": 10.765
+    },
+    {
+     "type": "mp_GDI_Advanced_Guard_Tower",
+     "x": -60.9535,
+     "y": -49.4657,
+     "z": 18.2845
+    },
+    {
+     "type": "mp_GDI_Power_Plant",
+     "x": -84.2874,
+     "y": -59.4112,
+     "z": 11.6968
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": -85.4418,
+     "y": -12.0462,
+     "z": 7.1877
+    },
+    {
+     "type": "mp_GDI_Barracks",
+     "x": -48.9849,
+     "y": -15.639,
+     "z": 2.6744
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Nod_Refinery",
+     "x": 40.261,
+     "y": 130.5709,
+     "z": 7.516
+    },
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": 90.3162,
+     "y": 100.611,
+     "z": 1.6335
+    },
+    {
+     "type": "mp_Nod_Obelisk",
+     "x": 47.9,
+     "y": 69.309,
+     "z": -10
+    },
+    {
+     "type": "mp_Nod_Power_Plant",
+     "x": 81.2839,
+     "y": 51.7391,
+     "z": 11.5474
+    },
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": 45.3388,
+     "y": 48.2729,
+     "z": 11.3479
+    }
+   ]
+  }
+ },
+ "C&C_Volcano": {
+  "meshes": 260,
+  "ground_meshes": 168,
+  "triangles": 3955,
+  "extent": {
+   "x": [
+    -181,
+    275
+   ],
+   "y": [
+    -209,
+    223
+   ],
+   "z": [
+    -40,
+    99
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -15.6,
+   12.2,
+   49.7
+  ],
+  "slope_area_pct": {
+   "flat": 18,
+   "walk": 18,
+   "steep": 44,
+   "cliff": 20
+  },
+  "water": null,
+  "top_textures_by_area_pct": [
+   "cc_mnt1 65",
+   "cc_grass1 17",
+   "l03_wetdrt 7",
+   "gd_top2 5",
+   "cc_lavarck 4",
+   "l03_lav001 2",
+   "gd_metl 1",
+   "hpad_floor1 0"
+  ],
+  "bases": {
+   "gdi_centre": [
+    111,
+    -41,
+    4
+   ],
+   "nod_centre": [
+    -8,
+    72,
+    4
+   ],
+   "distance": 164,
+   "gdi_spread": 64,
+   "nod_spread": 79,
+   "height_difference": -0.1,
+   "gdi": [
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": 90.8074,
+     "y": -60.505,
+     "z": 3.2201
+    },
+    {
+     "type": "mp_GDI_Power_Plant",
+     "x": 138.1623,
+     "y": -19.7132,
+     "z": 8.2434
+    },
+    {
+     "type": "mp_GDI_Barracks",
+     "x": 131.9082,
+     "y": -62.6838,
+     "z": -0.1873
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": 84.9991,
+     "y": -19.6292,
+     "z": 4.9921
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": -23.6959,
+     "y": 57.5173,
+     "z": -0.8587
+    },
+    {
+     "type": "mp_Nod_Refinery",
+     "x": 21.166,
+     "y": 51.3208,
+     "z": 5.5984
+    },
+    {
+     "type": "mp_Nod_Power_Plant",
+     "x": 23.6293,
+     "y": 97.8758,
+     "z": 6.2004
+    },
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": -51.3179,
+     "y": 81.7716,
+     "z": 5.5376
+    }
+   ]
+  }
+ },
+ "C&C_Walls": {
+  "meshes": 220,
+  "ground_meshes": 129,
+  "triangles": 3190,
+  "extent": {
+   "x": [
+    -194,
+    183
+   ],
+   "y": [
+    -333,
+    341
+   ],
+   "z": [
+    -14,
+    48
+   ]
+  },
+  "walkable_height_p5_p50_p95": [
+   -9.8,
+   36.8,
+   42.4
+  ],
+  "slope_area_pct": {
+   "flat": 39,
+   "walk": 28,
+   "steep": 3,
+   "cliff": 30
+  },
+  "water": null,
+  "top_textures_by_area_pct": [
+   "l10_cliff1 51",
+   "l10_botcliff 18",
+   "cc_road3 10",
+   "l10_sandruff 9",
+   "stp_tarmak 8",
+   "l03_tibgrnd 1",
+   "l11_tmb2 1",
+   "l10_sandsmth 1"
+  ],
+  "bases": {
+   "gdi_centre": [
+    -1,
+    -168,
+    4
+   ],
+   "nod_centre": [
+    6,
+    181,
+    4
+   ],
+   "distance": 349,
+   "gdi_spread": 70,
+   "nod_spread": 84,
+   "height_difference": -0.1,
+   "gdi": [
+    {
+     "type": "mp_GDI_Barracks",
+     "x": -21.9214,
+     "y": -148.5145,
+     "z": -1.3893
+    },
+    {
+     "type": "mp_GDI_Power_Plant",
+     "x": -28.2456,
+     "y": -190.6668,
+     "z": 9.6112
+    },
+    {
+     "type": "mp_GDI_Refinery",
+     "x": 24.7829,
+     "y": -190.2539,
+     "z": 4.6222
+    },
+    {
+     "type": "mp_GDI_War_Factory",
+     "x": 22.5069,
+     "y": -142.0974,
+     "z": 3.6365
+    }
+   ],
+   "nod": [
+    {
+     "type": "mp_Nod_Power_Plant",
+     "x": 22.5393,
+     "y": 211.4318,
+     "z": 8.6387
+    },
+    {
+     "type": "mp_Nod_Refinery",
+     "x": -25.693,
+     "y": 206.2977,
+     "z": 3.2984
+    },
+    {
+     "type": "mp_Nod_Airstrip",
+     "x": 37.0771,
+     "y": 169.4322,
+     "z": -0.5442
+    },
+    {
+     "type": "mp_Hand_of_Nod",
+     "x": -11.3851,
+     "y": 135.0792,
+     "z": 5.362
+    }
+   ]
+  }
+ }
+}

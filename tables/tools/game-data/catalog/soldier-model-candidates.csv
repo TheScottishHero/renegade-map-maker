@@ -1,0 +1,218 @@
+definition,id,status,folder,model_path,physdefs_uses,exact_in_physdefs,physdef_instance_id,method,inference
+M04 Ship Captain,81930053,none,,,,,,no folder key in name,INFERRED
+M04 Ship First Mate,81930054,none,,,,,,no folder key in name,INFERRED
+GDI_Engineer_0_B,81930055,candidate,characters\gdi engineer,characters\gdi engineer\c_ag_gdi_en.w3d,2,yes,327690130,folder key match (gdiengineer); base file = most-used physdef in folder,INFERRED
+Nod_FlameThrower_3Boss_alt,81930056,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_3Boss_ALT2,81930057,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_3Boss_ALT3,81930058,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_3Boss_ALT4,81930059,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+CnC_Ignatio_Mobius_ALT2,81930060,candidate,characters\ignatio_mobius,characters\ignatio_mobius\c_ag_gdi_mobi.w3d,4,yes,327690211,folder key match (ignatiomobius); base file = most-used physdef in folder,INFERRED
+CnC_Sydney_PowerSuit_ALT2,81930061,candidate,characters\sydney,characters\sydney\c_ag_gdi_syd.w3d,6,yes,327680212,folder key match (sydney); base file = most-used physdef in folder,INFERRED
+CnC_Nod_FlameThrower_3Boss_ALT2,81930062,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_MiniGunner_3Boss_ALT2,81930063,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+CnC_Nod_RocketSoldier_3Boss_ALT2,81930064,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_0_GotoStar,81930065,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+Nod_FlameThrower_0_GotoStar,81930066,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+CnC_GDI_Grenadier_0_Secret,81930067,candidate,characters\gdi grenadier,characters\gdi grenadier\c_ag_gdi_gr.w3d,2,yes,327690132,folder key match (gdigrenadier); base file = most-used physdef in folder,INFERRED
+CnC_Visceroid,81930068,candidate,characters\visceroid,characters\visceroid\c_visceroid.w3d,2,yes,327690069,folder key match (visceroid); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Flamethrower_0_Secret,81930069,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_RocketSoldier_3Boss_Secret,81930070,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_RocketSoldier_3Boss_Secret2,81930071,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_RocketSoldier_0_Secret,81930072,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+CnC_GDI_RocketSoldier_2SF_Secret,81930073,candidate,characters\gdi rocket trooper sf,characters\gdi rocket trooper sf\c_ag_gdi_gun.w3d,5,yes,327690141,folder key match (gdirockettroopersf); base file = most-used physdef in folder,INFERRED
+CnC_Chicken,81930074,candidate,characters\chicken,characters\chicken\c_chicken.w3d,1,yes,327690073,folder key match (chicken); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_2SF_Logan,81930075,candidate,characters\gdi mini-gunner sf,characters\gdi mini-gunner sf\c_ag_gdi_dead.w3d,2,yes,327690137,folder key match (gdiminigunnersf); base file = most-used physdef in folder,INFERRED
+CnC_Sydney_PowerSuit_Petrova,81930076,candidate,characters\petrova,characters\petrova\c_ag_nod_petr.w3d,4,yes,327690076,folder key match (petrova); base file = most-used physdef in folder,INFERRED
+Commando,81930078,none,,,,,,no folder key in name,INFERRED
+Walk-Thru,81930079,none,,,,,,no folder key in name,INFERRED
+CnC_Nod_FlameThrower_3Boss_Petrova,81930080,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+Soldier_Presets,81930114,none,,,,,,no folder key in name,INFERRED
+Civilian,81930115,none,,,,,,no folder key in name,INFERRED
+GDI,81930116,none,,,,,,no folder key in name,INFERRED
+Mutant,81930117,none,,,,,,no folder key in name,INFERRED
+Nod,81930118,none,,,,,,no folder key in name,INFERRED
+Mutant_0_Mutant,81930119,none,,,,,,no folder key in name,INFERRED
+Mutant_1Off_Acolyte,81930120,none,,,,,,no folder key in name,INFERRED
+Mutant_3Boss_Raveshaw,81930122,candidate,characters\raveshaw,characters\raveshaw\c_ag_nod_rav.w3d,4,yes,327690151,folder key match (raveshaw); base file = most-used physdef in folder,INFERRED
+Mutant_2SF_Templar,81930123,none,,,,,,no folder key in name,INFERRED
+GDI_Engineer_0,81930124,candidate,characters\gdi engineer,characters\gdi engineer\c_ag_gdi_en.w3d,2,yes,327690130,folder key match (gdiengineer); base file = most-used physdef in folder,INFERRED
+GDI_Engineer_2SF,81930125,candidate,characters\gdi engineer sf,characters\gdi engineer sf\c_ag_gdi_hotw.w3d,3,yes,327690131,folder key match (gdiengineersf); base file = most-used physdef in folder,INFERRED
+GDI_Grenadier_0,81930126,candidate,characters\gdi grenadier,characters\gdi grenadier\c_ag_gdi_gr.w3d,2,yes,327690132,folder key match (gdigrenadier); base file = most-used physdef in folder,INFERRED
+GDI_Grenadier_2SF,81930127,candidate,characters\gdi grenadier sf,characters\gdi grenadier sf\c_ag_gdi_ptch.w3d,2,yes,327690133,folder key match (gdigrenadiersf); base file = most-used physdef in folder,INFERRED
+GDI_MiniGunner_0,81930128,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+GDI_MiniGunner_3Boss,81930129,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+GDI_MiniGunner_1Off,81930130,candidate,characters\gdi mini-gunner officer,characters\gdi mini-gunner officer\c_ag_gdi_mgo.w3d,4,yes,327690136,folder key match (gdiminigunnerofficer); base file = most-used physdef in folder,INFERRED
+GDI_MiniGunner_2SF,81930131,candidate,characters\gdi mini-gunner sf,characters\gdi mini-gunner sf\c_ag_gdi_dead.w3d,2,yes,327690137,folder key match (gdiminigunnersf); base file = most-used physdef in folder,INFERRED
+GDI_RocketSoldier_0,81930132,candidate,characters\gdi rocket trooper,characters\gdi rocket trooper\c_ag_gdi_rk.w3d,2,yes,327690138,folder key match (gdirockettrooper); base file = most-used physdef in folder,INFERRED
+GDI_RocketSoldier_3Boss,81930133,candidate,characters\gdi rocket trooper,characters\gdi rocket trooper\c_ag_gdi_rk.w3d,2,yes,327690138,folder key match (gdirockettrooper); base file = most-used physdef in folder,INFERRED
+GDI_RocketSoldier_1Off,81930134,candidate,characters\gdi rocket trooper officer,characters\gdi rocket trooper officer\c_ag_gdi_rko.w3d,3,yes,327690140,folder key match (gdirockettrooperofficer); base file = most-used physdef in folder,INFERRED
+GDI_RocketSoldier_2SF,81930135,candidate,characters\gdi rocket trooper sf,characters\gdi rocket trooper sf\c_ag_gdi_gun.w3d,5,yes,327690141,folder key match (gdirockettroopersf); base file = most-used physdef in folder,INFERRED
+Nod_FlameThrower_1Off,81930136,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+Nod_Engineer_0,81930137,candidate,characters\nod engineer,characters\nod engineer\c_ag_nod_en.w3d,2,yes,327690143,folder key match (nodengineer); base file = most-used physdef in folder,INFERRED
+Nod_FlameThrower_0,81930138,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_0,81930140,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_3Boss,81930141,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_1Off,81930142,candidate,characters\nod mini-gunner officer,characters\nod mini-gunner officer\c_ag_nod_mgo.w3d,4,yes,327690148,folder key match (nodminigunnerofficer); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_2SF,81930143,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_0,81930144,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_3Boss,81930145,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_1Off,81930146,candidate,characters\nod rocket trooper officer,characters\nod rocket trooper officer\c_ag_nod_rko.w3d,5,yes,327690152,folder key match (nodrockettrooperofficer); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_2SF,81930147,candidate,characters\nod rocket trooper sf,characters\nod rocket trooper sf\c_ag_nod_rsold.w3d,7,yes,327690153,folder key match (nodrockettroopersf); base file = most-used physdef in folder,INFERRED
+Nod_FlameThrower_2SF,81930148,candidate,characters\nod flame trooper sf,characters\nod flame trooper sf\c_ag_nod_stlth.w3d,3,yes,327690154,folder key match (nodflametroopersf); base file = most-used physdef in folder,INFERRED
+Civ_Resist_Male_v1a,81930150,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Male_v2a,81930151,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Female_v0a,81930152,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Female_v0b,81930153,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Male_v1b,81930154,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Male_v2b,81930155,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Female_v0c,81930156,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Male_v1c,81930157,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Male_v2c,81930158,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Female_v0d,81930159,none,,,,,,no folder key in name,INFERRED
+Civilian_Resistance,81930160,none,,,,,,no folder key in name,INFERRED
+GDI_Prisoners,81930161,candidate,characters\gdi prisoner,characters\gdi prisoner\c_ag_gdi_pr.w3d,2,yes,327690170,folder key match (gdiprisoner); base file = most-used physdef in folder,INFERRED
+GDI_Prisoner_v0a,81930162,candidate,characters\gdi prisoner,characters\gdi prisoner\c_ag_gdi_pr.w3d,2,yes,327690170,folder key match (gdiprisoner); base file = most-used physdef in folder,INFERRED
+GDI_Prisoner_v1a,81930163,candidate,characters\gdi prisoner,characters\gdi prisoner\c_ag_gdi_pr.w3d,2,yes,327690170,folder key match (gdiprisoner); base file = most-used physdef in folder,INFERRED
+GDI_Prisoner_v2a,81930164,candidate,characters\gdi prisoner,characters\gdi prisoner\c_ag_gdi_pr.w3d,2,yes,327690170,folder key match (gdiprisoner); base file = most-used physdef in folder,INFERRED
+GDI_Prisoner_v0b,81930165,candidate,characters\gdi prisoner,characters\gdi prisoner\c_ag_gdi_pr.w3d,2,yes,327690170,folder key match (gdiprisoner); base file = most-used physdef in folder,INFERRED
+GDI_Prisoner_v1b,81930166,candidate,characters\gdi prisoner,characters\gdi prisoner\c_ag_gdi_pr.w3d,2,yes,327690170,folder key match (gdiprisoner); base file = most-used physdef in folder,INFERRED
+GDI_Prisoner_v2b,81930167,candidate,characters\gdi prisoner,characters\gdi prisoner\c_ag_gdi_pr.w3d,2,yes,327690170,folder key match (gdiprisoner); base file = most-used physdef in folder,INFERRED
+Nod_FlameThrower_3Boss,81930168,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+Nod_Technician_0,81930169,candidate,characters\nod technician,characters\nod technician\c_ag_nod_tc.w3d,2,yes,327690178,folder key match (nodtechnician); base file = most-used physdef in folder,INFERRED
+GDI_Sydney,81930170,candidate,characters\sydney,characters\sydney\c_ag_gdi_syd.w3d,6,yes,327680212,folder key match (sydney); base file = most-used physdef in folder,INFERRED
+Servants,81930171,none,,,,,,no folder key in name,INFERRED
+Cook,81930172,none,,,,,,no folder key in name,INFERRED
+Farmer,81930173,none,,,,,,no folder key in name,INFERRED
+Clergy,81930174,none,,,,,,no folder key in name,INFERRED
+Priest,81930175,none,,,,,,no folder key in name,INFERRED
+Nun,81930176,none,,,,,,no folder key in name,INFERRED
+Nod_Minigunner_2SF_Stationary,81930177,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_0_Stationary,81930178,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+Civ_Resist_Male_v1d,81930179,none,,,,,,no folder key in name,INFERRED
+GDI_Minigunner_0_Agg,81930180,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+GDI_Minigunner_0_Def,81930181,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_0_Agg,81930182,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_0_Def,81930183,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_0_Ua,81930187,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+Generic_Civilians,81930188,none,,,,,,no folder key in name,INFERRED
+Civ_Female_v0a,81930189,none,,,,,,no folder key in name,INFERRED
+Civ_Male_v1a,81930190,none,,,,,,no folder key in name,INFERRED
+Civ_Male_v2a,81930191,none,,,,,,no folder key in name,INFERRED
+GDI_Brigadier_Locke,81930192,candidate,characters\brigadier_locke,characters\brigadier_locke\c_ag_gdi_locke.w3d,2,yes,327690077,folder key match (brigadierlocke); base file = most-used physdef in folder,INFERRED
+Nod_Kane_HologramHead,81930193,candidate,characters\kane,characters\kane\c_ag_nod_kane.w3d,2,yes,327690071,folder key match (kane); base file = most-used physdef in folder,INFERRED
+Mutant_1_Renegade,81930195,none,,,,,,no folder key in name,INFERRED
+Civ_Resist_Babushka,81930196,none,,,,,,no folder key in name,INFERRED
+GDI_Ignatio_Mobius,81930198,candidate,characters\ignatio_mobius,characters\ignatio_mobius\c_ag_gdi_mobi.w3d,4,yes,327690211,folder key match (ignatiomobius); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_1Off_LaserChaingun,81930199,candidate,characters\nod mini-gunner officer,characters\nod mini-gunner officer\c_ag_nod_mgo.w3d,4,yes,327690148,folder key match (nodminigunnerofficer); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_1Off_Shotgun,81930200,candidate,characters\nod mini-gunner officer,characters\nod mini-gunner officer\c_ag_nod_mgo.w3d,4,yes,327690148,folder key match (nodminigunnerofficer); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_2SF_Ramjet,81930201,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+M09_Spawning_Mutant,81930202,none,,,,,,no folder key in name,INFERRED
+Nod_Scientist,81930204,none,,,,,,no folder key in name,INFERRED
+Nod_Minigunner_2SF_Shotgun,81930205,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_2SF_AutoRifle,81930206,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_2SF_Chaingun,81930207,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_2SF_AutoRifle,81930208,candidate,characters\nod rocket trooper sf,characters\nod rocket trooper sf\c_ag_nod_rsold.w3d,7,yes,327690153,folder key match (nodrockettroopersf); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_2SF_Chaingun,81930209,candidate,characters\nod rocket trooper sf,characters\nod rocket trooper sf\c_ag_nod_rsold.w3d,7,yes,327690153,folder key match (nodrockettroopersf); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_2SF_VoltAutoRifle,81930210,candidate,characters\nod rocket trooper sf,characters\nod rocket trooper sf\c_ag_nod_rsold.w3d,7,yes,327690153,folder key match (nodrockettroopersf); base file = most-used physdef in folder,INFERRED
+Civilian_Petrova,81930211,candidate,characters\petrova,characters\petrova\c_ag_nod_petr.w3d,4,yes,327690076,folder key match (petrova); base file = most-used physdef in folder,INFERRED
+GDI_MiniGunner_LaserRifle,81930212,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_2SF_Noslide,81930213,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_0_Noslide,81930214,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+GDI_MP,81930215,candidate,characters\gdi mp,characters\gdi mp\c_ag_gdi_mp.w3d,1,yes,327690228,folder key match (gdimp); base file = most-used physdef in folder,INFERRED
+civ_lab_tech_01,81930216,none,,,,,,no folder key in name,INFERRED
+Lab_Technicians,81930217,none,,,,,,no folder key in name,INFERRED
+civ_lab_tech_02,81930218,none,,,,,,no folder key in name,INFERRED
+civ_lab_tech_03,81930219,none,,,,,,no folder key in name,INFERRED
+Mutant_3Boss_Petrova,81930220,candidate,characters\petrova,characters\petrova\c_ag_nod_petr.w3d,4,yes,327690076,folder key match (petrova); base file = most-used physdef in folder,INFERRED
+Nod_Servant_01_Male,81930221,none,,,,,,no folder key in name,INFERRED
+Nod_Servant_02_Male,81930222,none,,,,,,no folder key in name,INFERRED
+Nod_Servant_03_Female,81930223,none,,,,,,no folder key in name,INFERRED
+Mutant_0_GDI,81930225,none,,,,,,no folder key in name,INFERRED
+Visceroid,81930226,candidate,characters\visceroid,characters\visceroid\c_visceroid.w3d,2,yes,327690069,folder key match (visceroid); base file = most-used physdef in folder,INFERRED
+M09_RescueGunner,81930227,none,,,,,,no folder key in name,INFERRED
+M08_Nod_Warden,81930228,none,,,,,,no folder key in name,INFERRED
+GDI_Sydney_0Tutorial,81930231,candidate,characters\sydney,characters\sydney\c_ag_gdi_syd.w3d,6,yes,327680212,folder key match (sydney); base file = most-used physdef in folder,INFERRED
+Civ_Male_v3a,81930232,none,,,,,,no folder key in name,INFERRED
+Civ_Male_v4a,81930233,none,,,,,,no folder key in name,INFERRED
+Civ_Male_v5a,81930234,none,,,,,,no folder key in name,INFERRED
+Civ_Male_v6a,81930235,none,,,,,,no folder key in name,INFERRED
+CnC_GDI_Engineer_0,81930238,candidate,characters\gdi engineer,characters\gdi engineer\c_ag_gdi_en.w3d,2,yes,327690130,folder key match (gdiengineer); base file = most-used physdef in folder,INFERRED
+CnC_GDI_Engineer_2SF,81930239,candidate,characters\gdi engineer sf,characters\gdi engineer sf\c_ag_gdi_hotw.w3d,3,yes,327690131,folder key match (gdiengineersf); base file = most-used physdef in folder,INFERRED
+CnC_GDI_Grenadier_0,81930240,candidate,characters\gdi grenadier,characters\gdi grenadier\c_ag_gdi_gr.w3d,2,yes,327690132,folder key match (gdigrenadier); base file = most-used physdef in folder,INFERRED
+CnC_Sydney,81930241,candidate,characters\sydney,characters\sydney\c_ag_gdi_syd.w3d,6,yes,327680212,folder key match (sydney); base file = most-used physdef in folder,INFERRED
+CnC_Ignatio_Mobius,81930242,candidate,characters\ignatio_mobius,characters\ignatio_mobius\c_ag_gdi_mobi.w3d,4,yes,327690211,folder key match (ignatiomobius); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_0,81930243,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_1Off,81930244,candidate,characters\gdi mini-gunner officer,characters\gdi mini-gunner officer\c_ag_gdi_mgo.w3d,4,yes,327690136,folder key match (gdiminigunnerofficer); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_2SF,81930245,candidate,characters\gdi mini-gunner sf,characters\gdi mini-gunner sf\c_ag_gdi_dead.w3d,2,yes,327690137,folder key match (gdiminigunnersf); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_3Boss,81930246,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+CnC_GDI_RocketSoldier_0,81930247,candidate,characters\gdi rocket trooper,characters\gdi rocket trooper\c_ag_gdi_rk.w3d,2,yes,327690138,folder key match (gdirockettrooper); base file = most-used physdef in folder,INFERRED
+CnC_GDI_RocketSoldier_1Off,81930248,candidate,characters\gdi rocket trooper officer,characters\gdi rocket trooper officer\c_ag_gdi_rko.w3d,3,yes,327690140,folder key match (gdirockettrooperofficer); base file = most-used physdef in folder,INFERRED
+CnC_GDI_RocketSoldier_2SF,81930249,candidate,characters\gdi rocket trooper sf,characters\gdi rocket trooper sf\c_ag_gdi_gun.w3d,5,yes,327690141,folder key match (gdirockettroopersf); base file = most-used physdef in folder,INFERRED
+CnC_Sydney_PowerSuit,81930250,candidate,characters\sydney,characters\sydney\c_ag_gdi_syd.w3d,6,yes,327680212,folder key match (sydney); base file = most-used physdef in folder,INFERRED
+CnC_GDI_Mutant_0_Mutant,81930251,candidate,characters\gdi mutant,characters\gdi mutant\c_ag_gdi_mutant.w3d,2,yes,327690238,folder key match (gdimutant); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Mutant_0_Mutant,81930252,candidate,characters\nod mutant,characters\nod mutant\c_ag_nod_mutant.w3d,5,yes,327680256,folder key match (nodmutant); base file = most-used physdef in folder,INFERRED
+CnC_GDI_Mutant_1Off_Acolyte,81930253,candidate,characters\gdi mutant,characters\gdi mutant\c_ag_gdi_mutant.w3d,2,yes,327690238,folder key match (gdimutant); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Mutant_1Off_Acolyte,81930254,candidate,characters\nod mutant officer,characters\nod mutant officer\c_ag_nod_msld.w3d,3,yes,327690126,folder key match (nodmutantofficer); base file = most-used physdef in folder,INFERRED
+CnC_GDI_Mutant_2SF_Templar,81930255,candidate,characters\gdi mutant,characters\gdi mutant\c_ag_gdi_mutant.w3d,2,yes,327690238,folder key match (gdimutant); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Mutant_2SF_Templar,81930256,candidate,characters\nod mutant sf,characters\nod mutant sf\c_ag_nod_ssold.w3d,4,yes,327680197,folder key match (nodmutantsf); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Minigunner_0,81930257,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Minigunner_1Off,81930258,candidate,characters\nod mini-gunner officer,characters\nod mini-gunner officer\c_ag_nod_mgo.w3d,4,yes,327690148,folder key match (nodminigunnerofficer); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Minigunner_2SF,81930259,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Minigunner_3Boss,81930260,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+CnC_Nod_RocketSoldier_0,81930261,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_RocketSoldier_1Off,81930262,candidate,characters\nod rocket trooper officer,characters\nod rocket trooper officer\c_ag_nod_rko.w3d,5,yes,327690152,folder key match (nodrockettrooperofficer); base file = most-used physdef in folder,INFERRED
+CnC_Nod_RocketSoldier_2SF,81930263,candidate,characters\nod rocket trooper sf,characters\nod rocket trooper sf\c_ag_nod_rsold.w3d,7,yes,327690153,folder key match (nodrockettroopersf); base file = most-used physdef in folder,INFERRED
+CnC_Nod_RocketSoldier_3Boss,81930264,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_FlameThrower_0,81930265,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_FlameThrower_1Off,81930266,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_FlameThrower_2SF,81930267,candidate,characters\nod flame trooper sf,characters\nod flame trooper sf\c_ag_nod_stlth.w3d,3,yes,327690154,folder key match (nodflametroopersf); base file = most-used physdef in folder,INFERRED
+CnC_Nod_FlameThrower_3Boss,81930268,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Engineer_0,81930269,candidate,characters\nod engineer,characters\nod engineer\c_ag_nod_en.w3d,2,yes,327690143,folder key match (nodengineer); base file = most-used physdef in folder,INFERRED
+CnC_Nod_Technician_0,81930270,candidate,characters\nod technician,characters\nod technician\c_ag_nod_tc.w3d,2,yes,327690178,folder key match (nodtechnician); base file = most-used physdef in folder,INFERRED
+CnC_GDI_Grenadier_2SF,81930271,candidate,characters\gdi grenadier sf,characters\gdi grenadier sf\c_ag_gdi_ptch.w3d,2,yes,327690133,folder key match (gdigrenadiersf); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_1Off_Stationary,81930272,candidate,characters\nod rocket trooper officer,characters\nod rocket trooper officer\c_ag_nod_rko.w3d,5,yes,327690152,folder key match (nodrockettrooperofficer); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_1Off_Noslide,81930273,candidate,characters\nod rocket trooper officer,characters\nod rocket trooper officer\c_ag_nod_rko.w3d,5,yes,327690152,folder key match (nodrockettrooperofficer); base file = most-used physdef in folder,INFERRED
+GDI_Female_Lieutenant,81930274,candidate,characters\gdi female lieutenant,characters\gdi female lieutenant\c_ag_gdi_lt.w3d,2,yes,327690068,folder key match (gdifemalelieutenant); base file = most-used physdef in folder,INFERRED
+GDI_Logan_Sheppard,81930276,candidate,characters\gdi logan sheppard,characters\gdi logan sheppard\c_ag_logan.w3d,3,yes,327690074,folder key match (gdilogansheppard); base file = most-used physdef in folder,INFERRED
+Nod_Kane_HologramHead_small,81930277,candidate,characters\kane,characters\kane\c_ag_nod_kane.w3d,2,yes,327690071,folder key match (kane); base file = most-used physdef in folder,INFERRED
+GDI_Sydney_Powersuit,81930279,candidate,characters\sydney,characters\sydney\c_ag_gdi_syd.w3d,6,yes,327680212,folder key match (sydney); base file = most-used physdef in folder,INFERRED
+GDI_Logan_Sheppard_Tutorial,81930280,candidate,characters\gdi logan sheppard,characters\gdi logan sheppard\c_ag_logan.w3d,3,yes,327690074,folder key match (gdilogansheppard); base file = most-used physdef in folder,INFERRED
+M09_Shuman,81930282,none,,,,,,no folder key in name,INFERRED
+GDI_Engineer_2SF_Tutorial,81930283,candidate,characters\gdi engineer sf,characters\gdi engineer sf\c_ag_gdi_hotw.w3d,3,yes,327690131,folder key match (gdiengineersf); base file = most-used physdef in folder,INFERRED
+GDI_RocketSoldier_2SF_Tutorial,81930284,candidate,characters\gdi rocket trooper sf,characters\gdi rocket trooper sf\c_ag_gdi_gun.w3d,5,yes,327690141,folder key match (gdirockettroopersf); base file = most-used physdef in folder,INFERRED
+Civilian_Petrova_Tutorial,81930285,candidate,characters\petrova,characters\petrova\c_ag_nod_petr.w3d,4,yes,327690076,folder key match (petrova); base file = most-used physdef in folder,INFERRED
+GDI_Ignatio_Mobius_Tutorial,81930286,candidate,characters\ignatio_mobius,characters\ignatio_mobius\c_ag_gdi_mobi.w3d,4,yes,327690211,folder key match (ignatiomobius); base file = most-used physdef in folder,INFERRED
+GDI_MiniGunner_3Boss_Midtro,81930287,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+Nod_Minigunner_3Boss_Midtro,81930288,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_3Boss_Midtro,81930289,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+GDI_MiniGunner_IonCannon_JDG,81930290,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+GDI_Sydney_DLS,81930291,candidate,characters\sydney,characters\sydney\c_ag_gdi_syd.w3d,6,yes,327680212,folder key match (sydney); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_2SF_GrenadeLauncher,81930292,candidate,characters\nod rocket trooper sf,characters\nod rocket trooper sf\c_ag_nod_rsold.w3d,7,yes,327690153,folder key match (nodrockettroopersf); base file = most-used physdef in folder,INFERRED
+Nod_RocketSoldier_2SF_LaserRifle,81930293,candidate,characters\nod rocket trooper sf,characters\nod rocket trooper sf\c_ag_nod_rsold.w3d,7,yes,327690153,folder key match (nodrockettroopersf); base file = most-used physdef in folder,INFERRED
+Nod_MiniGunner_2SF_LaserRifle,81930294,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+Commando_Stealth,81930295,none,,,,,,no folder key in name,INFERRED
+Commando_Desert,81930296,none,,,,,,no folder key in name,INFERRED
+Commando_Winter,81930297,none,,,,,,no folder key in name,INFERRED
+Commando_Desert_Midtro,81930298,none,,,,,,no folder key in name,INFERRED
+Commando_Stealth_Midtro,81930299,none,,,,,,no folder key in name,INFERRED
+Commando_Winter_Midtro,81930300,none,,,,,,no folder key in name,INFERRED
+Nod_Minigunner_3Boss_alt,81930301,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+Raveshaw Boss Fodder,81930302,candidate,characters\raveshaw,characters\raveshaw\c_ag_nod_rav.w3d,4,yes,327690151,folder key match (raveshaw); base file = most-used physdef in folder,INFERRED
+Civ_Female_v1a,81930303,none,,,,,,no folder key in name,INFERRED
+M01_Capt_Duncan,81930304,none,,,,,,no folder key in name,INFERRED
+CnC_Ignatio_Mobius_Skirmish,81930305,candidate,characters\ignatio_mobius,characters\ignatio_mobius\c_ag_gdi_mobi.w3d,4,yes,327690211,folder key match (ignatiomobius); base file = most-used physdef in folder,INFERRED
+CnC_Sydney_Skirmish,81930306,candidate,characters\sydney,characters\sydney\c_ag_gdi_syd.w3d,6,yes,327680212,folder key match (sydney); base file = most-used physdef in folder,INFERRED
+CnC_GDI_RocketSoldier_2SF_Skirmish,81930307,candidate,characters\gdi rocket trooper sf,characters\gdi rocket trooper sf\c_ag_gdi_gun.w3d,5,yes,327690141,folder key match (gdirockettroopersf); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_3Boss_Skirmish,81930308,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+CnC_GDI_MiniGunner_0_Skirmish,81930309,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+CnC_Nod_MiniGunner_3Boss_Skirmish,81930310,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+CnC_Nod_FlameThrower_3Boss_Skirmish,81930311,candidate,characters\nod flame trooper,characters\nod flame trooper\c_ag_nod_fl.w3d,3,yes,327690067,folder key match (nodflametrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_RocketSoldier_3Boss_Skirmish,81930312,candidate,characters\nod rocket trooper,characters\nod rocket trooper\c_ag_nod_rk.w3d,4,yes,327690150,folder key match (nodrockettrooper); base file = most-used physdef in folder,INFERRED
+CnC_Nod_MiniGunner_0_Skirmish,81930313,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+CnC_Nod_MiniGunner_2SF_Skirmish,81930314,candidate,characters\nod mini-gunner sf,characters\nod mini-gunner sf\c_ag_nod_sniper.w3d,10,yes,327690149,folder key match (nodminigunnersf); base file = most-used physdef in folder,INFERRED
+MX0_GDI_MiniGunner_1Off,81930315,candidate,characters\gdi mini-gunner officer,characters\gdi mini-gunner officer\c_ag_gdi_mgo.w3d,4,yes,327690136,folder key match (gdiminigunnerofficer); base file = most-used physdef in folder,INFERRED
+MX0_GDI_MiniGunner_0,81930316,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+MX0_GDI_RocketSoldier_1Off,81930317,candidate,characters\gdi rocket trooper officer,characters\gdi rocket trooper officer\c_ag_gdi_rko.w3d,3,yes,327690140,folder key match (gdirockettrooperofficer); base file = most-used physdef in folder,INFERRED
+MX0_Nod_Minigunner_0,81930318,candidate,characters\nod mini-gunner,characters\nod mini-gunner\c_ag_nod_mg.w3d,10,yes,327690066,folder key match (nodminigunner); base file = most-used physdef in folder,INFERRED
+MX0_GDI_MiniGunner_0_B,81930319,candidate,characters\gdi mini-gunner,characters\gdi mini-gunner\c_ag_gdi_mg.w3d,9,yes,327690122,folder key match (gdiminigunner); base file = most-used physdef in folder,INFERRED
+Nod_Kane,81930320,candidate,characters\kane,characters\kane\c_ag_nod_kane.w3d,2,yes,327690071,folder key match (kane); base file = most-used physdef in folder,INFERRED

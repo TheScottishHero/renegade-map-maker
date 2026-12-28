@@ -1,0 +1,505 @@
+{
+ "GDI_Power_Plant": {
+  "maps": 6,
+  "items": [
+   {
+    "name": "LAMP_#",
+    "in_maps": 2,
+    "sizes": [
+     "2x3x11",
+     "3x2x11"
+    ]
+   },
+   {
+    "name": "GRND#",
+    "in_maps": 1,
+    "sizes": [
+     "42x45x0"
+    ]
+   }
+  ]
+ },
+ "GDI_Refinery": {
+  "maps": 10,
+  "items": [
+   {
+    "name": "LAMP_#",
+    "in_maps": 3,
+    "sizes": [
+     "3x2x11",
+     "3x1x11",
+     "3x1x11"
+    ]
+   },
+   {
+    "name": "HIDE_MGREF_BLK",
+    "in_maps": 3,
+    "sizes": [
+     "12x35x3",
+     "35x12x3",
+     "12x35x3"
+    ]
+   },
+   {
+    "name": "TERRAIN_2PASS#",
+    "in_maps": 1,
+    "sizes": [
+     "26x41x0"
+    ]
+   },
+   {
+    "name": "GDIBANK#",
+    "in_maps": 1,
+    "sizes": [
+     "2x3x1"
+    ]
+   },
+   {
+    "name": "FOOTBLCK_SNG_#",
+    "in_maps": 1,
+    "sizes": [
+     "2x3x2"
+    ]
+   },
+   {
+    "name": "VECOL#",
+    "in_maps": 1,
+    "sizes": [
+     "5x3x9"
+    ]
+   },
+   {
+    "name": "TERTBX",
+    "in_maps": 1,
+    "sizes": [
+     "41x55x0"
+    ]
+   },
+   {
+    "name": "GRND#",
+    "in_maps": 1,
+    "sizes": [
+     "38x40x0"
+    ]
+   },
+   {
+    "name": "V_GRND#",
+    "in_maps": 1,
+    "sizes": [
+     "30x24x0"
+    ]
+   }
+  ]
+ },
+ "GDI_Barracks": {
+  "maps": 10,
+  "items": [
+   {
+    "name": "LAMP_#",
+    "in_maps": 3,
+    "sizes": [
+     "3x1x11",
+     "1x3x11",
+     "3x1x11"
+    ]
+   },
+   {
+    "name": "B_WIRE+",
+    "in_maps": 3,
+    "sizes": [
+     "21x8x2",
+     "21x8x2",
+     "8x21x2"
+    ]
+   },
+   {
+    "name": "GDIBANK#",
+    "in_maps": 1,
+    "sizes": [
+     "1x5x1"
+    ]
+   },
+   {
+    "name": "BOX#",
+    "in_maps": 1,
+    "sizes": [
+     "21x5x6"
+    ]
+   },
+   {
+    "name": "OBJECT#",
+    "in_maps": 1,
+    "sizes": [
+     "21x1x6"
+    ]
+   },
+   {
+    "name": "TERRAIN_2PASS#",
+    "in_maps": 1,
+    "sizes": [
+     "57x65x0"
+    ]
+   },
+   {
+    "name": "_BARBCOLL",
+    "in_maps": 1,
+    "sizes": [
+     "21x7x2"
+    ]
+   },
+   {
+    "name": "HEDGHOG#",
+    "in_maps": 1,
+    "sizes": [
+     "3x3x3"
+    ]
+   },
+   {
+    "name": "MED_ROCK#",
+    "in_maps": 1,
+    "sizes": [
+     "4x4x3"
+    ]
+   },
+   {
+    "name": "COL_BARB",
+    "in_maps": 1,
+    "sizes": [
+     "21x7x2"
+    ]
+   },
+   {
+    "name": "BARBCOLL",
+    "in_maps": 1,
+    "sizes": [
+     "7x21x2"
+    ]
+   },
+   {
+    "name": "KJDAS",
+    "in_maps": 1,
+    "sizes": [
+     "56x55x0"
+    ]
+   },
+   {
+    "name": "GRND#",
+    "in_maps": 1,
+    "sizes": [
+     "57x56x0"
+    ]
+   },
+   {
+    "name": "V_GRND#",
+    "in_maps": 1,
+    "sizes": [
+     "57x40x4"
+    ]
+   }
+  ]
+ },
+ "GDI_War_Factory": {
+  "maps": 10,
+  "items": [
+   {
+    "name": "MGWEP^PAD_AREA",
+    "in_maps": 8,
+    "sizes": [
+     "16x16x0",
+     "16x16x0",
+     "16x16x0"
+    ]
+   },
+   {
+    "name": "MGWEP^PAD",
+    "in_maps": 2,
+    "sizes": [
+     "16x16x0",
+     "16x16x0"
+    ]
+   },
+   {
+    "name": "V_GRND#",
+    "in_maps": 1,
+    "sizes": [
+     "32x41x1"
+    ]
+   }
+  ]
+ },
+ "GDI_Advanced_Guard_Tower": {
+  "maps": 5,
+  "items": [
+   {
+    "name": "MNAGD#LOGO",
+    "in_maps": 5,
+    "sizes": [
+     "2x7x2",
+     "2x7x2",
+     "2x7x2"
+    ]
+   },
+   {
+    "name": "LAMP_#",
+    "in_maps": 3,
+    "sizes": [
+     "3x1x11",
+     "3x1x11",
+     "1x3x11"
+    ]
+   }
+  ]
+ },
+ "Nod_Power_Plant": {
+  "maps": 6,
+  "items": [
+   {
+    "name": "LAMP_#",
+    "in_maps": 2,
+    "sizes": [
+     "3x2x11",
+     "2x3x11"
+    ]
+   },
+   {
+    "name": "FLOOR_#",
+    "in_maps": 1,
+    "sizes": [
+     "43x51x0"
+    ]
+   },
+   {
+    "name": "TER_BLND#",
+    "in_maps": 1,
+    "sizes": [
+     "33x43x13"
+    ]
+   },
+   {
+    "name": "TER_#",
+    "in_maps": 1,
+    "sizes": [
+     "33x42x14"
+    ]
+   }
+  ]
+ },
+ "Nod_Refinery": {
+  "maps": 10,
+  "items": [
+   {
+    "name": "LAMP_#",
+    "in_maps": 2,
+    "sizes": [
+     "3x1x11",
+     "1x3x11"
+    ]
+   },
+   {
+    "name": "HIDE_MNREF_BLK",
+    "in_maps": 2,
+    "sizes": [
+     "35x12x3",
+     "35x12x3"
+    ]
+   },
+   {
+    "name": "HIDE_MGREF_BLK#",
+    "in_maps": 1,
+    "sizes": [
+     "12x35x3"
+    ]
+   },
+   {
+    "name": "TERRAIN_2PASS#",
+    "in_maps": 1,
+    "sizes": [
+     "27x41x0"
+    ]
+   },
+   {
+    "name": "NODBANK#",
+    "in_maps": 1,
+    "sizes": [
+     "2x3x1"
+    ]
+   },
+   {
+    "name": "GROUND#",
+    "in_maps": 1,
+    "sizes": [
+     "57x50x1"
+    ]
+   },
+   {
+    "name": "LRG_ROCK#",
+    "in_maps": 1,
+    "sizes": [
+     "5x5x3"
+    ]
+   },
+   {
+    "name": "YYTREE",
+    "in_maps": 1,
+    "sizes": [
+     "53x37x1"
+    ]
+   },
+   {
+    "name": "GRND#",
+    "in_maps": 1,
+    "sizes": [
+     "18x33x0"
+    ]
+   }
+  ]
+ },
+ "Hand_of_Nod": {
+  "maps": 10,
+  "items": [
+   {
+    "name": "LAMP_#",
+    "in_maps": 3,
+    "sizes": [
+     "2x3x11",
+     "1x3x11",
+     "3x1x11"
+    ]
+   },
+   {
+    "name": "TERRAIN_2PASS#",
+    "in_maps": 2,
+    "sizes": [
+     "50x20x0",
+     "58x60x16"
+    ]
+   }
+  ]
+ },
+ "Nod_Airstrip": {
+  "maps": 10,
+  "items": [
+   {
+    "name": "MNHND^W#",
+    "in_maps": 29,
+    "sizes": [
+     "1x3x3",
+     "2x1x3",
+     "4x1x3"
+    ]
+   },
+   {
+    "name": "MNHND^#",
+    "in_maps": 20,
+    "sizes": [
+     "9x18x9",
+     "25x18x2",
+     "33x16x16"
+    ]
+   },
+   {
+    "name": "LAMP_#",
+    "in_maps": 4,
+    "sizes": [
+     "3x2x11",
+     "3x1x11",
+     "1x3x11"
+    ]
+   },
+   {
+    "name": "OBJECT#",
+    "in_maps": 4,
+    "sizes": [
+     "9x11x1",
+     "12x12x0",
+     "12x12x1"
+    ]
+   },
+   {
+    "name": "MNOBL^#",
+    "in_maps": 3,
+    "sizes": [
+     "2x2x8",
+     "12x10x12",
+     "2x0x2"
+    ]
+   },
+   {
+    "name": "FLOOR_#",
+    "in_maps": 2,
+    "sizes": [
+     "69x17x1",
+     "56x29x1"
+    ]
+   },
+   {
+    "name": "NODTUNLIG#",
+    "in_maps": 2,
+    "sizes": [
+     "1x5x0",
+     "5x1x0"
+    ]
+   },
+   {
+    "name": "NODTUNHOLL#",
+    "in_maps": 2,
+    "sizes": [
+     "12x7x0",
+     "22x10x1"
+    ]
+   },
+   {
+    "name": "TERRAIN_2PASS#",
+    "in_maps": 2,
+    "sizes": [
+     "108x58x0",
+     "42x95x0"
+    ]
+   },
+   {
+    "name": "NODCARGO#",
+    "in_maps": 2,
+    "sizes": [
+     "9x7x3",
+     "9x8x3"
+    ]
+   },
+   {
+    "name": "NODFLR#",
+    "in_maps": 2,
+    "sizes": [
+     "101x68x1",
+     "79x68x1"
+    ]
+   },
+   {
+    "name": "FLOOR_V#",
+    "in_maps": 2,
+    "sizes": [
+     "77x55x1",
+     "68x20x1"
+    ]
+   },
+   {
+    "name": "GRND#",
+    "in_maps": 2,
+    "sizes": [
+     "31x54x1",
+     "56x67x1"
+    ]
+   },
+   {
+    "name": "BASE#",
+    "in_maps": 2,
+    "sizes": [
+     "74x76x4",
+     "82x68x4"
+    ]
+   }
+  ]
+ },
+ "Nod_Obelisk": {
+  "maps": 5,
+  "items": []
+ }
+}

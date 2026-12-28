@@ -1,0 +1,7 @@
+[
+  { "from": "M01", "model": "l01-f_house", "what": "small farmhouse" },
+  { "from": "M01", "model": "cabin001", "what": "wooden cabin with furniture" },
+  { "from": "M01", "model": "barn001", "what": "red barn" },
+  { "from": "M01", "model": "l01-church02", "what": "church" },
+  { "from": "M03", "model": "q_hut002", "what": "large military hut" }
+]

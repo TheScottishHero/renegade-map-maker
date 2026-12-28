@@ -1,0 +1,114 @@
+{
+ "_about": "What belongs in each kind of place. rocks were picked by measured colour (colour-of.mjs: a boulder within 45 of the ground or cliff colour). Anything in growing or rocks that a place does not list is swapped for one it does, and theme-check.mjs fails a finished map that still has one.",
+ "growing": [
+  "pine_sno",
+  "dsp_tropic40",
+  "dsp_icicle1",
+  "dsp_icicle2",
+  "dsp_icicle3",
+  "dsp_icicle4",
+  "dsp_icicle5",
+  "dsp_large_bush",
+  "dsp_small_bush",
+  "dsp_dead_bush",
+  "dsp_small_dead",
+  "fern_sml"
+ ],
+ "rocks": [
+  "dsp_rock1",
+  "dsp_rock4",
+  "dsp_rock2",
+  "dsp_rock3",
+  "dsp_rock5"
+ ],
+ "snowTextures": [
+  "l02_snow",
+  "cht_cornsnow2",
+  "l05_snwmnt01",
+  "pine_snow",
+  "bark_pinesno"
+ ],
+ "mountains": {
+  "jagged": "sharp ridges and gullies, snow on every ledge, dark rock on the faces",
+  "mesa": "flat tops, stepped cliffs and banded rock with loose sand at the foot",
+  "rolling": "big rounded green shoulders with rock breaking through",
+  "crag": "broken grey hills, steep on one side"
+ },
+ "looks": {
+  "snow": {
+   "plants": [
+    "pine_sno",
+    "dsp_small_dead"
+   ],
+   "rocks": [
+    "dsp_rock2",
+    "dsp_rock3",
+    "dsp_rock5"
+   ],
+   "mountains": "jagged"
+  },
+  "desert": {
+   "plants": [
+    "dsp_dead_bush",
+    "dsp_small_dead",
+    "dsp_tropic40"
+   ],
+   "rocks": [
+    "dsp_rock1",
+    "dsp_rock4"
+   ],
+   "mountains": "mesa"
+  },
+  "grass": {
+   "plants": [
+    "dsp_large_bush",
+    "dsp_small_bush",
+    "fern_sml"
+   ],
+   "rocks": [
+    "dsp_rock2",
+    "dsp_rock3",
+    "dsp_rock5"
+   ],
+   "mountains": "rolling"
+  },
+  "city": {
+   "plants": [
+    "dsp_dead_bush",
+    "dsp_small_dead"
+   ],
+   "rocks": [
+    "dsp_rock2",
+    "dsp_rock3",
+    "dsp_rock5"
+   ],
+   "mountains": "crag"
+  },
+  "town": {
+   "plants": [
+    "dsp_large_bush",
+    "dsp_small_bush",
+    "fern_sml"
+   ],
+   "rocks": [
+    "dsp_rock2",
+    "dsp_rock3",
+    "dsp_rock5"
+   ],
+   "mountains": "rolling"
+  },
+  "village": {
+   "plants": [
+    "dsp_large_bush",
+    "dsp_small_bush",
+    "fern_sml"
+   ],
+   "rocks": [
+    "dsp_rock2",
+    "dsp_rock3",
+    "dsp_rock5"
+   ],
+   "mountains": "rolling"
+  }
+ }
+}

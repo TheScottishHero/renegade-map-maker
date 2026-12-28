@@ -1,0 +1,35 @@
+{
+ "id": "smugglers-cave",
+ "wish": "a smugglers cave",
+ "by": "Qwen on the Mac",
+ "status": "new",
+ "made": "2026-12-08",
+ "tries": 2,
+ "title": "Smugglers Cave",
+ "style": "bare",
+ "width": 11,
+ "height": 5.5,
+ "post": 0,
+ "lean": 0,
+ "lamps": "none",
+ "dress": [
+  {
+   "thing": "boulder",
+   "side": "left",
+   "off": 9,
+   "out": 3
+  },
+  {
+   "thing": "boulder",
+   "side": "right",
+   "off": 10,
+   "out": 2.5
+  },
+  {
+   "thing": "drum",
+   "side": "right",
+   "off": 12,
+   "out": 5.5
+  }
+ ]
+}

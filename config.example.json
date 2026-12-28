@@ -1,0 +1,5 @@
+{
+  "_help": "node map.mjs setup game=\"<folder>\" makes config.json from this file. gameFolder: where C&C Renegade is installed (the folder that holds the folder Data). On Windows write C:/Games/Renegade with / signs. localAi is only for a model on this computer (Ollama): model \"\" picks a fitting one that is installed.",
+  "gameFolder": "",
+  "localAi": { "address": "http://localhost:11434", "model": "" }
+}

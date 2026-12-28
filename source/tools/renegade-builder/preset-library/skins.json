@@ -1,0 +1,14 @@
+{
+  "stone": { "l01-woodplanks.tga": "l05_stone06.tga" },
+  "stucco": { "l01-woodplanks.tga": "l01-stucco.tga" },
+  "brick": { "l01-woodplanks.tga": "l01-brick.tga" },
+  "red": { "l01-woodplanks.tga": "l01-redbarn.tga" },
+  "concrete": { "gd_top2.tga": "pws_conc.tga", "gd_wall.tga": "pws_conc.tga", "bun_pbox.tga": "pws_conc.tga", "l01-alum.tga": "pws_conc.tga", "ref_cemnt.tga": "pws_conc.tga" },
+  "braced": { "gd_wall.tga": "bun_pbox.tga", "gd_top2.tga": "bun_pbox.tga", "l01-alum.tga": "bun_pbox.tga", "ref_cemnt.tga": "bun_pbox.tga" },
+  "grey": { "bun_pbox.tga": "gd_metl.tga", "gd_wall.tga": "gd_metl.tga", "gd_top2.tga": "gd_metl.tga", "l01-alum.tga": "gd_metl.tga", "ref_cemnt.tga": "gd_metl.tga" },
+  "grey-gdi": {"bun_pbox.tga":"gd_metl.tga","gd_wall.tga":"gd_metl.tga","gd_top2.tga":"gd_metl.tga","l01-alum.tga":"gd_metl.tga","ref_cemnt.tga":"gd_metl.tga","ref_nodlogo.tga":"ref_gdilogo.tga"},
+  "concrete-gdi": { "gd_top2.tga": "pws_conc.tga", "gd_wall.tga": "pws_conc.tga", "bun_pbox.tga": "pws_conc.tga", "l01-alum.tga": "pws_conc.tga", "ref_cemnt.tga": "pws_conc.tga", "ref_nodlogo.tga": "ref_gdilogo.tga" },
+  "gdi-logo": { "ref_nodlogo.tga": "ref_gdilogo.tga" },
+  "tower-stone": {"gd_top2.tga":"l05_stone06.tga","gd_wall.tga":"l05_stone06.tga","bun_pbox.tga":"l05_stone06.tga","l01-alum.tga":"l05_stone06.tga","ref_cemnt.tga":"l05_stone06.tga"},
+  "panels": { "l01-alum.tga": "gd_wall.tga", "ref_cemnt.tga": "gd_wall.tga" }
+}

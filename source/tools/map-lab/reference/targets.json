@@ -1,0 +1,21 @@
+{
+  "status": "provisional; numeric values require complete map decoding",
+  "targets": {
+    "modelCountsByFamily": {
+      "value": null,
+      "sourceMap": null
+    },
+    "baseApartM": {
+      "value": null,
+      "sourceMap": null
+    },
+    "textureUse": {
+      "value": "measure by terrain surface when placement decoder is available",
+      "sourceMap": "C&C_Glacier_Flying terrain W3D slots"
+    },
+    "lighting": {
+      "value": null,
+      "sourceMap": null
+    }
+  }
+}

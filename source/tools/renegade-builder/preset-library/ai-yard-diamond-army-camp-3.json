@@ -1,0 +1,753 @@
+{
+ "id": "ai-yard-diamond-army-camp-3",
+ "kind": "yard",
+ "title": "Diamond Army Camp",
+ "tags": [
+  "local-ai"
+ ],
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new",
+ "asked": "a diamond shaped army camp: concrete walls (not fences) round the diamond, a gate across the front point, a gdi tower at each side point, containers and sandbags inside",
+ "items": [
+  {
+   "use": "wall-short",
+   "x": 0,
+   "y": -38,
+   "turn": 315,
+   "to": [
+    26,
+    -12
+   ]
+  },
+  {
+   "use": "wall-short",
+   "x": 26,
+   "y": -12,
+   "turn": 0,
+   "to": [
+    26,
+    12
+   ]
+  },
+  {
+   "use": "wall-short",
+   "x": 26,
+   "y": 12,
+   "turn": 45,
+   "to": [
+    0,
+    38
+   ]
+  },
+  {
+   "use": "wall-short",
+   "x": 0,
+   "y": 38,
+   "turn": 135,
+   "to": [
+    -26,
+    12
+   ]
+  },
+  {
+   "use": "wall-short",
+   "x": -26,
+   "y": 12,
+   "turn": 270,
+   "to": [
+    -26,
+    -12
+   ]
+  },
+  {
+   "use": "wall-short",
+   "x": -26,
+   "y": -12,
+   "turn": 225,
+   "to": [
+    0,
+    -38
+   ]
+  },
+  {
+   "use": "wall-gate",
+   "x": 0,
+   "y": -38,
+   "turn": 0
+  },
+  {
+   "use": "gdi-tower",
+   "x": 26,
+   "y": 0,
+   "turn": 270
+  },
+  {
+   "use": "gdi-tower",
+   "x": -26,
+   "y": 0,
+   "turn": 90
+  },
+  {
+   "use": "dsp_container",
+   "x": -16,
+   "y": -10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_container",
+   "x": -16,
+   "y": -6,
+   "turn": 0
+  },
+  {
+   "use": "dsp_container",
+   "x": -16,
+   "y": -2,
+   "turn": 0
+  },
+  {
+   "use": "dsp_container",
+   "x": 16,
+   "y": -10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_container",
+   "x": 16,
+   "y": -6,
+   "turn": 0
+  },
+  {
+   "use": "dsp_container",
+   "x": 16,
+   "y": -2,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -5,
+   "y": -28,
+   "turn": 315
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -3,
+   "y": -26,
+   "turn": 315
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -1,
+   "y": -24,
+   "turn": 315
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 5,
+   "y": -28,
+   "turn": 45
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 3,
+   "y": -26,
+   "turn": 45
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 1,
+   "y": -24,
+   "turn": 45
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -5,
+   "y": 28,
+   "turn": 135
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -3,
+   "y": 26,
+   "turn": 135
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 5,
+   "y": 28,
+   "turn": 225
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 3,
+   "y": 26,
+   "turn": 225
+  },
+  {
+   "use": "dsp_metdrum01",
+   "x": -12,
+   "y": 15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum01",
+   "x": -10,
+   "y": 15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum01",
+   "x": -8,
+   "y": 15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum03",
+   "x": 12,
+   "y": 15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum03",
+   "x": 14,
+   "y": 15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum03",
+   "x": 16,
+   "y": 15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_woodpallet",
+   "x": -10,
+   "y": 8,
+   "turn": 0
+  },
+  {
+   "use": "dsp_woodpallet",
+   "x": -8,
+   "y": 8,
+   "turn": 0
+  },
+  {
+   "use": "dsp_woodpallet",
+   "x": 8,
+   "y": 8,
+   "turn": 0
+  },
+  {
+   "use": "dsp_woodpallet",
+   "x": 10,
+   "y": 8,
+   "turn": 0
+  },
+  {
+   "use": "dsp_flag",
+   "x": 0,
+   "y": 30,
+   "turn": 0
+  },
+  {
+   "use": "dsp_genrtr",
+   "x": -14,
+   "y": 20,
+   "turn": 0
+  },
+  {
+   "use": "dsp_genrtr",
+   "x": 14,
+   "y": 20,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cone",
+   "x": -3,
+   "y": -20,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cone",
+   "x": 3,
+   "y": -20,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cone",
+   "x": 0,
+   "y": -17,
+   "turn": 0
+  }
+ ],
+ "radius": 46,
+ "minRadius": 46,
+ "parts": [
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    26,
+    -12
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -26,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -29.5
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    12.04,
+    -25.96
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    16.02,
+    -21.98
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    19.99,
+    -18.01
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    26,
+    -3.5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    26,
+    1.75
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    26,
+    7
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    22.46,
+    15.54
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    16.15,
+    21.85
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    9.85,
+    28.15
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    3.54,
+    34.46
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -3.54,
+    34.46
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -9.02,
+    28.98
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -14.51,
+    23.49
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -19.99,
+    18.01
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -26,
+    3.5
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -26,
+    -1.75
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -26,
+    -7
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -12.04,
+    -25.96
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.25,
+    -20.75
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -22.46,
+    -15.54
+   ],
+   "yaw": 1.5
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_container",
+   "offset": [
+    -16,
+    -10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    -12.5,
+    -6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    -16,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    16,
+    -10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    19.5,
+    -6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    16,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -10,
+    8
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -8,
+    8
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    8,
+    8
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    10,
+    8
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -5,
+    -28
+   ],
+   "deg": 315
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -3.35,
+    -25.65
+   ],
+   "deg": 315
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -3.31,
+    -23.04
+   ],
+   "deg": 315
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    5,
+    -28
+   ],
+   "deg": 45
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    3.35,
+    -25.65
+   ],
+   "deg": 45
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    3.31,
+    -23.04
+   ],
+   "deg": 45
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -5,
+    28
+   ],
+   "deg": 135
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -2.5,
+    26
+   ],
+   "deg": 135
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    5,
+    28
+   ],
+   "deg": 225
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    2.65,
+    26.35
+   ],
+   "deg": 225
+  },
+  {
+   "model": "dsp_genrtr",
+   "offset": [
+    -14,
+    20
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_genrtr",
+   "offset": [
+    14,
+    20
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum03",
+   "offset": [
+    12,
+    15
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum03",
+   "offset": [
+    14,
+    15
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum03",
+   "offset": [
+    16,
+    15
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -12,
+    15
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -10,
+    15
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -8,
+    15
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    -3,
+    -20
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    3,
+    -20
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    2.5,
+    -17
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_flag",
+   "offset": [
+    0,
+    30
+   ],
+   "deg": 0
+  }
+ ]
+}

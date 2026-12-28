@@ -1,0 +1,6 @@
+{ "id": "church-yard", "kind": "buildings", "title": "Church with benches and a flag", "radius": 20, "minRadius": 20,
+  "parts": [ { "from": "M01", "model": "l01-church02", "offset": [0, 0], "yaw": 0, "solid": false } ],
+  "props": [
+    { "model": "dsp_bench", "offset": [-11, -8], "deg": 90 }, { "model": "dsp_bench", "offset": [-11, 0], "deg": 90 },
+    { "model": "dsp_bench", "offset": [11, -8], "deg": 270 }, { "model": "dsp_bench", "offset": [11, 0], "deg": 270 },
+    { "model": "dsp_flag", "offset": [9, 14], "deg": 0 } ] }

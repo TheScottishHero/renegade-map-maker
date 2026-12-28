@@ -1,0 +1,3452 @@
+[
+ {
+  "model": "mpgdr_0",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 4,
+   "C&C_City": 9,
+   "C&C_City_Flying": 9,
+   "C&C_Complex": 4,
+   "C&C_Field": 5,
+   "C&C_Glacier_Flying": 9,
+   "C&C_Hourglass": 9,
+   "C&C_Islands": 4,
+   "C&C_Mesa": 9,
+   "C&C_Under": 9,
+   "C&C_Volcano": 8,
+   "C&C_Walls": 8,
+   "C&C_Walls_Flying": 8
+  },
+  "count": 95,
+  "file": 4364,
+  "above_ground": -6.3,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     2.8,
+     99.9,
+     0
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -4.6,
+     71.3,
+     0
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -47,
+     121.8,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mpdr_0",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 7,
+   "C&C_City": 7,
+   "C&C_City_Flying": 7,
+   "C&C_Complex": 7,
+   "C&C_Field": 7,
+   "C&C_Glacier_Flying": 7,
+   "C&C_Hourglass": 7,
+   "C&C_Islands": 6,
+   "C&C_Mesa": 6,
+   "C&C_Under": 7,
+   "C&C_Volcano": 7,
+   "C&C_Walls": 7,
+   "C&C_Walls_Flying": 7
+  },
+  "count": 89,
+  "file": 4364,
+  "above_ground": -6.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -37,
+     -56.7,
+     0
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -18.5,
+     -56.7,
+     9.9
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -7.9,
+     -56.7,
+     3.9
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnhnd_lt",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 6,
+   "C&C_City": 6,
+   "C&C_City_Flying": 6,
+   "C&C_Complex": 6,
+   "C&C_Field": 6,
+   "C&C_Glacier_Flying": 6,
+   "C&C_Hourglass": 6,
+   "C&C_Islands": 6,
+   "C&C_Mesa": 6,
+   "C&C_Under": 6,
+   "C&C_Volcano": 6,
+   "C&C_Walls": 6,
+   "C&C_Walls_Flying": 6
+  },
+  "count": 78,
+  "file": 5596,
+  "above_ground": -1.2,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -11.3,
+     -59.8,
+     8.8
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -11.3,
+     -53.6,
+     8.8
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -21.8,
+     -53.6,
+     8.8
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "dsp_pedistal",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 2,
+   "C&C_City": 2,
+   "C&C_City_Flying": 2,
+   "C&C_Complex": 2,
+   "C&C_Field": 2,
+   "C&C_Glacier_Flying": 2,
+   "C&C_Hourglass": 2,
+   "C&C_Islands": 2,
+   "C&C_Mesa": 2,
+   "C&C_Under": 2,
+   "C&C_Volcano": 2,
+   "C&C_Walls": 2,
+   "C&C_Walls_Flying": 2
+  },
+  "count": 26,
+  "file": 13810,
+  "above_ground": -6,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -35,
+     -56.8,
+     3.9
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     30.5,
+     75.8,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -38.5,
+     135.4,
+     0.4
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgbar_lt",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 2,
+   "C&C_City": 2,
+   "C&C_City_Flying": 2,
+   "C&C_Complex": 2,
+   "C&C_Field": 2,
+   "C&C_Glacier_Flying": 2,
+   "C&C_Hourglass": 2,
+   "C&C_Islands": 2,
+   "C&C_Mesa": 2,
+   "C&C_Under": 2,
+   "C&C_Volcano": 2,
+   "C&C_Walls": 2,
+   "C&C_Walls_Flying": 2
+  },
+  "count": 26,
+  "file": 5656,
+  "above_ground": -0.3,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     34.1,
+     78,
+     4
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     34.1,
+     88.4,
+     4
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -40.4,
+     -148.4,
+     0.6
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnref_lt",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 2,
+   "C&C_City": 2,
+   "C&C_City_Flying": 2,
+   "C&C_Complex": 2,
+   "C&C_Field": 2,
+   "C&C_Glacier_Flying": 2,
+   "C&C_Hourglass": 2,
+   "C&C_Islands": 2,
+   "C&C_Mesa": 2,
+   "C&C_Under": 2,
+   "C&C_Volcano": 2,
+   "C&C_Walls": 2,
+   "C&C_Walls_Flying": 2
+  },
+  "count": 26,
+  "file": 5532,
+  "above_ground": -24.4,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -71.9,
+     -122.2,
+     4.2
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -73.8,
+     -133.4,
+     4.2
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -21.7,
+     221.7,
+     0.7
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "ref_tib_dump",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 2,
+   "C&C_City": 2,
+   "C&C_City_Flying": 2,
+   "C&C_Complex": 2,
+   "C&C_Field": 2,
+   "C&C_Glacier_Flying": 2,
+   "C&C_Hourglass": 2,
+   "C&C_Islands": 2,
+   "C&C_Mesa": 2,
+   "C&C_Under": 2,
+   "C&C_Volcano": 2,
+   "C&C_Walls": 2,
+   "C&C_Walls_Flying": 2
+  },
+  "count": 26,
+  "file": 51058,
+  "above_ground": -8.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -67.6,
+     -125.3,
+     0
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -52.2,
+     115.1,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     24,
+     -207.2,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgref_lt",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 2,
+   "C&C_City": 2,
+   "C&C_City_Flying": 2,
+   "C&C_Complex": 2,
+   "C&C_Field": 2,
+   "C&C_Glacier_Flying": 2,
+   "C&C_Hourglass": 2,
+   "C&C_Islands": 2,
+   "C&C_Mesa": 2,
+   "C&C_Under": 2,
+   "C&C_Volcano": 2,
+   "C&C_Walls": 2,
+   "C&C_Walls_Flying": 2
+  },
+  "count": 26,
+  "file": 5784,
+  "above_ground": -24.3,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -56.5,
+     118.2,
+     4.2
+    ]
+   },
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -58.2,
+     107,
+     4.2
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     20.9,
+     -211.5,
+     0.7
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "palm_c-l",
+  "kind": "tree",
+  "maps": {
+   "C&C_Hourglass": 8,
+   "C&C_Islands": 13
+  },
+  "count": 21,
+  "file": 10047,
+  "above_ground": -0.2,
+  "samples": [
+   {
+    "map": "C&C_Hourglass",
+    "at": [
+     31.1,
+     122.6,
+     -3.7
+    ]
+   },
+   {
+    "map": "C&C_Hourglass",
+    "at": [
+     -32.3,
+     114.7,
+     -3.8
+    ]
+   },
+   {
+    "map": "C&C_Hourglass",
+    "at": [
+     -55,
+     193.4,
+     -3.7
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgwep_ag_4",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 5,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 17,
+  "file": 3056,
+  "above_ground": -16.4,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -15.8,
+     90.2,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     29.4,
+     -142.7,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     29.4,
+     -142.7,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "dsp_rock2",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 1,
+   "C&C_Walls": 8,
+   "C&C_Walls_Flying": 8
+  },
+  "count": 17,
+  "file": 7175,
+  "above_ground": -0.5,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -85.3,
+     -34.4,
+     -0.6
+    ]
+   },
+   {
+    "map": "C&C_Walls",
+    "at": [
+     -42.3,
+     117.4,
+     -4.5
+    ]
+   },
+   {
+    "map": "C&C_Walls",
+    "at": [
+     -43.2,
+     106.4,
+     -3.7
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgagd_lt",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 2,
+   "C&C_City_Flying": 2,
+   "C&C_Field": 2,
+   "C&C_Glacier_Flying": 2,
+   "C&C_Hourglass": 2,
+   "C&C_Mesa": 2,
+   "C&C_Under": 2
+  },
+  "count": 14,
+  "file": 5592,
+  "above_ground": -13.1,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     0.1,
+     -113.6,
+     2.3
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     0.1,
+     -116.3,
+     2.3
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     0.1,
+     -113.6,
+     2.3
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnhnd_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 5401,
+  "above_ground": -15.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -16.5,
+     -56.7,
+     0.9
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -20.5,
+     135.3,
+     -2.7
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -20.5,
+     135.3,
+     -2.7
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnhnd_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 9786,
+  "above_ground": -9.9,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -22.8,
+     -56.7,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -26.8,
+     135.3,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -26.8,
+     135.3,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnhnd_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 188827,
+  "above_ground": -9.9,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -22.8,
+     -56.7,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -26.8,
+     135.3,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -26.8,
+     135.3,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnhnd_ag_3_n",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 9759,
+  "above_ground": -9.9,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -22.8,
+     -56.7,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -26.8,
+     135.3,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -26.8,
+     135.3,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnatr_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 8331,
+  "above_ground": -8,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     0,
+     -121.9,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     28,
+     133,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     28,
+     133,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnatr_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 146593,
+  "above_ground": -8,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     0,
+     -121.9,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     28,
+     133,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     28,
+     133,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnatr_lts",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 3370,
+  "above_ground": -8,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     0,
+     -121.9,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     28,
+     133,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     28,
+     133,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnatr_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 5465,
+  "above_ground": -6.9,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     1.7,
+     -125.4,
+     1.1
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     31.6,
+     134.6,
+     -2.4
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     31.6,
+     134.6,
+     -2.4
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnatr_ag_4",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 15340,
+  "above_ground": -1.6,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -24.7,
+     -93.6,
+     0.2
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     36.3,
+     167.9,
+     -3.1
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     36.3,
+     167.9,
+     -3.1
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgwep_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 15534,
+  "above_ground": -16.4,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -15.8,
+     90.2,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     29.4,
+     -142.7,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     29.4,
+     -142.7,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgwep_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 158479,
+  "above_ground": -16.4,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -15.8,
+     90.2,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     29.4,
+     -142.7,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     29.4,
+     -142.7,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgwep_ag_3n",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 9776,
+  "above_ground": -16.4,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -15.8,
+     90.2,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     29.4,
+     -142.7,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     29.4,
+     -142.7,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "wep#construct",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 42553,
+  "above_ground": -16,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -15.9,
+     91.7,
+     0.4
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     30.9,
+     -142.7,
+     -3.1
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     30.9,
+     -142.7,
+     -3.1
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "wep#shunt",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 10246,
+  "above_ground": -15.6,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -15.9,
+     91.7,
+     0.8
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     30.9,
+     -142.7,
+     -2.7
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     30.9,
+     -142.7,
+     -2.7
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgwep_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 5337,
+  "above_ground": -11.2,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     1.2,
+     85.7,
+     1
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     24.9,
+     -159.7,
+     -2.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     24.9,
+     -159.7,
+     -2.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgbar_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 9050,
+  "above_ground": -4.3,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     34.1,
+     88.4,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -30,
+     -148.4,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -30,
+     -148.4,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgbar_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 184950,
+  "above_ground": -4.3,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     34.1,
+     88.4,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -30,
+     -148.4,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -30,
+     -148.4,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgbar_ag_3n",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 9616,
+  "above_ground": -4.3,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     34.1,
+     88.4,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -30,
+     -148.4,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -30,
+     -148.4,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgbar_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 5401,
+  "above_ground": -4.5,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     41.2,
+     76.4,
+     0.7
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -42,
+     -155.5,
+     -2.7
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -42,
+     -155.5,
+     -2.7
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnref_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 10996,
+  "above_ground": -8.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -67.6,
+     -125.3,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -24.8,
+     217.3,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -24.8,
+     217.3,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnref_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 88619,
+  "above_ground": -8.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -67.6,
+     -125.3,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -24.8,
+     217.3,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -24.8,
+     217.3,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mpdr_0b",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 4188,
+  "above_ground": -3.4,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -62.4,
+     -118.7,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -18.2,
+     212.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -18.2,
+     212.2,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnref_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 5273,
+  "above_ground": -25.7,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -74.8,
+     -128.9,
+     1
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -28.3,
+     224.6,
+     -2.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -28.3,
+     224.6,
+     -2.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgref_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 10986,
+  "above_ground": -8.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -52.2,
+     115.1,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     24,
+     -207.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     24,
+     -207.2,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgref_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 87047,
+  "above_ground": -8.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -52.2,
+     115.1,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     24,
+     -207.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     24,
+     -207.2,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgref_ag_3n",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 9344,
+  "above_ground": -8.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -52.2,
+     115.1,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     24,
+     -207.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     24,
+     -207.2,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgref_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Complex": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 13,
+  "file": 5401,
+  "above_ground": -25.4,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -59.8,
+     111.6,
+     1
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     27.5,
+     -214.8,
+     -2.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     27.5,
+     -214.8,
+     -2.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnref_ag_4",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 10,
+  "file": 5830,
+  "above_ground": -8.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -67.6,
+     -125.3,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     -24.8,
+     217.3,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -24.8,
+     217.3,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgref_ag_4",
+  "kind": "object",
+  "maps": {
+   "C&C_Canyon": 1,
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 10,
+  "file": 5894,
+  "above_ground": -8.1,
+  "samples": [
+   {
+    "map": "C&C_Canyon",
+    "at": [
+     -52.2,
+     115.1,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City",
+    "at": [
+     24,
+     -207.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     24,
+     -207.2,
+     -3.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "dsp_wall",
+  "kind": "object",
+  "maps": {
+   "C&C_Volcano": 10
+  },
+  "count": 10,
+  "file": 2413,
+  "above_ground": -0.4,
+  "samples": [
+   {
+    "map": "C&C_Volcano",
+    "at": [
+     31.9,
+     27.6,
+     -4
+    ]
+   },
+   {
+    "map": "C&C_Volcano",
+    "at": [
+     31.9,
+     23.1,
+     -4
+    ]
+   },
+   {
+    "map": "C&C_Volcano",
+    "at": [
+     31.9,
+     19,
+     -4
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgpwr_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 17943,
+  "above_ground": -14.3,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     -28.7,
+     -208.8,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -28.7,
+     -208.8,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     105.8,
+     -110.3,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgpwr_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 133909,
+  "above_ground": -14.3,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     -28.7,
+     -208.8,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -28.7,
+     -208.8,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     105.8,
+     -110.3,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgpwr_ag_3n",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 9814,
+  "above_ground": -14.3,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     -28.7,
+     -208.8,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -28.7,
+     -208.8,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     105.8,
+     -110.3,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgpwr_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 5465,
+  "above_ground": -5.4,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     -28.9,
+     -201.7,
+     -2.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -28.9,
+     -201.7,
+     -2.5
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     106,
+     -117.4,
+     1
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgpwr_lt",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 5592,
+  "above_ground": -2,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     -28.7,
+     -206.5,
+     -0.1
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -28.7,
+     -206.5,
+     -0.1
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     105.8,
+     -112.6,
+     3.3
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnpwr_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 17953,
+  "above_ground": -14.3,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     22.7,
+     221.1,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     22.7,
+     221.1,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -115.8,
+     135.1,
+     -0.1
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnpwr_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 137402,
+  "above_ground": -14.3,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     22.7,
+     221.1,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     22.7,
+     221.1,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -115.8,
+     135.1,
+     -0.1
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnpwr_ag_3n",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 9688,
+  "above_ground": -14.3,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     22.7,
+     221.1,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     22.7,
+     221.1,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -115.8,
+     135.1,
+     -0.1
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgcon_lt",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 5656,
+  "above_ground": -1.9,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     22.7,
+     218.9,
+     0
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     22.7,
+     218.9,
+     0
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -115.8,
+     137.4,
+     3.4
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnpwr_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1,
+   "C&C_Volcano": 1,
+   "C&C_Walls": 1,
+   "C&C_Walls_Flying": 1
+  },
+  "count": 9,
+  "file": 5273,
+  "above_ground": -5.2,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     18.2,
+     214.1,
+     -2.6
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     18.2,
+     214.1,
+     -2.6
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -111.3,
+     142.2,
+     0.9
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "oak_grn",
+  "kind": "object",
+  "maps": {
+   "C&C_Field": 8
+  },
+  "count": 8,
+  "file": 12488,
+  "above_ground": -0.3,
+  "samples": [
+   {
+    "map": "C&C_Field",
+    "at": [
+     -87.2,
+     -92,
+     -14.4
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     -123.1,
+     -135.9,
+     -12.1
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     -66.7,
+     -52.5,
+     -14.2
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "dsp_rock1",
+  "kind": "object",
+  "maps": {
+   "C&C_Walls": 4,
+   "C&C_Walls_Flying": 4
+  },
+  "count": 8,
+  "file": 5997,
+  "above_ground": -0.3,
+  "samples": [
+   {
+    "map": "C&C_Walls",
+    "at": [
+     -40.3,
+     111.4,
+     -4.5
+    ]
+   },
+   {
+    "map": "C&C_Walls",
+    "at": [
+     39.1,
+     106.3,
+     -4.4
+    ]
+   },
+   {
+    "map": "C&C_Walls",
+    "at": [
+     35.9,
+     -110.3,
+     -3.8
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgagd_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1
+  },
+  "count": 7,
+  "file": 8983,
+  "above_ground": -18.9,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     0.1,
+     -114.9,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     0.1,
+     -114.9,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     26.6,
+     -61.8,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgagd_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1
+  },
+  "count": 7,
+  "file": 76692,
+  "above_ground": -18.9,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     0.1,
+     -114.9,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     0.1,
+     -114.9,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     26.6,
+     -61.8,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgagd_ag_3n",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1
+  },
+  "count": 7,
+  "file": 9552,
+  "above_ground": -18.9,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     0.1,
+     -114.9,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     0.1,
+     -114.9,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     26.6,
+     -61.8,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mgagd_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1
+  },
+  "count": 7,
+  "file": 5593,
+  "above_ground": -11.1,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     0.2,
+     -111.3,
+     -2.8
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     0.2,
+     -111.3,
+     -2.8
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     26.7,
+     -58.3,
+     0.7
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnobl_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1
+  },
+  "count": 7,
+  "file": 5281,
+  "above_ground": -26.1,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     0.2,
+     112.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     0.2,
+     112.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     -58.2,
+     47.8,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnobl_ag_2",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1
+  },
+  "count": 7,
+  "file": 50012,
+  "above_ground": -26.1,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     0.2,
+     112.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     0.2,
+     112.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     -58.2,
+     47.8,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnobl_ag_3n",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1
+  },
+  "count": 7,
+  "file": 9759,
+  "above_ground": -26.1,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     0.2,
+     112.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     0.2,
+     112.2,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     -58.2,
+     47.8,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mpdr_obl",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1
+  },
+  "count": 7,
+  "file": 7016,
+  "above_ground": -4.4,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     0.2,
+     116.8,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     0.2,
+     116.8,
+     -3.5
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     -58.2,
+     52.4,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnobl_mct",
+  "kind": "object",
+  "maps": {
+   "C&C_City": 1,
+   "C&C_City_Flying": 1,
+   "C&C_Field": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Hourglass": 1,
+   "C&C_Mesa": 1,
+   "C&C_Under": 1
+  },
+  "count": 7,
+  "file": 5401,
+  "above_ground": -29.1,
+  "samples": [
+   {
+    "map": "C&C_City",
+    "at": [
+     -0.8,
+     110.9,
+     -2.8
+    ]
+   },
+   {
+    "map": "C&C_City_Flying",
+    "at": [
+     -0.8,
+     110.9,
+     -2.8
+    ]
+   },
+   {
+    "map": "C&C_Field",
+    "at": [
+     -59.2,
+     46.5,
+     0.7
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "palm_a",
+  "kind": "tree",
+  "maps": {
+   "C&C_Islands": 7
+  },
+  "count": 7,
+  "file": 4698,
+  "above_ground": -0.5,
+  "samples": [
+   {
+    "map": "C&C_Islands",
+    "at": [
+     42.1,
+     -117.3,
+     -0.6
+    ]
+   },
+   {
+    "map": "C&C_Islands",
+    "at": [
+     104.8,
+     85.4,
+     -1.9
+    ]
+   },
+   {
+    "map": "C&C_Islands",
+    "at": [
+     -35.5,
+     -5.6,
+     -1.5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "o_barrl_toxic",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 6
+  },
+  "count": 6,
+  "file": 0,
+  "above_ground": -59.4,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -150.1,
+     42.9,
+     7.6
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -149.5,
+     43.3,
+     7.6
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     145.2,
+     -32.6,
+     0.6
+    ]
+   }
+  ],
+  "in_archive": false
+ },
+ {
+  "model": "dsp_ramp",
+  "kind": "object",
+  "maps": {
+   "C&C_Volcano": 6
+  },
+  "count": 6,
+  "file": 2069,
+  "above_ground": -0.2,
+  "samples": [
+   {
+    "map": "C&C_Volcano",
+    "at": [
+     34,
+     23.3,
+     -4.1
+    ]
+   },
+   {
+    "map": "C&C_Volcano",
+    "at": [
+     33.9,
+     21.9,
+     -4.1
+    ]
+   },
+   {
+    "map": "C&C_Volcano",
+    "at": [
+     33.9,
+     20.6,
+     -4.1
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "dsp_fusebox",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 5
+  },
+  "count": 5,
+  "file": 19867,
+  "above_ground": -61.7,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     11.5,
+     110.5,
+     0
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -111.6,
+     -77.6,
+     0
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     58.5,
+     -9.5,
+     -4.8
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "mnref_ag_3n",
+  "kind": "object",
+  "maps": {
+   "C&C_Complex": 1,
+   "C&C_Glacier_Flying": 1,
+   "C&C_Islands": 1,
+   "C&C_Mesa": 1
+  },
+  "count": 4,
+  "file": 9498,
+  "above_ground": -8.1,
+  "samples": [
+   {
+    "map": "C&C_Complex",
+    "at": [
+     -15.2,
+     -140.3,
+     0
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -35.5,
+     114.6,
+     0
+    ]
+   },
+   {
+    "map": "C&C_Islands",
+    "at": [
+     -96.8,
+     -198,
+     0
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "pine_sno",
+  "kind": "tree",
+  "maps": {
+   "C&C_Under": 4
+  },
+  "count": 4,
+  "file": 22755,
+  "above_ground": -0.3,
+  "samples": [
+   {
+    "map": "C&C_Under",
+    "at": [
+     -7.7,
+     -78.5,
+     33.9
+    ]
+   },
+   {
+    "map": "C&C_Under",
+    "at": [
+     -36.6,
+     -49.8,
+     28.5
+    ]
+   },
+   {
+    "map": "C&C_Under",
+    "at": [
+     41.5,
+     -51,
+     11.4
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "dsp_o2tank",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 3
+  },
+  "count": 3,
+  "file": 32081,
+  "above_ground": -66.2,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -109.9,
+     -78.1,
+     1.1
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     71.1,
+     60.9,
+     -3.9
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     71.8,
+     61.7,
+     -3.9
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "o_barrl_bio",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 3
+  },
+  "count": 3,
+  "file": 0,
+  "above_ground": -72.4,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     45.9,
+     -1.3,
+     -4.4
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     45.1,
+     -0.6,
+     -4.4
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     46,
+     -0.6,
+     -4.4
+    ]
+   }
+  ],
+  "in_archive": false
+ },
+ {
+  "model": "o_barrl_tox_sid",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 2
+  },
+  "count": 2,
+  "file": 0,
+  "above_ground": -59.7,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -149.8,
+     44.7,
+     7.3
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     144.9,
+     -34.1,
+     0.3
+    ]
+   }
+  ],
+  "in_archive": false
+ },
+ {
+  "model": "o_barrl_ful_sid",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 2
+  },
+  "count": 2,
+  "file": 0,
+  "above_ground": -59.4,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -131.7,
+     11.5,
+     0.6
+    ]
+   },
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -132.2,
+     10.7,
+     0.6
+    ]
+   }
+  ],
+  "in_archive": false
+ },
+ {
+  "model": "dsp_oxygentank",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 1
+  },
+  "count": 1,
+  "file": 14688,
+  "above_ground": -59.9,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -110.8,
+     -78.4,
+     1.8
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "dsp_firesign",
+  "kind": "fire",
+  "maps": {
+   "C&C_Glacier_Flying": 1
+  },
+  "count": 1,
+  "file": 2331,
+  "above_ground": -21.6,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -111.6,
+     -77.6,
+     2.6
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "propellers",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 1
+  },
+  "count": 1,
+  "file": 0,
+  "above_ground": -57.7,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -139.8,
+     -3.6,
+     2.3
+    ]
+   }
+  ],
+  "in_archive": false
+ },
+ {
+  "model": "mgrep_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 1
+  },
+  "count": 1,
+  "file": 0,
+  "above_ground": -59.9,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     97.5,
+     -80.8,
+     0.2
+    ]
+   }
+  ],
+  "in_archive": false
+ },
+ {
+  "model": "mnrep_ag_1",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 1
+  },
+  "count": 1,
+  "file": 0,
+  "above_ground": -60,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     -75,
+     86,
+     0
+    ]
+   }
+  ],
+  "in_archive": false
+ },
+ {
+  "model": "o_barrl_bio_sid",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 1
+  },
+  "count": 1,
+  "file": 0,
+  "above_ground": -72,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     47.1,
+     -1.7,
+     -4.7
+    ]
+   }
+  ],
+  "in_archive": false
+ },
+ {
+  "model": "dsp_tibspill",
+  "kind": "object",
+  "maps": {
+   "C&C_Glacier_Flying": 1
+  },
+  "count": 1,
+  "file": 8651,
+  "above_ground": -61.7,
+  "samples": [
+   {
+    "map": "C&C_Glacier_Flying",
+    "at": [
+     53.5,
+     -0.3,
+     -5
+    ]
+   }
+  ],
+  "in_archive": true
+ },
+ {
+  "model": "smokevol",
+  "kind": "smoke",
+  "maps": {
+   "C&C_Volcano": 1
+  },
+  "count": 1,
+  "file": 0,
+  "above_ground": 0.5,
+  "samples": [
+   {
+    "map": "C&C_Volcano",
+    "at": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "in_archive": false
+ }
+]

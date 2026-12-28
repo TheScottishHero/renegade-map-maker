@@ -1,0 +1,19 @@
+{
+ "id": "canyon-gdibunk",
+ "title": "Canyon bunker",
+ "single": true,
+ "radius": 8,
+ "minRadius": 8,
+ "parts": [
+  {
+   "from": "C&C_CANYON",
+   "model": "canyon-gdibunk",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": []
+}

@@ -1,0 +1,32 @@
+{
+  "map": "C&C_Glacier_Flying",
+  "sourceAssets": [
+    "tools/map-system/stock/C&C_Glacier_Flying/mgrep_ag_1.w3d",
+    "tools/map-system/stock/C&C_Glacier_Flying/mnrep_ag_1.w3d"
+  ],
+  "structures": [
+    {
+      "role": "silo",
+      "modelName": null,
+      "footprint": null,
+      "height": null,
+      "rotation": null,
+      "relativeToBase": null,
+      "nearbyObjects": [],
+      "status": "placement not indexed; cannot identify silo instance"
+    },
+    {
+      "role": "repair pad",
+      "modelNames": [
+        "mgrep_ag_1.w3d",
+        "mnrep_ag_1.w3d"
+      ],
+      "footprint": null,
+      "height": null,
+      "rotation": null,
+      "relativeToBase": null,
+      "nearbyObjects": [],
+      "status": "asset names verified; no transforms indexed"
+    }
+  ]
+}

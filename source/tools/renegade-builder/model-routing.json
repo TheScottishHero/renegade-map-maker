@@ -1,0 +1,5 @@
+{
+  "about": "Which local model does what. Set by the owner 2026-12-09. Scripts read this file; change it here, not in each script.",
+  "pc": { "text": "gpt-oss:20b", "image": "gemma4:12b", "url": "http://localhost:11434" },
+  "mac": { "text": "qwen3.8:27b-mlx", "image": "gemma4:12b", "url": "http://localhost:11434" }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "desert-test",
+  "theme": "desert",
+  "symmetry": "mirrored",
+  "hills": 0,
+  "tunnels": "normal",
+  "trees": "normal",
+  "seed": 22
+}

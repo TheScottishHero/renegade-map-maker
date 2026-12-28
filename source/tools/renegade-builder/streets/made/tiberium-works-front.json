@@ -1,0 +1,46 @@
+{
+ "id": "tiberium-works-front",
+ "wish": "the street in front of a Tiberium works",
+ "by": "Qwen on the Mac",
+ "status": "new",
+ "made": "2026-12-08",
+ "tries": 2,
+ "title": "Tiberium Works Front",
+ "north": [
+  {
+   "kind": "tower",
+   "width": 22,
+   "height": 32
+  },
+  {
+   "kind": "office",
+   "width": 12,
+   "height": 12,
+   "gap": 8
+  },
+  {
+   "kind": "tower",
+   "width": 12,
+   "height": 28,
+   "gap": 6
+  }
+ ],
+ "south": [
+  {
+   "kind": "office",
+   "width": 16,
+   "height": 18
+  },
+  {
+   "kind": "hut",
+   "gap": 8
+  },
+  {
+   "kind": "office",
+   "width": 12,
+   "height": 11,
+   "gap": 10
+  }
+ ],
+ "lampsApart": 30
+}

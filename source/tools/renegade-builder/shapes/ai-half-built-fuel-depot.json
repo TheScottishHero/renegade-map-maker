@@ -1,0 +1,269 @@
+{
+ "title": "Half-Built Fuel Depot",
+ "use": "Fight between ruined tank walls and stacked crates; take cover behind drums and pallets",
+ "vehicles": true,
+ "parts": [
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    1
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    2
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    3
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    4
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    5
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    6
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    7
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    8
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    9
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    10
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    11
+   ],
+   "look": "concrete"
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    -5,
+    5
+   ],
+   "z": [
+    0,
+    12
+   ],
+   "look": "concrete"
+  }
+ ],
+ "props": [
+  [
+   "dsp_sandbags",
+   6,
+   0
+  ],
+  [
+   "dsp_srcrate",
+   8,
+   2
+  ],
+  [
+   "dsp_metdrum01",
+   4,
+   3
+  ],
+  [
+   "dsp_metdrum03",
+   10,
+   -1
+  ],
+  [
+   "dsp_woodpallet",
+   7,
+   -3
+  ],
+  [
+   "dsp_concretwal",
+   1,
+   2
+  ],
+  [
+   "dsp_container",
+   12,
+   0
+  ],
+  [
+   "dsp_cone",
+   9,
+   4
+  ],
+  [
+   "dsp_firelog",
+   2,
+   -2
+  ],
+  [
+   "dsp_big_pipes",
+   11,
+   3
+  ],
+  [
+   "dsp_ltibquad",
+   0,
+   1
+  ],
+  [
+   "dsp_mtibtriple",
+   13,
+   -2
+  ],
+  [
+   "dsp_blu_tib",
+   3,
+   -4
+  ],
+  [
+   "dsp_tibtree2",
+   14,
+   1
+  ],
+  [
+   "dsp_rock3",
+   -1,
+   3
+  ],
+  [
+   "dsp_rock4",
+   15,
+   -3
+  ]
+ ]
+}

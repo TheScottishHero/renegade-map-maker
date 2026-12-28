@@ -1,0 +1,1404 @@
+{
+  "name": "canyon-melt-v10",
+  "note": "First freeform map (22 Nov): one melted, blended heightfield (terrain-field.mjs), canyon theme. GDI west, Nod east, mirrored across x=0. Each base sits in an organic pocket; between them three lanes split by rock islands: a wide north lane over a low hill, a narrow winding middle lane, a wide south lane through the Tiberium basin. A long south corridor carries the Nod C-130 flight line. Bumps, terraced cliffs, layered rock/sand/dead-grass/Tiberium ground with baked light. v2: wall-projected cliff textures (stock rule), city asphalt roads, rule-scattered canyon props (no lamps: lights only on city maps). v4: vehicle tunnel under the middle (concrete), metal infantry flank tunnels with pillar blockers and cover, palms/bushes as standalone models, street lamps along the road, calmer cc_mnt1 rock + l10_sandruff ground, smoke/fire trial. v5: team spawners inside the Barracks / Hand of Nod. v6: random weapon crates (3 per side, random spots), health/armour, money/ammo crate mid, enterable gun and rocket emplacements. v9 (25 Nov): ramp cut opened (terrain-field rim clamp), ramp walls flush, Canyon rock texture, lamps at the road edge, fire flare removed, cannon emplacement added. v10 (25 Nov): road lamps removed (desert has no street lights), lamps only inside the base pockets, burning wrecks (both teams) as natural light and cover.",
+  "extent": {
+    "x": 330,
+    "y": 160
+  },
+  "terrain": {
+    "cell": 4,
+    "tile": 8,
+    "floor_z": 0,
+    "wall_h": 24,
+    "wall_run": 12,
+    "terrace": 0.35,
+    "wobble": 6,
+    "melt": 10,
+    "bumps": 4,
+    "seed": 7,
+    "mirror": true,
+    "open": [
+      {
+        "ellipse": {
+          "c": [
+            -188,
+            -6
+          ],
+          "r": [
+            100,
+            108
+          ]
+        }
+      },
+      {
+        "path": [
+          [
+            -100,
+            70
+          ],
+          [
+            -60,
+            96
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "w": 38
+      },
+      {
+        "path": [
+          [
+            -92,
+            12
+          ],
+          [
+            -55,
+            22
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "w": 24
+      },
+      {
+        "path": [
+          [
+            -110,
+            -62
+          ],
+          [
+            -60,
+            -80
+          ],
+          [
+            0,
+            -76
+          ]
+        ],
+        "w": 44
+      },
+      {
+        "circle": {
+          "c": [
+            0,
+            -76
+          ],
+          "r": 38
+        }
+      },
+      {
+        "path": [
+          [
+            -250,
+            -92
+          ],
+          [
+            -326,
+            -92
+          ]
+        ],
+        "w": 44
+      },
+      {
+        "path": [
+          [
+            -175,
+            -25
+          ],
+          [
+            -120,
+            -55
+          ],
+          [
+            -40,
+            -72
+          ],
+          [
+            0,
+            -72
+          ]
+        ],
+        "w": 30
+      }
+    ],
+    "mounds": [
+      {
+        "c": [
+          -26,
+          100
+        ],
+        "r": 26,
+        "h": 5,
+        "top": 6
+      },
+      {
+        "c": [
+          -150,
+          -40
+        ],
+        "r": 14,
+        "h": 2.5,
+        "top": 3
+      }
+    ],
+    "rocks": [
+      {
+        "c": [
+          -46,
+          -52
+        ],
+        "r": [
+          8,
+          5
+        ],
+        "h": 6
+      },
+      {
+        "c": [
+          -22,
+          -104
+        ],
+        "r": [
+          10,
+          6
+        ],
+        "h": 8
+      }
+    ],
+    "roads": [
+      {
+        "path": [
+          [
+            -175,
+            -25
+          ],
+          [
+            -120,
+            -55
+          ],
+          [
+            -40,
+            -72
+          ],
+          [
+            0,
+            -70
+          ]
+        ],
+        "w": 14
+      }
+    ],
+    "layers": {
+      "rock": "l10_cliff1.tga",
+      "ground": "l10_sandsmth.tga",
+      "accent": "l07_dedgrs.tga",
+      "road": "cc_road3.tga",
+      "tib": "l03_tibgrnd.tga",
+      "accent2": "lv8_sand3.tga",
+      "accent3": "lv8_stone-flr2.tga"
+    },
+    "flat": [
+      {
+        "key": "GDI_Refinery",
+        "min": [
+          -209.8,
+          -32.2
+        ],
+        "max": [
+          -170.2,
+          -7.8
+        ]
+      },
+      {
+        "key": "GDI_Power_Plant",
+        "min": [
+          -217.2,
+          37.5
+        ],
+        "max": [
+          -182.8,
+          62.5
+        ]
+      },
+      {
+        "key": "GDI_Barracks",
+        "min": [
+          -162.1,
+          40.8
+        ],
+        "max": [
+          -137.9,
+          79.2
+        ]
+      },
+      {
+        "key": "GDI_War_Factory",
+        "min": [
+          -176.1,
+          -84.4
+        ],
+        "max": [
+          -143.9,
+          -55.6
+        ]
+      },
+      {
+        "key": "GDI_Advanced_Guard_Tower",
+        "min": [
+          -128.7,
+          2
+        ],
+        "max": [
+          -111.3,
+          18
+        ]
+      },
+      {
+        "key": "Nod_Refinery",
+        "min": [
+          170.2,
+          -32.2
+        ],
+        "max": [
+          209.8,
+          -7.8
+        ]
+      },
+      {
+        "key": "Nod_Power_Plant",
+        "min": [
+          182.8,
+          37.5
+        ],
+        "max": [
+          217.2,
+          62.5
+        ]
+      },
+      {
+        "key": "Hand_of_Nod",
+        "min": [
+          141,
+          27.9
+        ],
+        "max": [
+          159,
+          72.1
+        ]
+      },
+      {
+        "key": "Nod_Airstrip",
+        "min": [
+          138,
+          -114.2
+        ],
+        "max": [
+          242,
+          -65.8
+        ]
+      },
+      {
+        "key": "Nod_Obelisk",
+        "min": [
+          115.1,
+          4
+        ],
+        "max": [
+          124.9,
+          16
+        ]
+      }
+    ],
+    "rock_uv": 6,
+    "keep_out": [
+      {
+        "path": [
+          [
+            -80,
+            -84
+          ],
+          [
+            -330,
+            -84
+          ]
+        ],
+        "w": 30,
+        "why": "C-130 flight corridor"
+      }
+    ],
+    "scatter": [
+      {
+        "group": "JOSHUAS",
+        "map": "Canyon",
+        "count": 14,
+        "where": "edge",
+        "spacing": 14,
+        "radius": 2
+      },
+      {
+        "group": "CACTUS",
+        "map": "Canyon",
+        "count": 16,
+        "where": "edge",
+        "spacing": 12,
+        "radius": 2
+      },
+      {
+        "group": "DESERGRASS",
+        "map": "Canyon",
+        "count": 24,
+        "where": "edge",
+        "spacing": 8,
+        "radius": 3
+      },
+      {
+        "group": "ROCK",
+        "map": "Canyon",
+        "count": 14,
+        "where": "foot",
+        "spacing": 18,
+        "radius": 10,
+        "sink": 1.5
+      },
+      {
+        "group": "BOX",
+        "map": "Canyon",
+        "count": 4,
+        "where": "open",
+        "spacing": 40,
+        "radius": 9
+      },
+      {
+        "group": "HEDGHOG",
+        "map": "Canyon",
+        "count": 8,
+        "where": "open",
+        "spacing": 20,
+        "radius": 2
+      },
+      {
+        "model": "palm_c-l",
+        "count": 8,
+        "where": "edge",
+        "spacing": 24,
+        "radius": 4
+      },
+      {
+        "model": "dsp_large_bush",
+        "count": 12,
+        "where": "edge",
+        "spacing": 14,
+        "radius": 3
+      },
+      {
+        "model": "dsp_small_bush",
+        "count": 16,
+        "where": "edge",
+        "spacing": 10,
+        "radius": 2
+      }
+    ],
+    "tunnels": [
+      {
+        "name": "VEH",
+        "path": [
+          [
+            -125,
+            -30
+          ],
+          [
+            125,
+            -30
+          ]
+        ],
+        "w": 12,
+        "h": 7,
+        "depth": -12,
+        "ramp": 46,
+        "style": "cave",
+        "mirror": false,
+        "ramp_deg": 20,
+        "size_class": "vehicle",
+        "lamp_tex": "pwr_emisv_light01.tga",
+        "wall_uv": 8,
+        "alcoves_vehicle": true
+      },
+      {
+        "name": "INF",
+        "path": [
+          [
+            -70,
+            84
+          ],
+          [
+            -70,
+            140
+          ],
+          [
+            -250,
+            140
+          ],
+          [
+            -250,
+            64
+          ]
+        ],
+        "w": 3,
+        "h": 3,
+        "depth": -8.5,
+        "ramp": 26,
+        "style": "stone",
+        "blockers": false,
+        "ramp_deg": 26,
+        "size_class": "infantry",
+        "lamp_tex": "pwr_emisv_light01.tga",
+        "wall_uv": 8
+      }
+    ],
+    "rock_blend": [
+      24,
+      52
+    ]
+  },
+  "pads": {
+    "GDI_Refinery": [
+      -190,
+      -20
+    ],
+    "GDI_Power_Plant": [
+      -200,
+      50
+    ],
+    "GDI_Barracks": [
+      -150,
+      60
+    ],
+    "GDI_War_Factory": [
+      -160,
+      -70
+    ],
+    "GDI_Advanced_Guard_Tower": [
+      -120,
+      10
+    ],
+    "Nod_Refinery": [
+      190,
+      -20
+    ],
+    "Nod_Power_Plant": [
+      200,
+      50
+    ],
+    "Hand_of_Nod": [
+      150,
+      50
+    ],
+    "Nod_Airstrip": [
+      190,
+      -90
+    ],
+    "Nod_Obelisk": [
+      120,
+      10
+    ]
+  },
+  "yaw": {
+    "GDI_Refinery": 0,
+    "Nod_Refinery": 0,
+    "Nod_Airstrip": 1
+  },
+  "tiberium": [
+    0,
+    -72,
+    0
+  ],
+  "tiberium_radius": 20,
+  "harvester_via": {
+    "GDI_Refinery": [
+      [
+        -120,
+        -55
+      ],
+      [
+        -40,
+        -72
+      ]
+    ],
+    "Nod_Refinery": [
+      [
+        120,
+        -55
+      ],
+      [
+        40,
+        -72
+      ]
+    ]
+  },
+  "spawn_area": {
+    "x": [
+      -250,
+      -236
+    ],
+    "y": [
+      -6,
+      18
+    ],
+    "centre": [
+      -243,
+      6
+    ]
+  },
+  "spawn_nod": [
+    243,
+    6
+  ],
+  "props": [
+    {
+      "group": "BARR",
+      "map": "Canyon",
+      "at": [
+        -80,
+        70
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "Canyon",
+      "at": [
+        -58,
+        70
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "Canyon",
+      "at": [
+        -260,
+        52
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "Canyon",
+      "at": [
+        -238,
+        52
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "Canyon",
+      "at": [
+        80,
+        70
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "Canyon",
+      "at": [
+        58,
+        70
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "Canyon",
+      "at": [
+        260,
+        52
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BARR",
+      "map": "Canyon",
+      "at": [
+        238,
+        52
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "at": [
+        -100,
+        -10
+      ],
+      "sink": 1.5
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "at": [
+        100,
+        -10
+      ],
+      "sink": 1.5
+    },
+    {
+      "group": "LAMP",
+      "map": "Canyon",
+      "at": [
+        -108,
+        84
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "LAMP",
+      "map": "Canyon",
+      "at": [
+        108,
+        84
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "LAMP",
+      "map": "Canyon",
+      "at": [
+        -108,
+        60
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "LAMP",
+      "map": "Canyon",
+      "at": [
+        108,
+        60
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "LAMP",
+      "map": "Canyon",
+      "at": [
+        -108,
+        36
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "LAMP",
+      "map": "Canyon",
+      "at": [
+        108,
+        36
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "LAMP",
+      "map": "Canyon",
+      "at": [
+        -108,
+        10
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "LAMP",
+      "map": "Canyon",
+      "at": [
+        108,
+        10
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BUNK",
+      "map": "Mesa",
+      "at": [
+        -11.5,
+        15
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BUNK",
+      "map": "Mesa",
+      "at": [
+        11.5,
+        15
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "FOOTBLCK",
+      "map": "Mesa",
+      "at": [
+        -46,
+        20
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "FOOTBLCK",
+      "map": "Mesa",
+      "at": [
+        46,
+        20
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "Canyon",
+      "at": [
+        -32,
+        20
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "Canyon",
+      "at": [
+        32,
+        20
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BUNK",
+      "map": "Mesa",
+      "at": [
+        -34,
+        -3.5
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "BUNK",
+      "map": "Mesa",
+      "at": [
+        34,
+        -3.5
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "FOOTBLCK",
+      "map": "Mesa",
+      "at": [
+        -44,
+        3
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "FOOTBLCK",
+      "map": "Mesa",
+      "at": [
+        44,
+        3
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "Canyon",
+      "at": [
+        -31.5,
+        0
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "Canyon",
+      "at": [
+        31.5,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BUNK",
+      "map": "Mesa",
+      "at": [
+        -26,
+        100
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "BUNK",
+      "map": "Mesa",
+      "at": [
+        26,
+        100
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "sink": 1.5,
+      "at": [
+        -54,
+        129
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "sink": 1.5,
+      "at": [
+        54,
+        129
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        -21.5,
+        94
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        21.5,
+        94
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "Canyon",
+      "at": [
+        -23.5,
+        89.5
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "Canyon",
+      "at": [
+        23.5,
+        89.5
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "sink": 1.5,
+      "at": [
+        -24.5,
+        -45.5
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "sink": 1.5,
+      "at": [
+        24.5,
+        -45.5
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        -16.5,
+        -43
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        16.5,
+        -43
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "FOOTBLCK",
+      "map": "Mesa",
+      "at": [
+        -35,
+        -35.5
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "FOOTBLCK",
+      "map": "Mesa",
+      "at": [
+        35,
+        -35.5
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "sink": 1.5,
+      "at": [
+        -31,
+        -99.5
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "sink": 1.5,
+      "at": [
+        31,
+        -99.5
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        -7,
+        -104
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        7,
+        -104
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "FOOTBLCK",
+      "map": "Mesa",
+      "at": [
+        -43,
+        -95.5
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "FOOTBLCK",
+      "map": "Mesa",
+      "at": [
+        43,
+        -95.5
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "sink": 1.5,
+      "at": [
+        -38,
+        79.5
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "ROCK",
+      "map": "Canyon",
+      "sink": 1.5,
+      "at": [
+        38,
+        79.5
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        -44,
+        48
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        44,
+        48
+      ],
+      "yaw": 180
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        -75.5,
+        9
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "LRG",
+      "map": "Walls",
+      "at": [
+        75.5,
+        9
+      ],
+      "yaw": 90
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "Canyon",
+      "at": [
+        -53,
+        33
+      ],
+      "yaw": 0
+    },
+    {
+      "group": "HEDGHOG",
+      "map": "Canyon",
+      "at": [
+        53,
+        33
+      ],
+      "yaw": 180
+    }
+  ],
+  "models": [
+    {
+      "model": "e_19_smoke2",
+      "at": [
+        -56.8,
+        -43.3
+      ]
+    },
+    {
+      "model": "e_19_smoke2",
+      "at": [
+        56.8,
+        -43.3
+      ]
+    },
+    {
+      "model": "e_19_smoke1",
+      "at": [
+        -61.8,
+        -7.8
+      ]
+    },
+    {
+      "model": "e_19_smoke1",
+      "at": [
+        61.8,
+        -7.8
+      ]
+    },
+    {
+      "model": "VDX_NOD_BUGGY",
+      "at": [
+        -63,
+        -9
+      ],
+      "deg": 0
+    },
+    {
+      "model": "VDX_NOD_BUGGY",
+      "at": [
+        63,
+        -9
+      ],
+      "deg": 180
+    },
+    {
+      "model": "cht_fire",
+      "at": [
+        -61.8,
+        -7.8
+      ]
+    },
+    {
+      "model": "cht_fire",
+      "at": [
+        61.8,
+        -7.8
+      ]
+    },
+    {
+      "model": "VDX_GDI_HUMVEE",
+      "at": [
+        -45.5,
+        112
+      ],
+      "deg": 135
+    },
+    {
+      "model": "VDX_GDI_HUMVEE",
+      "at": [
+        45.5,
+        112
+      ],
+      "deg": 45
+    },
+    {
+      "model": "cht_fire",
+      "at": [
+        -44.3,
+        113.2
+      ]
+    },
+    {
+      "model": "cht_fire",
+      "at": [
+        44.3,
+        113.2
+      ]
+    },
+    {
+      "model": "VDX_NOD_TRUCK",
+      "at": [
+        -58,
+        -44.5
+      ],
+      "deg": 90
+    },
+    {
+      "model": "VDX_NOD_TRUCK",
+      "at": [
+        58,
+        -44.5
+      ],
+      "deg": 90
+    },
+    {
+      "model": "cht_fire",
+      "at": [
+        -56.8,
+        -43.3
+      ]
+    },
+    {
+      "model": "cht_fire",
+      "at": [
+        56.8,
+        -43.3
+      ]
+    },
+    {
+      "model": "VDX_GDI_HUMVEE",
+      "at": [
+        -59,
+        -111.5
+      ],
+      "deg": 0
+    },
+    {
+      "model": "VDX_GDI_HUMVEE",
+      "at": [
+        59,
+        -111.5
+      ],
+      "deg": 180
+    },
+    {
+      "model": "cht_fire",
+      "at": [
+        -57.8,
+        -110.3
+      ]
+    },
+    {
+      "model": "cht_fire",
+      "at": [
+        57.8,
+        -110.3
+      ]
+    }
+  ],
+  "spawn_inside": {
+    "GDI": "GDI_Barracks",
+    "Nod": "Hand_of_Nod"
+  },
+  "spawners": [
+    {
+      "preset": "CnC_Spawner_Crate_Weapon",
+      "at": [
+        -50,
+        18
+      ],
+      "points": [
+        [
+          -30,
+          4
+        ],
+        [
+          -72,
+          22
+        ]
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Crate_Weapon",
+      "at": [
+        -62,
+        96
+      ],
+      "points": [
+        [
+          -45,
+          108
+        ],
+        [
+          -80,
+          82
+        ]
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Crate_Weapon",
+      "at": [
+        -40,
+        -95
+      ],
+      "points": [
+        [
+          -25,
+          -108
+        ],
+        [
+          -60,
+          -88
+        ]
+      ]
+    },
+    {
+      "preset": "MP_Health+050_Spawner",
+      "at": [
+        -225,
+        30
+      ]
+    },
+    {
+      "preset": "MP_Armor+050_Spawner",
+      "at": [
+        -225,
+        -60
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Crate",
+      "at": [
+        0,
+        6
+      ],
+      "mirror": false
+    },
+    {
+      "preset": "CnC_Spawner_Rocket_Emplacement",
+      "at": [
+        -110,
+        30
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Rocket_Emplacement",
+      "at": [
+        -26,
+        100
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Cannon_Emplacement",
+      "at": [
+        -70,
+        -95
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Rocket_Emplacement",
+      "at": [
+        -125,
+        -14
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Cannon_Emplacement",
+      "at": [
+        -125,
+        -46
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Rocket_Emplacement",
+      "at": [
+        -86,
+        84
+      ]
+    },
+    {
+      "preset": "CnC_Spawner_Cannon_Emplacement",
+      "at": [
+        -54,
+        84
+      ]
+    }
+  ],
+  "pickups": [
+    [
+      -70,
+      2
+    ],
+    [
+      -16,
+      -118
+    ],
+    [
+      -16,
+      116
+    ],
+    [
+      -118,
+      98
+    ],
+    [
+      -118,
+      -106
+    ],
+    [
+      -16,
+      -46
+    ],
+    [
+      -16,
+      44
+    ]
+  ]
+}

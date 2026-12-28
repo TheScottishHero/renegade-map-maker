@@ -1,0 +1,6 @@
+qwen2.5vl:7b
+1. The first image shows a top-down view of a large parking lot with neatly arranged cars and a few trees scattered around. The ground is textured with a pattern resembling cobblestones or paving stones.
+
+2. The second image depicts a street scene with tall buildings on either side, illuminated windows, and a road with visible lane markings. The buildings have reflective glass facades, and the street is lined with streetlights.
+
+3. The third image shows an office interior with a desk, a filing cabinet, and a window with blinds. The floor has

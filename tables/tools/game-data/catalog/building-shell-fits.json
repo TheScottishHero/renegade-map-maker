@@ -1,0 +1,1258 @@
+[
+ {
+  "map": "C&C_CANYON",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_CANYON",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_CANYON",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_CANYON",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   -22.83,
+   -56.69,
+   0
+  ],
+  "node": [
+   -7.79,
+   -56.52,
+   9.81
+  ],
+  "local_offset": [
+   0.17,
+   -15.05,
+   9.81
+  ]
+ },
+ {
+  "map": "C&C_CANYON",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -61.06,
+   117.25,
+   16.76
+  ],
+  "node": [
+   -50.56,
+   114.14,
+   6.95
+  ],
+  "local_offset": [
+   -3.11,
+   -10.49,
+   -9.81
+  ]
+ },
+ {
+  "map": "C&C_CANYON",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -76.47,
+   -123.18,
+   16.75
+  ],
+  "node": [
+   -66.62,
+   -126.07,
+   7.1
+  ],
+  "local_offset": [
+   -2.89,
+   -9.85,
+   -9.65
+  ]
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "GDI_Advanced_Guard_Tower",
+  "enc": "enc_gagd",
+  "yaw": 0,
+  "spread": 0.25,
+  "matched": 6,
+  "origin": [
+   0.12,
+   -114.89,
+   -3.46
+  ],
+  "node": [
+   0.05,
+   -115.53,
+   14.79
+  ],
+  "local_offset": [
+   -0.07,
+   -0.64,
+   18.24
+  ]
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 180,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   21.83,
+   -216.03,
+   13.24
+  ],
+  "node": [
+   25.04,
+   -207.32,
+   4.48
+  ],
+  "local_offset": [
+   -3.21,
+   -8.71,
+   -8.76
+  ]
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "GDI_Power_Plant",
+  "enc": "enc_gpwr",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   -28.6,
+   -211.84,
+   -3.42
+  ],
+  "node": [
+   -28.62,
+   -208.2,
+   4.57
+  ],
+  "local_offset": [
+   -0.01,
+   3.65,
+   7.98
+  ]
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -22.65,
+   226.22,
+   13.28
+  ],
+  "node": [
+   -25.68,
+   217.07,
+   4.51
+  ],
+  "local_offset": [
+   -3.03,
+   -9.15,
+   -8.77
+  ]
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "Nod_Power_Plant",
+  "enc": "enc_npwr",
+  "yaw": 180,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   22.6,
+   224.21,
+   -3.44
+  ],
+  "node": [
+   22.62,
+   220.6,
+   3
+  ],
+  "local_offset": [
+   -0.02,
+   3.61,
+   6.44
+  ]
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   -26.79,
+   135.29,
+   -3.52
+  ],
+  "node": [
+   -12.27,
+   135.78,
+   6.55
+  ],
+  "local_offset": [
+   0.48,
+   -14.52,
+   10.07
+  ]
+ },
+ {
+  "map": "C&C_CITY",
+  "type": "Nod_Obelisk",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_COMPLEX",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_COMPLEX",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 180,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -22.43,
+   145.89,
+   16.74
+  ],
+  "node": [
+   -19.35,
+   156.43,
+   7.08
+  ],
+  "local_offset": [
+   -3.09,
+   -10.54,
+   -9.66
+  ]
+ },
+ {
+  "map": "C&C_COMPLEX",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_COMPLEX",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_COMPLEX",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 270,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   -30.66,
+   -104.76,
+   0
+  ],
+  "node": [
+   -44.5,
+   -104.88,
+   13.59
+  ],
+  "local_offset": [
+   0.12,
+   -13.84,
+   13.59
+  ]
+ },
+ {
+  "map": "C&C_COMPLEX",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -13.09,
+   -131.4,
+   16.76
+  ],
+  "node": [
+   -15.91,
+   -141.19,
+   7.77
+  ],
+  "local_offset": [
+   -2.82,
+   -9.79,
+   -8.99
+  ]
+ },
+ {
+  "map": "C&C_FIELD",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_FIELD",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   36.62,
+   -10.78,
+   16.76
+  ],
+  "node": [
+   33.48,
+   -20.64,
+   6.85
+  ],
+  "local_offset": [
+   -3.14,
+   -9.85,
+   -9.91
+  ]
+ },
+ {
+  "map": "C&C_FIELD",
+  "type": "GDI_Advanced_Guard_Tower",
+  "enc": "enc_gagd",
+  "yaw": 0,
+  "spread": 0.25,
+  "matched": 6,
+  "origin": [
+   26.6,
+   -61.84,
+   0.04
+  ],
+  "node": [
+   26.53,
+   -62.54,
+   18.18
+  ],
+  "local_offset": [
+   -0.07,
+   -0.69,
+   18.14
+  ]
+ },
+ {
+  "map": "C&C_FIELD",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 270,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -18.22,
+   28.38,
+   16.76
+  ],
+  "node": [
+   -27.95,
+   31.19,
+   7.37
+  ],
+  "local_offset": [
+   -2.8,
+   -9.73,
+   -9.38
+  ]
+ },
+ {
+  "map": "C&C_FIELD",
+  "type": "Nod_Obelisk",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_FIELD",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   -86.65,
+   55.9,
+   0
+  ],
+  "node": [
+   -86.26,
+   40.61,
+   9.45
+  ],
+  "local_offset": [
+   0.4,
+   -15.29,
+   9.45
+  ]
+ },
+ {
+  "map": "C&C_FIELD",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_FIELD",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -22.65,
+   216.51,
+   13.28
+  ],
+  "node": [
+   -25.34,
+   206.46,
+   3.23
+  ],
+  "local_offset": [
+   -2.69,
+   -10.05,
+   -10.05
+  ]
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "Nod_Power_Plant",
+  "enc": "enc_npwr",
+  "yaw": 180,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   22.6,
+   214.5,
+   -3.44
+  ],
+  "node": [
+   22.85,
+   211.28,
+   6.38
+  ],
+  "local_offset": [
+   -0.25,
+   3.22,
+   9.82
+  ]
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   -26.79,
+   135.29,
+   -3.52
+  ],
+  "node": [
+   -11.96,
+   135.53,
+   5.91
+  ],
+  "local_offset": [
+   0.24,
+   -14.83,
+   9.43
+  ]
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "Nod_Obelisk",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "GDI_Power_Plant",
+  "enc": "enc_gpwr",
+  "yaw": 270,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   -31.91,
+   -191.18,
+   -3.42
+  ],
+  "node": [
+   -28.71,
+   -191.16,
+   8.28
+  ],
+  "local_offset": [
+   -0.02,
+   3.2,
+   11.7
+  ]
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 180,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   21.83,
+   -200.25,
+   13.24
+  ],
+  "node": [
+   24.73,
+   -190.99,
+   4.51
+  ],
+  "local_offset": [
+   -2.9,
+   -9.26,
+   -8.73
+  ]
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_HOURGLASS",
+  "type": "GDI_Advanced_Guard_Tower",
+  "enc": "enc_gagd",
+  "yaw": 0,
+  "spread": 0.25,
+  "matched": 6,
+  "origin": [
+   0.12,
+   -113.01,
+   -3.46
+  ],
+  "node": [
+   0.03,
+   -113.7,
+   14.7
+  ],
+  "local_offset": [
+   -0.1,
+   -0.69,
+   18.16
+  ]
+ },
+ {
+  "map": "C&C_ISLANDS",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 270,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   -74.14,
+   -121.64,
+   0
+  ],
+  "node": [
+   -88.78,
+   -121.43,
+   10.18
+  ],
+  "local_offset": [
+   -0.21,
+   -14.64,
+   10.18
+  ]
+ },
+ {
+  "map": "C&C_ISLANDS",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_ISLANDS",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_ISLANDS",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_ISLANDS",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 180,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -95.45,
+   68.96,
+   16.76
+  ],
+  "node": [
+   -92.63,
+   78.87,
+   6.8
+  ],
+  "local_offset": [
+   -2.82,
+   -9.91,
+   -9.96
+  ]
+ },
+ {
+  "map": "C&C_ISLANDS",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -94.61,
+   -189.17,
+   16.76
+  ],
+  "node": [
+   -97.85,
+   -199.52,
+   6.77
+  ],
+  "local_offset": [
+   -3.24,
+   -10.35,
+   -9.99
+  ]
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   43.06,
+   140.24,
+   16.76
+  ],
+  "node": [
+   40.26,
+   130.57,
+   7.52
+  ],
+  "local_offset": [
+   -2.8,
+   -9.67,
+   -9.24
+  ]
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "Nod_Obelisk",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "Nod_Power_Plant",
+  "enc": "enc_npwr",
+  "yaw": 270,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   84.87,
+   51.65,
+   0.06
+  ],
+  "node": [
+   81.28,
+   51.74,
+   11.55
+  ],
+  "local_offset": [
+   -0.09,
+   -3.59,
+   11.48
+  ]
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   30.94,
+   48.27,
+   0
+  ],
+  "node": [
+   45.34,
+   48.27,
+   11.35
+  ],
+  "local_offset": [
+   0.01,
+   -14.4,
+   11.35
+  ]
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "GDI_Advanced_Guard_Tower",
+  "enc": "enc_gagd",
+  "yaw": 180,
+  "spread": 0.25,
+  "matched": 6,
+  "origin": [
+   -60.99,
+   -51.04,
+   0.04
+  ],
+  "node": [
+   -60.95,
+   -49.47,
+   18.28
+  ],
+  "local_offset": [
+   -0.04,
+   -1.57,
+   18.24
+  ]
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "GDI_Power_Plant",
+  "enc": "enc_gpwr",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   -87.7,
+   -59.44,
+   0.08
+  ],
+  "node": [
+   -84.29,
+   -59.41,
+   11.7
+  ],
+  "local_offset": [
+   0.03,
+   -3.41,
+   11.61
+  ]
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -95.4,
+   -9.03,
+   16.76
+  ],
+  "node": [
+   -85.44,
+   -12.05,
+   7.19
+  ],
+  "local_offset": [
+   -3.02,
+   -9.96,
+   -9.57
+  ]
+ },
+ {
+  "map": "C&C_MESA",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -47.27,
+   153.18,
+   12.61
+  ],
+  "node": [
+   -50.03,
+   143.05,
+   2.04
+  ],
+  "local_offset": [
+   -2.76,
+   -10.13,
+   -10.57
+  ]
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "Nod_Power_Plant",
+  "enc": "enc_npwr",
+  "yaw": 270,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   -85.1,
+   62.92,
+   -3.44
+  ],
+  "node": [
+   -84.8,
+   66.72,
+   5.31
+  ],
+  "local_offset": [
+   -3.79,
+   0.31,
+   8.75
+  ]
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   -45.9,
+   66.31,
+   -3.37
+  ],
+  "node": [
+   -46.01,
+   51.76,
+   7.73
+  ],
+  "local_offset": [
+   -0.11,
+   -14.56,
+   11.1
+  ]
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "Nod_Obelisk",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "GDI_Advanced_Guard_Tower",
+  "enc": "enc_gagd",
+  "yaw": 180,
+  "spread": 0.25,
+  "matched": 6,
+  "origin": [
+   -139.45,
+   -87.57,
+   -2.83
+  ],
+  "node": [
+   -139.5,
+   -86.12,
+   15.32
+  ],
+  "local_offset": [
+   0.05,
+   -1.45,
+   18.15
+  ]
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -177.5,
+   5.65,
+   13.41
+  ],
+  "node": [
+   -180.29,
+   -4.39,
+   4.06
+  ],
+  "local_offset": [
+   -2.79,
+   -10.03,
+   -9.34
+  ]
+ },
+ {
+  "map": "C&C_UNDER",
+  "type": "GDI_Power_Plant",
+  "enc": "enc_gpwr",
+  "yaw": 180,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   -131.41,
+   -2.69,
+   -3.42
+  ],
+  "node": [
+   -131.56,
+   -6.15,
+   6.89
+  ],
+  "local_offset": [
+   0.15,
+   3.46,
+   10.31
+  ]
+ },
+ {
+  "map": "C&C_VOLCANO",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_VOLCANO",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_VOLCANO",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 270,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   30.04,
+   49.17,
+   13.28
+  ],
+  "node": [
+   21.17,
+   51.32,
+   5.6
+  ],
+  "local_offset": [
+   -2.15,
+   -8.87,
+   -7.68
+  ]
+ },
+ {
+  "map": "C&C_VOLCANO",
+  "type": "Nod_Power_Plant",
+  "enc": "enc_npwr",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   27.23,
+   98.23,
+   -3.44
+  ],
+  "node": [
+   23.63,
+   97.88,
+   6.2
+  ],
+  "local_offset": [
+   -0.35,
+   3.6,
+   9.64
+  ]
+ },
+ {
+  "map": "C&C_VOLCANO",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   -51.17,
+   97.08,
+   -3.52
+  ],
+  "node": [
+   -51.32,
+   81.77,
+   5.54
+  ],
+  "local_offset": [
+   -0.14,
+   -15.31,
+   9.06
+  ]
+ },
+ {
+  "map": "C&C_VOLCANO",
+  "type": "GDI_Power_Plant",
+  "enc": "enc_gpwr",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   141.94,
+   -19.66,
+   -3.42
+  ],
+  "node": [
+   138.16,
+   -19.71,
+   8.24
+  ],
+  "local_offset": [
+   -0.05,
+   3.77,
+   11.66
+  ]
+ },
+ {
+  "map": "C&C_VOLCANO",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_VOLCANO",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   88.19,
+   -10.59,
+   13.24
+  ],
+  "node": [
+   85,
+   -19.63,
+   4.99
+  ],
+  "local_offset": [
+   -3.19,
+   -9.04,
+   -8.25
+  ]
+ },
+ {
+  "map": "C&C_WALLS",
+  "type": "Nod_Power_Plant",
+  "enc": "enc_npwr",
+  "yaw": 180,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   22.6,
+   214.5,
+   -3.44
+  ],
+  "node": [
+   22.54,
+   211.43,
+   8.64
+  ],
+  "local_offset": [
+   0.06,
+   3.07,
+   12.08
+  ]
+ },
+ {
+  "map": "C&C_WALLS",
+  "type": "Nod_Refinery",
+  "enc": "enc_nref",
+  "yaw": 0,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   -22.65,
+   216.51,
+   13.28
+  ],
+  "node": [
+   -25.69,
+   206.3,
+   3.3
+  ],
+  "local_offset": [
+   -3.05,
+   -10.21,
+   -9.98
+  ]
+ },
+ {
+  "map": "C&C_WALLS",
+  "type": "Nod_Airstrip",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_WALLS",
+  "type": "Hand_of_Nod",
+  "enc": "enc_nhnd",
+  "yaw": 90,
+  "spread": 0,
+  "matched": 16,
+  "origin": [
+   -26.79,
+   135.29,
+   -3.52
+  ],
+  "node": [
+   -11.39,
+   135.08,
+   5.36
+  ],
+  "local_offset": [
+   -0.21,
+   -15.41,
+   8.88
+  ]
+ },
+ {
+  "map": "C&C_WALLS",
+  "type": "GDI_Barracks",
+  "fit": "none"
+ },
+ {
+  "map": "C&C_WALLS",
+  "type": "GDI_Power_Plant",
+  "enc": "enc_gpwr",
+  "yaw": 270,
+  "spread": 0,
+  "matched": 6,
+  "origin": [
+   -31.91,
+   -191.18,
+   -3.42
+  ],
+  "node": [
+   -28.25,
+   -190.67,
+   9.61
+  ],
+  "local_offset": [
+   -0.52,
+   3.67,
+   13.03
+  ]
+ },
+ {
+  "map": "C&C_WALLS",
+  "type": "GDI_Refinery",
+  "enc": "enc_gref",
+  "yaw": 180,
+  "spread": 0,
+  "matched": 12,
+  "origin": [
+   21.83,
+   -200.25,
+   13.24
+  ],
+  "node": [
+   24.78,
+   -190.25,
+   4.62
+  ],
+  "local_offset": [
+   -2.95,
+   -10,
+   -8.62
+  ]
+ },
+ {
+  "map": "C&C_WALLS",
+  "type": "GDI_War_Factory",
+  "fit": "none"
+ }
+]

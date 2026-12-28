@@ -1,0 +1,18 @@
+{
+ "about": "Things the owner wants in maps, from game screenshots (7 Dec 2026). status 'found' = model located by file name only, not yet drawn, placed or tested.",
+ "items": [
+  { "tags": ["barbed-wire", "defence"], "models": [], "from": "online maps level meshes using razorw.tga", "textures": ["razorw.tga"], "status": "overnight catalogue cuts these; dsp_wirecoil is electrical cable, not barbed wire" },
+  { "tags": ["barn", "building", "grass"], "models": ["barn001"], "from": "M01", "status": "in presets (farm-yard, red-farm)" },
+  { "tags": ["shed", "building", "grass"], "models": ["l01-shacks002", "dsp_holdshack"], "from": "M01 / game archive", "status": "found" },
+  { "tags": ["tunnel-mouth", "cliff"], "models": ["l01-tunnel"], "from": "M01", "status": "found; may not be the framed vehicle mouth in the picture" },
+  { "tags": ["hovercraft", "water", "scenery"], "models": ["v_hover_x", "x3b_hoverbeach"], "from": "game archive / M03", "status": "found; may be animated or cut-scene only" },
+  { "tags": ["bridge-destroyed", "water"], "models": [], "status": "no model found by name: search mission level meshes or make our own" },
+  { "tags": ["tank-trap", "defence"], "models": [], "status": "no model found by name: search level meshes or make our own" }
+ ],
+ "tower_looks": {
+  "rule": "the owner: pick the tower look that suits the ground textures round it.",
+  "normal": "no skin (GDI: gdi-logo)",
+  "lined-concrete": "skin concrete / concrete-gdi",
+  "dark-stone": "skin tower-stone"
+ }
+}

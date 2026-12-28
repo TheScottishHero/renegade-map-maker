@@ -1,0 +1,36 @@
+{
+  "id": "hamlet",
+  "kind": "buildings",
+  "title": "Hamlet",
+  "radius": 39,
+  "minRadius": 39,
+  "parts": [
+    {
+      "from": "M01",
+      "model": "l01-church02",
+      "offset": [
+        0,
+        21.3
+      ],
+      "yaw": 0
+    },
+    {
+      "from": "M01",
+      "model": "cabin001",
+      "offset": [
+        -18.5,
+        -10.7
+      ],
+      "yaw": 0
+    },
+    {
+      "from": "M01",
+      "model": "barn001",
+      "offset": [
+        18.5,
+        -10.7
+      ],
+      "yaw": 0
+    }
+  ]
+}

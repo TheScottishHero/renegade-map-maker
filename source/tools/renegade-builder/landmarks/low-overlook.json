@@ -1,0 +1,10 @@
+{
+ "title": "low overlook",
+ "kind": "cliff overlook",
+ "site": "south",
+ "use": "A lower bunker rock covering the southern flank",
+ "numbers": {
+  "height": 8,
+  "top": 12
+ }
+}

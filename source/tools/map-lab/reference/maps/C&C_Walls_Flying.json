@@ -1,0 +1,36 @@
+{
+  "name": "C&C_Walls_Flying",
+  "source": "base game",
+  "terrain": "desert",
+  "terrainFiles": [
+    "mpwalls_airfix.w3d",
+    "mp_wall_add.w3d",
+    "wallfly_ramp.w3d"
+  ],
+  "terrainW3d": "mp_wall_add.w3d",
+  "terrainTextures": {},
+  "textureNames": [],
+  "modelNames": {},
+  "modelCountsByFamily": {
+    "tunnels": null,
+    "buildings": 0,
+    "defences": null,
+    "trees": null,
+    "rocks": null,
+    "props": 0
+  },
+  "spawnAndBasePads": {
+    "status": "not decoded in indexed placement data",
+    "items": []
+  },
+  "harvesterFields": {
+    "status": "not decoded in indexed placement data"
+  },
+  "lighting": {
+    "status": "WLT/light settings not indexed"
+  },
+  "sourceEvidence": {
+    "terrainSlots": "tools/game-data/catalog/terrain-slots.json",
+    "structureKits": "tools/game-data/catalog/structure-kits.json"
+  }
+}

@@ -1,0 +1,4 @@
+{
+ "_about": "Objects made in the workshop (node map.mjs workshop thing \"...\") and approved by a person. Each is a plain list of shapes; made-things.mjs says what they mean and checks them. The program draws each one again under snow, sand and moss by itself.",
+ "things": {}
+}

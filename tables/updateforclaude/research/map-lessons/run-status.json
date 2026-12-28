@@ -1,0 +1,150 @@
+{
+ "updated": "2026-12-04T05:35:41.878Z",
+ "running": "tests pipeline-findings.test.mjs",
+ "steps": {
+  "tests chain.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T05:35:36.533Z",
+   "minutes": 0
+  },
+  "tests kit-chain.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T05:35:38.353Z",
+   "minutes": 0
+  },
+  "tests kits.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T05:35:39.407Z",
+   "minutes": 0
+  },
+  "tests look.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T05:35:40.877Z",
+   "minutes": 0
+  },
+  "tests metrics.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T05:35:41.483Z",
+   "minutes": 0
+  },
+  "tests pipeline-findings.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T01:05:55.953Z",
+   "minutes": 0
+  },
+  "tests pipeline-supervision.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T01:05:57.931Z",
+   "minutes": 0
+  },
+  "tests verify-lessons.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T01:05:58.685Z",
+   "minutes": 0
+  },
+  "learn maps": {
+   "result": "PASS",
+   "detail": "53 maps learned, 18 failed",
+   "at": "2026-12-04T01:23:58.880Z",
+   "minutes": 18
+  },
+  "positions against our design": {
+   "result": "PASS",
+   "detail": "position 100%, turn 100%",
+   "at": "2026-12-04T01:23:59.388Z",
+   "minutes": 0
+  },
+  "second AI scores the statements": {
+   "result": "PASS",
+   "detail": "86.8% of 220 supported (a score, not a pass mark)",
+   "at": "2026-12-04T01:32:33.303Z",
+   "minutes": 8.6
+  },
+  "script-checked differences": {
+   "result": "PASS",
+   "detail": "CHECKED-FINDINGS.md written",
+   "at": "2026-12-04T01:32:33.824Z",
+   "minutes": 0
+  },
+  "themes": {
+   "result": "PASS",
+   "detail": "48 entries",
+   "at": "2026-12-04T01:32:38.329Z",
+   "minutes": 0.1
+  },
+  "measurements": {
+   "result": "FAIL",
+   "detail": "exit error: file:///C:/CHATGPT/Projects/Renegade/tools/map-lab/measure-more.mjs:220:1\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\r\n    at async node:internal/modules/esm/loader:650:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5)\r\n\r\nNode.js v26.13.1",
+   "at": "2026-12-04T01:32:47.491Z",
+   "minutes": 0.1
+  },
+  "fit check of our trial map": {
+   "result": "PASS",
+   "detail": "21 of 234 props unlike other maps (warnings)",
+   "at": "2026-12-04T01:32:47.980Z",
+   "minutes": 0
+  },
+  "object pictures seen by local AI": {
+   "result": "FAIL",
+   "detail": "no summary",
+   "at": "2026-12-04T01:43:53.396Z",
+   "minutes": 11.1
+  },
+  "map pictures seen by local AI": {
+   "result": "FAIL",
+   "detail": "no summary",
+   "at": "2026-12-04T01:47:15.227Z",
+   "minutes": 3.4
+  },
+  "object uses from chat bridge": {
+   "result": "PASS",
+   "detail": "145 models with uses",
+   "at": "2026-12-04T01:50:00.712Z",
+   "minutes": 2.8
+  },
+  "what the local AI sees: agreement": {
+   "result": "PASS",
+   "detail": "indoor/outdoor undefined of undefined, map theme undefined of undefined (a score, not a pass mark)",
+   "at": "2026-12-04T01:50:01.254Z",
+   "minutes": 0
+  },
+  "texture picture tags": {
+   "result": "FAIL",
+   "detail": "2433 textures failed",
+   "at": "2026-12-04T04:55:56.555Z",
+   "minutes": 185.9
+  },
+  "texture uses from chat bridge": {
+   "result": "PASS",
+   "detail": "320 textures with uses",
+   "at": "2026-12-04T05:05:34.475Z",
+   "minutes": 9.6
+  },
+  "tests compare-vision.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T05:35:37.119Z",
+   "minutes": 0
+  },
+  "tests design-check-audit.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T05:35:37.726Z",
+   "minutes": 0
+  },
+  "tests local-exam.test.mjs": {
+   "result": "PASS",
+   "detail": "passed",
+   "at": "2026-12-04T05:35:40.248Z",
+   "minutes": 0
+  }
+ }
+}

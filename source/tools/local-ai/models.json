@@ -1,0 +1,44 @@
+{
+  "note": "Local model inventory and task defaults. Change a default only with a complete paired held-out result for its production task.",
+  "defaults": {
+    "picturePC": "gemma4:12b",
+    "pictureMac": "gemma4:12b",
+    "texturePC": "gemma4:12b",
+    "textureMac": "gemma4:12b",
+    "reviewChecker": "gpt-oss:20b",
+    "mapAgent": "gpt-oss:20b"
+  },
+  "hosts": {
+    "the-pc": {
+      "url": "http://localhost:11434",
+      "needed": [
+        "qwen3:14b",
+        "qwen3:4b",
+        "qwen2.5-coder:14b",
+        "qwen3-coder:30b",
+        "gpt-oss:20b",
+        "qwen2.5vl:7b",
+        "qwen3-vl:8b",
+        "gemma4:12b"
+      ]
+    },
+    "mac": {
+      "url": "http://localhost:11434",
+      "needed": [
+        "qwen3:14b",
+        "qwen3:4b",
+        "gpt-oss:20b",
+        "qwen3-vl:8b",
+        "qwen3-vl:8b-instruct",
+        "gemma4:12b"
+      ]
+    },
+    "the-server": {
+      "url": "http://localhost:11434",
+      "needed": [
+        "qwen3:4b",
+        "qwen3:1.7b"
+      ]
+    }
+  }
+}

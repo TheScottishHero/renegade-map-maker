@@ -1,0 +1,1510 @@
+{
+ "canyon_rxd": {
+  "theme": "rock",
+  "colour": {
+   "rgb": [
+    83,
+    83,
+    78
+   ],
+   "hex": "#53534e",
+   "light": 81,
+   "saturation": 6,
+   "bandsPct": {
+    "pale": 6,
+    "grey": 94
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": true,
+  "tags": [
+   "rock"
+  ],
+  "sharePct": {
+   "rock": 98,
+   "city": 2
+  },
+  "knownGroundPct": 21
+ },
+ "city_u1": {
+  "theme": "city",
+  "colour": {
+   "rgb": [
+    120,
+    108,
+    89
+   ],
+   "hex": "#786c59",
+   "light": 106,
+   "saturation": 27,
+   "bandsPct": {
+    "pale": 2,
+    "grey": 3,
+    "dark": 18,
+    "warm": 77
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": false,
+  "tags": [
+   "city"
+  ],
+  "sharePct": {
+   "city": 100
+  },
+  "knownGroundPct": 76
+ },
+ "complex_hd": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    126,
+    118,
+    96
+   ],
+   "hex": "#7e7660",
+   "light": 113,
+   "saturation": 26,
+   "bandsPct": {
+    "pale": 7,
+    "green": 4,
+    "grey": 49,
+    "warm": 40,
+    "dark": 0
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "rock",
+   "desert"
+  ],
+  "sharePct": {
+   "rock": 46,
+   "desert": 43,
+   "city": 7,
+   "green": 4
+  },
+  "knownGroundPct": 85
+ },
+ "crevasse": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    180,
+    146,
+    116
+   ],
+   "hex": "#b49274",
+   "light": 147,
+   "saturation": 36,
+   "bandsPct": {
+    "warm": 93,
+    "grey": 5,
+    "pale": 2
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "desert",
+   "rock"
+  ],
+  "sharePct": {
+   "desert": 64,
+   "rock": 34,
+   "snow": 2
+  },
+  "knownGroundPct": 90
+ },
+ "dethriver_hd": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    197,
+    150,
+    120
+   ],
+   "hex": "#c59678",
+   "light": 156,
+   "saturation": 36,
+   "bandsPct": {
+    "pale": 8,
+    "green": 8,
+    "warm": 74,
+    "grey": 8,
+    "dark": 2
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "desert"
+  ],
+  "sharePct": {
+   "desert": 90,
+   "city": 8,
+   "green": 2,
+   "snow": 0
+  },
+  "knownGroundPct": 80
+ },
+ "deth_river": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    145,
+    122,
+    101
+   ],
+   "hex": "#917a65",
+   "light": 123,
+   "saturation": 32,
+   "bandsPct": {
+    "warm": 74,
+    "pale": 11,
+    "grey": 10,
+    "dark": 5,
+    "green": 0
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "desert",
+   "rock"
+  ],
+  "sharePct": {
+   "desert": 66,
+   "rock": 19,
+   "snow": 10,
+   "city": 4,
+   "green": 0
+  },
+  "knownGroundPct": 85
+ },
+ "glacier_flying": {
+  "theme": "rock",
+  "colour": {
+   "rgb": [
+    114,
+    113,
+    117
+   ],
+   "hex": "#727175",
+   "light": 115,
+   "saturation": 4,
+   "bandsPct": {
+    "pale": 1,
+    "grey": 98,
+    "warm": 0,
+    "dark": 0,
+    "green": 0
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": true,
+  "tags": [
+   "rock"
+  ],
+  "sharePct": {
+   "rock": 94,
+   "snow": 3,
+   "city": 2,
+   "green": 0
+  },
+  "knownGroundPct": 79
+ },
+ "glacier_flying_hd": {
+  "theme": "snow",
+  "colour": {
+   "rgb": [
+    149,
+    157,
+    157
+   ],
+   "hex": "#959d9d",
+   "light": 154,
+   "saturation": 11,
+   "bandsPct": {
+    "green": 0,
+    "warm": 13,
+    "grey": 9,
+    "pale": 78,
+    "dark": 0
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": true,
+  "tags": [
+   "snow",
+   "rock"
+  ],
+  "sharePct": {
+   "snow": 57,
+   "rock": 36,
+   "city": 6,
+   "desert": 1,
+   "green": 1
+  },
+  "knownGroundPct": 74
+ },
+ "glacier_flying_u1": {
+  "theme": "rock",
+  "colour": {
+   "rgb": [
+    113,
+    113,
+    117
+   ],
+   "hex": "#717175",
+   "light": 114,
+   "saturation": 4,
+   "bandsPct": {
+    "pale": 1,
+    "grey": 99,
+    "warm": 0,
+    "dark": 0,
+    "green": 0
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": true,
+  "tags": [
+   "rock"
+  ],
+  "sharePct": {
+   "rock": 94,
+   "snow": 3,
+   "city": 2,
+   "green": 0
+  },
+  "knownGroundPct": 79
+ },
+ "islands_complex": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    73,
+    90,
+    69
+   ],
+   "hex": "#495a45",
+   "light": 77,
+   "saturation": 52,
+   "bandsPct": {
+    "warm": 1,
+    "grey": 3,
+    "dark": 45,
+    "pale": 1,
+    "green": 50
+   },
+   "colourTheme": "green"
+  },
+  "agrees": true,
+  "tags": [
+   "green",
+   "city"
+  ],
+  "sharePct": {
+   "green": 60,
+   "city": 27,
+   "desert": 12,
+   "rock": 1
+  },
+  "knownGroundPct": 4
+ },
+ "islands_u1": {
+  "theme": "unknown",
+  "colour": null,
+  "agrees": null,
+  "tags": [],
+  "sharePct": {},
+  "knownGroundPct": 0
+ },
+ "land_hd": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    86,
+    90,
+    61
+   ],
+   "hex": "#565a3d",
+   "light": 79,
+   "saturation": 35,
+   "bandsPct": {
+    "dark": 0,
+    "warm": 8,
+    "grey": 9,
+    "pale": 3,
+    "green": 79
+   },
+   "colourTheme": "green"
+  },
+  "agrees": true,
+  "tags": [
+   "green"
+  ],
+  "sharePct": {
+   "green": 93,
+   "city": 6,
+   "snow": 0,
+   "desert": 0
+  },
+  "knownGroundPct": 87
+ },
+ "snow_xl": {
+  "theme": "snow",
+  "colour": {
+   "rgb": [
+    172,
+    173,
+    179
+   ],
+   "hex": "#acadb3",
+   "light": 175,
+   "saturation": 9,
+   "bandsPct": {
+    "pale": 78,
+    "dark": 2,
+    "warm": 3,
+    "grey": 17,
+    "green": 0
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": true,
+  "tags": [
+   "snow"
+  ],
+  "sharePct": {
+   "snow": 84,
+   "city": 14,
+   "desert": 1,
+   "rock": 1
+  },
+  "knownGroundPct": 85
+ },
+ "testhills": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    86,
+    74,
+    59
+   ],
+   "hex": "#564a3b",
+   "light": 73,
+   "saturation": 31,
+   "bandsPct": {
+    "warm": 100
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": false,
+  "tags": [
+   "green"
+  ],
+  "sharePct": {
+   "green": 100
+  },
+  "knownGroundPct": 100
+ },
+ "tomb": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    154,
+    124,
+    95
+   ],
+   "hex": "#9a7c5f",
+   "light": 124,
+   "saturation": 38,
+   "bandsPct": {
+    "warm": 93,
+    "dark": 0,
+    "green": 0,
+    "pale": 2,
+    "grey": 5
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "desert",
+   "rock"
+  ],
+  "sharePct": {
+   "desert": 65,
+   "rock": 31,
+   "city": 4,
+   "green": 0
+  },
+  "knownGroundPct": 93
+ },
+ "under_rxd": {
+  "theme": "snow",
+  "colour": {
+   "rgb": [
+    132,
+    126,
+    121
+   ],
+   "hex": "#847e79",
+   "light": 126,
+   "saturation": 10,
+   "bandsPct": {
+    "warm": 10,
+    "pale": 43,
+    "grey": 46,
+    "green": 1,
+    "dark": 1
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": true,
+  "tags": [
+   "rock",
+   "snow"
+  ],
+  "sharePct": {
+   "rock": 48,
+   "snow": 46,
+   "city": 6,
+   "desert": 0
+  },
+  "knownGroundPct": 79
+ },
+ "uphill": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    96,
+    85,
+    62
+   ],
+   "hex": "#60553e",
+   "light": 81,
+   "saturation": 37,
+   "bandsPct": {
+    "warm": 81,
+    "pale": 5,
+    "dark": 11,
+    "grey": 2,
+    "green": 1
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "desert"
+  ],
+  "sharePct": {
+   "desert": 87,
+   "city": 6,
+   "green": 6
+  },
+  "knownGroundPct": 93
+ },
+ "uphill_rxd": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    109,
+    110,
+    92
+   ],
+   "hex": "#6d6e5c",
+   "light": 104,
+   "saturation": 29,
+   "bandsPct": {
+    "pale": 36,
+    "grey": 17,
+    "warm": 5,
+    "dark": 41,
+    "green": 0
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": false,
+  "tags": [
+   "desert"
+  ],
+  "sharePct": {
+   "desert": 87,
+   "city": 6,
+   "green": 6
+  },
+  "knownGroundPct": 93
+ },
+ "volcano_rxd": {
+  "theme": "volcanic",
+  "colour": {
+   "rgb": [
+    112,
+    101,
+    95
+   ],
+   "hex": "#70655f",
+   "light": 103,
+   "saturation": 17,
+   "bandsPct": {
+    "dark": 1,
+    "warm": 17,
+    "pale": 21,
+    "grey": 60,
+    "green": 1
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": false,
+  "tags": [
+   "volcanic"
+  ],
+  "sharePct": {
+   "volcanic": 93,
+   "rock": 4,
+   "city": 3,
+   "green": 0
+  },
+  "knownGroundPct": 97
+ },
+ "walls_flying_hd": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    76,
+    90,
+    56
+   ],
+   "hex": "#4c5a38",
+   "light": 74,
+   "saturation": 39,
+   "bandsPct": {
+    "green": 85,
+    "warm": 4,
+    "grey": 7,
+    "pale": 3,
+    "dark": 0
+   },
+   "colourTheme": "green"
+  },
+  "agrees": true,
+  "tags": [
+   "green"
+  ],
+  "sharePct": {
+   "green": 91,
+   "city": 8,
+   "desert": 0,
+   "rock": 0
+  },
+  "knownGroundPct": 90
+ },
+ "m00_tutorial": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    105,
+    101,
+    95
+   ],
+   "hex": "#69655f",
+   "light": 100,
+   "saturation": 16,
+   "bandsPct": {
+    "pale": 2,
+    "warm": 34,
+    "grey": 62,
+    "green": 1,
+    "dark": 0
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": false,
+  "tags": [
+   "rock",
+   "green"
+  ],
+  "sharePct": {
+   "rock": 50,
+   "green": 39,
+   "city": 11,
+   "desert": 0
+  },
+  "knownGroundPct": 87
+ },
+ "m01": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    109,
+    101,
+    84
+   ],
+   "hex": "#6d6554",
+   "light": 98,
+   "saturation": 24,
+   "bandsPct": {
+    "grey": 52,
+    "warm": 37,
+    "green": 9,
+    "pale": 2,
+    "dark": 1
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": false,
+  "tags": [
+   "green"
+  ],
+  "sharePct": {
+   "green": 96,
+   "rock": 2,
+   "city": 2,
+   "desert": 0
+  },
+  "knownGroundPct": 47
+ },
+ "m03": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    86,
+    82,
+    51
+   ],
+   "hex": "#565233",
+   "light": 73,
+   "saturation": 45,
+   "bandsPct": {
+    "grey": 19,
+    "warm": 34,
+    "green": 43,
+    "dark": 2,
+    "pale": 3
+   },
+   "colourTheme": "green"
+  },
+  "agrees": true,
+  "tags": [
+   "green",
+   "rock"
+  ],
+  "sharePct": {
+   "green": 78,
+   "rock": 19,
+   "city": 3,
+   "desert": 0
+  },
+  "knownGroundPct": 94
+ },
+ "m04": {
+  "theme": "city",
+  "colour": {
+   "rgb": [
+    126,
+    130,
+    132
+   ],
+   "hex": "#7e8284",
+   "light": 129,
+   "saturation": 5,
+   "bandsPct": {
+    "grey": 72,
+    "green": 1,
+    "pale": 28
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": false,
+  "tags": [
+   "city"
+  ],
+  "sharePct": {
+   "city": 100
+  },
+  "knownGroundPct": 11
+ },
+ "m06": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    155,
+    140,
+    127
+   ],
+   "hex": "#9b8c7f",
+   "light": 141,
+   "saturation": 22,
+   "bandsPct": {
+    "pale": 33,
+    "grey": 17,
+    "warm": 50,
+    "dark": 0
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": false,
+  "tags": [
+   "desert",
+   "city",
+   "snow"
+  ],
+  "sharePct": {
+   "desert": 44,
+   "city": 42,
+   "snow": 15,
+   "green": 0
+  },
+  "knownGroundPct": 46
+ },
+ "m07": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    96,
+    87,
+    75
+   ],
+   "hex": "#60574b",
+   "light": 86,
+   "saturation": 28,
+   "bandsPct": {
+    "grey": 45,
+    "warm": 21,
+    "dark": 32,
+    "pale": 2,
+    "green": 0
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": false,
+  "tags": [
+   "rock",
+   "green",
+   "snow"
+  ],
+  "sharePct": {
+   "rock": 56,
+   "green": 24,
+   "snow": 19,
+   "city": 1,
+   "desert": 0
+  },
+  "knownGroundPct": 38
+ },
+ "m08": {
+  "theme": "city",
+  "colour": {
+   "rgb": [
+    91,
+    90,
+    89
+   ],
+   "hex": "#5b5a59",
+   "light": 90,
+   "saturation": 8,
+   "bandsPct": {
+    "grey": 87,
+    "dark": 2,
+    "warm": 11,
+    "pale": 0,
+    "green": 0
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": true,
+  "tags": [
+   "city"
+  ],
+  "sharePct": {
+   "city": 99,
+   "snow": 1,
+   "desert": 0
+  },
+  "knownGroundPct": 3
+ },
+ "m09": {
+  "theme": "snow",
+  "colour": {
+   "rgb": [
+    85,
+    86,
+    84
+   ],
+   "hex": "#555654",
+   "light": 85,
+   "saturation": 3,
+   "bandsPct": {
+    "grey": 98,
+    "pale": 1,
+    "dark": 0,
+    "warm": 0,
+    "green": 0
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": false,
+  "tags": [
+   "snow"
+  ],
+  "sharePct": {
+   "snow": 99,
+   "green": 1,
+   "desert": 0
+  },
+  "knownGroundPct": 1
+ },
+ "m11": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    141,
+    121,
+    103
+   ],
+   "hex": "#8d7967",
+   "light": 122,
+   "saturation": 23,
+   "bandsPct": {
+    "pale": 9,
+    "grey": 37,
+    "green": 0,
+    "dark": 4,
+    "warm": 49
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "desert",
+   "city"
+  ],
+  "sharePct": {
+   "desert": 79,
+   "city": 21,
+   "snow": 0,
+   "rock": 0
+  },
+  "knownGroundPct": 62
+ },
+ "m13": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    144,
+    114,
+    84
+   ],
+   "hex": "#907254",
+   "light": 114,
+   "saturation": 42,
+   "bandsPct": {
+    "warm": 96,
+    "green": 0,
+    "dark": 3,
+    "grey": 1,
+    "pale": 0
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "rock",
+   "desert",
+   "green"
+  ],
+  "sharePct": {
+   "rock": 42,
+   "desert": 39,
+   "green": 20,
+   "city": 0
+  },
+  "knownGroundPct": 99
+ },
+ "ours_mb-labfps": {
+  "theme": "snow",
+  "colour": {
+   "rgb": [
+    201,
+    203,
+    214
+   ],
+   "hex": "#c9cbd6",
+   "light": 206,
+   "saturation": 7,
+   "bandsPct": {
+    "pale": 94,
+    "warm": 2,
+    "grey": 4,
+    "green": 0,
+    "dark": 0
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": true,
+  "tags": [
+   "snow"
+  ],
+  "sharePct": {
+   "snow": 92,
+   "rock": 3,
+   "city": 3,
+   "green": 1
+  },
+  "knownGroundPct": 99
+ },
+ "canyon": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    157,
+    135,
+    112
+   ],
+   "hex": "#9d8770",
+   "light": 135,
+   "saturation": 27,
+   "bandsPct": {
+    "warm": 63,
+    "grey": 11,
+    "dark": 2,
+    "green": 6,
+    "pale": 18
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "desert",
+   "rock",
+   "city"
+  ],
+  "sharePct": {
+   "desert": 44,
+   "rock": 28,
+   "city": 22,
+   "green": 6
+  },
+  "knownGroundPct": 88
+ },
+ "canyonmelt": {
+  "theme": "rock",
+  "colour": {
+   "rgb": [
+    109,
+    96,
+    80
+   ],
+   "hex": "#6d6050",
+   "light": 95,
+   "saturation": 26,
+   "bandsPct": {
+    "warm": 94,
+    "grey": 4,
+    "pale": 2,
+    "green": 0,
+    "dark": 0
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": false,
+  "tags": [
+   "rock"
+  ],
+  "sharePct": {
+   "rock": 92,
+   "city": 5,
+   "desert": 3,
+   "green": 0
+  },
+  "knownGroundPct": 96
+ },
+ "city": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    77,
+    81,
+    71
+   ],
+   "hex": "#4d5147",
+   "light": 76,
+   "saturation": 15,
+   "bandsPct": {
+    "pale": 9,
+    "grey": 65,
+    "dark": 8,
+    "warm": 4,
+    "green": 14
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": false,
+  "tags": [
+   "city",
+   "green"
+  ],
+  "sharePct": {
+   "city": 80,
+   "green": 20
+  },
+  "knownGroundPct": 94
+ },
+ "city_flying": {
+  "theme": "city",
+  "colour": {
+   "rgb": [
+    120,
+    108,
+    89
+   ],
+   "hex": "#786c59",
+   "light": 106,
+   "saturation": 27,
+   "bandsPct": {
+    "pale": 2,
+    "grey": 3,
+    "dark": 18,
+    "warm": 77
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": false,
+  "tags": [
+   "city"
+  ],
+  "sharePct": {
+   "city": 100
+  },
+  "knownGroundPct": 76
+ },
+ "complex": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    118,
+    105,
+    90
+   ],
+   "hex": "#76695a",
+   "light": 104,
+   "saturation": 24,
+   "bandsPct": {
+    "grey": 52,
+    "warm": 41,
+    "pale": 4,
+    "dark": 3,
+    "green": 1
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "rock",
+   "desert"
+  ],
+  "sharePct": {
+   "rock": 44,
+   "desert": 31,
+   "city": 14,
+   "green": 11
+  },
+  "knownGroundPct": 93
+ },
+ "field": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    106,
+    95,
+    75
+   ],
+   "hex": "#6a5f4b",
+   "light": 92,
+   "saturation": 33,
+   "bandsPct": {
+    "warm": 75,
+    "pale": 8,
+    "grey": 5,
+    "green": 9,
+    "dark": 2
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": false,
+  "tags": [
+   "green",
+   "desert"
+  ],
+  "sharePct": {
+   "green": 71,
+   "desert": 23,
+   "city": 6,
+   "rock": 0
+  },
+  "knownGroundPct": 91
+ },
+ "hourglass": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    104,
+    93,
+    79
+   ],
+   "hex": "#685d4f",
+   "light": 92,
+   "saturation": 26,
+   "bandsPct": {
+    "warm": 88,
+    "grey": 8,
+    "pale": 5,
+    "dark": 0,
+    "green": 0
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": false,
+  "tags": [
+   "rock",
+   "green"
+  ],
+  "sharePct": {
+   "rock": 72,
+   "green": 23,
+   "city": 4,
+   "snow": 0
+  },
+  "knownGroundPct": 95
+ },
+ "islands": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    97,
+    119,
+    122
+   ],
+   "hex": "#61777a",
+   "light": 113,
+   "saturation": 42,
+   "bandsPct": {
+    "pale": 31,
+    "dark": 34,
+    "warm": 0,
+    "grey": 33,
+    "green": 1
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": false,
+  "tags": [
+   "desert"
+  ],
+  "sharePct": {
+   "desert": 93,
+   "rock": 4,
+   "city": 2,
+   "green": 1
+  },
+  "knownGroundPct": 33
+ },
+ "mesa": {
+  "theme": "snow",
+  "colour": {
+   "rgb": [
+    191,
+    190,
+    197
+   ],
+   "hex": "#bfbec5",
+   "light": 193,
+   "saturation": 11,
+   "bandsPct": {
+    "pale": 82,
+    "grey": 5,
+    "warm": 11,
+    "green": 0,
+    "dark": 2
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": true,
+  "tags": [
+   "snow"
+  ],
+  "sharePct": {
+   "snow": 82,
+   "rock": 7,
+   "city": 6,
+   "desert": 3,
+   "green": 2
+  },
+  "knownGroundPct": 96
+ },
+ "volcano": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    103,
+    92,
+    71
+   ],
+   "hex": "#675c47",
+   "light": 89,
+   "saturation": 31,
+   "bandsPct": {
+    "warm": 66,
+    "green": 17,
+    "grey": 9,
+    "dark": 5,
+    "pale": 3
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": false,
+  "tags": [
+   "rock",
+   "green"
+  ],
+  "sharePct": {
+   "rock": 54,
+   "green": 37,
+   "volcanic": 5,
+   "city": 4
+  },
+  "knownGroundPct": 91
+ },
+ "walls": {
+  "theme": "rock",
+  "colour": {
+   "rgb": [
+    140,
+    111,
+    86
+   ],
+   "hex": "#8c6f56",
+   "light": 112,
+   "saturation": 35,
+   "bandsPct": {
+    "grey": 22,
+    "pale": 2,
+    "warm": 74,
+    "dark": 2,
+    "green": 0
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": false,
+  "tags": [
+   "rock",
+   "city",
+   "desert"
+  ],
+  "sharePct": {
+   "rock": 60,
+   "city": 23,
+   "desert": 16,
+   "green": 2
+  },
+  "knownGroundPct": 98
+ },
+ "walls_flying": {
+  "theme": "city",
+  "colour": {
+   "rgb": [
+    80,
+    71,
+    68
+   ],
+   "hex": "#504744",
+   "light": 73,
+   "saturation": 12,
+   "bandsPct": {
+    "pale": 7,
+    "grey": 72,
+    "warm": 11,
+    "dark": 10
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": true,
+  "tags": [
+   "city"
+  ],
+  "sharePct": {
+   "city": 100
+  },
+  "knownGroundPct": 7
+ },
+ "m02": {
+  "theme": "snow",
+  "colour": {
+   "rgb": [
+    136,
+    136,
+    142
+   ],
+   "hex": "#88888e",
+   "light": 138,
+   "saturation": 8,
+   "bandsPct": {
+    "grey": 61,
+    "pale": 32,
+    "dark": 0,
+    "warm": 7,
+    "green": 0
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": true,
+  "tags": [
+   "rock",
+   "snow"
+  ],
+  "sharePct": {
+   "rock": 60,
+   "snow": 27,
+   "green": 7,
+   "city": 6,
+   "desert": 0
+  },
+  "knownGroundPct": 92
+ },
+ "m05": {
+  "theme": "green",
+  "colour": {
+   "rgb": [
+    99,
+    91,
+    77
+   ],
+   "hex": "#635b4d",
+   "light": 89,
+   "saturation": 29,
+   "bandsPct": {
+    "grey": 33,
+    "warm": 12,
+    "dark": 32,
+    "pale": 14,
+    "green": 9
+   },
+   "colourTheme": "rock or city"
+  },
+  "agrees": false,
+  "tags": [
+   "rock",
+   "green",
+   "snow"
+  ],
+  "sharePct": {
+   "rock": 56,
+   "green": 24,
+   "snow": 19,
+   "city": 1,
+   "desert": 0
+  },
+  "knownGroundPct": 38
+ },
+ "m10": {
+  "theme": "desert",
+  "colour": {
+   "rgb": [
+    166,
+    132,
+    105
+   ],
+   "hex": "#a68469",
+   "light": 134,
+   "saturation": 37,
+   "bandsPct": {
+    "warm": 84,
+    "pale": 7,
+    "green": 0,
+    "dark": 1,
+    "grey": 7
+   },
+   "colourTheme": "desert"
+  },
+  "agrees": true,
+  "tags": [
+   "desert",
+   "rock"
+  ],
+  "sharePct": {
+   "desert": 47,
+   "rock": 45,
+   "city": 8,
+   "green": 1
+  },
+  "knownGroundPct": 95
+ },
+ "ours_mb-labfps-f39": {
+  "theme": "snow",
+  "colour": {
+   "rgb": [
+    201,
+    203,
+    214
+   ],
+   "hex": "#c9cbd6",
+   "light": 206,
+   "saturation": 7,
+   "bandsPct": {
+    "pale": 94,
+    "warm": 2,
+    "grey": 4,
+    "green": 0,
+    "dark": 0
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": true,
+  "tags": [
+   "snow"
+  ],
+  "sharePct": {
+   "snow": 92,
+   "rock": 3,
+   "city": 3,
+   "green": 1
+  },
+  "knownGroundPct": 99
+ },
+ "ours_mb-labfps-metrics1204001055": {
+  "theme": "snow",
+  "colour": {
+   "rgb": [
+    201,
+    203,
+    214
+   ],
+   "hex": "#c9cbd6",
+   "light": 206,
+   "saturation": 7,
+   "bandsPct": {
+    "pale": 94,
+    "warm": 2,
+    "grey": 4,
+    "green": 0,
+    "dark": 0
+   },
+   "colourTheme": "snow"
+  },
+  "agrees": true,
+  "tags": [
+   "snow"
+  ],
+  "sharePct": {
+   "snow": 92,
+   "rock": 3,
+   "city": 3,
+   "green": 1
+  },
+  "knownGroundPct": 99
+ }
+}

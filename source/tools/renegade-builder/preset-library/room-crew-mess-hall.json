@@ -1,0 +1,145 @@
+{
+ "id": "room-crew-mess-hall",
+ "kind": "room",
+ "type": "mess",
+ "title": "Crew Mess Hall",
+ "status": "new",
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "tries": 2,
+ "size": [
+  10,
+  8
+ ],
+ "radius": 7,
+ "spec": {
+  "action": "room",
+  "title": "Crew Mess Hall",
+  "type": "mess",
+  "size": [
+   10,
+   8
+  ],
+  "units": [
+   {
+    "unit": "mess-table",
+    "wall": "middle"
+   },
+   {
+    "unit": "couch",
+    "wall": "back"
+   },
+   {
+    "unit": "vending",
+    "wall": "right"
+   },
+   {
+    "unit": "shelves",
+    "wall": "left"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "from": "M01",
+   "model": "room-10x8",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_table",
+   "offset": [
+    0,
+    0
+   ],
+   "deg": 180,
+   "up": 0
+  },
+  {
+   "model": "dsp_coffeemug",
+   "offset": [
+    -0.6,
+    0.08
+   ],
+   "deg": 270,
+   "up": 1.09
+  },
+  {
+   "model": "dsp_coffeemug",
+   "offset": [
+    0.5,
+    -0.17
+   ],
+   "deg": 270,
+   "up": 1.09
+  },
+  {
+   "model": "dsp_metalstool",
+   "offset": [
+    -0.65,
+    1.1
+   ],
+   "deg": 270,
+   "up": 0
+  },
+  {
+   "model": "dsp_metalstool",
+   "offset": [
+    0.65,
+    1.1
+   ],
+   "deg": 270,
+   "up": 0
+  },
+  {
+   "model": "dsp_metalstool",
+   "offset": [
+    -0.65,
+    -1.1
+   ],
+   "deg": 270,
+   "up": 0
+  },
+  {
+   "model": "dsp_metalstool",
+   "offset": [
+    0.65,
+    -1.1
+   ],
+   "deg": 270,
+   "up": 0
+  },
+  {
+   "model": "dsp_couch",
+   "offset": [
+    -3.25,
+    3.3
+   ],
+   "deg": 270,
+   "up": 0
+  },
+  {
+   "model": "dsp_vending",
+   "offset": [
+    4.36,
+    2.97
+   ],
+   "deg": 180,
+   "up": 0
+  },
+  {
+   "model": "dsp_l6bookshelf",
+   "offset": [
+    -4.58,
+    0.38
+   ],
+   "deg": 0,
+   "up": 0
+  }
+ ]
+}

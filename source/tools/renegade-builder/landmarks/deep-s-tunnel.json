@@ -1,0 +1,11 @@
+{
+ "title": "deep s tunnel",
+ "kind": "winding tunnel",
+ "site": "south",
+ "use": "A deeper tunnel with wider turns",
+ "numbers": {
+  "dip": 4,
+  "bend": 22,
+  "mountain": 13
+ }
+}

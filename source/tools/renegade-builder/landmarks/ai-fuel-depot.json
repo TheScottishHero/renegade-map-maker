@@ -1,0 +1,11 @@
+{
+ "title": "ai fuel depot",
+ "kind": "shape ai-fuel-depot",
+ "site": "north",
+ "use": "cover between walls and barrel stacks, fight over the raised pump platform",
+ "numbers": {},
+ "idea": true,
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new"
+}

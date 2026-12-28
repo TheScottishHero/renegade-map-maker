@@ -1,0 +1,52 @@
+{
+ "_note": "The catalogue of sensible groups for room-lab.mjs. items = [object, along the wall, out from the wall, turn (0 faces into the room, 180 faces the wall), height of its foot]. w x d = space the group needs. only = the room types it belongs in. front = the way each object faces as shipped, in degrees, read from renders.",
+ "front": {
+  "dsp_commonitor": 90, "dsp_commonitor2": 90, "dsp_tvmonitor": 90, "dsp_keyboard": 90, "o_nod_console-o": 270,
+  "dsp_officedesk": 180, "dsp_table": 90, "dsp_deskchair": 0, "dsp_metalstool": 0, "dsp_lockers": 90, "dsp_l4missrack": 90,
+  "dsp_l6bookshelf": 0, "dsp_filecablg": 0, "dsp_footlocker": 0, "dsp_bunkbeds": 0, "dsp_couch": 0, "dsp_vending": 0,
+  "dsp_lgtoolbox": 0, "dsp_coffeemug": 0, "dsp_tibencase": 0, "dsp_tibmachine": 0, "dsp_tibvattall": 0, "dsp_tib_basin": 0
+ },
+ "units": {
+  "workstation": { "what": "desk with computer, keyboard and chair", "w": 3, "d": 2.8, "most": 3, "middleOk": true, "only": ["research", "command", "radio", "workshop", "nod-ops", "store", "armoury"],
+   "items": [["dsp_officedesk", 0, 0.95], ["dsp_commonitor", 0, 0.55, 0, 1.18], ["dsp_keyboard", 0, 1.25, 0, 1.18], ["dsp_deskchair", 0, 2.2, 180]] },
+  "monitor-desk": { "what": "analyst desk with two screens", "w": 3, "d": 2.8, "only": ["research", "command", "radio", "nod-ops"],
+   "items": [["dsp_officedesk", 0, 0.95], ["dsp_tvmonitor", -0.65, 0.55, 0, 1.18], ["dsp_commonitor2", 0.65, 0.55, 0, 1.18], ["dsp_keyboard", 0.1, 1.3, 0, 1.18], ["dsp_coffeemug", 1.1, 1.3, 0, 1.18], ["dsp_deskchair", 0, 2.2, 180]] },
+  "nod-console": { "what": "Nod operator console with chair", "w": 2.7, "d": 1.9, "only": ["command", "radio", "nod-ops"],
+   "items": [["o_nod_console-o", 0, 0.4], ["dsp_deskchair", 0, 1.35, 180]] },
+  "world-map": { "what": "very big wall display of a world map", "w": 4.4, "d": 0.4, "most": 1, "only": ["command", "nod-ops", "radio"], "items": [["screen-map", 0, 0.22]] },
+  "chart-wall": { "what": "wall display of charts and graphs", "w": 3.4, "d": 0.4, "only": ["command", "research", "radio", "nod-ops", "workshop"], "items": [["screen-charts", 0, 0.22]] },
+  "screen-green": { "what": "wall screen with green scrolling read-out", "w": 2.1, "d": 0.4, "only": ["command", "research", "radio", "workshop", "armoury", "store"], "items": [["screen-green", 0, 0.22]] },
+  "screen-red": { "what": "wall screen with red read-out", "w": 2.1, "d": 0.4, "only": ["command", "research", "nod-ops"], "items": [["screen-red", 0, 0.22]] },
+  "screen-blue": { "what": "wall screen with blue read-out", "w": 2.1, "d": 0.4, "only": ["command", "research", "radio"], "items": [["screen-blue", 0, 0.22]] },
+  "panel-bank": { "what": "bank of control panels", "w": 3.3, "d": 0.9, "only": ["command", "research", "radio", "workshop", "nod-ops", "armoury"], "items": [["panel-bank", 0, 0.45]] },
+  "briefing-table": { "what": "table with four chairs for planning", "w": 2.8, "d": 3.5, "most": 1, "middle": true, "only": ["command", "nod-ops"],
+   "items": [["dsp_table", 0, 1.75], ["dsp_deskchair", -0.65, 0.5], ["dsp_deskchair", 0.65, 0.5], ["dsp_deskchair", -0.65, 3, 180], ["dsp_deskchair", 0.65, 3, 180]] },
+  "mess-table": { "what": "table with stools and mugs", "w": 2.8, "d": 2.8, "most": 1, "middle": true, "only": ["mess", "barracks"],
+   "items": [["dsp_table", 0, 1.4], ["dsp_coffeemug", -0.6, 1.3, 0, 1.09], ["dsp_coffeemug", 0.5, 1.55, 0, 1.09], ["dsp_metalstool", -0.65, 0.3], ["dsp_metalstool", 0.65, 0.3], ["dsp_metalstool", -0.65, 2.5], ["dsp_metalstool", 0.65, 2.5]] },
+  "lockers": { "what": "row of crew lockers", "w": 3.1, "d": 0.8, "items": [["dsp_lockers", 0, 0.4]], "only": ["barracks", "armoury", "workshop", "research", "store"] },
+  "shelves": { "what": "tall wide shelving", "w": 3.2, "d": 0.85, "items": [["dsp_l6bookshelf", 0, 0.42]], "only": ["store", "research", "workshop", "mess", "command", "barracks"] },
+  "filing": { "what": "three tall filing cabinets", "w": 2.7, "d": 0.7, "items": [["dsp_filecablg", -0.88, 0.32], ["dsp_filecablg", 0, 0.32], ["dsp_filecablg", 0.88, 0.32]], "only": ["command", "research", "radio", "nod-ops", "store"] },
+  "bunk": { "what": "bunk beds with a footlocker", "w": 5.5, "d": 1.6, "most": 3, "only": ["barracks"], "items": [["dsp_bunkbeds", -0.75, 0.8], ["dsp_footlocker", 1.95, 0.5]] },
+  "footlockers": { "what": "two equipment trunks", "w": 3.1, "d": 1, "only": ["store", "armoury", "barracks"], "items": [["dsp_footlocker", -0.75, 0.5], ["dsp_footlocker", 0.75, 0.5]] },
+  "couch": { "what": "sofa", "w": 3.5, "d": 1.5, "most": 1, "only": ["mess", "barracks"], "items": [["dsp_couch", 0, 0.75]] },
+  "vending": { "what": "vending machine", "w": 1.9, "d": 2.1, "most": 1, "only": ["mess", "barracks"], "items": [["dsp_vending", 0, 1.05]] },
+  "missile-rack": { "what": "rack of missiles", "w": 3.5, "d": 1.3, "most": 3, "only": ["armoury"], "items": [["dsp_l4missrack", 0, 0.65]] },
+  "toolboxes": { "what": "two tall tool chests", "w": 3, "d": 1.45, "only": ["workshop", "store", "armoury"], "items": [["dsp_lgtoolbox", -0.75, 0.7], ["dsp_lgtoolbox", 0.75, 0.7]] },
+  "tib-samples": { "what": "bench with Tiberium samples in glass cases", "w": 2.7, "d": 1.75, "only": ["research"],
+   "items": [["dsp_table", 0, 0.9], ["dsp_tibencase", -0.75, 0.9, 0, 1.09], ["dsp_tibencase", 0, 0.9, 0, 1.09], ["dsp_tibencase", 0.75, 0.9, 0, 1.09]] },
+  "tib-machine": { "what": "large Tiberium processing machine", "w": 4.2, "d": 3.2, "most": 1, "only": ["research"], "items": [["dsp_tibmachine", 0, 1.6]] },
+  "tib-tank": { "what": "tall Tiberium holding tank", "w": 3.2, "d": 3.2, "only": ["research"], "items": [["dsp_tibvattall", 0, 1.6]] },
+  "tib-basin": { "what": "open basin of liquid Tiberium", "w": 2.9, "d": 2.9, "most": 1, "only": ["research"], "items": [["dsp_tib_basin", 0, 1.45]] }
+ },
+ "types": {
+  "research": { "use": "scientists study Tiberium", "needs": [["tib-samples", "tib-machine", "tib-tank", "tib-basin"], ["workstation", "monitor-desk"]] },
+  "command": { "use": "officers plan the battle", "needs": [["world-map"], ["briefing-table"], ["workstation", "monitor-desk", "nod-console"]] },
+  "barracks": { "use": "the crew sleep", "needs": [["bunk"], ["lockers", "footlockers"]] },
+  "armoury": { "use": "weapons are kept", "needs": [["missile-rack"], ["lockers", "footlockers", "toolboxes"]] },
+  "radio": { "use": "operators watch radar and radio", "needs": [["panel-bank"], ["workstation", "monitor-desk", "nod-console"]] },
+  "mess": { "use": "the crew eat and rest", "needs": [["mess-table"], ["vending", "couch"]] },
+  "store": { "use": "supplies are kept", "needs": [["shelves"], ["footlockers", "toolboxes"]] },
+  "workshop": { "use": "engineers repair things", "needs": [["toolboxes"], ["panel-bank", "workstation"]] },
+  "nod-ops": { "use": "Nod run an operation", "needs": [["nod-console"], ["screen-red"], ["world-map", "briefing-table"]] }
+ }
+}

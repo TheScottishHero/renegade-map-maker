@@ -1,0 +1,1083 @@
+{
+ "id": "ai-yard-fuel-store-outpost",
+ "kind": "yard",
+ "title": "Fuel Store Outpost",
+ "tags": [
+  "local-ai"
+ ],
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new",
+ "asked": "an octagon fuel store with a fence round it",
+ "sources": [
+  {
+   "title": "Hourglass",
+   "url": "https://cnc.fandom.com/wiki/Hourglass"
+  }
+ ],
+ "items": [
+  {
+   "use": "wall-short",
+   "sides": 8,
+   "x": 0,
+   "y": 0,
+   "radius": 36
+  },
+  {
+   "use": "wall-gate",
+   "x": 0,
+   "y": -33.5,
+   "turn": 0
+  },
+  {
+   "use": "gdi-tower",
+   "x": -22,
+   "y": -25,
+   "turn": 315
+  },
+  {
+   "use": "gdi-tower",
+   "x": 22,
+   "y": -25,
+   "turn": 225
+  },
+  {
+   "use": "dsp_tibmachine",
+   "x": 0,
+   "y": 20,
+   "turn": 0
+  },
+  {
+   "use": "dsp_tibmachine",
+   "x": -8,
+   "y": 18,
+   "turn": 30
+  },
+  {
+   "use": "dsp_tibmachine",
+   "x": 8,
+   "y": 18,
+   "turn": 330
+  },
+  {
+   "use": "dsp_tibvattall",
+   "x": -10,
+   "y": 10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_tibvattall",
+   "x": 10,
+   "y": 10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_tibvat",
+   "x": -14,
+   "y": 5,
+   "turn": 0
+  },
+  {
+   "use": "dsp_tibvat",
+   "x": 14,
+   "y": 5,
+   "turn": 0
+  },
+  {
+   "use": "dsp_tibvat",
+   "x": -16,
+   "y": 0,
+   "turn": 0
+  },
+  {
+   "use": "dsp_tibvat",
+   "x": 16,
+   "y": 0,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cryobig",
+   "x": -12,
+   "y": 14,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cryobig",
+   "x": 12,
+   "y": 14,
+   "turn": 0
+  },
+  {
+   "use": "dsp_container",
+   "x": -20,
+   "y": -8,
+   "turn": 90
+  },
+  {
+   "use": "dsp_container",
+   "x": -24,
+   "y": -8,
+   "turn": 90
+  },
+  {
+   "use": "dsp_container2",
+   "x": 20,
+   "y": -8,
+   "turn": 90
+  },
+  {
+   "use": "dsp_container2",
+   "x": 24,
+   "y": -8,
+   "turn": 90
+  },
+  {
+   "use": "dsp_container",
+   "x": -22,
+   "y": -15,
+   "turn": 90
+  },
+  {
+   "use": "dsp_container2",
+   "x": 22,
+   "y": -15,
+   "turn": 90
+  },
+  {
+   "use": "dsp_metdrum01",
+   "x": -5,
+   "y": 5,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum01",
+   "x": -7,
+   "y": 4,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum01",
+   "x": -6,
+   "y": 6,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum03",
+   "x": 5,
+   "y": 5,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum03",
+   "x": 7,
+   "y": 4,
+   "turn": 0
+  },
+  {
+   "use": "dsp_metdrum03",
+   "x": 6,
+   "y": 6,
+   "turn": 0
+  },
+  {
+   "use": "dsp_drumstack1",
+   "x": -4,
+   "y": 8,
+   "turn": 0
+  },
+  {
+   "use": "dsp_drumstack1",
+   "x": 4,
+   "y": 8,
+   "turn": 0
+  },
+  {
+   "use": "dsp_genrtr",
+   "x": 0,
+   "y": 12,
+   "turn": 0
+  },
+  {
+   "use": "dsp_genrtr",
+   "x": -6,
+   "y": 12,
+   "turn": 0
+  },
+  {
+   "use": "dsp_genrtr",
+   "x": 6,
+   "y": 12,
+   "turn": 0
+  },
+  {
+   "use": "dsp_flag",
+   "x": 0,
+   "y": 0,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -8,
+   "y": -22,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 8,
+   "y": -22,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -10,
+   "y": -20,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 10,
+   "y": -20,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": -6,
+   "y": -18,
+   "turn": 0
+  },
+  {
+   "use": "dsp_sandbags",
+   "x": 6,
+   "y": -18,
+   "turn": 0
+  },
+  {
+   "use": "dsp_harvytire",
+   "x": -15,
+   "y": -12,
+   "turn": 0
+  },
+  {
+   "use": "dsp_harvytire",
+   "x": 15,
+   "y": -12,
+   "turn": 0
+  },
+  {
+   "use": "dsp_harvytire",
+   "x": -18,
+   "y": -10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_harvytire",
+   "x": 18,
+   "y": -10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_woodpallet",
+   "x": -12,
+   "y": -14,
+   "turn": 0
+  },
+  {
+   "use": "dsp_woodpallet",
+   "x": 12,
+   "y": -14,
+   "turn": 0
+  },
+  {
+   "use": "dsp_woodpallet",
+   "x": -14,
+   "y": -16,
+   "turn": 0
+  },
+  {
+   "use": "dsp_woodpallet",
+   "x": 14,
+   "y": -16,
+   "turn": 0
+  },
+  {
+   "use": "dsp_lgtoolbox",
+   "x": -10,
+   "y": -10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_lgtoolbox",
+   "x": 10,
+   "y": -10,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cone",
+   "x": -4,
+   "y": -28,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cone",
+   "x": 4,
+   "y": -28,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cone",
+   "x": -6,
+   "y": -26,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cone",
+   "x": 6,
+   "y": -26,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cone",
+   "x": -3,
+   "y": -30,
+   "turn": 0
+  },
+  {
+   "use": "dsp_cone",
+   "x": 3,
+   "y": -30,
+   "turn": 0
+  },
+  {
+   "use": "dsp_bench",
+   "x": -25,
+   "y": 5,
+   "turn": 90
+  },
+  {
+   "use": "dsp_bench",
+   "x": 25,
+   "y": 5,
+   "turn": 270
+  },
+  {
+   "use": "dsp_rock1",
+   "x": -30,
+   "y": 15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_rock2",
+   "x": 30,
+   "y": 15,
+   "turn": 0
+  },
+  {
+   "use": "dsp_palletbrick",
+   "x": -18,
+   "y": -5,
+   "turn": 0
+  },
+  {
+   "use": "dsp_palletbrick",
+   "x": 18,
+   "y": -5,
+   "turn": 0
+  }
+ ],
+ "radius": 43,
+ "minRadius": 43,
+ "parts": [
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    -33.26,
+    -13.78
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M06",
+   "model": "gdi-tower",
+   "offset": [
+    33.26,
+    -13.78
+   ],
+   "yaw": 2
+  },
+  {
+   "from": "M01",
+   "model": "wall-gate",
+   "offset": [
+    0,
+    -33.26
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.32,
+    -29.72
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    22.29,
+    -24.75
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    27.25,
+    -19.79
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    33.26,
+    -5.28
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    33.26,
+    1.75
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    33.26,
+    8.78
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    29.72,
+    17.32
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    23.52,
+    23.52
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    17.32,
+    29.72
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    8.78,
+    33.26
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    0,
+    33.26
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -8.78,
+    33.26
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.32,
+    29.72
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -23.52,
+    23.52
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -29.72,
+    17.32
+   ],
+   "yaw": 0.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -33.26,
+    8.78
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -33.26,
+    1.75
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -33.26,
+    -5.28
+   ],
+   "yaw": 1
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -27.25,
+    -19.79
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -22.28,
+    -24.75
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-short",
+   "offset": [
+    -17.32,
+    -29.72
+   ],
+   "yaw": 1.5
+  },
+  {
+   "from": "M01",
+   "model": "wall-half",
+   "offset": [
+    -11,
+    -33.26
+   ],
+   "yaw": 0
+  },
+  {
+   "from": "M01",
+   "model": "wall-half",
+   "offset": [
+    11,
+    -33.26
+   ],
+   "yaw": 0
+  }
+ ],
+ "props": [
+  {
+   "model": "dsp_container",
+   "offset": [
+    -20,
+    -8
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    -22.66,
+    -4.77
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_container2",
+   "offset": [
+    20,
+    -8
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_container2",
+   "offset": [
+    25.34,
+    -4.77
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_container",
+   "offset": [
+    -22,
+    -15
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_container2",
+   "offset": [
+    22,
+    -15
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_rock2",
+   "offset": [
+    28.23,
+    13.23
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_rock1",
+   "offset": [
+    -28.23,
+    13.23
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibmachine",
+   "offset": [
+    0,
+    20
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibmachine",
+   "offset": [
+    -8,
+    18
+   ],
+   "deg": 30
+  },
+  {
+   "model": "dsp_tibmachine",
+   "offset": [
+    8,
+    18
+   ],
+   "deg": 330
+  },
+  {
+   "model": "dsp_tibvattall",
+   "offset": [
+    -10,
+    10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvattall",
+   "offset": [
+    10,
+    10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_harvytire",
+   "offset": [
+    -15,
+    -12
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_harvytire",
+   "offset": [
+    15,
+    -12
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_harvytire",
+   "offset": [
+    -18,
+    -11
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_harvytire",
+   "offset": [
+    18,
+    -11
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_palletbrick",
+   "offset": [
+    -16.5,
+    -5
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_palletbrick",
+   "offset": [
+    18,
+    -5
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -12,
+    -14
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    12,
+    -14
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    -14,
+    -16
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_woodpallet",
+   "offset": [
+    14,
+    -16
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_drumstack1",
+   "offset": [
+    -4,
+    8
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_drumstack1",
+   "offset": [
+    4,
+    8
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvat",
+   "offset": [
+    -14,
+    5
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvat",
+   "offset": [
+    14,
+    5
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvat",
+   "offset": [
+    -16,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_tibvat",
+   "offset": [
+    16,
+    0
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cryobig",
+   "offset": [
+    -12,
+    14
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cryobig",
+   "offset": [
+    12,
+    14
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -8,
+    -22
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    8,
+    -22
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -10,
+    -20
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    10,
+    -20
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    -6,
+    -18
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_sandbags",
+   "offset": [
+    6,
+    -18
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_bench",
+   "offset": [
+    -25,
+    5
+   ],
+   "deg": 90
+  },
+  {
+   "model": "dsp_bench",
+   "offset": [
+    25,
+    5
+   ],
+   "deg": 270
+  },
+  {
+   "model": "dsp_lgtoolbox",
+   "offset": [
+    -10,
+    -10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_lgtoolbox",
+   "offset": [
+    10,
+    -10
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_genrtr",
+   "offset": [
+    0,
+    12
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_genrtr",
+   "offset": [
+    -6,
+    12
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_genrtr",
+   "offset": [
+    6,
+    12
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum03",
+   "offset": [
+    5,
+    5
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum03",
+   "offset": [
+    7,
+    4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum03",
+   "offset": [
+    6,
+    6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -5,
+    5
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -7,
+    4
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_metdrum01",
+   "offset": [
+    -6,
+    6
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    -4,
+    -28
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    4,
+    -28
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    -6,
+    -26
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    6,
+    -26
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    -3,
+    -30
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_cone",
+   "offset": [
+    3,
+    -30
+   ],
+   "deg": 0
+  },
+  {
+   "model": "dsp_flag",
+   "offset": [
+    0,
+    0
+   ],
+   "deg": 0
+  }
+ ]
+}

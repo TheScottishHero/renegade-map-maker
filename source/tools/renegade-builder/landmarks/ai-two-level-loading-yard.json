@@ -1,0 +1,11 @@
+{
+ "title": "ai two level loading yard",
+ "kind": "shape ai-two-level-loading-yard",
+ "site": "north",
+ "use": "load and unload tanks from ground bay to raised platform",
+ "numbers": {},
+ "idea": true,
+ "by": "Qwen on the Mac",
+ "made": "2026-12-08",
+ "status": "new"
+}

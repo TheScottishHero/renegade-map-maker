@@ -1,0 +1,44 @@
+[
+  {
+    "id": "backDoor",
+    "question": "Add a rear route into each base?",
+    "adds": "Mirrored walkable cliff cut",
+    "balanceRule": "Both sides; avoids front towers",
+    "status": "trial"
+  },
+  {
+    "id": "extraTowers",
+    "question": "Add extra defended gun positions?",
+    "adds": "Covered gun emplacements",
+    "balanceRule": "Mirrored; no additional mini towers",
+    "status": "trial"
+  },
+  {
+    "id": "village",
+    "question": "Add a village?",
+    "adds": "Snow village",
+    "balanceRule": "Mirrored cover",
+    "status": "not built"
+  },
+  {
+    "id": "overlook",
+    "question": "Add an overlook?",
+    "adds": "Tunnel with bunker",
+    "balanceRule": "Mirrored access",
+    "status": "not built"
+  },
+  {
+    "id": "extraObelisk",
+    "question": "Add an Obelisk and AGT?",
+    "adds": "Extra main defence",
+    "balanceRule": "One additional AGT for GDI and Obelisk for Nod; mirrored; game validation pending",
+    "status": "trial"
+  },
+  {
+    "id": "researchBunker",
+    "question": "Add a research bunker?",
+    "adds": "Facility with Tiberium",
+    "balanceRule": "Equal access",
+    "status": "not built"
+  }
+]

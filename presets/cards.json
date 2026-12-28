@@ -1,0 +1,1314 @@
+{
+ "_about": "The questions a map brief must answer. The studio answers each one from the prompt (words), else from the theme, else with the first option, and shows which. kinds = landmark kinds (source/tools/renegade-builder/landmarks.mjs), names = saved places tried first, pick = a choice inside vary-map.mjs.",
+ "cards": {
+  "ground": {
+   "ask": "How much should the open ground rise and fall?",
+   "why": "Westwood's maps are only 13 to 61 percent flat. Flat ground is what makes a map feel empty.",
+   "words": [
+    "rolling",
+    "hilly",
+    "flat",
+    "bumpy",
+    "uneven"
+   ],
+   "options": {
+    "hilly": {
+     "says": "hills up to 8 m between the lanes",
+     "swell": 8,
+     "words": [
+      "hilly",
+      "mountain",
+      "steep",
+      "valley"
+     ]
+    },
+    "rolling": {
+     "says": "swells up to 5 m",
+     "swell": 5,
+     "words": [
+      "rolling",
+      "gentle"
+     ]
+    },
+    "flat": {
+     "says": "level ground",
+     "swell": 0,
+     "words": [
+      "flat",
+      "level"
+     ]
+    }
+   }
+  },
+  "vantage": {
+   "ask": "Where can players get height over the enemy?",
+   "why": "High ground gives infantry and snipers a job.",
+   "words": [
+    "vantage",
+    "sniper",
+    "high ground",
+    "overlook",
+    "lookout",
+    "tower",
+    "ledge",
+    "ridge"
+   ],
+   "options": {
+    "overlook": {
+     "says": "a high rock with a bunker on top, one path up",
+     "kinds": [
+      "cliff overlook"
+     ],
+     "high": "south ridge",
+     "words": [
+      "overlook",
+      "cliff",
+      "sniper"
+     ]
+    },
+    "ledges": {
+     "says": "each team's own firing deck by the middle",
+     "kinds": [
+      "firing ledge"
+     ],
+     "high": "two ridges",
+     "words": [
+      "ledge",
+      "firing deck"
+     ]
+    },
+    "high-road": {
+     "says": "a high road across the middle both teams fight over",
+     "kinds": [
+      "ridge road"
+     ],
+     "high": "north ridge",
+     "words": [
+      "high road",
+      "ridge"
+     ]
+    },
+    "lookout": {
+     "says": "a tall lookout mound outside each base",
+     "high": "tall lookout",
+     "words": [
+      "lookout",
+      "mound"
+     ]
+    },
+    "none": {
+     "says": "only the small mounds",
+     "high": "mounds",
+     "words": [
+      "no vantage"
+     ]
+    }
+   }
+  },
+  "bunkers": {
+   "ask": "Which bunkers, and who can get in?",
+   "why": "A bunker gives a reason to hold a place.",
+   "words": [
+    "bunker",
+    "vault",
+    "keycard",
+    "key card",
+    "pillbox"
+   ],
+   "options": {
+    "keycard": {
+     "says": "three key-card bunkers with weapons inside",
+     "vaults": true,
+     "words": [
+      "key",
+      "card",
+      "vault"
+     ]
+    },
+    "overlook": {
+     "says": "a bunker over a rock arch tanks pass through",
+     "kinds": [
+      "cliff pass",
+      "cliff overlook"
+     ],
+     "words": [
+      "arch",
+      "pass"
+     ]
+    },
+    "all": {
+     "says": "key-card bunkers and a bunker on the rock",
+     "vaults": true,
+     "kinds": [
+      "cliff pass"
+     ],
+     "words": [
+      "bunkers",
+      "many"
+     ]
+    },
+    "none": {
+     "says": "no bunkers",
+     "words": [
+      "no bunker"
+     ]
+    }
+   }
+  },
+  "tunnels": {
+   "ask": "What tunnels run between the lanes?",
+   "why": "Every map has the front tunnel into each base. This adds one further out, and tunnels near each other are linked under the field.",
+   "words": [
+    "tunnel",
+    "underground",
+    "passage"
+   ],
+   "options": {
+    "winding": {
+     "says": "a tunnel through a mountain that drops and turns twice",
+     "kinds": [
+      "winding tunnel"
+     ],
+     "words": [
+      "winding",
+      "bend"
+     ]
+    },
+    "open": {
+     "says": "a wide green cavern with rock pillars, big enough for a tank fight",
+     "kinds": [
+      "open tunnel"
+     ],
+     "words": [
+      "wide",
+      "open",
+      "pillar"
+     ]
+    },
+    "cavern": {
+     "says": "a roofed drive-through cavern full of Tiberium",
+     "kinds": [
+      "tiberium cavern"
+     ],
+     "words": [
+      "cavern"
+     ]
+    },
+    "base-hall": {
+     "says": "a steel base hall inside the mountain",
+     "kinds": [
+      "mountain base"
+     ],
+     "words": [
+      "steel",
+      "base hall",
+      "complex"
+     ]
+    },
+    "gallery": {
+     "says": "a road cut into a cliff with one side open between rock pillars, passages down to a chamber with a shaft of daylight",
+     "kinds": [
+      "cliff gallery"
+     ],
+     "words": [
+      "gallery",
+      "open side",
+      "open sided",
+      "side open",
+      "sides open",
+      "cliff road",
+      "window"
+     ]
+    },
+    "crossing": {
+     "says": "a road that dives into the ground, crosses a sunken court open to the sky and climbs out, with a buried room beside it",
+     "kinds": [
+      "sunken crossing"
+     ],
+     "words": [
+      "into the ground",
+      "underpass",
+      "sunken court",
+      "under the field",
+      "dive"
+     ]
+    },
+    "twin": {
+     "says": "two wide tank tunnels side by side, one for each direction, with a court under the sky in the middle where a tank can change over",
+     "kinds": [
+      "twin tunnel"
+     ],
+     "words": [
+      "twin tunnels",
+      "tank tunnel",
+      "tunnel for tanks",
+      "two lane tunnel",
+      "wide tunnel",
+      "side by side",
+      "double tunnel"
+     ]
+    },
+    "roundabout": {
+     "says": "an underground crossroads: three tank tunnels meet in a wide ring round a core of rock, with a guard post inside the core",
+     "kinds": [
+      "roundabout tunnel"
+     ],
+     "words": [
+      "roundabout",
+      "underground crossroads",
+      "tunnel crossroads",
+      "three tank tunnels",
+      "three way tunnel",
+      "tunnels meet"
+     ]
+    },
+    "overpass": {
+     "says": "a road on two levels: a tank tunnel dives, turns, climbs and comes out over its own roof, with a ramp and a guard post between the levels",
+     "kinds": [
+      "overpass tunnel"
+     ],
+     "words": [
+      "tunnel on two levels",
+      "two level tunnel",
+      "two level road",
+      "two storey tunnel",
+      "spiral ramp",
+      "spiral tunnel",
+      "passes over itself",
+      "crosses over itself",
+      "over another tunnel",
+      "ramp between two tunnels"
+     ]
+    },
+    "joined": {
+     "says": "three ways into one mountain that meet in a deep hall with side passages round it",
+     "kinds": [
+      "joined caves"
+     ],
+     "words": [
+      "join up",
+      "joined",
+      "network",
+      "tunnel maze",
+      "into the wall",
+      "side passage"
+     ]
+    },
+    "none": {
+     "says": "only the front tunnels",
+     "words": [
+      "no tunnel"
+     ]
+    }
+   }
+  },
+  "caves": {
+   "ask": "Is there a cave, and what is inside it?",
+   "why": "Something worth finding inside is what makes a cave more than a hole.",
+   "words": [
+    "cave",
+    "mine",
+    "laboratory",
+    "lab",
+    "grotto"
+   ],
+   "options": {
+    "mine": {
+     "says": "a timbered mine with a track",
+     "names": [
+      "cave-old-mine-drift-mine",
+      "cave-abandoned-digging-mine"
+     ],
+     "words": [
+      "mine",
+      "mining",
+      "timber"
+     ]
+    },
+    "lab": {
+     "says": "a Tiberium laboratory in the rock",
+     "names": [
+      "cave-tiberium-research-lab-entrance-laboratory"
+     ],
+     "words": [
+      "lab",
+      "research",
+      "science"
+     ]
+    },
+    "checkpoint": {
+     "says": "a guarded wall and gate across the cave",
+     "names": [
+      "cave-checkpoint-tunnel-checkpoint"
+     ],
+     "words": [
+      "checkpoint",
+      "guard",
+      "gate"
+     ]
+    },
+    "stores": {
+     "says": "army stores along the walls",
+     "names": [
+      "cave-ammunition-store-mouth-2-stores"
+     ],
+     "words": [
+      "store",
+      "ammo",
+      "ammunition",
+      "depot"
+     ]
+    },
+    "smugglers": {
+     "says": "a natural cave with hidden stores",
+     "names": [
+      "cave-smugglers-cave-stores",
+      "cave-hillside-cave-mine"
+     ],
+     "words": [
+      "smuggler",
+      "natural",
+      "hidden"
+     ]
+    },
+    "power": {
+     "says": "the way into an underground power plant",
+     "names": [
+      "cave-tiberium-power-intake-laboratory"
+     ],
+     "words": [
+      "power",
+      "reactor",
+      "generator"
+     ]
+    },
+    "none": {
+     "says": "no cave",
+     "words": [
+      "no cave"
+     ]
+    }
+   }
+  },
+  "bridges": {
+   "ask": "Is there a bridge across the middle?",
+   "why": "Shoot from the deck, drive underneath: two levels in one place.",
+   "words": [
+    "bridge",
+    "crossing",
+    "overpass"
+   ],
+   "options": {
+    "none": {
+     "says": "no bridge",
+     "words": [
+      "no bridge"
+     ]
+    },
+    "plain": {
+     "says": "a bridge each team drives up, open underneath",
+     "kinds": [
+      "bridge"
+     ],
+     "words": [
+      "bridge",
+      "crossing",
+      "overpass"
+     ]
+    },
+    "tower": {
+     "says": "a defended bridge with two towers",
+     "kinds": [
+      "tower bridge"
+     ],
+     "words": [
+      "tower bridge",
+      "fortified bridge",
+      "defended bridge"
+     ]
+    },
+    "high": {
+     "says": "a steel bridge high between two raised points, a road far below",
+     "kinds": [
+      "high bridge"
+     ],
+     "words": [
+      "high bridge",
+      "raised",
+      "steel bridge",
+      "skybridge",
+      "truss"
+     ]
+    },
+    "canyon": {
+     "says": "an open canyon like Volcano: tunnels through both walls open into it and a steel bridge crosses over the top",
+     "kinds": [
+      "canyon crossing"
+     ],
+     "words": [
+      "canyon",
+      "gorge",
+      "ravine",
+      "volcano",
+      "canyon bridge",
+      "open tunnel",
+      "open tunnels",
+      "bridge over canyon",
+      "bridge over the canyon",
+      "bridge over the central canyon",
+      "bridge over a canyon",
+      "bridge across the canyon",
+      "bridge across a canyon",
+      "canyon with a bridge",
+      "tunnels through its walls",
+      "tunnels through the rock walls"
+     ]
+    },
+    "ship": {
+     "says": "a crashed starship broken in two: a tank way through the break, a research lab in its nose",
+     "kinds": [
+      "crashed ship"
+     ],
+     "words": [
+      "crashed ship",
+      "crashed spaceship",
+      "crashed space ship",
+      "crash site",
+      "crash",
+      "crashed",
+      "spaceship",
+      "space ship",
+      "starship",
+      "alien ship",
+      "ufo",
+      "space",
+      "wreck in the desert"
+     ]
+    },
+    "lake": {
+     "says": "a lake valley: two bridges, waterfalls with a balcony behind the water, a pillared tunnel under the lake",
+     "kinds": [
+      "waterfall lake"
+     ],
+     "words": [
+      "lake",
+      "waterfall lake",
+      "lake valley",
+      "waterfall river",
+      "waterfall valley",
+      "underlake",
+      "under the lake",
+      "two waterfalls",
+      "waterfall balcony"
+     ]
+    },
+    "temple": {
+     "says": "a sandstone temple: tanks drive through its gate, a crypt beside the road, stairs to a shrine on top",
+     "kinds": [
+      "temple"
+     ],
+     "words": [
+      "temple",
+      "pyramid",
+      "ziggurat",
+      "ancient ruin",
+      "shrine",
+      "lost city"
+     ]
+    },
+    "radio": {
+     "says": "a giant radio dish: tanks drive under it, a control room with world maps, ramps to the deck",
+     "kinds": [
+      "radio dish"
+     ],
+     "words": [
+      "radio dish",
+      "satellite dish",
+      "radio telescope",
+      "listening station",
+      "giant antenna"
+     ]
+    },
+    "forge": {
+     "says": "a foundry: tanks pass a channel of molten metal, a gallery above and a control room below it",
+     "kinds": [
+      "forge"
+     ],
+     "words": [
+      "forge",
+      "foundry",
+      "molten",
+      "lava",
+      "steelworks",
+      "steel mill",
+      "smelter",
+      "blast furnace"
+     ]
+    },
+    "castle": {
+     "says": "a stone castle: tanks drive through its gate, an undercroft beside the road, battlements and a great hall on top",
+     "kinds": [
+      "castle"
+     ],
+     "words": [
+      "castle",
+      "fortress gate",
+      "citadel",
+      "battlements",
+      "great hall",
+      "medieval"
+     ]
+    },
+    "reactor": {
+     "says": "a Tiberium reactor: tanks drive under a glowing core, a control room beside the road, ramps to the deck",
+     "kinds": [
+      "reactor"
+     ],
+     "words": [
+      "reactor",
+      "tiberium reactor",
+      "nuclear plant",
+      "power core",
+      "glowing core"
+     ]
+    },
+    "station": {
+     "says": "a railway station: tanks drive down the track under a glass vault, a ticket hall, a gallery, a waiting train",
+     "kinds": [
+      "station"
+     ],
+     "words": [
+      "train station",
+      "railway station",
+      "station hall",
+      "platform",
+      "glass vault"
+     ]
+    },
+    "rocket": {
+     "says": "a rocket on its launch pad: a flame trench for tanks under it, a control room inside, ramps to the deck",
+     "kinds": [
+      "launch pad"
+     ],
+     "words": [
+      "rocket",
+      "launch pad",
+      "launchpad",
+      "launch site",
+      "rocket base",
+      "missile launch",
+      "space centre",
+      "space center",
+      "spaceport"
+     ]
+    },
+    "dam": {
+     "says": "a concrete dam: a road along its top, a tank tunnel and a machine room inside",
+     "kinds": [
+      "dam"
+     ],
+     "words": [
+      "dam",
+      "the dam",
+      "great dam",
+      "concrete dam",
+      "huge wall",
+      "power dam",
+      "dam wall"
+     ]
+    }
+   }
+  },
+  "tiberium": {
+   "ask": "What does the Tiberium do to the land?",
+   "why": "Craters give cover and depth; groves and spills give a reason to go there.",
+   "words": [
+    "tiberium",
+    "crater",
+    "crystal",
+    "harvest"
+   ],
+   "options": {
+    "crater": {
+     "says": "a rocky impact crater with spurs inside",
+     "kinds": [
+      "tiberium crater"
+     ],
+     "words": [
+      "crater",
+      "impact",
+      "meteor"
+     ]
+    },
+    "grove": {
+     "says": "Tiberium trees and crystals",
+     "kinds": [
+      "tiberium grove"
+     ],
+     "words": [
+      "grove",
+      "tree"
+     ]
+    },
+    "spill": {
+     "says": "a wrecked shipment",
+     "kinds": [
+      "spill site"
+     ],
+     "words": [
+      "spill",
+      "wreck",
+      "shipment"
+     ]
+    },
+    "many": {
+     "says": "a crater and a grove",
+     "kinds": [
+      "tiberium crater",
+      "tiberium grove"
+     ],
+     "words": [
+      "infested",
+      "everywhere",
+      "craters"
+     ]
+    },
+    "harvest": {
+     "says": "each team's own field in a rimmed crater",
+     "kinds": [
+      "harvest crater"
+     ],
+     "words": [
+      "harvest"
+     ]
+    },
+    "none": {
+     "says": "only the two fields",
+     "words": []
+    }
+   }
+  },
+  "water": {
+   "ask": "Is there water?",
+   "why": "",
+   "words": [
+    "waterfall",
+    "water",
+    "pool",
+    "river",
+    "lake"
+   ],
+   "options": {
+    "none": {
+     "says": "dry",
+     "words": []
+    },
+    "waterfall": {
+     "says": "a cliff with a waterfall into a shallow pool",
+     "kinds": [
+      "waterfall"
+     ],
+     "words": [
+      "waterfall",
+      "water",
+      "falls",
+      "river",
+      "lake",
+      "pool"
+     ]
+    }
+   }
+  },
+  "streets": {
+   "ask": "Is there a street?",
+   "why": "Tall blocks close the view and give infantry corners to use.",
+   "words": [
+    "street",
+    "city",
+    "blocks",
+    "buildings"
+   ],
+   "options": {
+    "none": {
+     "says": "no street",
+     "words": []
+    },
+    "one": {
+     "says": "a street of tall blocks with gaps for infantry",
+     "kinds": [
+      "city street"
+     ],
+     "words": [
+      "street",
+      "city",
+      "urban",
+      "downtown"
+     ]
+    }
+   }
+  },
+  "roads": {
+   "ask": "Does a road climb or cut through the ground?",
+   "why": "A sunken road hides tanks; a raised one shows them off.",
+   "words": [
+    "road",
+    "track",
+    "causeway",
+    "cutting"
+   ],
+   "options": {
+    "none": {
+     "says": "the main road only",
+     "words": []
+    },
+    "sunken": {
+     "says": "a road cut between banks",
+     "kinds": [
+      "sunken road"
+     ],
+     "words": [
+      "sunken",
+      "cutting",
+      "trench",
+      "ambush"
+     ]
+    },
+    "raised": {
+     "says": "a causeway over the open ground",
+     "kinds": [
+      "raised road"
+     ],
+     "words": [
+      "raised",
+      "causeway"
+     ]
+    },
+    "rolling": {
+     "says": "a road that rises, dips and bends",
+     "kinds": [
+      "rolling road"
+     ],
+     "words": [
+      "rolling road",
+      "bending"
+     ]
+    }
+   }
+  },
+  "cover": {
+   "ask": "How much man-made cover is there in the open?",
+   "why": "Infantry need somewhere to run to.",
+   "words": [
+    "cover",
+    "wreck",
+    "ruin",
+    "barricade",
+    "roadblock",
+    "pipeline"
+   ],
+   "options": {
+    "normal": {
+     "says": "a ruined post or a roadblock",
+     "kinds": [
+      "ruined post"
+     ],
+     "words": [
+      "ruin",
+      "post"
+     ]
+    },
+    "heavy": {
+     "says": "roadblocks and pipes as well",
+     "kinds": [
+      "roadblock",
+      "pipeline",
+      "ruined post"
+     ],
+     "words": [
+      "heavy",
+      "lots of cover",
+      "pipeline",
+      "roadblock",
+      "barricade",
+      "industrial"
+     ]
+    },
+    "light": {
+     "says": "rocks and bushes only",
+     "words": [
+      "open",
+      "sparse"
+     ]
+    }
+   }
+  },
+  "outposts": {
+   "ask": "What neutral places are there to take?",
+   "why": "The same place stands on both sides, so it stays fair.",
+   "words": [
+    "outpost",
+    "camp",
+    "farm",
+    "depot",
+    "checkpoint",
+    "fort",
+    "village",
+    "hospital",
+    "prison"
+   ],
+   "options": {
+    "army": {
+     "says": "army outposts and a command bunker",
+     "places": [
+      "ai-army-outpost",
+      "ai-bunker-command",
+      "ai-checkpoint",
+      "ai-ammo-dump",
+      "ai-yard-hexagon-fort"
+     ],
+     "words": [
+      "outpost",
+      "army",
+      "fort",
+      "checkpoint",
+      "military"
+     ]
+    },
+    "fuel": {
+     "says": "a fuel depot and a motor pool",
+     "places": [
+      "ai-fuel-depot",
+      "ai-motor-pool",
+      "ai-fuel-depot-2",
+      "ai-yard-fuel-store-outpost"
+     ],
+     "words": [
+      "fuel",
+      "oil",
+      "motor",
+      "depot"
+     ]
+    },
+    "camp": {
+     "says": "a field camp and a lumber camp",
+     "places": [
+      "ai-field-camp-2",
+      "ai-lumber-camp",
+      "ai-sawmill",
+      "ai-army-outpost",
+      "ai-bunker-command"
+     ],
+     "words": [
+      "camp",
+      "lumber",
+      "sawmill"
+     ]
+    },
+    "farm": {
+     "says": "a farm yard",
+     "places": [
+      "ai-farm-yard",
+      "ai-yard-rural-farmstead-with-chu",
+      "ai-yard-hillside-farmstead",
+      "ai-army-outpost"
+     ],
+     "words": [
+      "farm",
+      "barn"
+     ]
+    },
+    "city": {
+     "says": "a bombed corner and a field hospital",
+     "places": [
+      "ai-bombed-corner",
+      "ai-new-hospital",
+      "ai-new-bombed",
+      "ai-checkpoint"
+     ],
+     "words": [
+      "hospital",
+      "bombed",
+      "city"
+     ]
+    },
+    "mine": {
+     "says": "a mine yard",
+     "places": [
+      "ai-new-mine",
+      "ai-mine-yard-2",
+      "ai-containment",
+      "ai-army-outpost"
+     ],
+     "words": [
+      "mine yard",
+      "containment"
+     ]
+    },
+    "prison": {
+     "says": "a prison compound",
+     "places": [
+      "ai-prison-outpost",
+      "ai-yard-round-prison-compound",
+      "ai-checkpoint"
+     ],
+     "words": [
+      "prison",
+      "jail",
+      "prison camp"
+     ]
+    },
+    "none": {
+     "says": "no outposts",
+     "words": [
+      "no outpost"
+     ]
+    }
+   }
+  },
+  "entrance": {
+   "ask": "What do the tunnels into the bases look like?",
+   "words": [],
+   "options": {
+    "any": {
+     "says": "one that suits the place",
+     "words": []
+    },
+    "concrete": {
+     "says": "a poured concrete road tunnel: hazard strip, lamps, wing walls, asphalt and a broken line inside",
+     "words": [
+      "concrete tunnel",
+      "road tunnel",
+      "modern tunnel"
+     ]
+    },
+    "brick": {
+     "says": "an old railway tunnel: cut stone, a true arch with a keystone, brick walls and a track inside",
+     "words": [
+      "brick tunnel",
+      "railway tunnel",
+      "stone arch",
+      "old tunnel",
+      "arched tunnel"
+     ]
+    },
+    "timber": {
+     "says": "a mine: whole trunks and planks holding back the rock, a lantern, a track",
+     "words": [
+      "mine entrance",
+      "wooden tunnel",
+      "timber tunnel",
+      "mine tunnel"
+     ]
+    },
+    "blast": {
+     "says": "a bunker: riveted steel, a roller shutter pulled up, warning lamps, steel floor",
+     "words": [
+      "blast door",
+      "bunker door",
+      "steel tunnel",
+      "shutter",
+      "bunker entrance"
+     ]
+    },
+    "rockcut": {
+     "says": "a tunnel cut into bare rock: a steel frame, stone buttresses, rock bolts, flood lights on arms, a fence above that catches loose stones",
+     "words": [
+      "rock tunnel",
+      "rock-cut",
+      "tunnel in the rock"
+     ]
+    },
+    "highway": {
+     "says": "a road tunnel for tanks: white tiles, a kerb on both sides, light strips, cable trays, emergency points and fans under the roof",
+     "words": [
+      "highway tunnel",
+      "motorway tunnel",
+      "freeway tunnel",
+      "traffic tunnel",
+      "car tunnel",
+      "tank highway",
+      "underground road",
+      "underground highway",
+      "tiled tunnel",
+      "tunnel with tiles",
+      "white tiles",
+      "tunnel with fans"
+     ]
+    },
+    "ice": {
+     "says": "a tunnel through frozen rock: steel ribs, icicles, drifted snow, heating pipes along one wall",
+     "words": [
+      "ice tunnel",
+      "icy tunnel",
+      "frozen tunnel",
+      "frosty tunnel",
+      "snow tunnel",
+      "snowy tunnel",
+      "glacier tunnel",
+      "cold tunnel",
+      "heated tunnel",
+      "tunnel in the ice",
+      "tunnel through the ice",
+      "icicles"
+     ]
+    },
+    "vault": {
+     "says": "an old vaulted stone tunnel: stone ribs, iron lanterns in niches, a stone foot along the walls",
+     "words": [
+      "vaulted tunnel",
+      "vaulted stone tunnel",
+      "stone tunnel",
+      "old stone tunnel",
+      "castle tunnel",
+      "medieval tunnel",
+      "ancient tunnel",
+      "tunnel with lanterns",
+      "lantern tunnel",
+      "catacomb",
+      "dungeon tunnel"
+     ]
+    }
+   }
+  },
+  "gate": {
+   "ask": "What stands at the gate of each base?",
+   "words": [],
+   "options": {
+    "any": {
+     "says": "one that suits the place",
+     "words": []
+    },
+    "checkpoint": {
+     "says": "guard hut, two barriers with their arms up, a lamp and road markers",
+     "words": [
+      "checkpoint gate",
+      "guard hut",
+      "barrier gate",
+      "checkpoint"
+     ]
+    },
+    "gantry": {
+     "says": "a steel gantry with lights right over the road",
+     "words": [
+      "gantry"
+     ]
+    },
+    "chicane": {
+     "says": "concrete blocks set in turn, so nobody drives straight in",
+     "words": [
+      "chicane",
+      "concrete blocks"
+     ]
+    },
+    "strongpoint": {
+     "says": "walls with razor wire closing in on the road, floodlights behind",
+     "words": [
+      "strongpoint",
+      "razor wire",
+      "walled gate"
+     ]
+    },
+    "bunkers": {
+     "says": "two pillboxes looking down the road, guard rail and blocks",
+     "words": [
+      "pillbox gate",
+      "bunker gate",
+      "pillboxes"
+     ]
+    },
+    "logs": {
+     "says": "barricades of logs and stakes, a lookout and firewood",
+     "words": [
+      "log gate",
+      "log barricade",
+      "palisade"
+     ]
+    },
+    "pass": {
+     "says": "a mountain gate: barrier, tall markers, a hut and rock cages",
+     "words": [
+      "mountain gate",
+      "pass gate",
+      "snow gate at the base"
+     ]
+    },
+    "street": {
+     "says": "a town gate: traffic lights, steel posts and lamps",
+     "words": [
+      "street gate",
+      "town gate"
+     ]
+    },
+    "blastgate": {
+     "says": "a sliding blast gate standing open: steel leaves slid back between concrete posts, a girder with lamps over the road, a guard hut and road markers",
+     "words": [
+      "blast gate",
+      "sliding gate"
+     ]
+    },
+    "searchpoint": {
+     "says": "a checkpoint where every lorry is searched: two rows of concrete teeth set in turn, a glass watch cabin, a net to wait under",
+     "words": [
+      "search point",
+      "vehicle search",
+      "concrete teeth"
+     ]
+    }
+   }
+  },
+  "base": {
+   "ask": "What kind of base is it?",
+   "words": [],
+   "options": {
+    "any": {
+     "says": "one that suits the place",
+     "words": []
+    },
+    "works": {
+     "says": "an industrial base: substation, storage tank, pipe rack, stores hut, tarmac",
+     "words": [
+      "industrial base",
+      "factory base",
+      "power station"
+     ]
+    },
+    "airbase": {
+     "says": "a landing base: helicopter pad, radio mast, fuel island, floodlights",
+     "words": [
+      "airbase",
+      "helipad",
+      "helicopter",
+      "landing pad"
+     ]
+    },
+    "depot": {
+     "says": "a supply base: rows of steel huts, fuel, parking bays, paved yard",
+     "words": [
+      "depot",
+      "supply base",
+      "fuel base"
+     ]
+    },
+    "outpost": {
+     "says": "a front-line base: wooden lookouts, razor-wire walls, huts, a radio mast, no tarmac",
+     "words": [
+      "frontier base",
+      "lookout tower",
+      "front line base",
+      "wooden lookout"
+     ]
+    },
+    "freight": {
+     "says": "a freight yard: stacked shipping containers, a site cabin, a generator, tarmac and bays",
+     "words": [
+      "freight yard",
+      "container yard",
+      "container base",
+      "cargo yard"
+     ]
+    },
+    "science": {
+     "says": "a research post: dish aerials, solar panels, a storage tank, cabins, a flagpole",
+     "words": [
+      "science base",
+      "research base",
+      "observatory",
+      "radar base"
+     ]
+    },
+    "farmstead": {
+     "says": "a base on an old farm: grain silo, wind pump, water tower, log stacks, rail fences, huts",
+     "words": [
+      "farm base",
+      "farmstead",
+      "ranch"
+     ]
+    },
+    "railhead": {
+     "says": "the end of a railway: goods wagons, a loading ramp, a water tower, containers, a site cabin",
+     "words": [
+      "railhead",
+      "rail yard",
+      "railway base"
+     ]
+    },
+    "quarry": {
+     "says": "a mine works: conveyor with its heap, ore tubs, a crusher yard, drum racks, a saw bench",
+     "words": [
+      "quarry base",
+      "mining base",
+      "mine works"
+     ]
+    },
+    "construction": {
+     "says": "a base still being built: tower crane, scaffold, skips, stacked pipes, a cabin, steel fence",
+     "words": [
+      "construction base",
+      "half-built base",
+      "construction site base"
+     ]
+    },
+    "fieldcamp": {
+     "says": "a tented camp: rows of tents, an ammunition store, field toilets, water, a flagpole, lookouts",
+     "words": [
+      "field camp",
+      "tented camp",
+      "army camp"
+     ]
+    },
+    "motorpool": {
+     "says": "a garage for tanks: open workshop, marked bays, fuel, tyre stacks, drum racks, a loading ramp",
+     "words": [
+      "motor pool",
+      "garage base",
+      "tank depot"
+     ]
+    },
+    "poweryard": {
+     "says": "a power station: substations, cooling units, power lines, a wind turbine, a pipe rack",
+     "words": [
+      "power yard",
+      "power base"
+     ]
+    },
+    "sawmill": {
+     "says": "a timber yard: saw bench, log stacks, a loading ramp, wood fences, huts",
+     "words": [
+      "sawmill",
+      "timber yard",
+      "logging base"
+     ]
+    },
+    "townbase": {
+     "says": "a base in a town square: cobbles, market stalls, bus shelter, benches, traffic lights, lamps",
+     "words": [
+      "town base",
+      "town square base"
+     ]
+    },
+    "cementworks": {
+     "says": "a concrete works that feeds the bunkers: two silos, a conveyor with its heap, a rock crusher, an excavator, a dump truck and a mixer",
+     "words": [
+      "cement works",
+      "concrete works",
+      "cement base"
+     ]
+    },
+    "salvage": {
+     "says": "a repair yard for shot-up tanks: a turret on its stand, an engine on a hoist, racks of tracks, welding screens, a low gantry crane, a fire point",
+     "words": [
+      "salvage yard",
+      "tank repair",
+      "repair yard"
+     ]
+    }
+   }
+  }
+ },
+ "fixed": [
+  "Both teams get the same ground, mirrored.",
+  "Base defences are always full.",
+  "Guns placed out on the map are neutral and stand outside the range of every base defence.",
+  "Both bases can be attacked, and both harvesters can reach their Tiberium."
+ ]
+}

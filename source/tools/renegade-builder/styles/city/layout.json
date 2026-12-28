@@ -1,0 +1,171 @@
+{
+ "map": "city",
+ "ground": "mp_city.w3d",
+ "kinds": {
+  "SKYSCRAP": {
+   "count": 19,
+   "wide": 39.7,
+   "deep": 39.3,
+   "high": 73.2,
+   "apart": 64.7
+  },
+  "LAMP": {
+   "count": 45,
+   "wide": 2.8,
+   "deep": 1.5,
+   "high": 11.1,
+   "apart": 36.3
+  },
+  "ROAD": {
+   "count": 13,
+   "wide": 93.4,
+   "deep": 69.4,
+   "high": 6.4,
+   "apart": 88.6
+  },
+  "POST": {
+   "count": 7,
+   "wide": 12.2,
+   "deep": 12.2,
+   "high": 4.8,
+   "apart": 61.7
+  },
+  "WALLS": {
+   "count": 5,
+   "wide": 210.9,
+   "deep": 81.9,
+   "high": 35.9,
+   "apart": 163.5
+  },
+  "GDIFLR": {
+   "count": 6,
+   "wide": 141.8,
+   "deep": 60.2,
+   "high": 1.6,
+   "apart": 79.3
+  },
+  "SANDBAG": {
+   "count": 12,
+   "wide": 11.1,
+   "deep": 0.9,
+   "high": 1.2,
+   "apart": 22.1
+  },
+  "MNAGD#LOGO": {
+   "count": 1,
+   "wide": 7,
+   "deep": 2.4,
+   "high": 2.3,
+   "apart": null
+  },
+  "LOWBUILD": {
+   "count": 2,
+   "wide": 189.9,
+   "deep": 40.3,
+   "high": 26.8,
+   "apart": 236.4
+  },
+  "HEDGHOG": {
+   "count": 20,
+   "wide": 2.8,
+   "deep": 2.7,
+   "high": 3,
+   "apart": 5.9
+  },
+  "CNTRBUILD": {
+   "count": 4,
+   "wide": 212,
+   "deep": 46.5,
+   "high": 46.6,
+   "apart": 0
+  },
+  "PILLARS": {
+   "count": 2,
+   "wide": 213.2,
+   "deep": 47.8,
+   "high": 9.1,
+   "apart": 155.3
+  },
+  "UNNER": {
+   "count": 7,
+   "wide": 34.4,
+   "deep": 10.1,
+   "high": 13.1,
+   "apart": 3.3
+  },
+  "BARR": {
+   "count": 18,
+   "wide": 2.5,
+   "deep": 2.4,
+   "high": 4.2,
+   "apart": 2.7
+  },
+  "GIRDER": {
+   "count": 6,
+   "wide": 20.8,
+   "deep": 11.2,
+   "high": 15.8,
+   "apart": 32.3
+  },
+  "UNDLITE": {
+   "count": 7,
+   "wide": 1.5,
+   "deep": 1.2,
+   "high": 0.5,
+   "apart": 32.1
+  },
+  "SIGNMETAL": {
+   "count": 2,
+   "wide": 48.6,
+   "deep": 5.1,
+   "high": 35.9,
+   "apart": 0
+  },
+  "OVERLITE": {
+   "count": 4,
+   "wide": 1.8,
+   "deep": 1,
+   "high": 0.7,
+   "apart": 5.8
+  },
+  "INNER": {
+   "count": 7,
+   "wide": 27.8,
+   "deep": 10.1,
+   "high": 13.1,
+   "apart": 7.3
+  },
+  "NODFLR": {
+   "count": 7,
+   "wide": 102.5,
+   "deep": 59.3,
+   "high": 1.4,
+   "apart": 57.2
+  },
+  "TIBER": {
+   "count": 2,
+   "wide": 93.3,
+   "deep": 74.2,
+   "high": 1.4,
+   "apart": 139.1
+  },
+  "TB": {
+   "count": 2,
+   "wide": 82.7,
+   "deep": 62.9,
+   "high": 1.5,
+   "apart": 143.4
+  }
+ },
+ "buildings": {
+  "count": 6,
+  "wide": 212,
+  "deep": 46.5,
+  "high": [
+   7.6,
+   26.8,
+   48.6
+  ],
+  "gap": 0
+ }
+}

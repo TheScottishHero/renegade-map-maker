@@ -1,0 +1,24 @@
+{
+ "id": "m08-cut-2eb44e5b",
+ "kind": "buildings",
+ "title": "large tent shelter",
+ "tags": [
+  "building",
+  "tent",
+  "shelter",
+  "camp"
+ ],
+ "radius": 9,
+ "minRadius": 9,
+ "parts": [
+  {
+   "from": "M08",
+   "model": "cut-2eb44e5b",
+   "offset": [
+    0,
+    0
+   ],
+   "yaw": 0
+  }
+ ]
+}
