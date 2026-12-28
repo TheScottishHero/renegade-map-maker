@@ -15,7 +15,17 @@ Maps made with this package, photographed by its own picture tool, not in the ga
 2. Download this folder and open it in Claude Code, or in another AI that can run commands.
 3. Say: **"Read the README, set this up, then make me a snowy valley at night with a lab and a bridge."**
 
-No AI at hand? Type the commands below yourself. A free AI on your own computer works too: `INSTALL.md`.
+### With an AI on your own computer (Qwen, or another one that can use tools)
+
+A chat window alone cannot build maps: it cannot run the tools. Let the package talk to your AI:
+
+1. Open a terminal in this folder and type `node map.mjs setup`.
+2. Start your AI program (Ollama, LM Studio, llama.cpp, Basalt). In `config.json`, put its address under `localAi`: Ollama `http://localhost:11434`, LM Studio `http://localhost:1234`, llama.cpp and Basalt `http://localhost:8080`.
+3. Type what you want: `node map.mjs ask "make a snowy valley at night with a lab, a fuel station and a bridge"`
+
+It takes about ten minutes. The map is then in `output/maps/<name>/with-base-spawns/`: copy the `.mix` into the `Data` folder of your game. More: `INSTALL.md`.
+
+No AI at hand? Type the commands below yourself.
 
 ## For the AI that reads this
 
