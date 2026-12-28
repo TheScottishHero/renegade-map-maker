@@ -80,8 +80,11 @@ test('a darkened model still says which model it is, and lamps and fires keep th
   assert.equal(realName(tintName('dsp_rock1', 0.5)).toLowerCase(), 'dsp_rock1'); assert.equal(realName('DSP_ROCK1'), 'DSP_ROCK1');
   assert.ok(!SHINES.test('dsp_rock1') && SHINES.test('dsp_streetlight'));
 });
-test('the local AI only ever uses a model that runs on this computer', () => {
-  const s = fs.readFileSync(new URL('./ask-local.mjs', import.meta.url), 'utf8'); assert.match(s, /!m\.remote_host/); assert.match(s, /cloud/);
+test('the local AI only ever uses a model that runs on this computer', async () => {
+  const http = await import('node:http'), { models, pick } = await import('./local-model.mjs');
+  const s = http.createServer((q, r) => r.end(JSON.stringify({ models: [{ name: 'qwen9:cloud' }, { name: 'qwen-far', remote_host: 'https://far.example' }, { name: 'small:4b', capabilities: ['completion', 'tools'] }] }))); await new Promise((d) => s.listen(0, '127.0.0.1', d));
+  try { const host = 'http://127.0.0.1:' + s.address().port; assert.deepEqual((await models(host)).list.map((m) => m.name), ['small:4b']); assert.equal(await pick('', host), 'small:4b'); assert.equal(await pick('qwen9:cloud', host), undefined); } finally { s.close(); }
+  for (const f of ['ask-local', 'ask-agent', 'workshop']) assert.doesNotMatch(fs.readFileSync(new URL('./' + f + '.mjs', import.meta.url), 'utf8'), /api\/(chat|tags)|v1\//, f + ' asks a model past local-model.mjs');
 });
 test('a night map with daylight objects is refused; lamps may shine', () => {
   const d = { hour_light: 0.5, models: [{ model: 'dsp_rock1' }, { model: 'dsp_streetlight' }] }, at = [1, 2, 3];
