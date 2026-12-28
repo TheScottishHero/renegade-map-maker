@@ -3,6 +3,7 @@
 // What we measured ourselves (tables/) is laid beside it. No game file is part of this package.
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import { readMix, writeMix } from '../renegade-builder/mix-lib.mjs';
 
 export const ARCHIVES = [['always.dat', 'always'], ['Always2.dat', 'Always2'], ['always3.dat', 'always3', 'only patched games have it'], ['always.dbs', 'always-dbs']];
@@ -13,7 +14,11 @@ const USUAL = ['C:/Program Files (x86)/Steam/steamapps/common/Command & Conquer 
 // a name in a folder, whatever its capitals
 const inside = (dir, name) => { if (!dir || !fs.existsSync(dir)) return null; const f = fs.readdirSync(dir).find((q) => q.toLowerCase() === name.toLowerCase()); return f ? path.join(dir, f) : null; };
 export function dataFolder(game) { if (!game || !fs.existsSync(game)) return null; return inside(game, 'always.dat') ? game : inside(game, 'Data') && inside(inside(game, 'Data'), 'always.dat') ? inside(game, 'Data') : null; }
-export const findGame = (list = USUAL) => list.find((g) => dataFolder(g)) ?? null;
+// on a Mac or Linux the game sits in a CrossOver, Wine or Steam folder that has its own drive C
+export const BOTTLES = ['Library/Application Support/CrossOver/Bottles', '.cxoffice', '.local/share/bottles/bottles', '.steam/steam/steamapps/compatdata'].map((d) => path.join(os.homedir(), d));
+const IN_C = ['Program Files/EA Games/Renegade', 'Program Files (x86)/EA Games/Renegade', 'Westwood/Renegade', 'Program Files (x86)/Steam/steamapps/common/Command & Conquer Renegade', 'Program Files/Steam/steamapps/common/Command & Conquer Renegade', 'Program Files (x86)/Origin Games/Command and Conquer Renegade', 'Program Files/EA Games/Command and Conquer Renegade'];
+export const inBottles = (dirs = BOTTLES) => [...dirs.filter((d) => fs.existsSync(d)).flatMap((d) => fs.readdirSync(d).map((b) => path.join(d, b))), path.join(os.homedir(), '.wine')].flatMap((b) => [path.join(b, 'drive_c'), path.join(b, 'pfx/drive_c')]).flatMap((c) => IN_C.map((g) => path.join(c, g)));
+export const findGame = (list = [...USUAL, ...inBottles()]) => list.find((g) => dataFolder(g)) ?? null;
 // a patched game keeps the maps as they first were in backup/<number>/data
 export function firstMaps(game) { const b = inside(path.basename(game).toLowerCase() === 'data' ? path.dirname(game) : game, 'backup'); if (!b) return null; return fs.readdirSync(b).map((n) => inside(path.join(b, n), 'data')).find((d) => d && inside(d, 'C&C_Under.mix')) ?? null; }
 

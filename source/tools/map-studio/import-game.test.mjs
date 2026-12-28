@@ -44,3 +44,7 @@ test('nothing of the game, nothing private and nothing of this computer goes up;
   for (const t of ['me' + '@gmail.com', '/Users/' + 'jane/maps', 'C:\\Users\\' + 'jane', '192.168.' + '1.20', 'ghp_' + 'a'.repeat(36)]) assert.ok(f('source/a.mjs', t), t);
   for (const [n, t] of [['textures/mysand.dds', 'DDS '], ['presets/ideas.json', '{}'], ['source/tools/new-script.mjs', '// a tool']]) assert.equal(f(n, t), 0, n); assert.ok(f('textures/sand.dds', 'DDS ', new Set(['sand'])));
 });
+test('the game is found inside a CrossOver or Wine bottle, whatever the bottle is called', async () => {
+  const os = await import('node:os'), { inBottles, findGame } = await import('./import-game.mjs'), d = fs.mkdtempSync(path.join(os.tmpdir(), 'bottles-')), g = path.join(d, 'my bottle/drive_c/Program Files/EA Games/Renegade');
+  try { assert.equal(findGame(inBottles([d]).filter((x) => x.startsWith(d))), null); fs.mkdirSync(path.join(g, 'Data'), { recursive: true }); fs.writeFileSync(path.join(g, 'Data/always.dat'), 'x'); assert.equal(findGame(inBottles([d])), g); } finally { fs.rmSync(d, { recursive: true }); }
+});
