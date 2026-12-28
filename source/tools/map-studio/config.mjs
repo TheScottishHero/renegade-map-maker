@@ -9,3 +9,5 @@ export function readConfig(file = CONFIG_FILE) {
   return { ...EMPTY, ...c, localAi: { ...EMPTY.localAi, ...c.localAi } };
 }
 export function saveGame(folder, file = CONFIG_FILE) { const c = fs.existsSync(file) ? readConfig(file) : JSON.parse(fs.readFileSync(EXAMPLE, 'utf8')); c.gameFolder = folder.replace(/\\/g, '/'); fs.writeFileSync(file, JSON.stringify(c, null, 2) + '\n'); }
+// what a person sets in the window. Everything else in the file stays as it is
+export function saveSettings({ gameFolder, address, model } = {}, file = CONFIG_FILE) { const c = JSON.parse(fs.readFileSync(fs.existsSync(file) ? file : EXAMPLE, 'utf8').replace(/^\uFEFF/, '')); c.localAi = { ...EMPTY.localAi, ...c.localAi }; if (gameFolder !== undefined) c.gameFolder = gameFolder.replace(/\\/g, '/'); if (address !== undefined) c.localAi.address = address; if (model !== undefined) c.localAi.model = model; fs.writeFileSync(file, JSON.stringify(c, null, 2) + '\n'); return c; }

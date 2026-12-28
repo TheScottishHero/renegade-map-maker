@@ -20,13 +20,17 @@ Maps made with this package, photographed by its own picture tool, not in the ga
 
 ## For a person
 
+**Windows, the easy way:** [download the map maker](https://github.com/TheScottishHero/renegade-map-maker/releases/latest), unpack the zip (right-click, Extract All) and double-click **START.bat**. It installs what is missing and opens a chat window: type what you want, drop a picture in, press Make map.
+
+With an AI that can run commands:
+
 1. Install C&C Renegade (your own copy) and Node.js 22 or newer.
 2. Download this folder and open it in Claude Code, or in another AI that can run commands.
 3. Say: **"Read the README, set this up, then make me a snowy valley at night with a lab and a bridge."**
 
 ### With an AI on your own computer (Qwen, or another one that can use tools)
 
-A chat window alone cannot build maps: it cannot run the tools. Let the package talk to your AI:
+The chat window of Ollama cannot build maps: it cannot run the tools. Use the window of the package (START.bat, or `node map.mjs window`), or type:
 
 1. Open a terminal in this folder and type `node map.mjs setup`.
 2. Start your AI program (Ollama, LM Studio, llama.cpp, Basalt). In `config.json`, put its address under `localAi`: Ollama `http://localhost:11434`, LM Studio `http://localhost:1234`, llama.cpp and Basalt `http://localhost:8080`.

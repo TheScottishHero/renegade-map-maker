@@ -9,7 +9,7 @@ import { readMix, writeMix } from '../renegade-builder/mix-lib.mjs';
 export const ARCHIVES = [['always.dat', 'always'], ['Always2.dat', 'Always2'], ['always3.dat', 'always3', 'only patched games have it'], ['always.dbs', 'always-dbs']];
 export const MAPS = ['Canyon', 'City', 'City_Flying', 'Complex', 'Field', 'Glacier_Flying', 'Hourglass', 'Islands', 'Mesa', 'Under', 'Volcano', 'Walls', 'Walls_Flying'].map((n) => 'C&C_' + n);
 export const MISSIONS = ['M00_Tutorial', 'M01', 'M02', 'M03', 'M04', 'M05', 'M06', 'M07', 'M08', 'M10', 'M11', 'M13', 'Skirmish00'];
-const USUAL = ['C:/Program Files (x86)/Steam/steamapps/common/Command & Conquer Renegade', 'C:/Program Files (x86)/EA Games/Renegade', 'C:/Program Files/EA Games/Renegade', 'C:/Westwood/Renegade', 'C:/Program Files (x86)/Origin Games/Command and Conquer Renegade/Renegade'];
+const USUAL = ['C:/Program Files (x86)/Steam/steamapps/common/Command & Conquer Renegade', 'C:/Program Files (x86)/EA Games/Renegade', 'C:/Program Files/EA Games/Renegade', 'C:/Westwood/Renegade', 'C:/Program Files (x86)/Origin Games/Command and Conquer Renegade/Renegade', ...['C', 'D', 'E', 'F', 'G'].flatMap((d) => ['SteamLibrary/steamapps/common/Command & Conquer Renegade', 'Steam/steamapps/common/Command & Conquer Renegade', 'Games/Steam/steamapps/common/Command & Conquer Renegade', 'EA Games/Renegade', 'Games/Renegade'].map((f) => d + ':/' + f))];
 
 // a name in a folder, whatever its capitals
 const inside = (dir, name) => { if (!dir || !fs.existsSync(dir)) return null; const f = fs.readdirSync(dir).find((q) => q.toLowerCase() === name.toLowerCase()); return f ? path.join(dir, f) : null; };

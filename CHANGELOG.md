@@ -1,5 +1,11 @@
 # Changes
 
+## 1.2.1 (28 December 2026)
+
+- **START.bat**: double-click it on Windows. It asks before it installs Node.js, Ollama and the AI model if they are missing, then opens the map maker.
+- **A chat window**: type what you want and drop a picture in, a plan you drew or a photo of a place. A menu picks the Ollama model, and a button downloads qwen3.5:9b if you do not have it. The first time it finds the game and sets itself up; **Settings** changes the game folder and the address of the AI. It shows the progress, shows the finished map from above and puts it into the game. It runs on your own computer only. Without START.bat: `node map.mjs window`.
+- `setup` now ends by saying what to do next.
+
 ## 1.2.0 (28 December 2026)
 
 - **Whole cities.** `city "grand theft" name=...`: 816 x 338 m, two bases, 24 blocks, a river with two bridges, a road tunnel under it, tram rails, crossings, lights, a town hall square, a park, building sites with a crane and bulldozers, a railway station, a battlefield with wrecks. People can drive the cars. What stands in each block is a list of words in `presets/cities.json`: `guides/CITIES.md`.

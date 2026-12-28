@@ -2,6 +2,8 @@
 
 Step by step with a free AI on your own PC: [START-HERE.pdf](START-HERE.pdf).
 
+On Windows, double-click `START.bat`: it does everything on this page and opens a chat window you can drop pictures in. The steps by hand:
+
 You need: C&C Renegade installed, and Node.js 22 or newer (nodejs.org). About 2 GB of free space.
 
 1. Download this folder and open a terminal in it.

@@ -1,5 +1,7 @@
 # For a small AI running on this computer
 
+A person who wants a window instead of commands: `node map.mjs window` (Windows: `START.bat`). It runs the same commands as below.
+
 Two ways to work. Look at what you have:
 
 - **You have tools** (`make_map`, `finish`...): use only the tools. Do not type commands. Read part 1.
