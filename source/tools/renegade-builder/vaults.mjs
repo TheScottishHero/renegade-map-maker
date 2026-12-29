@@ -149,7 +149,7 @@ const join = (list) => Buffer.concat(list.map((m) => Buffer.concat([Buffer.from(
 
 const TEMPLATE = 82050383, FIRST = 82059001;
 let objects = null;
-const definitions = () => {
+export const definitions = () => {
   if (objects) return objects;
   const b = fs.readFileSync(GAME + '/Archive/always-dbs/objects.ddb');
   const mgr = kids(b, 0, b.length).find((k) => k.t === 0x101), list = kids(b, mgr.ds, mgr.de).find((k) => k.t === 0x101);
@@ -190,8 +190,8 @@ export function addSpawnerDefs(mapDdb, defs = spawnerDefs(), respawn = RESPAWN) 
         }
         if (k.t === 0x3c704877) {
           const m = micros(b, k).filter((q) => q.id !== 1);
-          const set = { 5: f32(def.respawn ?? respawn), 8: f32(def.vary ?? 0), 24: Buffer.from([0]), ...(def.off && { 20: Buffer.from([1]) }) };
-          return chunk(k.t, join([...pool.map((p) => ({ id: 1, data: u32(p) })), ...m.map((q) => (set[q.id] ? { id: q.id, data: set[q.id] } : q))]));
+          const set = { 5: f32(def.respawn ?? respawn), 8: f32(def.vary ?? 0), 24: Buffer.from([0]), ...(def.off && { 20: Buffer.from([1]) }), ...(def.scripts && { 14: u32(0), 13: f32(0), 21: Buffer.from([0]), 23: Buffer.from([0]) }) }, scripts = (def.scripts ?? []).flatMap(([n, p]) => [{ id: 18, data: Buffer.from(n + '\0', 'latin1') }, { id: 19, data: Buffer.from(p + '\0', 'latin1') }]);
+          return chunk(k.t, join([...pool.map((p) => ({ id: 1, data: u32(p) })), ...m.map((q) => (set[q.id] ? { id: q.id, data: set[q.id] } : q)), ...scripts]));
         }
         return b.subarray(k.p, k.de);
       });

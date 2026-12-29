@@ -21,6 +21,7 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
     node map.mjs city "<plan>" name= map=       a whole city from presets/cities.json (guides/CITIES.md)
     node map.mjs gaps [<map> | <object>]        can anybody see through an object we built? One map, one object, or all
     node map.mjs building "<name>"              photographs one building inside and out, and tries to walk into it
+    node map.mjs edit <map or .mix> faster=yes name=<new>   the same map, less for the game to draw. New maps have it already
     node map.mjs edit <map or .mix> flying=yes name=<new>   any finished map with helicopters, roof ramps and an unseen lid, all else the same
     node map.mjs edit hourglass name=<new>      the game's own Hourglass with a repair pad in each base and guard towers, all else the same (guides/EDIT-A-MAP.md)
     node map.mjs structures | pieces            ready scenes, tunnels, gates, bases
@@ -50,6 +51,10 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
 14. **Infantry only** when the wish says so ("infantry only", "no vehicles"): Power Plant, Refinery and Barracks or Hand of Nod. The program takes the War Factory and the Airstrip away, leaves their yards empty and lets the harvesters drive from there. Do not move buildings yourself (`infantry-map.mjs`).
 15. **Teleporters** only when the person asks. The blue ring gate is the only look for them. "with teleporters" puts them in the usual places; "with teleporters from the base to the castle" puts them there; for a finished map use `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`, and without `from` and `to` it lists the places of that map. **A gate for tanks** is the same ring, big enough for a Mammoth: "with tank gates", "with a teleporter for tanks from the base to the south side", or `tanks=yes` with the command. It cuts its own level ground, 57 by 18 m, so say so when somebody asks why a cliff is gone. If `askedButLeftOut` names the gates, tell the person why. `teleport-check.mjs` tries every gate in the finished map. Never move a gate by hand; why is in `guides/LESSONS.md`.
 16. **Read `load` in the answer of every build.** It counts what the map asks of the graphics card: 100% is the most we allow. Over it, the build takes the tufts and every second plant away by itself and builds once more (`thinned` says so). "Nearly full" (over 85%)? Add nothing more; for the next one ask for fewer places.
+17. **Map effects** (`storm`, `rockets`, `strike kind=meteor|gas|airstrike|nuke`) only when the person asks, three at most. Answer from `mapEffects`: it says what is in. Everything must be inside the `.mix` or in the game as it is sold: `sky-strike-check.mjs` proves it.
+18. **No falling snow, rain or ash.** It kills the frame rate in the game. A snowy land is white ground, not weather. For a finished map: `node map.mjs edit <map> effects=no name=<new name>`.
+19. **A choice said outright** is written `Gate of the bases: pillbox gate.` or `Tunnels: none.` Keep such lines word for word in the wish: the program reads them exactly, nothing else hears them.
+20. **Smooth, and nothing lost.** Every build ends with `faster-map.mjs`: the game is told what cannot be seen from where. You do nothing for it. Never win speed by making textures smaller or by hiding what a player can see.
 
 How to work, step by step, and how to mend a fault: `guides/WORK-LIKE-THIS.md`.
 

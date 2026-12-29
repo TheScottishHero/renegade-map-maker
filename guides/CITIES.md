@@ -42,3 +42,7 @@ Always inside the buildings of their own base: Power Plant, Refinery, Barracks o
 ## Power-ups at random
 
 `City_Supplies` (health, armour, ammunition), `City_Weapons` and `City_Surprise` are in `small-base.mjs`. The game draws **what** comes from the list each time. It chooses **where** by itself: the place of that spawner that is furthest from the nearest player. So give a spawner several places far apart, in shops and in the street, and it moves about. All places of one spawner stay in one half, and both halves get the same number.
+
+## A lighter city
+
+`node map.mjs city "grand theft light" name=<new name>`. In `presets/cities.json` it is one line: `{ "of": "grand theft", "light": true }`. It keeps at most two shops side by side and every second parked car, tree and flower bed. At its fullest place it has a sixth less to draw. The same line works for a city of your own.

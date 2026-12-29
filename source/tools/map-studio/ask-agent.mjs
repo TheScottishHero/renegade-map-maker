@@ -1,12 +1,14 @@
 // ask-agent.mjs (26 Dec 2026): node map.mjs ask "<what you want>"  -> a model on THIS computer does the job from start to finish.
 // It gets six tools and nothing else: it cannot edit a file, overwrite a map, loosen a check or write into the game. The report at the end is made
 // from what the program measured, not from what the model says, so a small model cannot claim a pass that did not happen.
-import { tankWaysIn, wantsTankGates, wantsTeleporters, waysIn } from './teleport-words.mjs';
+import { strikesAsked } from './sky-words.mjs'; import { strikesIn, wantsStorm } from './storm-words.mjs';
+import { salvosIn, wantsRain } from './rocket-words.mjs';
+import { harvesterWaysIn, tankWaysIn, wantsHarvesterGates, wantsTankGates, wantsTeleporters, waysIn } from './teleport-words.mjs';
 import { HOST, WANT, pick, talk } from './local-model.mjs';
 import { SAID } from './scene-names.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
-import { themeOf, refused, THEMES } from './expand.mjs';
+import { chosen, themeOf, refused, THEMES } from './expand.mjs'; import { keepNamed } from './pick-list.mjs';
 const REAL = JSON.parse(fs.readFileSync(new URL('../../../presets/real-life.json', import.meta.url), 'utf8'));   // not through realism.mjs: that needs the game data, and setup runs before it is there
 import { keepInfantry } from './infantry-map.mjs';
 import { answerTo, tooVague, keepRefusals, foreign, never } from './plain-answers.mjs';
@@ -55,7 +57,7 @@ export const toolGuide = (text) => text.replace(/\n## 2\. With commands[\s\S]*?(
 const LANDS = [...new Set(Object.values(THEMES).map((t) => t.look))], landOf = (i) => THEMES[i.theme]?.look ?? THEMES[themeOf(i.wish ?? '')]?.look ?? 'any';
 // "use the original Field and add a tower": a change to a map of the game. A new map with the same words in it is the wrong answer
 const STOCK = 'under|field|mesa|city|islands|complex|canyon|volcano|walls|hourglass|glacier';
-export const wantsOriginal = (t) => { const s = String(t).toLowerCase(), near = new RegExp('\\b(?:original|stock|exact copy|game.?s own|existing|standard)\\b(?:\\W+\\w+){0,4}?\\W+(' + STOCK + ')\\b').exec(s) ?? new RegExp('\\b(?:edit|change|copy|widen|alter)\\W+(?:the\\W+)?(?:map\\W+)?(' + STOCK + ')\\b').exec(s) ?? new RegExp('\\bc&c[_ ](' + STOCK + ')').exec(s); return near?.[1] ?? inPassing(String(t)); };
+export const wantsOriginal = (t) => { t = chosen(t).rest; const s = String(t).toLowerCase(), near = new RegExp('\\b(?:original|stock|exact copy|game.?s own|existing|standard)\\b(?:\\W+\\w+){0,4}?\\W+(' + STOCK + ')\\b').exec(s) ?? new RegExp('\\b(?:edit|change|copy|widen|alter)\\W+(?:the\\W+)?(?:map\\W+)?(' + STOCK + ')\\b').exec(s) ?? new RegExp('\\bc&c[_ ](' + STOCK + ')').exec(s); return near?.[1] ?? inPassing(String(t)); };
 // "add a repair pad to Field", "same as Mesa but at night": most of these names are plain words too, so the name has to stand there as a name (a capital inside the sentence, "map" before it;
 // Hourglass and Mesa: no "a" before them), and the words round it have to speak of a change
 function inPassing(t) {
@@ -95,16 +97,27 @@ export function notHere(request, maps = []) {
 }
 // the changes for any finished map that the words ask for
 export const changesIn = (request, changes = {}) => Object.entries(changes).filter(([, c]) => { const w = c.words.exec(request)?.[0]; return w && !refused(request, w.toLowerCase()); }).map(([k]) => k);
-export async function changeMap(request, m, { change, changes = {}, exists, teleport }) {
+export async function changeMap(request, m, { change, changes = {}, exists, teleport, storm, rockets, strikes }) {
+  if (strikes && strikesAsked(request) && !changesIn(request, changes).length) {
+    const title = m.title ?? m.id, r = await strikes(m.id, { asked: strikesAsked(request) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.skyStrikes.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No strikes were made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
+  }
+  if (rockets && wantsRain(request) && !changesIn(request, changes).length) {
+    const title = m.title ?? m.id, r = await rockets(m.id, { places: salvosIn(request) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.rocketRain.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No bombardment was made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
+  }
+  if (storm && wantsStorm(request) && !changesIn(request, changes).length) {
+    const title = m.title ?? m.id, r = await storm(m.id, { strikes: strikesIn(request) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.ionStorm.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No storm was made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
+  }
   // "put a teleporter from the base to the castle in this map": the program builds the map once more with it
-  if (teleport && (wantsTeleporters(request) || wantsTankGates(request)) && !changesIn(request, changes).length) {
-    const title = m.title ?? m.id, tanks = wantsTankGates(request), ways = tanks ? tankWaysIn(request) : waysIn(request), r = await teleport(m.id, ways ? { ...ways, ...(tanks && { tanks: 'yes' }), both: !/\b(?:only one|just one|one pair|one team|single)\b/i.test(request) } : { auto: true, ...(tanks && { tanks: 'yes' }) });
+  if (teleport && (wantsTeleporters(request) || wantsTankGates(request) || wantsHarvesterGates(request)) && !changesIn(request, changes).length) {
+    const title = m.title ?? m.id, harvest = wantsHarvesterGates(request), tanks = !harvest && wantsTankGates(request), ways = harvest ? harvesterWaysIn(request) : tanks ? tankWaysIn(request) : waysIn(request), r = await teleport(m.id, harvest ? { harvester: 'yes', ...(ways ?? { auto: true }) } : ways ? { ...ways, ...(tanks && { tanks: 'yes' }), both: !/\b(?:only one|just one|one pair|one team|single)\b/i.test(request) } : { auto: true, ...(tanks && { tanks: 'yes' }) });
     return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ': ' + r.teleporters.says + '.' + (r.teleporters.moved?.length ? ' ' + r.teleporters.moved.join('; ') + '.' : '') + ' ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No gate was made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.name ?? '')).join('; ') + '.' };
   }
-  const title = m.title ?? m.id, able = [...Object.values(changes).map((c) => c.short ?? c.says), ...(teleport ? ['put in a teleporter from one place to another, for soldiers or a big one for tanks'] : [])].join('; '), want = changesIn(request, changes);
+  const title = m.title ?? m.id, able = [...Object.values(changes).map((c) => c.short ?? c.says), ...(teleport ? ['put in a teleporter from one place to another, for soldiers, a big one for tanks, or one for the harvesters'] : []), ...(storm ? ['put in an ion storm'] : []), ...(rockets ? ['put in a rocket bombardment'] : []), ...(strikes ? ['put in a meteor shower, gas shells, air strikes or nuclear strikes'] : [])].join('; '), want = changesIn(request, changes);
   if (!want.length) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. I cannot make that change to a finished map yet. What I can do: ' + able + '. For a new map, say "a new map" and what should be on it.' };
-  const base = bare(title).slice(0, 14) + 'fly'; let name = base, n = 2; while (exists(name)) name = base + n++; const r = await change(m.path ?? m.id, { name });
+  const base = bare(title).slice(0, 14) + (want.includes('flying') ? 'fly' : want.includes('calm') ? 'calm' : 'fast'); let name = base, n = 2; while (exists(name)) name = base + n++; const r = await change(m.path ?? m.id, { name, kinds: want });
   if (!r.ok) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. ' + r.why + (r.failed ? ': ' + r.failed.join('; ') : '') + '.' };
+  if (r.kind === 'calm') return { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + '. Switched off: ' + r.switchedOff.join(', ') + '. Everything else is the same, and ' + title + ' itself is as it was. Nobody has played it yet.' };
+  if (r.kind === 'faster') return { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + '. It looks the same, but the game has less to draw: ' + r.toDraw.fullestView + ' in the fullest view. ' + title + ' itself is as it was. Nobody has played it yet.' };
   return { ok: true, maps: [{ ...r, passed: undefined }], about: title, says: 'Made ' + r.map + ' out of ' + title + '. Both teams can now buy helicopters. ' + (r.ramps.length ? (r.noRamp.length ? 'Ramps to the roof: ' + r.ramps.join(', ') : 'All ' + r.ramps.length + ' base buildings have a ramp to the roof') + '. ' : '') + (r.noRamp.length ? 'No ramp: ' + r.noRamp.join('; ') + '. ' : '') + 'An unseen lid ' + r.lid + ' up keeps the helicopters over the map. Nothing else was changed, and ' + title + ' itself is as it was. Nobody has played it yet.' };
 }
 export function toolkit({ make, check, explain, ideas, themes, shapes, exists, edit, edits = {} }, { most = 4, say = () => {}, request = '' } = {}) {
@@ -119,12 +132,12 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
   ];
   // a map of the game the person named: changed, not drawn new. Offered only then, so other requests see the same tools as before
   // "shaped like an hourglass" is an outline of our own
-  const known = edit ? Object.keys(edits).filter((k) => new RegExp('(?<!\\b(?:an?|like)\\s+)\\b' + k + '\\b(?!\\W+(?:shaped?|outline|form)\\b)', 'i').test(request)) : [];
+  const known = edit ? Object.keys(edits).filter((k) => new RegExp('(?<!\\b(?:an?|like)\\s+)\\b' + k + '\\b(?!\\W+(?:shaped?|outline|form)\\b)', 'i').test(chosen(request).rest)) : [];
   if (known.length) tools.unshift(T('edit_map', 'Change a map of the game and leave all the rest as it is. Use this, not make_map, when the person names ' + known.join(' or ') + '. The one ready change: ' + known.map((k) => edits[k].says).join('; ') + '. If the person wants something else on it too, make this and say in finish what is not in it. ok true means done.', { map: str('The map of the game.', known), name: str('A new name, one word.'), towers: str('no only if the person wants no guard towers.', ['yes', 'no']) }, ['map', 'name']));
   // a map called "map" tells nobody anything: then its name comes out of the wish
   const fromWish = (w) => String(w ?? '').toLowerCase().replace(/[^a-z ]/g, ' ').split(/\s+/).filter((q) => q.length > 3 && !/^(?:with|that|from|beside|under|over|through|into|where|make|made|some|their|there|and|day|night|dusk|dawn|crossing|tanks?|maps?|big|wide)$/.test(q)).slice(0, 2).join('').slice(0, 16);
   const fresh = (name, wish) => { const own = String(name ?? '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 16), base = (/^(?:|(?:my|new|the|a|test)?map\d*|name|test)$/.test(own) ? fromWish(wish) : own) || 'map'; let id = base, n = 2; while (exists(id)) id = base + n++; return id; };
-  const short = (r) => ({ ok: r.ok, name: r.name, passed: r.build && r.build.passed + ' of ' + r.build.checks + ' checks', load: r.build?.load ?? r.load, thinned: r.build?.thinned ?? r.thinned, places: r.design?.placed ?? r.placed, scenes: r.design?.beside_the_roads, rooms: r.design?.structures?.caves_and_tunnels, leftOut: r.design?.askedButLeftOut, notInThisMap: r.ok && r.design ? notIn(request, r.design) : undefined, why: r.why ?? r.build?.why, failed: r.build?.failed?.map((f) => f.check), play: r.ok ? r.play : undefined });
+  const short = (r) => ({ ok: r.ok, name: r.name, passed: r.build && r.build.passed + ' of ' + r.build.checks + ' checks', load: r.build?.load ?? r.load, thinned: r.build?.thinned ?? r.thinned, places: r.design?.placed ?? r.placed, scenes: r.design?.beside_the_roads, rooms: r.design?.structures?.caves_and_tunnels, leftOut: r.design?.askedButLeftOut, notInThisMap: r.ok && r.design ? notIn(request, r.design) : undefined, mapEffects: effectsOf(r.design), why: r.why ?? r.build?.why, failed: r.build?.failed?.map((f) => f.check), play: r.ok ? r.play : undefined });
   const LISTS = { theme: Object.keys(themes ?? {}), shape: Object.keys(shapes ?? {}), time: ['day', 'dusk', 'night'], entrance: Object.keys(REAL.entrances), gate: Object.keys(REAL.gates), base: Object.keys(REAL.bases) };
   const ignoredOf = (a) => Object.entries(a).filter(([k, v]) => v !== undefined && v !== null && v !== '' && !['wish', 'name'].includes(k) && !LISTS[k]?.includes(v)).map(([k, v]) => (LISTS[k] ? k + '=' + v : k));
   // the advice of `explain` is written for the command line: this tool takes no seed
@@ -140,7 +153,7 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
       if (original) return { ok: false, why: known.length ? 'the person wants the original ' + original + ' with a change, not a new map: call edit_map' : 'the person wants the original ' + original + ' with a change, and there is no ready change for that map. A new map is not what was asked. Call finish and say so: the change has to be written first, as guides/EDIT-A-MAP.md explains' };
       if (!a.wish || String(a.wish).trim().split(/\s+/).length < 4) return { ok: false, why: 'the wish is too thin: give the look and at least two things to find' };
       if (!english && foreign(a.wish)) { english = true; return { ok: false, why: 'the map maker reads English only. Write the same wish in English, every thing the person named, and call make_map again' }; }
-      if (oneMap(request)) a = { ...a, wish: keepInfantry(request, keepRefusals(request, a.wish)) };
+      if (oneMap(request)) a = { ...a, wish: ((w) => ((ideas?.ideas ?? []).some((i) => plain(i.wish) === plain(a.wish)) ? w : keepNamed(request, w)))(keepInfantry(request, keepRefusals(request, a.wish))) };
       const gone = lost(request, a.wish), copied = (ideas.ideas ?? ideas).some?.((i) => i.wish?.trim().toLowerCase() === String(a.wish).trim().toLowerCase());
       if (!told && copied && gone.length && named(request).length > 1) { told = true; return { ok: false, why: 'that is a ready idea word for word, and the person asked for something else: "' + request + '". Missing from your wish: ' + gone.join(', ') + '. Write the wish with their own words and call make_map again' }; }
       const left = forgotten(request, a.wish);
@@ -151,7 +164,7 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
       const same = done.find((d) => d.ok && plain(d.wish) === plain(a.wish));
       if (same && !again.has(plain(a.wish))) { again.add(plain(a.wish)); return { ok: false, why: 'this wish is already made: ' + same.name + ' is ok and done. If every map the person asked for is made, call finish. If not, give the next map its own wish' }; }
       const stray = strayTheme(request, a), o = { ai: 'local', tries: 4, ...(themes[a.theme] && !stray && { theme: a.theme }), ...(shapes[a.shape] && { shape: a.shape }), ...(['day', 'dusk', 'night'].includes(a.time) && { time: a.time }), ...(REAL.entrances[a.entrance] && { entrance: a.entrance }), ...(REAL.gates[a.gate] && { gate: a.gate }), ...(REAL.bases[a.base] && { base: a.base }) }; let r;
-      for (const seed of [1, 21]) { const name = fresh(a.name, a.wish); say('making ' + name + ': ' + a.wish); r = await make(a.wish, { ...o, name, seed }); r.name ??= name; if (r.ok || !(r.tried || r.build?.failed?.length)) break; say(name + ' did not pass, trying other layouts'); }
+      for (const seed of [1, 21]) { const name = fresh(a.name, a.wish); say('making ' + name + ': ' + a.wish); r = await make(a.wish, { ...o, name, seed, ...(oneMap(request) && { gates: request }) }); r.name ??= name; if (r.ok || !(r.tried || r.build?.failed?.length)) break; say(name + ' did not pass, trying other layouts'); }
       const no = ignoredOf(a), out = { ...short(r), ...(stray && { themeNotUsed: a.theme + ': the wish names another land, and the wish was followed' }), ...(no.length && { ignored: no.join(', ') + ': not used by this tool' + (no.some((k) => /^seed/.test(k)) ? '. Other layouts are tried by themselves' : '') }) }; done.push({ wish: a.wish, ...out }); return out;
     },
     ...(known.length && { edit_map: async (a) => {
@@ -168,12 +181,15 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
   return { tools, done, first: (tools[0].function ?? tools[0]).name, get finished() { return finished; }, call: async (name, args) => { if (!act[name]) return { ok: false, why: 'there is no tool called ' + name }; const read = once(name, args); if (read) return read; try { return await act[name](args ?? {}); } catch (e) { return { ok: false, why: e.message }; } } };
 }
 // 28 Dec: a model wrote "and a fuel stop" under a map without one. What is missing is written under its words by the program
+// 29 Dec: Qwen told a person that the meteor shower was "a crashed spaceship": it was never told that the strikes were in. The program says it now, to the AI and to the person
+export const effectsOf = (d) => { const l = [d?.ionStorm, d?.rocketRain, d?.skyStrikes].filter(Boolean); return l.length ? l : undefined; };
+export const effectsSaid = (done) => done.filter((d) => d.ok && d.mapEffects).map((d) => 'In ' + d.name + ', read by the program: ' + d.mapEffects.join('; ') + '.');
 export const missingIn = (done) => done.filter((d) => d.ok && d.notInThisMap?.length).map((d) => 'Checked by the program: not in ' + d.name + ': ' + d.notInThisMap.join(', ') + '.');
 // a model that made the map and then only said "done" has done the job: the program writes the report from what it measured
 export const report = (done) => { const good = done.filter((d) => d.ok), bad = done.filter((d) => !d.ok); return done.length ? [good.length && 'Made: ' + good.map((d) => d.name + (d.passed ? ' (' + d.passed + ')' : '')).join(', ') + '. Nobody has played ' + (good.length > 1 ? 'them' : 'it') + ' yet.', bad.length && 'Did not pass: ' + bad.map((d) => d.name ?? 'a map').join(', ') + '.'].filter(Boolean).join(' ') : 'the model stopped without making a map'; };
 export async function ask(request, parts, { root, model, steps = 14, chat, guide } = {}) {
-  const have = parts.maps?.() ?? [], about = parts.change && aboutMap(request, have, parts.open); if (about) return changeMap(request, about, parts);
-  const gone = parts.change && notHere(request, have); if (gone) return { ok: false, maps: [], about: gone, says: 'No map was made. I do not have ' + gone + ' here. Drop its .mix file into the window first (or give the file to: node map.mjs edit <file.mix> flying=yes name=<new name>), then ask again.' };
+  const have = parts.maps?.() ?? [], about = parts.change && aboutMap(chosen(request).rest, have, parts.open); if (about) return changeMap(request, about, parts);
+  const gone = parts.change && notHere(chosen(request).rest, have); if (gone) return { ok: false, maps: [], about: gone, says: 'No map was made. I do not have ' + gone + ' here. Drop its .mix file into the window first (or give the file to: node map.mjs edit <file.mix> flying=yes name=<new name>), then ask again.' };
   // the same for a map of the game: "make Field a flying map"
   const g = parts.change && changesIn(request, parts.changes).length ? wantsOriginal(request) ?? new RegExp('\\b(?:make|turn|convert|(?:version|variant|copy) of|helicopters? (?:on|in|to|for))\\s+(?:the\\s+)?(?:map\\s+)?(?:c&c[_ ])?(' + STOCK + ')\\b(?!\\w)', 'i').exec(request)?.[1].toLowerCase() : null; if (g) { return changeMap(request, { id: g, title: 'C&C_' + g[0].toUpperCase() + g.slice(1) }, parts); }
   // an original map we have no change for: a small model gave up here or drew a new map, so the program answers
@@ -193,5 +209,5 @@ export async function ask(request, parts, { root, model, steps = 14, chat, guide
   // the model never started: the person still gets the map, made from their own words
   if (!kit.done.length && kit.finished === null && oneMap(request) && kit.first !== 'edit_map') { const out = await kit.call('make_map', { wish: request }); log.push({ by: 'the program, because the model made no map', tool: 'make_map', out }); }
   const dir = path.join(root, 'logs'), file = path.join(dir, 'ask-' + new Date().toISOString().replace(/[:.]/g, '-') + '.json'); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(file, JSON.stringify({ request, model, log }, null, 1));
-  return { ok: kit.done.length > 0 && kit.done.every((d) => d.ok), model: model ?? 'test', maps: kit.done, says: [kit.finished ?? report(kit.done), ...missingIn(kit.done), ...never(request)].join(' '), note: 'Measured by the program. No map is finished before a person has played it.', log: path.relative(root, file) };
+  return { ok: kit.done.length > 0 && kit.done.every((d) => d.ok), model: model ?? 'test', maps: kit.done, says: [kit.finished ?? report(kit.done), ...missingIn(kit.done), ...effectsSaid(kit.done), ...never(request)].join(' '), note: 'Measured by the program. No map is finished before a person has played it.', log: path.relative(root, file) };
 }

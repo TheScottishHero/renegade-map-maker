@@ -40,6 +40,12 @@ Every command prints JSON. Read `ok` first.
 
 **A whole city** ("a city like grand theft auto", "streets with shops and cars"): `node map.mjs city "grand theft" name=<name>`, under a minute. For a city of your own follow the six steps in `guides/CITIES.md`.
 
+**Snow, lag, low fps**: `node map.mjs edit <map or file.mix> effects=no name=<new name>` switches falling snow and map effects off; `faster=yes` makes the game draw less. Do both one after the other if the map is still slow.
+
+**Storms and strikes**: keep the words of the person in the wish (`an ion storm`, `a rocket bombardment`, `a meteor shower`, `air strikes`, `tiberium gas shells`, `nuclear strikes`). They are not places: never turn them into a crashed ship or a crater. `mapEffects` in the answer says what is in.
+
+**Lines like `Kind of base: airbase.` or `Things to see: oil field.`** come from the lists in the window. Copy them word for word into the wish.
+
 **"What is in this map?"**: `node map.mjs read <map.mix or name>`. Read `output/read/<map>/REPORT.md` and tell the person what it says. It is a description, never a plan to copy.
 
 One map takes three to seven minutes, longer when the computer is busy. Run at most two at once.
@@ -104,5 +110,6 @@ What each of these looks like: `node map.mjs pieces`. If you leave them out, one
 - **Something quite new**: `node map.mjs workshop thing "a hay cart"`, or `scene`, `base`, `land`, `outline`. Work in this order: think what the real one is made of, make a draft, read every fault, change only that, send the whole thing again. Do not send the same answer twice. Then ask of each thing: would I meet this there? A person looks at the picture and says yes (`workshop approve <name>`); you never do. Practice: `node map.mjs workshop drills`.
 - **Plants**: the program grows them beside huts, walls and boulders by itself. Do not ask for single bushes.
 - **"Make it a flying map", "swap the buildings for their flying variants", "add helicopters to C&C_X"**: `node map.mjs edit <map, or file.mix> flying=yes name=<new name>`. It works on any finished map. "Flying variants" are the same buildings with a ramp to the roof. Never answer this with `make`. With `ask` the program does it by itself. If you do not have the map, say so and ask for its .mix.
+- **"It lags", "make it run smoother", "more fps"**: `node map.mjs edit <map, or file.mix> faster=yes name=<new name>`. New maps have this already, by themselves: never add a step for it. If a new map still fails "the fullest view can be drawn smoothly", ask for fewer big places. Never make textures smaller and never take objects out by hand to win speed.
 - **"Use the original map and change ..."** ("Hourglass with a repair pad"): `node map.mjs edit hourglass name=<new name>`. Do not use `make`: that draws a new map. The command keeps everything else as it was: the same ground, the same textures, the same shadows, the same trees. Read `ok`; `sameAsBefore.picturesMissing` must be 0. Open `before` and `after` side by side: the floor must look the same in both. Say that only the GDI base changed and that nobody has played it. Another change, or another map: say it has no ready command yet, do not try it by hand. How it works: `guides/EDIT-A-MAP.md`.
 - **Which texture a model wears**: `node source/tools/texture-lookup.mjs <name>`.

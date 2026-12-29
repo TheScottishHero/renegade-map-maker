@@ -305,3 +305,27 @@ How it is done: `EDIT-A-MAP.md`. What went wrong on the way:
 - **The upper half of the ring stops shots only** (the mark `^` behind the name of the picture): a tank goes up through it. The packing step made everything solid again until the check found it. Trust the finished file, not the drawing.
 - **Every copy of a stock door needs its own instance number** (0x660055, value 7), or the players see another door open than the host. `lsd-gen.mjs` gives them out (`ownNumbers`).
 - `tank-gate-check.mjs` reads the doors from the finished file and moves a Mammoth through them. Only a game with players can tell how it feels.
+
+## Smooth maps: hide only what is hidden (29 December)
+
+The owner: "ensure that the fps on maps is high else it's unplayable", and "no loss in game textures just increased performance".
+
+- **Why our maps were slow.** The game's own maps carry a table: "from this tile you can see these objects". Ours had none, so the game drew the whole map through every hill.
+- **What the program does now**, by itself, after the spawns: it lays tiles over every floor, looks round from many points on each, and writes the table. An object is left out only when rock, walls or houses stand in front of all of it, from every one of those points and from the eight tiles next door.
+- **What it may never do:** leave something out because it is small or far away. We tried that: people see it. The rule was taken out.
+- **300 metres is not 300 metres.** The game stops drawing at 300 m straight ahead, measured flat like a pane of glass. In the corners of the picture one sees nearly twice as far. With a limit of 310 m, whole hills were missing there. It is 600 m now.
+- **How it was proved:** thousands of objects asked from 420 places in each map (`faster-check.mjs`, in every build), and full-size pictures from random places counted point by point (`pixel-check.mjs`, in every build). It passes 1 point in 100,000, the edge of a far hill, and fails more.
+- **Bigger safety costs little.** Leaving out the neighbour tiles won 3% more and lost up to 3,800 points in a picture. Not worth it.
+- **What it wins:** a valley or desert has 4 to 16% less to draw at its fullest place, and up to a quarter less at a usual place. A city wins almost nothing from its roofs, for there one really sees everything. Only fewer things make that lighter.
+- It is counted, not timed. Nobody has measured frames per second in the game yet: never promise a number.
+- The table goes stale when something is added afterwards. Change the design and build again, or use `node map.mjs edit`, which works the table out anew.
+
+## Effects and weather (29 December)
+
+- **Falling snow killed the frame rate in the game**, and no check of ours had seen it: we count what stands on the ground. Our maps asked for a snow chance of 100 with a thickness of 0. "Off" must mean that nothing is there, not a zero in one of two fields. New maps have no weather script at all.
+- **Everything of an effect belongs in the map file.** A film, its skeleton and its definitions travel in the `.mix`; the rest must be in the game as it is sold. The check asks for every single name.
+- **Look which object is hurt by its own blast.** The object that plays the film of a strike can be blown up with it. Every hit lies further away than its blast reaches.
+- **Planes need air.** An A-10 at 52 m found no place on most maps, at 75 m on every one.
+- **Two lists, one number.** Definitions of strikes first had the numbers of the silos. Before you take a number, search the whole folder for it.
+- **Tell the AI what the program did.** Qwen called a meteor shower "a crashed spaceship", because the answer it got did not name the effects. They are in `mapEffects` now, and the person gets them from the program too.
+- **Loose words are heard twice.** "Pillbox gate" was a gate, a guarded cave and a bunker. A choice from a list is now a line of its own (`Gate of the bases: pillbox gate.`) that is read exactly.

@@ -12,6 +12,7 @@ import { heightAt } from './terrain-field.mjs';
 import { solids, LIMITS } from './move-check.mjs';
 import { loadDesignFile } from './check-object-placement.mjs';
 import { doorWays, inDoorWays } from './base-doors.mjs';
+import { drivenLines, hasHarvesterGates, isHarvesterGate } from './harvester-gate.mjs';
 
 const G = 2, HALF = LIMITS.tank / 2 + 0.3, RING = 20, POCKET = 10;   // POCKET in cells of 2 x 2 m
 export const ROOM = 4.5;   // from the middle of a harvester's road to anything solid: half a harvester and two metres
@@ -28,7 +29,9 @@ export function roomOnRoad(points, line) {
 // the driven lines of a design, or of a built map. The dock and the pad themselves are inside the building: leave out the first 12 m
 export function roadsOf(d, built) {
   const s = slideOf(d), list = built ? built.map((r) => [r.label.split(' (')[0], r.points]) : Object.entries(ROADS).filter(([k]) => k[0] !== '_').flatMap(([k, lines]) => lines.map((l) => [k, l.map(([x, y]) => [x < 0 ? x + s : x - s, y])]));
-  return list.map(([label, l]) => { let far = 0, i = 1; if (/exit/.test(label)) return { label, line: l.slice(-2) }; for (; i < l.length - 1 && far < 12; i++) far += Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1]); return { label, line: l.slice(i - 1) }; });
+  // 29 Dec: with a harvester gate nobody drives to the old field; the roads go to the gate, and from the other gate to the new field
+  const by = built ? list : hasHarvesterGates(d) || d.harvester_gate ? [...list.filter(([k]) => !/Tiberium/.test(k)), ...drivenLines(d).map((r) => [r.label, r.line])] : list;
+  return by.map(([label, l]) => { let far = 0, i = 1; if (/exit/.test(label)) return { label, line: l.slice(-2) }; for (; i < l.length - 1 && far < 12; i++) far += Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1]); return { label, line: l.slice(i - 1) }; });
 }
 const TEAMS = [['GDI', -1, /^GDI_/], ['Nod', 1, /^(Nod_|Hand_)/]];
 // what belongs to the place itself and never goes: the fronts of the tunnels, and the barriers that came with the base
@@ -61,7 +64,8 @@ export function yard(d, [team, side, own]) {
 }
 export const yards = (d) => TEAMS.map((t) => yard(d, t));
 export function onRoads(shapes, roads) {
-  const out = []; for (const { label, line } of roads) for (const q of shapes) { const room = roomOnRoad(q.points, line), need = /exit/.test(label) ? HALF : ROOM; if (room < need) out.push((q.m.model ?? q.m.group) + ' at ' + q.m.at.map(Math.round).join(', ') + ' leaves ' + room.toFixed(1) + ' m beside the road ' + label); } return [...new Set(out)];
+  const out = []; for (const { label, line } of roads) for (const q of shapes) { if (/gate/.test(label) && isHarvesterGate(q.m)) continue;   // that road goes through this very gate
+    const room = roomOnRoad(q.points, line), need = /exit/.test(label) ? HALF : ROOM; if (room < need) out.push((q.m.model ?? q.m.group) + ' at ' + q.m.at.map(Math.round).join(', ') + ' leaves ' + room.toFixed(1) + ' m beside the road ' + label); } return [...new Set(out)];
 }
 // puts things into the yards one by one: add(models, pieces) says false, and keeps nothing, if a tank would be shut out or a road narrowed
 export function keeper(d) {

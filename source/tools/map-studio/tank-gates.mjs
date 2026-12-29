@@ -32,7 +32,9 @@ const point = (x, y, yaw, f, s = 0) => { const [fx, fy] = dirs[yaw]; return [x +
 // the ground of a gate: the strip through it, and on one side room for a tank to drive round the ring when one end of the strip is in the cliff. Written for the west and the east
 export function withBays(design, spots) {
   const d = structuredClone(design), N = d.terrain.network, halves = [N, ...(N.east ? [N.east] : [])];
-  for (const { x, y, yaw, round = 0 } of spots) {
+  for (const { x, y, yaw, round = 0, plot } of spots) {
+    // a harvester gate has a Tiberium field behind it (harvester-gates.mjs): the same ground, one plot more
+    if (plot) { const need = { min: [plot[0], plot[2]], max: [plot[1], plot[3]], r: 3, gate: true }; for (const o of new Set(halves.flatMap((h) => [h.outline, h.outline?.east]).filter(Boolean))) o.needs = [...(o.needs ?? []), need]; for (const h of halves) { h.level = [...(h.level ?? []), { min: need.min, max: need.max }]; h.clear = [...(h.clear ?? []), { path: [[plot[0] + 9, (plot[2] + plot[3]) / 2], [plot[1] - 9, (plot[2] + plot[3]) / 2]], w: 18, gate: true }]; } }
     const b = rect(x, y, yaw, -RULE.long, RULE.long, round < 0 ? -RULE.round : -RULE.wide, round > 0 ? RULE.round : RULE.wide), w = [-Math.max(Math.abs(b[0]), Math.abs(b[1])), -Math.min(Math.abs(b[0]), Math.abs(b[1]))], need = { min: [w[0], b[2]], max: [w[1], b[3]], r: 3, gate: true };
     const outlines = new Set(halves.flatMap((h) => [h.outline, h.outline?.east]).filter(Boolean)); for (const o of outlines) o.needs = [...(o.needs ?? []), need];
     const ends = [point(-Math.abs(x), y, yaw, -RULE.long + 4), point(-Math.abs(x), y, yaw, RULE.long - 4)]; for (const h of halves) h.clear = [...(h.clear ?? []), { path: ends, w: 16, gate: true }]; for (const h of halves) h.level = [...(h.level ?? []), { min: need.min, max: need.max }];
@@ -40,7 +42,7 @@ export function withBays(design, spots) {
   return d;
 }
 // may a gate stand here, with its strip along this yaw? The answer is '' or what is in the way. Cliffs are not in the way: see withBays
-function judge(d, inside = false) {   // inside: a person asked for it, so it may stand in a base
+export function judge(d, inside = false) {   // inside: a person asked for it, so it may stand in a base
   const g = ground(d), N = d.terrain.network, { lo, hi } = realSize(GATE.model), W = d.extent.x, H = d.extent.y;
   const hits = (b, m) => g.things.some((q) => q[0] < b[1] + m && q[1] > b[0] - m && q[2] < b[3] + m && q[3] > b[2] - m);
   const pads = (d.terrain.flat ?? []).filter((f) => !/tib|spawn/.test(f.key)).map((f) => [f.min[0] - 4, f.max[0] + 4, f.min[1] - 4, f.max[1] + 4]);
@@ -62,7 +64,7 @@ function judge(d, inside = false) {   // inside: a person asked for it, so it ma
 }
 // a spot that looks right once more, on the ground as it will be: with its bay cut. The answer is the design with the ground and the gates, or why it is not good
 const seat = (d, m) => ({ ...m, z: +(m.z + under(d, m).high - GATE.rim).toFixed(3) });
-function tryOut(design, spots, two, j) {
+export function tryOut(design, spots, two, j) {
   let bad = ''; for (const turn of [0, 1, -1]) {
     if (turn && !spots.some((s) => s.rock)) break; const d = withBays(design, spots.map((s) => ({ ...s, round: s.rock ? turn : 0 }))), made = spots.map((s) => [seat(d, putReal(GATE.model, s.x, s.y, s.yaw, 0)), ...(two ? [seat(d, twin(GATE.model, s.x, s.y, s.yaw, 0))] : [])]), all = made.flat(); bad = '';
     for (const m of all) { const u = under(d, m), g = gateOf(d, m); if (u.tilt > RULE.tilt) bad ||= 'the ground is too steep'; else if (g.tilt > RULE.strip || g.lands.some((l) => Math.abs(l[2] - u.high) > 1.2)) bad ||= 'the ground on both sides of it is not level enough for a tank'; }
@@ -83,7 +85,7 @@ function settle(d, mine) {
   tankDoors(d);   // says at once when a pair cannot work
 }
 const HOW = 'A tank drives into the blue from either side and drives on out of the other gate, the same way it was heading. Soldiers can walk in too', streets = 'this kind of map (streets) has no open ground for tank gates yet';
-const clear = (d) => { d.extra_models = (d.extra_models ?? []).filter((m) => m.model !== GATE.model); d.sounds = (d.sounds ?? []).filter((s) => s.why !== WHY); };
+const clear = (d) => { d.extra_models = (d.extra_models ?? []).filter((m) => m.model !== GATE.model || m.harvester); d.sounds = (d.sounds ?? []).filter((s) => s.why !== WHY || (d.extra_models ?? []).some((m) => m.harvester && Math.hypot(m.at[0] - s.at[0], m.at[1] - s.at[1]) < 1)); };
 export function addTankGates(design) {
   const d = structuredClone(design), N = d.terrain?.network; if (!N?.outline) return no(design, streets); clear(d);
   const j = judge(d), by = [[], []], W = d.extent.x, H = d.extent.y, whys = new Map();
@@ -100,7 +102,7 @@ export function addTankGates(design) {
   return no(design, pairs.length ? 'no pair of spots for tank gates came through: ' + last : 'no two free spots for tank gates far enough apart');
 }
 // a big tank has to reach the edge of the strip already, or the bay is a hole in the mountain
-const openSide = (j, q) => [-31, 31, -20, 20, 0].some((f) => [0, -13, 13].some((s) => (Math.abs(f) > 27 || s) && j.go()(...point(q.x, q.y, q.yaw, f, s)))) && [-31, 31].some((f) => [0, -13, 13, -20, 20].some((s) => j.go()(...point(q.x, q.y, q.yaw, f, s))));
+export const openSide = (j, q) => [-31, 31, -20, 20, 0].some((f) => [0, -13, 13].some((s) => (Math.abs(f) > 27 || s) && j.go()(...point(q.x, q.y, q.yaw, f, s)))) && [-31, 31].some((f) => [0, -13, 13, -20, 20].some((s) => j.go()(...point(q.x, q.y, q.yaw, f, s))));
 // gates where a person wants them: the two spots closest to the two places
 export function placeTankGates(design, { from, to, both = true } = {}) {
   const d = structuredClone(design), N = d.terrain?.network; if (!N?.outline) return no(design, streets); clear(d); const j = judge(d, true), W = d.extent.x, H = d.extent.y, ends = [];

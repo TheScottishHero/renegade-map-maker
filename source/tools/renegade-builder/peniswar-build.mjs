@@ -31,7 +31,10 @@ import { patchLevelStatics } from './lsd-gen.mjs';
 import { doorStatics, addVaultSpawners, addSpawnerDefs, spawnerDefs } from './vaults.mjs';
 import { missingFrom, removeBuildings, ownUsed } from './small-base.mjs';
 import { linksOf, addTelepadRecords, addTelepadDefs } from './telepads.mjs';
-import { tankDoors, doorObject, doorFile, addDoorDefs } from './tank-gate.mjs';
+import { tankDoors, doorObject, doorFile, addDoorDefs, addRecords } from './tank-gate.mjs';
+import { pointsOf, stormDefs, stormFiles, stormItems, stormSpawners } from './ion-storm.mjs';
+import { awake, pointsOf as skyOf, strikeDefs, strikeFiles, strikeItems, strikeSpawners } from './sky-strikes.mjs';
+import { pointsOf as rainOf, rainDefs, rainFiles, rainItems, rainSpawners } from './rocket-rain.mjs';
 import { takeSilos, addSiloRecords, addSiloDefs, lightObjects, lightFile, siloTeam } from './silos.mjs';
 import { generateDesign } from './design-gen.mjs';
 import { addZones } from './ldd-add-zones.mjs';
@@ -42,6 +45,7 @@ import { setBuildingTransforms } from './ldd-building-transforms.mjs';
 import { readWaypaths } from './waypaths.mjs';
 import { readStatics } from './lsd-statics-survey.mjs';
 import { addWaypaths } from './lsd-waypaths.mjs';
+import { drivenLines, pathData, writePathData } from './harvester-gate.mjs';
 import { makePlanner, vehicleGroundClearance } from './harvester-path.mjs';
 import { soundObjects, addSounds } from './lsd-sounds.mjs';
 import { soundItems } from './sounds.mjs';
@@ -552,6 +556,8 @@ if (DESIGN) {
   // Script spawners (22 Nov, v2 of the NPC test: placed Under soldiers did not appear in game). A script on an existing object (a building
   // record) creates units while the game runs. design.npc_spawners: [{ on: 'Nod_Obelisk', script: 'JFW_Spawn_Timer', params }]
   // JFW_Spawn_Timer params (scripts.dll): Time:float,TimerNum:int,SpawnCustom:int,TriggerCustom:int,TriggerID:int,SpawnPreset:string,SpawnLocation:vector3
+  // 29 Dec (the owner played it: "this snow kills it"): a map with clear weather carries no weather script at all. It asked for a snow chance of 100 with a thickness of 0, and what a script of others makes of that nobody knows
+  if (DESIGN.npc_spawners && (DESIGN.weather ?? 'clear') === 'clear') DESIGN.npc_spawners = DESIGN.npc_spawners.filter((s) => !/^(dp88_randomWeather|JFW_Fog_Create)$/.test(s.script));
   if (DESIGN.npc_spawners && DESIGN.npc_spawners.length) {
     const PRE_ID = {}; for (const l of presetLines.slice(1)) { const r = parse(l); if (r[1] && r[2]) PRE_ID[r[1]] = +r[2]; }
     const persistOf = (key) => { const b = readFileSync(lddS); const kk = (s, e) => { const o = []; let p = s; while (p + 8 <= e) { const t = b.readUInt32LE(p), raw = b.readUInt32LE(p + 4), sz = raw & 0x7fffffff; if (p + 8 + sz > e) break; o.push({ t, ds: p + 8, de: p + 8 + sz, c: raw >>> 31 }); p += 8 + sz; } return o; };
@@ -761,7 +767,11 @@ if (DESIGN && DESIGN.tiberium && !UNDER && !process.argv.includes('--no-waypaths
     const way = plannerFor(team + '_yard')(at, end), points = [at, ...(way ?? [end])].map(([x, y]) => [x, y, z(x, y)]); let length = 0; points.forEach((p, i) => { if (i) length += Math.hypot(p[0] - points[i - 1][0], p[1] - points[i - 1][1]); });
     routes.push({ points, label: `${team} vehicle yard -> Tiberium field (0 points from Under, 0 via, ${points.length} to the field, ${length.toFixed(0)} m${way ? ', clear' : ', BLOCKED BY NO OPEN GROUND PATH'})` });
   }
+  // 29 Dec: a map with a harvester gate has roads through it, and path data so that the harvesters take them (harvester-gate.mjs)
+  const gated = pathData(DESIGN, (x, y) => ground2.height(x, y, 'top'));
+  if (gated) { routes.splice(0, routes.length, ...routes.filter((r) => !/Tiberium field/.test(r.label)), ...gated.roads.map((q) => ({ points: q.points, flags: 0x28, gate: true, label: q.team + ' harvester road ' + q.kind }))); }
   const wp = addWaypaths(lsdFixed, routes); lsdFixed = wp.data;
+  if (gated) { lsdFixed = writePathData(lsdFixed, gated, routes.map((r, i) => (r.gate ? wp.ids[i] : null)).filter((v) => v !== null)); say(`harvester gates: ${gated.boxes.length} boxes and ${gated.roads.length} roads of path data`); routes.splice(0, routes.length, ...routes.filter((r) => !r.gate), ...drivenLines(DESIGN).map((r) => ({ label: r.label, points: r.line.map(([x, y]) => [x, y, (ground2.height(x, y, 'top') ?? 0) + 0.5]) }))); }
   writeFileSync(join(outDir, 'routes.json'), JSON.stringify(routes));   // 3 Dec: read by check-harvester-path.mjs
   for (const r of routes) say(`waypath: ${r.label}, ${r.points.length} points`);
   say(`waypaths: ${wp.paths} paths, ${wp.points} points written`);
@@ -828,13 +838,23 @@ if (DESIGN && DESIGN.sky_time !== undefined) {
   say(`sky time: ${hour}:${String(minute).padStart(2, '0')}${lightSource ? ' (' + lightSource + ')' : ''}`);
 }
 
+// design.rocket_rain (29 Dec): places outside the bases where salvos of rockets come down
+if (rainOf(DESIGN).length) { const r = addSpawners(readFileSync(lddS), rainItems(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0)); writeFileSync(lddS, r.data); say('rocket rain: ' + r.added + ' places'); }
+// design.sky_strikes (29 Dec): meteors, gas shells, air strikes, nuclear strikes
+if (skyOf(DESIGN).length) { const r = addSpawners(readFileSync(lddS), strikeItems(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0)); writeFileSync(lddS, r.data); say('sky strikes: ' + r.added + ' places'); }
+// design.ion_storm (29 Dec): strikes of the ion cannon at places outside the bases
+if (pointsOf(DESIGN).length) { const r = addSpawners(readFileSync(lddS), stormItems(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0)); writeFileSync(lddS, r.data); say('ion storm: ' + r.added + ' places'); }
+
 // ---- 4. package
 const links = DESIGN ? linksOf(DESIGN) : []; if (links.length) say('teleporters: ' + links.map((l) => l.name + ' ' + l.pads.map((p) => '(' + p.at.map((v) => v.toFixed(1)).join(', ') + ')').join(' <-> ')).join('; '));
 const out = [
   { name: MAP_FILE+'.ldd', data: swapLddHeader(addTelepadRecords(addSiloRecords(readFileSync(lddS), readFileSync(lddIn), silos), links), MAP_NAME+'.lsd') },
   { name: MAP_FILE+'.lsd', data: lsdFixed },
   { name: MAP_FILE+'.dep', data: UNDER ? readFileSync(UNDER_DIR + 'C&C_TestSpawn.dep') : DEP },
-  { name: MAP_FILE+'.ddb', data: addDoorDefs(addTelepadDefs(addSiloDefs(DESIGN?.vaults || ownUsed(DESIGN).length ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), [...(DESIGN.vaults ? spawnerDefs() : []), ...ownUsed(DESIGN)]) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), siloTeams), links), tankGates) },
+  { name: MAP_FILE+'.ddb', data: addRecords(addDoorDefs(addTelepadDefs(addSiloDefs(DESIGN?.vaults || pointsOf(DESIGN).length || rainOf(DESIGN).length || skyOf(DESIGN).length || ownUsed(DESIGN).length ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), [...(DESIGN.vaults ? spawnerDefs() : []), ...ownUsed(DESIGN), ...stormSpawners(DESIGN), ...rainSpawners(DESIGN), ...strikeSpawners(DESIGN)]) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), siloTeams), links), tankGates), [...stormDefs(DESIGN), ...rainDefs(DESIGN), ...strikeDefs(DESIGN)].map(awake)) },
+  ...stormFiles(DESIGN),
+  ...rainFiles(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0),
+  ...strikeFiles(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0),
   { name: INNER_FILE+'.w3d', data: terrainFinal },
   { name: 's_a_human.w3d', data: get('s_a_human.w3d').data },
   ...[...[...tintedModels.values()].filter(Boolean)].map(({ name, data }) => ({ name, data })),

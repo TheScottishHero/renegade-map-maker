@@ -1,7 +1,10 @@
 // expand.mjs (25 Dec 2026): a one-line wish becomes a full map brief. Every question card gets an answer: from the words of the wish,
 // else from a model (if one is used), else from the theme. The brief says where each answer came from.
 import { wantsInfantry } from './infantry-map.mjs';
-import { forSoldiers, tankWaysIn, wantsTankGates, wantsTeleporters, waysIn } from './teleport-words.mjs';
+import { strikesIn, wantsStorm } from './storm-words.mjs';
+import { salvosIn, wantsRain } from './rocket-words.mjs';
+import { strikesAsked, withoutStrikes } from './sky-words.mjs';
+import { forSoldiers, harvesterWaysIn, tankWaysIn, wantsHarvesterGates, wantsTankGates, wantsTeleporters, waysIn, withoutGates } from './teleport-words.mjs';
 import { ALL, some, NOT, refused } from './structures.mjs';
 export { refused };
 import { GROUNDS } from '../renegade-builder/themes.mjs';
@@ -25,9 +28,13 @@ const cut = (text, word) => text.replace(new RegExp('(' + NOT.source + ')' + som
 const ANYWHERE = new Set(['fuel', 'oil', 'convoy', 'supply', 'farm', 'bunker', 'mountain', 'waterfall', 'crater', 'street', 'ruin', 'plant', 'works', 'underground', 'valley', 'green', 'glow', 'field', 'square', 'hills', 'harbour', 'port', 'dock']);
 // 28 Dec: the name of a kind of tunnel says less than the land: "a desert with an ice tunnel" is a desert (and there the ice tunnel is left out, and said)
 const LINED = Object.values(CARDS.entrance.options).flatMap((o) => o.words ?? []).sort((a, b) => b.length - a.length);
+// 29 Dec: nor does the name of a thing: with "a village smithy, a fishing hamlet" a jungle became a hill village. Names of two words or more; one that is a land's own name stays
+const OWNLAND = new Set(Object.entries(THEMES).flatMap(([id, T]) => [id.replaceAll('-', ' '), ...T.words]));
+const NAMED = new RegExp('\\b(?:' + Object.keys(ALL).filter((n) => /[ -]/.test(n) && !OWNLAND.has(n.toLowerCase())).sort((a, b) => b.length - a.length).map(some).join('|') + ')\\b', 'gi');
 export function themeOf(wish) {
+  wish = withoutStrikes(chosen(wish).rest);
   wish = wish.replace(/\b(?:tiberium )?silos?\b(?: in the bases?)?/gi, ' , ');   // 29 Dec: a volcano with Tiberium silos became a Tiberium waste
-  const bare = LINED.reduce((s, w) => s.replace(new RegExp('\\b' + some(w) + '\\b', 'gi'), ' , '), wish);
+  const bare = LINED.reduce((s, w) => s.replace(new RegExp('\\b' + some(w) + '\\b', 'gi'), ' , '), wish).replace(NAMED, ' , ');
   if (bare !== wish) { const land = Object.keys(THEMES).some((id) => THEMES[id].words.some((w) => !ANYWHERE.has(w) && has(bare, w) && !refused(bare, w))); if (land) return themeOf(bare); }
   const said = (w) => has(wish, w) && !refused(wish, w), score = (id) => (said(id.replaceAll('-', ' ')) ? 6 : 0) + THEMES[id].words.reduce((n, w) => n + (said(w) ? (ANYWHERE.has(w) ? 1 : 3) : 0), 0);
   const best = Object.keys(THEMES).map((id) => [score(id), id]).sort((a, b) => b[0] - a[0])[0];
@@ -52,6 +59,17 @@ export function dropped(wish) {
 }
 
 // what the words of the wish answer by themselves
+// 29 Dec (the owner: "things to select based on what we add"): a choice said outright, "Gate of the bases: pillbox gate." or "Tunnels: none.", as the window writes it. It is that answer of that
+// card and nothing else hears it: read as loose words "pillbox gate" also gave a guarded cave and a bunker over a pass
+export const ASK = { shape: 'Shape of the map', base: 'Kind of base', gate: 'Gate of the bases', tunnels: 'Tunnels', entrance: 'Tunnel mouths', vantage: 'High ground', bunkers: 'Bunkers', tiberium: 'Tiberium fields', roads: 'Middle road', cover: 'Cover', ground: 'Open ground' };
+// how an answer is called on the page, where its first word alone would say too little. An answer that is not here goes by its first word
+const CALLED = { tunnels: { winding: 'winding tunnel', open: 'wide cavern with pillars', cavern: 'cavern full of tiberium', 'base-hall': 'steel base hall', gallery: 'open gallery', crossing: 'sunken crossing', joined: 'three ways that meet', overpass: 'two level tunnel' }, vantage: { overlook: 'bunker on a rock', ledges: 'firing ledges', lookout: 'lookout hills' }, bunkers: { keycard: 'key-card bunkers', overlook: 'bunker over an arch', all: 'every kind' }, tiberium: { crater: 'crater', grove: 'tiberium trees', spill: 'wrecked shipment', many: 'tiberium everywhere', harvest: 'big harvest crater' }, roads: { sunken: 'sunken road', raised: 'raised road' }, cover: { normal: 'normal', heavy: 'lots of cover', light: 'open, little cover' }, entrance: { concrete: 'concrete', brick: 'brick', timber: 'timber', blast: 'blast doors', rockcut: 'cut in the rock', highway: 'highway tunnel', ice: 'ice', vault: 'old stone vault' } };
+export const answersOf = (card) => (card === 'shape' ? Object.entries(SHAPES).map(([id, S]) => ({ id, name: id.replaceAll('-', ' '), says: S.says, words: S.words ?? [] })) : Object.entries(CARDS[card].options).filter(([id]) => id !== 'any').map(([id, o]) => ({ id, name: id === 'none' ? 'none' : CALLED[card]?.[id] ?? (o.words?.[0] ?? id).replaceAll('-', ' '), says: o.says, words: o.words ?? [] })));
+const SAYS = new RegExp('(?:^|(?<=[.;,\\n]))\\s*(' + Object.values(ASK).join('|') + '):\\s*([^.;\\n]+)[.;]?', 'gi');
+export function chosen(wish) {
+  const picks = {}, said = [], rest = String(wish ?? '').replace(SAYS, (all, name, what) => { const card = Object.keys(ASK).find((c) => ASK[c].toLowerCase() === name.toLowerCase()), w = what.trim().toLowerCase(), hit = answersOf(card).find((o) => o.name === w || o.id === w || o.words.some((q) => q.toLowerCase() === w)); if (!hit) return all; picks[card] = hit.id; said.push(ASK[card] + ': ' + hit.name + '.'); return ' '; });
+  return { picks, said, rest: said.length ? rest.replace(/\s+/g, ' ').trim() : String(wish ?? '') };
+}
 export function fromWords(wish) {
   const out = {}, whole = wish, { named: names, picks } = byName(wish);
   for (const k of WHOLE) if (refused(whole, k)) wish = cut(wish, k);
@@ -83,9 +101,10 @@ export function waysNamed(wish) {
 }
 
 export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
+  const { picks: { shape: outline, ...picks }, said, rest } = chosen(wish); wish = rest;
   // the name of a small scene is no wish for a big place: "tunnel borer" asks for the machine, not for more tunnels
-  const plain = Object.keys(ALL).filter((n) => ALL[n].whole_name).reduce((s, n) => s.replace(new RegExp('\\b' + n.replace(/\s+/g, '\\s+') + 's?\\b', 'gi'), ' '), without(wish));
-  const words = fromWords(plain), ways = waysNamed(plain), id = theme && THEMES[theme] ? theme : themeOf(wish) ?? 'green-valley', T = THEMES[id], cards = {};
+  const plain = Object.keys(ALL).filter((n) => ALL[n].whole_name).reduce((s, n) => s.replace(new RegExp('\\b' + n.replace(/\s+/g, '\\s+') + 's?\\b', 'gi'), ' '), withoutStrikes(without(withoutGates(wish))));
+  const words = { ...fromWords(plain), ...picks }, ways = waysNamed(plain), id = theme && THEMES[theme] ? theme : themeOf(wish) ?? 'green-valley', T = THEMES[id], cards = {};
   if (ways.length > 1) words.entrance = ways[0];
   for (const card of ORDER) {
     const options = Object.fromEntries(Object.entries(CARDS[card].options).filter(([o, q]) => !banned(plain, q) && (card in words || !T.never?.[card]?.includes(o)))), first = Object.keys(options).find((o) => o !== 'none') ?? 'none', asked = card in words;
@@ -100,7 +119,7 @@ export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
   const lost = dropped(plain), mid = CARDS.bridges.options[cards.bridges.pick]; if (cards.bridges.from === 'wish' && !['none', 'plain', 'tower', 'high', 'canyon', 'lake'].includes(cards.bridges.pick) && has(plain, 'bridge') && !refused(plain, 'bridge') && !lost.some((l) => /bridge/.test(l.kind))) lost.push({ card: 'bridges', kind: 'bridge', why: 'a map has room for one of these: ' + mid.kinds[0] + ' was taken' });
   for (const l of lost) (cards[l.card].dropped ??= []).push(l.kind);
   const clock = /\b(night|midnight|after dark|moonlit)\b/i.test(wish) ? 'night' : /\b(dusk|sunset|evening|dawn|sunrise)\b/i.test(wish) ? 'dusk' : /\b(day|noon|daylight|midday)\b/i.test(wish) ? 'day' : null;
-  const out = { wish, shape: shapeOf(plain), theme: id, look: T.look, time: clock ?? (['day', 'dusk', 'night'].includes(time) ? time : T.time), cards, places: [], outposts: [], outpostCount: 2, vaults: false, swell: 0, high: 'mounds', fixed: FIXED, ...(wantsInfantry(wish) && { infantry: true }), ...(wantsTeleporters(wish) && { teleporters: waysIn(forSoldiers(wish)) ?? true }), ...(wantsTankGates(wish) && { tankGates: tankWaysIn(wish) ?? true }), ...(ways.length > 1 && { between: ways[1] }), ...(T.never && { never: T.never }), ...(groundOf(wish, T) && { ground: groundOf(wish, T) }), ...(lost.length && { dropped: lost }) };   // a theme may have a ground of its own; one named in the wish wins, and ground= is put over it later (realism.mjs)
+  const out = { wish, shape: outline ?? shapeOf(plain), theme: id, look: T.look, time: clock ?? (['day', 'dusk', 'night'].includes(time) ? time : T.time), cards, places: [], outposts: [], outpostCount: 2, vaults: false, swell: 0, high: 'mounds', fixed: FIXED, ...(wantsInfantry(wish) && { infantry: true }), ...gatesIn(wish), ...(ways.length > 1 && { between: ways[1] }), ...(T.never && { never: T.never }), ...(groundOf(wish, T) && { ground: groundOf(wish, T) }), ...(lost.length && { dropped: lost }), ...(said.length && { chosen: said }) };   // a theme may have a ground of its own; one named in the wish wins, and ground= is put over it later (realism.mjs)
   for (const [card, { pick, from }] of Object.entries(cards)) {
     const o = CARDS[card].options[pick], asked = from === 'wish';
     if (o.names) out.places.push({ card, names: o.names, asked });
@@ -151,7 +170,12 @@ export function askLocal(wish) {
 }
 // the ground: one named in the wish, else that of the theme. Everything else is for realism.mjs (firstGrounds): with a texture pack on this computer, its grounds first
 export function groundOf(wish, T) { return Object.keys(GROUNDS[T.look] ?? {}).find((g) => has(wish, g) && !refused(wish, g)) ?? T.ground; }
-export function expand(wish, { ai = 'none', theme, time } = {}) {
+// gates: the words to read the gates from, when somebody else wrote the wish: a small AI shortens a sentence and loses where a gate should lead
+export function expand(wish, { gates, ...o } = {}) {
+  const b = expandWish(wish, o); if (gates === undefined) return b; const { teleporters, tankGates, harvesterGates, ionStorm, rocketRain, skyStrikes, ...rest } = b; return { ...rest, ...gatesIn(gates) };
+}
+const gatesIn = (whole, w = chosen(whole).rest) => ({ ...(wantsTeleporters(w) && { teleporters: waysIn(forSoldiers(w)) ?? true }), ...(wantsTankGates(w) && { tankGates: tankWaysIn(w) ?? true }), ...(wantsHarvesterGates(w) && { harvesterGates: harvesterWaysIn(w) ?? true }), ...(wantsRain(w) && { rocketRain: salvosIn(w) }), ...(wantsStorm(w) && { ionStorm: strikesIn(w) }), ...(strikesAsked(w) && { skyStrikes: strikesAsked(w) }) });
+function expandWish(wish, { ai = 'none', theme, time } = {}) {
   if (!['none', 'antigravity', 'local'].includes(ai)) throw new Error('ai= is local, antigravity or none');
   if (theme && !THEMES[theme]) throw new Error('theme= is one of ' + Object.keys(THEMES).join(', '));
   if (ai !== 'none') { const a = ai === 'local' ? askLocal(wish) : askAntigravity(wish); if (a.reply) return { ...((b) => ({ ...b, shape: b.shape ?? (SHAPES[a.reply.shape] ? a.reply.shape : null) }))(brief(wish, { theme: theme ?? themeOf(wish) ?? a.reply.theme, time: time ?? a.reply.time, answers: a.reply.answers, by: a.by })), title: String(a.reply.title ?? '').slice(0, 40), ai: a.by }; return { ...brief(wish, { theme, time }), ai: 'offline rules (' + a.error + ')' }; }

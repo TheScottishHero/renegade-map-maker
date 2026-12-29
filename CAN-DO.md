@@ -14,15 +14,21 @@
 | **Take a finished map apart** and read what was built, the game's own maps too | `node map.mjs read <map.mix or name>` |
 | See one building inside and out | `node map.mjs building "sushi bar"` |
 | Turn any finished map into a flying map: helicopters, roof ramps, an unseen lid | `node map.mjs edit <map or file.mix> flying=yes name=<new name>` |
+| **Runs smoother, looks the same**: the game skips what stands behind walls and hills | by itself in every new map; for a finished one `node map.mjs edit <map or file.mix> faster=yes name=<new name>` |
 | **Infantry only maps**: Power Plant, Refinery, Barracks or Hand of Nod. No vehicles to buy; the harvesters still drive | "infantry only" in the wish, or press it on the main screen |
 | **Grass, frost, straw or weeds** along the cliffs, by the land | by itself |
 | **Better ground, cliffs, brick and wood** from a texture pack you download yourself. Only the sets that look better than the game's come first | `node map.mjs textures "<the zip>"`, `guides/TEXTURES.md` |
 | **Teleporters that work**: a ring gate. A soldier walks into the blue, presses E and steps out of the other gate. No download for players, soldiers only | say "with teleporters" in the wish |
-| **Tank gates**: the same ring, big enough for a Mammoth, the same at the front and the back. Drive in from either side and the tank drives on out of the other gate. Soldiers can walk in. Not tried in a game yet | say "with tank gates" in the wish, add `tanks=yes` to the command, or tick "A big gate for tanks" in the window |
+| **Tank gates**: the same ring, big enough for a Mammoth, the same at the front and the back. Drive in from either side and the tank drives on out of the other gate. Soldiers can walk in. Not tried in a game yet | say "with tank gates" in the wish, add `tanks=yes` to the command, or choose Tanks in the window |
 | **Choose where a gate leads**, both ways, the same for both teams | "with teleporters from the base to the castle", or `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`, or click two places in the window ("Choose where a gate leads") |
+| **Map effects**: an ion storm, a rocket bombardment, a meteor shower, air strikes, Tiberium gas shells, nuclear strikes. All over the map, outside the bases; they hurt both teams, not the base buildings. All inside the map file | say it in the wish, press it on the main screen, or `node map.mjs strike <map> kind=meteor,airstrike name=<new name>` (kinds: meteor, gas, airstrike, nuke), `storm <map>`, `rockets <map>` |
+| **Switch off falling snow, rain and map effects** in any finished `.mix`, for more frames per second. New maps have no falling snow | `node map.mjs edit <map or file.mix> effects=no name=<new name>`, or "Switch off weather and effects" in the window |
+| **Choose from everything there is**: 291 to 405 things for each land, and eleven questions about the lay of the land | the lists in the window; in a wish: `Things to see: oil field, wind turbine. Gate of the bases: pillbox gate.` |
+| **A gate for harvesters** to a far field and back. Fits about half of the maps | "Choose where a gate leads" in the window, or `teleporter <map> harvester=yes to="middle" name=<new name>` |
+| **A lighter city** for older computers | `node map.mjs city "grand theft light" name=<new name>` |
 | **Tiberium silos that work**: name, health bar, credits, can be destroyed and repaired | say "with tiberium silos in the bases" in the wish |
 | Repair pads and guard towers in the game's own Hourglass | `node map.mjs edit hourglass name=<new name>` |
-| Test a finished map: 35 or 37 checks | `node map.mjs check <name>` |
+| Test a finished map: up to 43 checks | `node map.mjs check <name>` |
 | Know why a map failed and what to do | `node map.mjs explain <name>` |
 | Review pictures of every tunnel and scene | `node map.mjs pictures <name>` |
 | See how tanks get across the map | `node map.mjs tanks <name>` |

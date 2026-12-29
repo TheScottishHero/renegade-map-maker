@@ -18,6 +18,12 @@ The table of what is seen from where (chunk 4700) is taken out, or things vanish
 
 A new change for finished maps goes into `CHANGES` in `edit-map.mjs`, with the words people use for it.
 
+## Smoother, for any map
+
+    node map.mjs edit <map, or file.mix> faster=yes name=<new name>
+
+The game is told what cannot be seen from where, so it does not draw it. No texture, model or plant is changed, made smaller or taken away. New maps get this by themselves in `make`, `design` and `build`: do not run it on them. A map that has such a table from its maker is left alone, and the answer says so.
+
 ## Pictures of light and shadow in the Level Editor
 
 They are named with a folder: `mp_hrglas+\28.dds`. For the editor they must lie in the folder `mp_hrglas+` beside the model, each with a `.tga` of the same name. Lying loose, they are not found, and the ground looks flat and ugly.
@@ -72,3 +78,14 @@ Distance to walls as before. No new gap. Ground under everything. Roads clear. N
 - A repair pad: **one in each base**, so the map stays fair. GDI: behind the Advanced Guard Tower, between Barracks and War Factory, clear of the factory's exit. Nod: behind the Obelisk, between the Hand of Nod and the tower of the Airstrip, in front of the runway. The runway, the Refinery and the Power Plant of Nod do not move.
 - Both pads are listed in `PADS` in `widen-base.mjs`: where it lies, and which pad of Glacier Flying it comes from. The bases are not mirror images: each has its own shift (`south`, `north`).
 - Guard towers: one on each side of the main defence, behind the low walls, not in a lane and not at the back.
+
+## Switch off the weather and the effects
+
+`node map.mjs edit <map or file.mix> effects=no name=<new name>`
+
+Falling snow is thousands of small pictures drawn anew in every frame. `calm-map.mjs` overwrites the numbers where they stand, so no file changes its length and nothing can break:
+
+1. The weather the level keeps (rain, snow and ash, chunk `0x11020245` in the `.ldd` and `.lsd`).
+2. The script `dp88_randomWeather`, field 2 (does it change?), 7 to 9 (chance of snow, rain, ash), 10 and 11 (how thick) and 12 and 13 (lightning).
+3. The fog of `JFW_Fog_Create`.
+4. Our storms, rockets and strikes: the switch of every spawner that stands in the level. The switch in its definition is not enough, for the game reads the one of the spawner.

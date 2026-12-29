@@ -16,6 +16,7 @@ import { fields, fieldFor, fieldProblems } from './tiberium.mjs';
 import { readFileSync } from 'node:fs';
 import { buildingFootprints, stockMat } from './building-clearance.mjs';
 import { heightAt, expand } from './terrain-field.mjs';
+import { drivenLines, hasHarvesterGates } from './harvester-gate.mjs';
 import { scatterProps } from './prop-scatter.mjs';
 import { tunnelPlan, tunnelNetwork, structurePlan, hillPlan } from './design-gen.mjs';
 // every tunnel piece of the design: plain tunnels and each branch of a network, with its own path spec
@@ -70,9 +71,13 @@ for (const b of B.filter((x) => /Refinery/.test(x.key))) {
   if (!field) { say('ERROR', `${b.key}: the design has no Tiberium field ("tiberium": [x, y, z])`); continue; }
   const f = field, dist = Math.hypot(f[0] - dock[0], f[1] - dock[1]), side = (f[0] - dock[0]) * ax[0] + (f[1] - dock[1]) * ax[1];
   if (side < 0) say('WARN', `${b.key}: the Tiberium field is BEHIND the dock side (the harvester has to drive round the building)`);
-  say(dist < 30 ? 'WARN' : dist > 250 ? 'WARN' : 'OK', `${b.key} -> Tiberium field ${dist.toFixed(0)} m from the dock (stock 100-230 m; under 30 m crowds the dock)`);
-  KEEP_CLEAR.push({ a: dock, b: f, path: [dock, ...((d.harvester_via || {})[b.key] || []), f], half: 6, why: b.key + ' harvester route (dock -> field)' }); KEEP_CLEAR.push({ a: f, b: f, half: (d.tiberium_radius || 22) + 2, why: 'Tiberium field' });
-  const blocked = segHits(ent, f, 2, b.key); if (blocked.length) say('WARN', `straight line dock -> field crosses ${blocked.join(', ')} (the harvester must drive round)`);
+  say(hasHarvesterGates(d) ? 'OK' : dist < 30 ? 'WARN' : dist > 250 ? 'WARN' : 'OK', `${b.key} -> Tiberium field ${dist.toFixed(0)} m from the dock (stock 100-230 m; under 30 m crowds the dock)`);
+  // 29 Dec: with a harvester gate (harvester-gate.mjs) it drives from the dock to the gate, and from the other gate to the field: never over the land between
+  const parts = hasHarvesterGates(d) ? drivenLines(d).filter((q) => q.label.startsWith(b.key)) : null;
+  if (parts) for (const q of parts) KEEP_CLEAR.push({ a: q.line[0], b: q.line.at(-1), path: q.line, half: 4, why: b.key + ' harvester route (' + q.label.split(': ')[1] + ')' });
+  else KEEP_CLEAR.push({ a: dock, b: f, path: [dock, ...((d.harvester_via || {})[b.key] || []), f], half: 6, why: b.key + ' harvester route (dock -> field)' });
+  KEEP_CLEAR.push({ a: f, b: f, half: (d.tiberium_radius || 22) + 2, why: 'Tiberium field' });
+  const blocked = parts ? [] : segHits(ent, f, 2, b.key); if (blocked.length) say('WARN', `straight line dock -> field crosses ${blocked.join(', ')} (the harvester must drive round)`);
   const r = d.tiberium_radius || (d.cave && !d.tiberium ? d.cave.r : 22); if (Math.abs(f[0]) + r > ex.x || Math.abs(f[1]) + r > ex.y) say('ERROR', `Tiberium field (radius ${r} m) reaches outside the map`);
   const onB = B.filter((o) => gap({ min: [f[0] - r, f[1] - r], max: [f[0] + r, f[1] + r] }, o) < 0).map((o) => o.key); if (onB.length) say('ERROR', `Tiberium field overlaps ${onB.join(', ')}`);
 }
@@ -158,7 +163,7 @@ if (d.terrain) {
     if (hi - lo > 0.3) advisory('building-footprint-flatness', `${b.key}: ground under the footprint ${lo.toFixed(2)}..${hi.toFixed(2)} m (not flat: add it to terrain.flat from design-check --footprints)`);
     else say('OK', `${b.key}: ground under the footprint ${lo.toFixed(2)}..${hi.toFixed(2)} m`); }
   for (const z of KEEP_CLEAR.filter((k) => /harvester route/.test(k.why))) {
-    const key = z.why.split(' ')[0], pts = [z.a, ...((d.harvester_via || {})[key] || []), z.b]; let worst = 0, high = -1e9, wall = 0;
+    const key = z.why.split(' ')[0], pts = z.path; let worst = 0, high = -1e9, wall = 0;
     for (let i = 0; i + 1 < pts.length; i++) { const L = Math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]), n = Math.ceil(L / 2); for (let k = 0; k < n; k++) { const p = [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * k / n, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * k / n], q = [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * (k + 1) / n, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * (k + 1) / n];
       const g = Math.atan2(Math.abs(H(...q) - H(...p)), Math.hypot(q[0] - p[0], q[1] - p[1])) * 180 / Math.PI; worst = Math.max(worst, g); high = Math.max(high, H(...p));
       for (const s of [-5, 5]) { const dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy) || 1; wall = Math.max(wall, H(p[0] - dy / l * s, p[1] + dx / l * s) - H(...p)); } } }

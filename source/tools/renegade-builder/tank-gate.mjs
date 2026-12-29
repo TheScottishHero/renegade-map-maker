@@ -91,7 +91,7 @@ const kids = (b, s, e) => { const o = []; for (let p = s; p + 8 <= e;) { const r
 const micros = (b, k) => { const o = []; for (let q = k.ds; q + 2 <= k.de; q += 2 + b[q + 1]) o.push([b[q], b.subarray(q + 2, q + 2 + b[q + 1])]); return o; };
 const valueOf = (b, k, type, id) => { if (k.c) { for (const q of kids(b, k.ds, k.de)) { const v = valueOf(b, q, type, id); if (v) return v; } return null; } return k.t === type && id !== undefined ? micros(b, k).find((m) => m[0] === id)?.[1] ?? null : null; };
 // a record once more with some of its values changed: { chunk: { value: bytes } }. Every value asked for has to be there
-function changed(b, k, want) {
+export function changed(b, k, want) {
   const left = new Set(Object.entries(want).flatMap(([t, v]) => (Buffer.isBuffer(v) ? [t] : Object.keys(v).map((id) => t + ':' + id))));
   const go = (q) => { const w = want[q.t]; if (Buffer.isBuffer(w)) { left.delete(String(q.t)); return chunk(q.t, w); } if (q.c) return chunk(q.t, kids(b, q.ds, q.de).map(go), true); if (!w) return b.subarray(q.p, q.de); return chunk(q.t, micros(b, q).map(([id, v]) => { const n = w[id] ?? v; if (w[id]) left.delete(q.t + ':' + id); return Buffer.concat([Buffer.from([id, n.length]), n]); })); };
   const out = go(k); if (left.size) throw new Error('tank gate: the door of the game has no ' + [...left].join(', ')); return out;
@@ -114,8 +114,9 @@ export function doorObject(q, used = new Set()) {
   const tRel = out.indexOf(Buffer.concat([Buffer.from([2, 48]), place])) + 2; if (tRel < 2) throw new Error('tank gate: the door has no place'); const e = q.trigger;
   return { name: q.model, raw: out, tRel, transform: Array.from({ length: 12 }, (_, i) => place.readFloatLE(i * 4)), box: { min: e.c.map((v, k) => q.at[k] + v - e.e[k]), max: e.c.map((v, k) => q.at[k] + v + e.e[k]) }, keep: true };
 }
-export function addDoorDefs(ddb, doors) {
-  if (!doors.length) return ddb; const root = kids(ddb, 0, ddb.length).find((k) => k.t === 0x101), list = kids(ddb, root.ds, root.de).find((k) => k.t === 0x101), extra = Buffer.concat(doors.map(doorDef)), out = Buffer.concat([ddb.subarray(0, list.de), extra, ddb.subarray(list.de)]);
+export const addDoorDefs = (ddb, doors) => addRecords(ddb, doors.map(doorDef));
+export function addRecords(ddb, records) {
+  if (!records.length) return ddb; const root = kids(ddb, 0, ddb.length).find((k) => k.t === 0x101), list = kids(ddb, root.ds, root.de).find((k) => k.t === 0x101), extra = Buffer.concat(records), out = Buffer.concat([ddb.subarray(0, list.de), extra, ddb.subarray(list.de)]);
   for (const k of [root, list]) out.writeUInt32LE((ddb.readUInt32LE(k.p + 4) + extra.length) >>> 0, k.p + 4); return out;
 }
 

@@ -1,5 +1,23 @@
 # Changes
 
+## 1.10.0 (29 December 2026)
+
+- **Maps run smoother and look the same.** The game no longer draws what stands behind walls and hills. No texture, model or plant was changed. It happens by itself in every build, so a local AI needs no extra step.
+- What it saves: 4 to 16% of the drawing at the fullest place of a map, up to a quarter at a usual place. A city gains least. This is counted, not measured in the game.
+- **For maps you already have:** press "Make it run smoother", say "this map lags", or run `node map.mjs edit <map or file.mix> faster=yes name=<new name>`. Your old map stays.
+- **Three new checks on every map:** nothing a player can see is missing, not one point of the picture is lost (60 full-size views from random places are counted point by point), and the fullest view is light enough to draw. A map that is too full is thinned out once and built again.
+- Flying maps get their own table, worked out from the air too.
+- **No falling snow.** A player told us that falling snow kills the frame rate. New maps carry no weather at all. For a map you have, press "Switch off weather and effects", say "switch off the snow in Snowy", or run `node map.mjs edit <map or file.mix> effects=no name=<new name>`. It works on any `.mix`; your old map stays.
+- **Map effects.** Six things that come down all over the map, outside the bases, and hurt both teams but not the base buildings: an ion storm, a rocket bombardment, a meteor shower, air strikes by an A-10, Tiberium gas shells and nuclear strikes. Press them on the main screen, write them in the wish, or put them into a map you have ("Add a map effect", or the commands `storm`, `rockets` and `strike kind=`).
+- **All of it is in the map file.** Players download nothing. A check reads the finished file and fails if a model, a film or a sound is neither in it nor in the game.
+- **A list of everything.** "Things to find on the map" opens a list of 291 to 405 things for the land you chose, with a search. Tick what you want. It grows by itself when something is added to the package.
+- **The lay of the land.** Eleven drop-down lists: shape of the map, kind of base, gate, tunnels, tunnel mouths, high ground, bunkers, Tiberium, middle road, cover and open ground.
+- **A gate for harvesters.** The harvester drives through a ring gate to a far Tiberium field and back, under the guns of its base. Choose Infantry, Tanks or Harvester and the places in the window. It needs much room: only about half of the maps have it, and you are told when yours does not.
+- **A lighter city.** `node map.mjs city "grand theft light" name=<new name>`: the same city with fewer shops, parked cars and trees. A sixth less to draw at its fullest place.
+- **Put right:** names of things no longer change the land ("a jungle hut" in a hill village), "tank gates" is no longer also heard as a guarded cave, and the answer says which effects are in a map.
+- Maps with ring gates from 1.8.0 and maps with silos should be built again.
+- Nobody has played the effects or the harvester gate in the game yet.
+
 ## 1.9.0 (29 December 2026)
 
 - **Tank gates.** The blue ring gate, big enough for a Mammoth. The back is the same as the front: drive in from either side, and the tank drives on out of the other gate, still heading the same way. Soldiers can walk in too.

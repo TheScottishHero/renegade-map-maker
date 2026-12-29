@@ -1,0 +1,16 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { getBit, longs, pack, setBit, unpack } from './faster-map.mjs'; import { lookRound, SIGHT } from './faster-sight.mjs'; import { CHANGES } from '../map-studio/edit-map.mjs';
+test('a table comes out as it went in, whatever its length', () => { for (const n of [4, 236, 238, 240, 273, 274, 528, 4000]) { const b = Buffer.from(Array.from({ length: n }, (_, i) => (i * 37 + 5) & 255)); assert.ok(unpack(pack(b), n)?.equals(b), n + ' bytes'); } });
+test('the bits lie as the game reads them: the highest bit of a long is the first object', () => { const t = Buffer.alloc(longs(70)); assert.equal(t.length, 12); setBit(t, 0); setBit(t, 33); assert.equal(t.readUInt32LE(0), 0x80000000); assert.equal(t.readUInt32LE(4), 0x40000000); assert.ok(getBit(t, 33) && !getBit(t, 34)); });
+// a wall 20 m wide and 10 m high at x = 40, its front to the west
+const wall = (y0, y1) => [40, y0, 0, 40, y0, 10, 40, y1, 10, 40, y0, 0, 40, y1, 10, 40, y1, 0], box = (x, y, z, r = 1) => [x - r, y - r, z - r, x + r, y + r, z + r];
+const sees = (hide, boxes, eye = [0, 0, 1.7]) => { const s = new Uint8Array(boxes.length); lookRound(eye, { hide: Float32Array.from(hide), boxes: Float32Array.from(boxes.flat()), far: 310 }, s); return [...s]; };
+test('a wall hides what stands behind it and nothing else', () => assert.deepEqual(sees(wall(-10, 10), [box(60, 0, 1), box(60, 40, 1), box(60, 0, 30), box(30, 0, 1), box(-60, 0, 1), box(400, 60, 1)]), [0, 1, 1, 1, 1, 0]));
+test('a wall seen from its back hides nothing, as the game does not draw it', () => assert.deepEqual(sees(wall(-10, 10), [box(20, 0, 1)], [80, 0, 1.7]), [1]));
+test('a gap in a wall shows what is behind the gap', () => assert.deepEqual(sees([...wall(-10, -1.5), ...wall(1.5, 10)], [box(60, 0, 1), box(60, 9, 1)]), [1, 0]));
+test('what stands near is always drawn', () => assert.deepEqual(sees(wall(-10, 10).map((v, i) => (i % 3 ? v : 5)), [box(SIGHT.always - 2, 0, 1)]), [1]));
+test('people ask for it in many ways', () => { for (const t of ['make this map run smoother', 'the map lags a lot, fix it', 'more fps please', 'improve the performance']) assert.ok(CHANGES.faster.words.test(t), t); for (const t of ['make this a flying map', 'a snow map with a mine']) assert.ok(!CHANGES.faster.words.test(t), t); });
+test('29 Dec: an eye in a wall or behind one is nobody\'s, and one in the room is somebody\'s', async () => {
+  const { freeOf } = await import('./faster-map.mjs'), wall = (a, b) => [[a, 0], [b, 0], [b, 3], [a, 0], [b, 3], [a, 3]].flatMap(([p, z]) => [...p, z]), C = [[0, 0], [6, 0], [6, 6], [0, 6]], room = C.flatMap((c, i) => wall(c, C[(i + 1) % 4])), turned = room.map((_, i) => room[Math.floor(i / 9) * 9 + (2 - Math.floor((i % 9) / 3)) * 3 + i % 3]);
+  const [a, b] = [freeOf(room), freeOf(turned)], inside = [a, b].find((f) => f(3, 3, 1.7)), other = inside === a ? b : a; assert.ok(inside, 'the middle of a room'); assert.ok(!other(3, 3, 1.7), 'the same room with its walls turned away'); assert.ok(!inside(3, 0.1, 1.7), 'a hand from the wall'); assert.ok(!inside(3, -0.02, 1.7), 'just behind it'); assert.ok(inside(3, 0.6, 1.7)); assert.ok(freeOf([])(0, 0, 0), 'open land');
+});

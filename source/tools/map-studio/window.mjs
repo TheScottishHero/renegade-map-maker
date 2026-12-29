@@ -1,6 +1,7 @@
 // window.mjs (28 Dec 2026, the owner: "want to use the gui, so we can add in pictures"): the map maker as a window. START.bat or: node map.mjs window
 // Ollama's own chat cannot start a program or hand a picture on, so this is a chat that can: it runs the same commands a person would type (map.mjs) and shows what they say.
 // It listens on this computer only (127.0.0.1), and answers only its own page: another web site cannot press its buttons.
+import { pickList } from './pick-list.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { spawn } from 'node:child_process'; import { fileURLToPath, pathToFileURL } from 'node:url'; import { randomBytes } from 'node:crypto';
 import { readConfig, saveSettings } from './config.mjs'; import { flies } from '../renegade-builder/fly-map.mjs'; import { readMix } from '../renegade-builder/mix-lib.mjs';
 const ROOT = fileURLToPath(new URL('../../../', import.meta.url)), at = (...f) => path.join(ROOT, ...f), MAPS = at('output/maps'), PAGE = fileURLToPath(new URL('./window.html', import.meta.url));
@@ -53,6 +54,7 @@ export function studio({ see = seePhoto, run, base = ROOT, config = readConfig, 
   const gates = (dir) => fs.existsSync(path.join(dir, 'placements.design.json'));   // made here, so a gate can be put in
   const openedMaps = () => opened(out);
   const acts = {
+    things: async ({ land }) => ({ ok: true, ...pickList(land ?? undefined) }),
     state: async () => ({ ...(await doctor()), ...(await modelOf()), game: config().gameFolder, address: config().localAi?.address, data: dataFolder(config().gameFolder), maps: [...finished(out), ...openedMaps()].sort((a, b) => b.when - a.when).slice(0, 40), saved: out, editor: !!editorFolder(config().gameFolder), job: job && job.going ? job.id : null }),
     setup: async ({ game }) => start('setup', (say) => run(['setup', ...(game ? ['game=' + String(game).replace(/^"|"$/g, '')] : [])], say)),
     make: async ({ wish, picture, photo = false, ai = true, open }) => {
@@ -65,8 +67,8 @@ export function studio({ see = seePhoto, run, base = ROOT, config = readConfig, 
     album: async ({ name }) => { const w = where(String(name)); return w.file ? { ok: true, name, ...w, load: loadIn(String(name)), flying: isFlying(path.join(w.folder, w.file)) } : { ok: false, why: 'There is no finished map of that name.' }; },
     shoot: async ({ name }) => (mixOf(String(name), out) ? start('shoot', (say, j) => show(String(name), say, j)) : { ok: false, why: 'There is no finished map of that name.' }),
     // a gate from one place to another: x,y in metres where somebody clicked, or a word (base, castle)
-    gate: async ({ name, from, to, both = true, tanks = false, build = false }) => { name = String(name); const ok = (p) => typeof p === 'string' && /^[\w ,.'-]{2,40}$/.test(p); if (!mixOf(name, out) || !ok(from) || !ok(to)) return { ok: false, why: 'Click two places on the map first.' };
-      const args = ['teleporter', name, 'from=' + from, 'to=' + to, 'both=' + (both ? 'yes' : 'no'), ...(tanks ? ['tanks=yes'] : [])]; if (!build) return run([...args, 'try=yes'], () => {}); return start('make', async (say, j) => { say('Building the map once more, with the gate'); const r = await run(args, say), p = plain(r, r.name); if (r.teleporters?.says) p.says = 'Now with ' + r.teleporters.says + '.'; return p.file ? show(p.name, say, j, p) : p; }); },
+    gate: async ({ name, from, to, both = true, tanks = false, harvester = false, build = false }) => { name = String(name); const ok = (p) => typeof p === 'string' && /^[\w ,.'-]{2,40}$/.test(p); if (!mixOf(name, out) || (!ok(from) && !(harvester && !from)) || !ok(to)) return { ok: false, why: 'Click two places on the map first.' };
+      const args = ['teleporter', name, ...(from ? ['from=' + from] : []), 'to=' + to, 'both=' + (both ? 'yes' : 'no'), ...(harvester ? ['harvester=yes'] : tanks ? ['tanks=yes'] : [])]; if (!build) return run([...args, 'try=yes'], () => {}); return start('make', async (say, j) => { say('Building the map once more, with the gate'); const r = await run(args, say), p = plain(r, r.name); if (r.teleporters?.says) p.says = 'Now with ' + r.teleporters.says + '.'; return p.file ? show(p.name, say, j, p) : p; }); },
     settings: async ({ address }) => { let u; try { u = new URL(String(address ?? '').trim()); } catch { u = null; } if (!u || !/^https?:$/.test(u.protocol)) return { ok: false, why: 'The address of the AI looks like this: http://localhost:11434' }; keep({ address: u.href.replace(/\/+$/, '') }); const m = await modelOf(); return { ok: true, ...m, says: m.model ? 'Saved. ' + m.models.length + ' AI model' + (m.models.length > 1 ? 's' : '') + ' found.' : 'Saved, but nothing answers at that address. Is Ollama running?' }; },
     pick: async ({ model }) => { const { list } = await modelsOf(); if (!list.some((m) => m.name === model)) return { ok: false, why: 'Ollama does not have that model.' }; keep({ model }); return { ok: true, ...(await modelOf()) }; },
     getmodel: async () => { const c = new AbortController(), r = start('getmodel', (say) => fetchModel(BEST, say, c.signal)); job.stop = () => c.abort(); return r; },

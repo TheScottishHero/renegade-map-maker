@@ -177,9 +177,24 @@
    "again"
   ],
   "no two moving parts share a number": [
-    "two doors, or a silo and a refinery, share the number by which the game tells the players about them: the host opens one and the others see another",
-    "build the map again with this version of the program",
-    "again"
+   "two doors, or a silo and a refinery, share the number by which the game tells the players about them: the host opens one and the others see another",
+   "build the map again with this version of the program",
+   "again"
+  ],
+  "harvesters drive through their gate and back, under the guns of their base": [
+   "a harvester would miss its gate, hit something on its road or stand still for good, or nobody shoots at an enemy who comes through; the answer names the team, the trip and the place",
+   "something stands on its road, or a gate, the refinery or a gun was moved by hand: make the map once more with another seed, or choose another place for the field with the command teleporter, harvester=yes and to=",
+   "again"
+  ],
+  "what falls from the sky comes down on open ground outside the bases, and all of it is in the map": [
+   "meteors, gas shells, bombs or a nuclear missile burst in the air, reach into a base, or need a file nobody has; the answer names the place and the hit",
+   "the ground was changed after the places were chosen, or a file of the film is missing: make the map once more, or put the strikes into the finished map with the command strike and kind=",
+   "again"
+  ],
+  "the rockets come down where they burst, on open ground outside the bases": [
+   "a rocket bursts in the air or under the ground, falls into a base, or a salvo never comes; the answer names the place and the rocket",
+   "the ground was changed after the places were chosen, or a file of the salvo is missing: make the map once more, or put the bombardment into the finished map with the command rockets",
+   "again"
   ],
   "tank gates carry a Mammoth both ways and set it down on free ground": [
    "a big ring gate would bar the way, drop a tank into a rock or lead nowhere; the answer names the gate and the way it is driven",
@@ -200,6 +215,26 @@
    "a side of a built object is missing or faces the wrong way, so the game draws nothing there",
    "a face drawn the wrong way round, or left out by unseen-faces.mjs although it shows",
    "person"
+  ],
+  "what is hidden from view is really hidden": [
+   "the game is told not to draw something that a player could see, or a place has no hidden tile under it",
+   "something was changed in the finished file after faster-map.mjs, or the map has a kind of object that step does not know. Build the map again; if it stays, tell the owner which objects the answer names",
+   "person"
+  ],
+  "the fullest view can be drawn smoothly": [
+   "from one place on the map there is too much to draw at once, so the picture would stutter there",
+   "too many big scenes in one open place. The program thins the map once by itself; if that was not enough, ask for fewer big places or for more hills between them, and give it a new name",
+   "again"
+  ],
+  "not one point of the picture is lost": [
+   "in full-size views from random places something is missing that a player would see",
+   "the map was changed after faster-map.mjs, or that step has a fault. Build the map again under a new name; if it stays, tell the owner which objects the answer names",
+   "person"
+  ],
+  "the ion storm strikes on open ground outside the bases, and goes on": [
+   "a strike point has no ground, lies in or beside a base, has no twin on the other side, or its film is broken",
+   "the program places the points itself. Build the map again under a new name; if it stays, ask for fewer strikes (strikes=12) and tell the owner",
+   "again"
   ]
  }
 }

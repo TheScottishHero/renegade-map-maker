@@ -1,6 +1,6 @@
 // 28 Dec 2026: whole cities, small bases, the new buildings, the map reader. Everything here is made in memory: no map is built.
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
-import { cityDesign, PLANS, BLOCK_NAMES, pieceFor, powerUps } from './city-map.mjs';
+import { cityDesign, PLANS, planOf, BLOCK_NAMES, pieceFor, powerUps } from './city-map.mjs';
 import { ALL, wished } from './structures.mjs';
 import { basePiece } from '../renegade-builder/base-pieces.mjs'; import { solidTris, walkIn } from '../renegade-builder/walk-in.mjs';
 import { REAL_PIECES, isReal } from '../renegade-builder/real-pieces.mjs'; import { RECIPES, RECIPE_PIECES } from '../renegade-builder/furniture.mjs'; import { CENTRE } from '../renegade-builder/cool-centre.mjs'; import { AVENUE } from '../renegade-builder/cool-avenue.mjs';
@@ -8,7 +8,7 @@ import { unseen, folded, onlySeen } from '../renegade-builder/unseen-faces.mjs';
 import { homesOf, strayStarts } from '../renegade-builder/check-spawns.mjs'; import { kindOfSpawner, findMap } from './read-map.mjs';
 const d = cityDesign('grand theft', 'test-city');
 test('every city has all blocks on both sides, of a known kind, with buildings that exist', () => {
-  for (const [n, c] of Object.entries(PLANS.cities)) for (const side of ['west', 'east']) { assert.deepEqual(Object.keys(c[side]).sort(), [...BLOCK_NAMES].sort(), n + ' ' + side); for (const b of Object.values(c[side])) for (const s of b.shops ?? []) assert.ok(isReal(pieceFor(s)), s); }
+  for (const [n, c] of Object.keys(PLANS.cities).map((k) => [k, planOf(k)])) for (const side of ['west', 'east']) { assert.deepEqual(Object.keys(c[side]).sort(), [...BLOCK_NAMES].sort(), n + ' ' + side); for (const b of Object.values(c[side])) for (const s of b.shops ?? []) assert.ok(isReal(pieceFor(s)), s); }
   assert.throws(() => cityDesign('no such city', 'x'), /There is: /); assert.throws(() => pieceFor('no such shop'), /no building called/);
 });
 test('the city has small bases, a crane and bulldozers on both sides, cars to drive and equal guns', () => {

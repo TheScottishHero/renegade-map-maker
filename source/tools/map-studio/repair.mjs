@@ -29,5 +29,6 @@ export function lighterDesign(design) {
   const d = structuredClone(design), done = []; if (d.terrain && d.terrain.tufts !== false) { d.terrain.tufts = false; done.push('no tufts on the cliffs'); }
   const west = (d.models ?? []).filter((m) => m.at && PLANT.test(m.model ?? '') && !m.own_spot && m.at[0] <= 0).filter((_, i) => i % 2), { design: out, dropped } = dropProps(d, west.map((m) => ({ model: m.model.toLowerCase(), at: m.at })));
   if (dropped.length) done.push(dropped.length + ' plants fewer');
+  if (done.length) out.thinned = done;   // the fullest view may then be as full as a city's: there is nothing left to take away without spoiling the map
   return { design: out, done };
 }

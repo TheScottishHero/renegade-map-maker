@@ -243,6 +243,11 @@
      ]
     }
    }
+  },
+  "grand theft light": {
+   "of": "grand theft",
+   "light": true,
+   "says": "The city by night with fewer shops, parked cars and trees: for older computers and full servers"
   }
  }
 }

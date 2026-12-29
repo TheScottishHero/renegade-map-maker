@@ -101,8 +101,15 @@ export function powerUps(d) {
   return d;
 }
 
+// 29 Dec (the owner: "ensure that the fps on maps is high"): a plan may be { of: another plan, light: true }: the same city with at most two shops side by side, and every second parked car, tree and flower bed.
+// Nothing looks different close by: there is only less of it
+const LESS = /^rl-(car|van|flowers|flowerbed|streettree|foodcart)$/;
+export function planOf(plan) {
+  const p = PLANS.cities[plan] ?? (() => { throw new Error('no city called ' + plan + '. There is: ' + Object.keys(PLANS.cities).join(', ')); })(); if (!p.of) return p;
+  const q = structuredClone(PLANS.cities[p.of]); if (p.light) for (const side of ['west', 'east']) for (const [k, b] of Object.entries(q[side])) if (b.shops) b.shops = b.shops.slice(0, b.is === 'shops' && /^(north|south)/.test(k) ? 4 : 2); return { ...q, ...p };
+}
 export function cityDesign(plan, name) {
-  const p = PLANS.cities[plan] ?? (() => { throw new Error('no city called ' + plan + '. There is: ' + Object.keys(PLANS.cities).join(', ')); })();
+  const p = planOf(plan);
   const d = structuredClone(baseDesign()), S = STREET, T = TUNNEL, both = (r) => [r, { ...r, min: [-r.max[0], r.min[1]], max: [-r.min[0], r.max[1]] }];
   const pads = { GDI_Refinery: [-304, -40], GDI_Power_Plant: [-344, 44], GDI_Barracks: [-294, 48], Nod_Refinery: [304, -40], Nod_Power_Plant: [344, 44], Hand_of_Nod: [294, 48] };
   const halls = [[T.from, T.low, 0, -T.depth, { open: true }], [T.low, -T.low, -T.depth, -T.depth, { sunk: true, h: T.h }]].map(([a, b, z0, z1, o]) => ({ kind: 'cave', min: [a, T.y - T.half], max: [b, T.y + T.half], z: [z0, z1], dress: 'highway', ...o }));
@@ -156,6 +163,7 @@ export function cityDesign(plan, name) {
     for (const [is, x, y, yaw] of [['rl-car', -130, -76.6, 0], ['rl-bus', -230, 66.9 + 0.6, 0], ['rl-car', -205, 76.6, 0], ['rl-van', -187, 100, 1], ['rl-car', -249.2, -100, 1], ['rl-car', -114.8, 110, 1], ['rl-van', -62, 5.7, 0], ['rl-car', -177.2, 36, 1], ['rl-ambulance', -114.8, -40, 1]]) q(is, x, y, yaw);
     for (const [m, x, y, deg] of side === 'west' ? [['VDX_NOD_BUGGY', -33, 24, 70], ['VDX_GDI_APC', -140, -69, 20]] : [['VDX_NOD_LTANK', -140, -69, 200], ['VDX_GDI_HUMVEE', -33, 24, 250]]) q(m, x, y, 0, { wreck: true, deg, scene: 'burnt out in the street' });
   }
+  if (p.light) { const seen = {}; d.extra_models = d.extra_models.filter((m) => !LESS.test(m.model) || (seen[m.model + Math.sign(m.at[0])] = (seen[m.model + Math.sign(m.at[0])] ?? 0) + 1) % 2); }
   d.extra_models.push(...[72, 0].map((y) => ({ from: 'M01', model: 'lake-bridge', at: [0, y], yaw: 0, z: 0, anchor: [0, 0, 0], solid: true })));
   // harvesters come from these (small-base.mjs); guns to man on the quays; crates; weapons
   d.spawners.push({ preset: 'Own_GDI_Harvester', at: [-330, -44], deg: 180, mirror: false, lift: 0.8 }, { preset: 'Own_Nod_Harvester', at: [330, -44], deg: 0, mirror: false, lift: 0.8 }, { preset: 'CnC_Spawner_Crate', at: [0, 0], mirror: false }, { preset: 'CnC_Spawner_Cannon_Emplacement', at: [-22, 14] }, { preset: 'CnC_Spawner_Rocket_Emplacement', at: [-22, 58] }, { preset: 'CnC_Spawner_Rocket_Emplacement', at: [-22, -58] });
