@@ -19,6 +19,7 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
     node map.mjs city "<plan>" name= map=       a whole city from presets/cities.json (guides/CITIES.md)
     node map.mjs gaps [<map> | <object>]        can anybody see through an object we built? One map, one object, or all
     node map.mjs building "<name>"              photographs one building inside and out, and tries to walk into it
+    node map.mjs edit <map or .mix> flying=yes name=<new>   any finished map with helicopters, roof ramps and an unseen lid, all else the same
     node map.mjs edit hourglass name=<new>      the game's own Hourglass with a repair pad in each base and guard towers, all else the same (guides/EDIT-A-MAP.md)
     node map.mjs structures | pieces            ready scenes, tunnels, gates, bases
     node map.mjs routes <shape>                 a ground plan as a picture

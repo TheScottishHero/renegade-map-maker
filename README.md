@@ -40,7 +40,7 @@ The chat window of Ollama cannot build maps: it cannot run the tools. Use the wi
 
 **You have a drawing?** `node map.mjs ask "green valley at dusk" picture="plan.jpg" name=myvalley`. Your AI must be able to see pictures.
 
-**A whole city?** `node map.mjs city "grand theft" name=mycity`. **Curious what is in a map you have?** `node map.mjs read Under`, or give it any `.mix`. **Pictures of a map?** `node map.mjs album <name or .mix>`. **Change it by hand?** `node map.mjs editor <name or .mix>` writes the files for the Renegade Level Editor; every new map has them already, in `level-editor/` beside the `.mix`.
+**A whole city?** `node map.mjs city "grand theft" name=mycity`. **Curious what is in a map you have?** `node map.mjs read Under`, or give it any `.mix`. **Helicopters in any map?** `node map.mjs edit <map or .mix> flying=yes name=<new name>`. **Pictures of a map?** `node map.mjs album <name or .mix>`. **Change it by hand?** `node map.mjs editor <name or .mix>` writes the files for the Renegade Level Editor; every new map has them already, in `level-editor/` beside the `.mix`.
 
 It takes about ten minutes. The map is then in `output/maps/<name>/with-base-spawns/`: copy the `.mix` into the `Data` folder of your game. More: `INSTALL.md`.
 

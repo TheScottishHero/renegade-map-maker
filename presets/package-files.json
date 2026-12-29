@@ -497,6 +497,7 @@
   "source/tools/renegade-builder/waypaths.mjs",
   "source/tools/renegade-builder/web-ideas.mjs",
   "source/tools/renegade-builder/whole-check.mjs",
+  "source/tools/renegade-builder/fly-map.mjs",
   "source/tools/renegade-builder/widen-base.mjs",
   "source/tools/renegade-builder/widen-base.test.mjs",
   "source/tools/renegade-builder/wonder-pieces-2.mjs",

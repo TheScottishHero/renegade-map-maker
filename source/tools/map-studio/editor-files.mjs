@@ -4,6 +4,7 @@
 //   node map.mjs editor <map or file.mix>      -> <folder of the .mix>/level-editor/<map>/ and level-editor/READ-ME.txt
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 import { readMix } from '../renegade-builder/mix-lib.mjs';
+import { decodeDDS } from '../renegade-builder/dds-to-png.mjs';
 const ROOT = fileURLToPath(new URL('../../../', import.meta.url)), DB = path.join(ROOT, 'data/tools/game-data/Archive/always-dbs'), ALWAYS = path.join(ROOT, 'data/tools/game-data/Archive/always');
 
 // ---- the file format: chunks (u32 type, u32 size, top bit: has chunks inside) and micro chunks (u8 id, u8 size)
@@ -48,10 +49,10 @@ export function contents(mix) {
   return { tiles, terrain, ground, rest, own, buildings, objects, zones, spawners, paths, sounds, unknown, copy };
 }
 // the names of the game's presets, by number
-export function presetNames(file = path.join(DB, 'objects.ddb')) {
+export function presetNames(file = path.join(DB, 'objects.ddb'), more) {
   const defs = new Map(), tileOf = new Map(), physOf = new Map(), landOf = new Map(), soundOf = new Map(), nameOf = (d) => text(d).split('\\').pop().replace(/\.w3d$/i, '').toLowerCase(); if (!fs.existsSync(file)) return { defs, tileOf, physOf, landOf, soundOf };
   const base = (b) => { for (const v of all(b, 0x100)) { const q = micro(v); if (one(q, 1)?.length === 4 && one(q, 3)) return { id: num(one(q, 1)), name: text(one(q, 3)) }; } return null; };
-  for (const t of kids(fs.readFileSync(file)).filter((k) => k.t === 0x101)) for (const l of kids(t.d).filter((k) => k.t === 0x101)) for (const x of kids(l.d)) { const b = base(x.d); if (!b) continue; defs.set(b.id, { name: b.name, type: x.t }); if (x.t === 0x50001) { const v = kids(kids(x.d)[1].d).find((k) => k.t === 0x100), p = v && num(one(micro(v.d), 2)); if (p && !tileOf.has(p)) tileOf.set(p, b.id); } if (x.t === 0x50000) { const v = kids(kids(x.d)[1].d).find((k) => k.t === 0x100), f = v && one(micro(v.d), 2); if (f && !landOf.has(nameOf(f))) landOf.set(nameOf(f), b.id); } if (x.t === 0x30000) { const w = (x.d.toString('latin1').match(/[\w .\\-]+\.(wav|mp3)/i)?.[0] ?? '').split('\\').pop().toLowerCase(); if (w) soundOf.set(w, [...(soundOf.get(w) ?? []), b.id]); } const f = x.t === 0x20508 && find(x.d, 0x055ffe08); if (f) { const n = nameOf(one(micro(f), 1)); if (!physOf.has(n)) physOf.set(n, b.id); } }
+  for (const t of [fs.readFileSync(file), more].filter(Boolean).flatMap((b) => kids(b)).filter((k) => k.t === 0x101)) for (const l of kids(t.d).filter((k) => k.t === 0x101)) for (const x of kids(l.d)) { const b = base(x.d); if (!b) continue; defs.set(b.id, { name: b.name, type: x.t }); if (x.t === 0x50001) { const v = kids(kids(x.d)[1].d).find((k) => k.t === 0x100), p = v && num(one(micro(v.d), 2)); if (p && !tileOf.has(p)) tileOf.set(p, b.id); } if (x.t === 0x50000) { const v = kids(kids(x.d)[1].d).find((k) => k.t === 0x100), f = v && one(micro(v.d), 2); if (f && !landOf.has(nameOf(f))) landOf.set(nameOf(f), b.id); } if (x.t === 0x30000) { const w = (x.d.toString('latin1').match(/[\w .\\-]+\.(wav|mp3)/i)?.[0] ?? '').split('\\').pop().toLowerCase(); if (w) soundOf.set(w, [...(soundOf.get(w) ?? []), b.id]); } const f = x.t === 0x20508 && find(x.d, 0x055ffe08); if (f) { const n = nameOf(one(micro(f), 1)); if (!physOf.has(n)) physOf.set(n, b.id); } }
   return { defs, tileOf, physOf, landOf, soundOf };
 }
 
@@ -61,7 +62,7 @@ export const TERRAIN_ID = 1000000001;
 const LADDER = 0x40125, WAY = 204800002;
 // the presets this map needs and the game does not have: its ground, and every model the map maker drew or put there without a preset
 export function ownPresets(c, names, title) {
-  const mine = new Set(c.own), list = [], by = new Map(); let id = TERRAIN_ID; const add = (p) => { list.push(p); return p.id; }, here = (n) => `Levels\\${title}\\${n}.w3d`;
+  const mine = new Set(c.own), list = [], by = new Map(); let id = Math.max(TERRAIN_ID - 1, ...[...names.defs.keys()].filter((k) => k >= TERRAIN_ID && k < TERRAIN_ID + 1e6)) + 1; const add = (p) => { list.push(p); return p.id; }, here = (n) => `Levels\\${title}\\${n}.w3d`;
   c.terrain.forEach((n, i) => by.set(n, { land: true, id: add({ kind: 'land', id: id++, name: title + ' - terrain' + (i ? ' ' + (i + 1) : ''), model: mine.has(n) ? here(n) : 'always\\' + n + '.w3d' }) }));
   for (const x of c.rest) { if (by.has(x.model)) continue; const own = mine.has(x.model);
     if (!own && names.landOf.has(x.model)) { by.set(x.model, { land: true, id: names.landOf.get(x.model) }); continue; }
@@ -103,13 +104,15 @@ export function levelFile(c, names, title, own = ownPresets(c, names, title), mo
   return { file: Buffer.concat([box(0x50009, raw(0x100, Buffer.alloc(0)), box(0x101, ...nodes)), box(0x50012, settings), ...c.copy.map((x) => raw(x.t, x.d, x.c))]), count, left };
 }
 // Presets/temps20.ddb: what the editor loads beside the game's own list
-export function presetFile(list) {
+// extra: the .ddb a map brings along (the repair pads of a changed Hourglass): the same kind of file, so its lists are taken over whole
+export function presetFile(list, extra) {
   let ptr = 0x0b000000; const base = (id, name) => raw(0x100, Buffer.concat([m(1, u32(id)), m(3, str(name))])), wrap = (t, ...k) => box(t, raw(0x100100, u32(ptr += 64)), box(0x100101, ...k)), presets = [];
   const defs = list.map((p) => { if (p.kind !== 'body') presets.push(wrap(0x50007, raw(0x101, Buffer.from([0])), raw(0x100, Buffer.concat([m(1, u32(p.id)), m(2, flag(1)), m(5, u32(ptr)), ...(p.kind === 'land' ? [m(7, u32(4550))] : [])]))));
     if (p.kind === 'land') return wrap(0x50000, raw(0x100, Buffer.concat([m(2, str(p.model)), m(3, str(''))])), box(0x200, base(p.id, p.name)));
     if (p.kind === 'tile') return wrap(0x50001, raw(0x100, m(2, u32(p.phys))), box(0x200, base(p.id, p.name)));
     return wrap(0x20508, box(0x01070002, box(0x055ffe07, base(p.id, '')), raw(0x055ffe08, Buffer.concat([m(1, str(p.model)), m(2, flag(1))]))), raw(0x01070003, m(0, flag(0)))); });
-  return Buffer.concat([box(0x101, raw(0x100, Buffer.alloc(0)), box(0x101, ...defs)), box(0x50008, box(0x101, ...presets), raw(0x102, Buffer.alloc(0)))]);
+  const E = extra ? kids(extra) : [], from = (t) => E.filter((k) => k.t === t).flatMap((k) => kids(k.d).filter((q) => q.t === 0x101)).flatMap((k) => kids(k.d)).map((k) => raw(k.t, k.d, k.c));
+  return Buffer.concat([box(0x101, raw(0x100, Buffer.alloc(0)), box(0x101, ...defs, ...from(0x101))), box(0x50008, box(0x101, ...presets, ...from(0x50008)), raw(0x102, Buffer.alloc(0)))]);
 }
 // the game places the parts of our models one by one, so the files hold loose parts. The editor loads a model by the name of its file: this adds the list that ties the parts together
 export function tied(b, name) {
@@ -170,16 +173,21 @@ GOOD TO KNOW
 `;
 
 // ---- the folder
+// 29 Dec, a player: "I opened it but the graphics look ugly". The pictures of light and shadow are called mp_hrglas+\28.dds: a folder and a name. Windows took the
+// folder off, 28.dds lay by itself and the editor drew the ground without its light. It looks for the .tga in that folder (EditorAssetMgr::Determine_Real_Location)
+export const inFolder = (name) => String(name).split(/[\\/]/).filter((q) => q && q !== '..' && q !== '.').slice(-2);
+export function asTga(dds) { const { w, h, rgb: p } = decodeDDS(dds), n = p.length / (w * h), o = Buffer.alloc(18 + w * h * 3); o[2] = 2; o.writeUInt16LE(w, 12); o.writeUInt16LE(h, 14); o[16] = 24; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const s = ((h - 1 - y) * w + x) * n, q = 18 + (y * w + x) * 3; o[q] = p[s + 2]; o[q + 1] = p[s + 1]; o[q + 2] = p[s]; } return o; }
 export function editorFiles(file, { to, extra = true } = {}) {
-  const mix = readMix(file), title = path.basename(file).replace(/\.mix$/i, ''), c = contents(mix), names = presetNames(); if (!names.defs.size) return { ok: false, why: 'the game files are not set up: run setup first' };
+  const mix = readMix(file), title = path.basename(file).replace(/\.mix$/i, ''), c = contents(mix), brought = mix.entries.find((e) => /\.ddb$/i.test(e.name))?.data, names = presetNames(undefined, brought && Buffer.from(brought)); if (!names.defs.size) return { ok: false, why: 'the game files are not set up: run setup first' };
   if (!c.terrain.length) return { ok: false, why: 'no ground found in ' + title };
   const base = to ?? path.join(path.dirname(file), 'level-editor'), dir = path.join(base, title), models = path.join(dir, 'Levels', title), files = []; fs.mkdirSync(models, { recursive: true }); fs.mkdirSync(path.join(dir, 'Presets'), { recursive: true });
   const put = (f, d, what) => { const p = path.join(dir, ...f.split('/')); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, d); files.push({ file: f.replace(/\//g, '\\'), what }); };
   const inMix = new Map(mix.entries.map((e) => [e.name.toLowerCase(), e])), modelOf = (n) => { const e = inMix.get(n + '.w3d'), f = path.join(ALWAYS, n + '.w3d'); return e ? Buffer.from(e.data) : fs.existsSync(f) ? fs.readFileSync(f) : null; };
   const own = ownPresets(c, names, title), lvl = levelFile(c, names, title, own, modelOf), ground = c.terrain[0] + '.w3d'; put(`Levels/${title}.lvl`, lvl.file, 'the level: what stands where. This is the file to open');
-  put('Presets/temps20.ddb', presetFile(own.list), 'tells the editor about the ground and the new objects of this map');
-  let w = 0, t = 0; for (const e of mix.entries) { const x = e.name.split('.').pop().toLowerCase(); if (!['w3d', 'tga', 'dds'].includes(x)) continue; const d = Buffer.from(e.data); fs.writeFileSync(path.join(models, path.basename(e.name)), x === 'w3d' ? tied(d, path.basename(e.name).slice(0, -4)) : d); x === 'w3d' ? w++ : t++; }
-  files.push({ file: `Levels\\${title}\\${ground}`, what: 'the ground, tunnels and scenery (3D model)' }, { file: `Levels\\${title}\\*.w3d`, what: w - 1 + ' other models of this map' }, { file: `Levels\\${title}\\*.tga, *.dds`, what: t + ' textures of this map' });
+  put('Presets/temps20.ddb', presetFile(own.list, brought && Buffer.from(brought)), 'tells the editor about the ground and the new objects of this map');
+  let w = 0, t = 0, shade = 0; for (const e of mix.entries) { const x = e.name.split('.').pop().toLowerCase(); if (!['w3d', 'tga', 'dds'].includes(x)) continue; const d = Buffer.from(e.data), at = inFolder(e.name), f = path.join(models, ...at); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, x === 'w3d' ? tied(d, at.at(-1).slice(0, -4)) : d); x === 'w3d' ? w++ : t++;
+    if (at.length > 1 && x === 'dds') { fs.writeFileSync(f.replace(/\.dds$/i, '.tga'), asTga(d)); shade++; } }
+  files.push({ file: `Levels\\${title}\\${ground}`, what: 'the ground, tunnels and scenery (3D model)' }, { file: `Levels\\${title}\\*.w3d`, what: w - 1 + ' other models of this map' }, { file: `Levels\\${title}\\*.tga, *.dds`, what: t + ' textures of this map' }); if (shade) files.push({ file: `Levels\\${title}\\*+\\*`, what: shade + ' pictures of light and shadow. Keep them in their folder' });
   if (extra) { const copy = (from, f, what) => { if (fs.existsSync(from)) put(f, fs.readFileSync(from), what); }; copy(path.join(DB, 'objects.ddb'), 'Presets/objects.ddb', "the game's own list of presets (your copy)"); copy(path.join(DB, 'conv10.cdb'), 'Presets/conv10.cdb', "the game's conversations (your copy)"); copy(path.join(DB, 'strings.tdb'), 'Always/TranslationDB/strings.tdb', "the game's texts (your copy)"); const ini = fs.existsSync(ALWAYS) ? fs.readdirSync(ALWAYS).filter((f) => /\.ini$/i.test(f)) : []; for (const f of ini) { fs.mkdirSync(path.join(dir, 'Always/INI'), { recursive: true }); fs.copyFileSync(path.join(ALWAYS, f), path.join(dir, 'Always/INI', f)); } if (ini.length) files.push({ file: 'Always\\INI\\*.ini', what: ini.length + " settings of the game (your copy)" }); }
   const r = { count: lvl.count, left: [...lvl.left, ...c.unknown], files, pieces: c.terrain.reduce((n, k) => n + c.ground[k], 0), points: c.spawners.reduce((n, s) => n + Math.max(1, s.points.length), 0) }; fs.writeFileSync(path.join(base, 'READ-ME.txt'), readMe(title, r, title + '.mix').replace(/\n/g, '\r\n'));
   const back = readLevel(fs.readFileSync(path.join(dir, 'Levels', title + '.lvl')), names, own.list.map((p) => p.id)); return { ok: !back.bad.length, map: title, folder: dir, open: path.join(dir, 'Levels', title + '.lvl'), readMe: path.join(base, 'READ-ME.txt'), ...r, ...(back.bad.length && { why: back.bad.slice(0, 5) }) };

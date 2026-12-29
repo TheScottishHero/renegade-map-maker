@@ -38,18 +38,18 @@ export const back = (x, y) => { let lo = x - D - 1, hi = x + D + 1; for (let i =
 
 // ---- chunks
 export const kids = (b, s = 0, e = b.length) => { const o = []; for (let p = s; p + 8 <= e;) { const r = b.readUInt32LE(p + 4), z = r & 0x7fffffff; if (p + 8 + z > e) throw Error('a chunk runs over its parent'); o.push({ t: b.readUInt32LE(p), p, ds: p + 8, de: p + 8 + z, c: r >>> 31 }); p += 8 + z; } return o; };
-const chunk = (t, body, c = 0) => { const h = Buffer.alloc(8); h.writeUInt32LE(t, 0); h.writeUInt32LE((body.length | (c ? 0x80000000 : 0)) >>> 0, 4); return Buffer.concat([h, body]); };
-const u32s = (a) => { const b = Buffer.alloc(a.length * 4); a.forEach((v, i) => b.writeUInt32LE(v >>> 0, i * 4)); return b; }, f32s = (a) => { const b = Buffer.alloc(a.length * 4); a.forEach((v, i) => b.writeFloatLE(v, i * 4)); return b; };
-const text = (b, s, e) => b.toString('latin1', s, e).split('\0')[0];
-const F = (b, o, n) => Array.from({ length: n }, (_, i) => b.readFloatLE(o + i * 4));
+export const chunk = (t, body, c = 0) => { const h = Buffer.alloc(8); h.writeUInt32LE(t, 0); h.writeUInt32LE((body.length | (c ? 0x80000000 : 0)) >>> 0, 4); return Buffer.concat([h, body]); };
+export const u32s = (a) => { const b = Buffer.alloc(a.length * 4); a.forEach((v, i) => b.writeUInt32LE(v >>> 0, i * 4)); return b; }, f32s = (a) => { const b = Buffer.alloc(a.length * 4); a.forEach((v, i) => b.writeFloatLE(v, i * 4)); return b; };
+export const text = (b, s, e) => b.toString('latin1', s, e).split('\0')[0];
+export const F = (b, o, n) => Array.from({ length: n }, (_, i) => b.readFloatLE(o + i * 4));
 export const chain = (b, ids) => { const out = []; let s = 0, e = b.length; for (const id of ids) { const k = kids(b, s, e).find((q) => q.t === id); if (!k) throw Error('no chunk ' + id.toString(16)); out.push(k); s = k.ds; e = k.de; } return out; };
 export const micros = (b, k) => { const o = []; for (let q = k.ds; q + 2 <= k.de; q += 2 + b[q + 1]) o.push({ id: b[q], n: b[q + 1], o: q + 2 }); return o; };
 // replaces the bytes from..to inside the chunks of `up` (outermost first) and corrects their lengths
-const splice = (b, up, from, to, bytes) => { const out = Buffer.concat([b.subarray(0, from), bytes, b.subarray(to)]); for (const k of up) { const r = out.readUInt32LE(k.p + 4); out.writeUInt32LE((((r & 0x7fffffff) + bytes.length - (to - from)) | (r & 0x80000000)) >>> 0, k.p + 4); } return out; };
+export const splice = (b, up, from, to, bytes) => { const out = Buffer.concat([b.subarray(0, from), bytes, b.subarray(to)]); for (const k of up) { const r = out.readUInt32LE(k.p + 4); out.writeUInt32LE((((r & 0x7fffffff) + bytes.length - (to - from)) | (r & 0x80000000)) >>> 0, k.p + 4); } return out; };
 
 // ---- one terrain mesh: cut, moved, written again
 const lerp = (a, b, t) => { const o = new Map(); for (const [k, w] of a) o.set(k, w * (1 - t)); for (const [k, w] of b) o.set(k, (o.get(k) ?? 0) + w * t); return o; };
-const readMesh = (b, m) => { const K = kids(b, m.ds, m.de), h = K.find((k) => k.t === 0x1f), V = K.find((k) => k.t === 2), T = K.find((k) => k.t === 0x20); return { K, attr: b.readUInt32LE(h.ds + 4), name: text(b, h.ds + 8, h.ds + 24), verts: Array.from({ length: (V.de - V.ds) / 12 }, (_, i) => F(b, V.ds + i * 12, 3)), tris: Array.from({ length: (T.de - T.ds) / 32 }, (_, i) => [0, 4, 8].map((q) => b.readUInt32LE(T.ds + i * 32 + q))) }; };
+export const readMesh = (b, m) => { const K = kids(b, m.ds, m.de), h = K.find((k) => k.t === 0x1f), V = K.find((k) => k.t === 2), T = K.find((k) => k.t === 0x20); return { K, attr: b.readUInt32LE(h.ds + 4), name: text(b, h.ds + 8, h.ds + 24), verts: Array.from({ length: (V.de - V.ds) / 12 }, (_, i) => F(b, V.ds + i * 12, 3)), tris: Array.from({ length: (T.de - T.ds) / 32 }, (_, i) => [0, 4, 8].map((q) => b.readUInt32LE(T.ds + i * 32 + q))) }; };
 const near = (p) => p.map((v) => Math.round(v * 500)).join();
 function cutMesh(M) {   // -> polygons { from: triangle, ring: [{ p, w }] }
   const cut = (polys, axis, at) => polys.flatMap((g) => { const s = g.ring.map((q) => q.p[axis] - at); if (s.every((v) => v <= 1e-3) || s.every((v) => v >= -1e-3)) return [g]; const A = [], B = []; g.ring.forEach((q, i) => { const r = g.ring[(i + 1) % g.ring.length], a = s[i], c = s[(i + 1) % s.length]; if (a <= 1e-3) A.push(q); if (a >= -1e-3) B.push(q); if ((a > 1e-3 && c < -1e-3) || (a < -1e-3 && c > 1e-3)) { const flip = near(q.p) > near(r.p), [m, n, ma, na] = flip ? [r, q, c, a] : [q, r, a, c], t = ma / (ma - na), x = { p: m.p.map((v, k) => v + (n.p[k] - v) * t), w: lerp(m.w, n.w, t) }; x.p[axis] = at; A.push(x); B.push(x); } }); return [A, B].filter((r) => r.length > 2).map((ring) => ({ from: g.from, ring })); });
@@ -89,7 +89,7 @@ function writeMesh(b, m, M, polys) {
   };
   const body = Buffer.concat(M.K.map((k) => one(k, M.K))); return { data: chunk(0, body, m.c), tris: tris.length, stats };
 }
-function tree(tris, P, mark) {
+export function tree(tris, P, mark) {
   const box = (ids) => { const p = ids.flatMap((i) => tris[i].map((j) => P[j])); return [0, 1, 2].map((a) => Math.min(...p.map((q) => q[a]))).concat([0, 1, 2].map((a) => Math.max(...p.map((q) => q[a])))); }, nodes = [], order = [], mid = tris.map((t) => [0, 1, 2].map((a) => t.reduce((s, j) => s + P[j][a], 0) / 3));
   (function make(ids) { const me = nodes.length, B = box(ids); nodes.push(null); if (ids.length <= 4) { nodes[me] = [B, (order.length | 0x80000000) >>> 0, ids.length]; order.push(...ids); return me; } const a = [0, 1, 2].sort((p, q) => B[q + 3] - B[q] - B[p + 3] + B[p])[0], s = [...ids].sort((p, q) => mid[p][a] - mid[q][a]), h = s.length >> 1, l = make(s.slice(0, h)), r = make(s.slice(h)); nodes[me] = [B, l, r]; return me; })(tris.map((_, i) => i));
   return chunk(0x90, Buffer.concat([chunk(0x91, u32s([nodes.length, tris.length, 0, 0, 0, 0, 0, 0])), chunk(0x92, u32s(order)), chunk(0x93, Buffer.concat(nodes.map(([B, l, r]) => Buffer.concat([f32s(B), u32s([l, r])]))))]), mark);
@@ -149,7 +149,7 @@ function heights(b) {   // the coarse height table is read back from where the g
   const dx = (hi[0] - lo[0]) / w, dy = (hi[1] - lo[1]) / h; for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const y = lo[1] + (j + 0.5) * dy; if (calm(y, y)) continue; const q = Math.max(0, Math.min(w - 1, Math.floor((back(lo[0] + (i + 0.5) * dx, y) - lo[0]) / dx))); b.writeFloatLE(old.readFloatLE((j * w + q) * 4), v.ds + (j * w + i) * 4); }
 }
 // a record out of another map, with its own numbers renewed
-const renew = (rec, base) => { const seen = new Map(), fresh = (v) => { if (!seen.has(v)) seen.set(v, base + seen.size * 8); return seen.get(v); }; const o = Buffer.from(rec); (function walk(s, e) { for (const k of kids(o, s, e)) { if (k.c) { walk(k.ds, k.de); continue; } if (k.t === 0x100100) { o.writeUInt32LE(fresh(o.readUInt32LE(k.ds)), k.ds); continue; } if (![0x660055, 0x555040, 0xc56bd8c, 0x367a68a4, 0x255f4723, 0x7ceeb2f].includes(k.t)) continue; for (const m of micros(o, k)) if (m.n === 4) { const v = o.readUInt32LE(m.o); if (v >= 60000000 && v < 1000000000) o.writeUInt32LE(fresh(v), m.o); } } })(0, o.length); return { data: o, fresh }; };
+export const renew = (rec, base) => { const seen = new Map(), fresh = (v) => { if (!seen.has(v)) seen.set(v, base + seen.size * 8); return seen.get(v); }; const o = Buffer.from(rec); (function walk(s, e) { for (const k of kids(o, s, e)) { if (k.c) { walk(k.ds, k.de); continue; } if (k.t === 0x100100) { o.writeUInt32LE(fresh(o.readUInt32LE(k.ds)), k.ds); continue; } if (![0x660055, 0x555040, 0xc56bd8c, 0x367a68a4, 0x255f4723, 0x7ceeb2f].includes(k.t)) continue; for (const m of micros(o, k)) if (m.n === 4 && !(k.t === 0x660055 && m.id === 6)) { const v = o.readUInt32LE(m.o); if (v >= 60000000 && v < 1000000000) o.writeUInt32LE(fresh(v), m.o); } } })(0, o.length); return { data: o, fresh }; };
 const STATICS = [0x20001, 0x6090609, 0x770100];
 function addStatics(b, glacier) {
   const up = chain(b, STATICS), G = chain(glacier, STATICS).at(-1), list = kids(glacier, G.ds, G.de).filter((k) => k.t === 0x770101), made = []; let n = 0;
@@ -171,7 +171,7 @@ function addRepairZone(b, glacier, pad, nr) {
   const up = chain(b, LIST); return splice(b, up, up.at(-1).de, up.at(-1).de, data);
 }
 // the game does not go by the name of the file: the level file says which layout and which definitions belong to it
-function nameInside(b, name) { const [k] = chain(b, [0x3c51c460]), m = micros(b, k).find((q) => q.id === 1), v = Buffer.from(name + '.lsd\0', 'latin1'); return splice(b, [k], m.o - 2, m.o + m.n, Buffer.concat([Buffer.from([1, v.length]), v])); }
+export function nameInside(b, name) { const [k] = chain(b, [0x3c51c460]), m = micros(b, k).find((q) => q.id === 1), v = Buffer.from(name + '.lsd\0', 'latin1'); return splice(b, [k], m.o - 2, m.o + m.n, Buffer.concat([Buffer.from([1, v.length]), v])); }
 function addRepairBay(b, glacier, pad, nr) {
   const LIST = [0x3c51c461, 0x40000, 0x36a82ea6, 0x36a82ea5], SCRIPTS = [0x3c51c461, 0x40000, 0x36a82eab], G = chain(glacier, LIST).at(-1), deep = (d, s, e, t) => { for (const c of kids(d, s, e)) { if (c.t === t) return c; if (c.c) { const r = deep(d, c.ds, c.de, t); if (r) return r; } } return null; }, at = (d, k) => micros(d, deep(d, k.ds, k.de, 0xc56bd31)).find((m) => m.id === 1).o;
   const rec = kids(glacier, G.ds, G.de).filter((k) => k.t === 0x40145).find((k) => { const o = at(glacier, k); return Math.hypot(glacier.readFloatLE(o) - pad.from[0], glacier.readFloatLE(o + 4) - pad.from[1]) < 2; }); if (!rec) throw Error('no such repair bay in Glacier Flying');

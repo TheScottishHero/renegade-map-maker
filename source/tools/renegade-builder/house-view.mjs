@@ -24,6 +24,7 @@ export function meshes(b) {
         if (t === 0x2d && !m.colour) m.colour = [b[p + 8], b[p + 9], b[p + 10]];   // a mesh with no picture still has a paint colour
         // 28 Dec: glass. One pass whose picture is added to what stands behind it (shader: goes on 1, comes from 1)
         if (t === 0x29) m.blend = Array.from({ length: (q - p) / 16 }, (_, i) => b[p + i * 16 + 3] === 1 && b[p + i * 16 + 7] === 1);
+        if (t === 0x29 && !m.cut) m.cut = Array.from({ length: (q - p) / 16 }, (_, i) => b[p + i * 16 + 12] === 1);   // 29 Dec: the game cuts the holes of the picture out (leaves, fences)
         if (t === 0x38) m.passes = (m.passes ?? 0) + 1;
         if (t === 0x3a && m.shaderId === undefined) m.shaderId = b.readUInt32LE(p);
         if (t === 0x3b && !m.dcg) { m.dcg = []; for (let i = p; i + 4 <= q; i += 4) m.dcg.push(b[i] / 255); }
@@ -67,7 +68,7 @@ export function renderSheet(houses, ownDDS, outPath, W = 640, H = 440, angles = 
       try {
         const bytes = own ?? (file ? readFileSync(file) : null);
         im = bytes?.toString('latin1', 0, 4) === 'DDS ' ? decodeDDS(bytes) : null;
-        if (im && CUT_OUT.test(name)) im.alpha = decodeAlpha(bytes);
+        if (im) { if (CUT_OUT.test(name)) im.alpha = decodeAlpha(bytes); im.holes = () => (im.kept ??= im.alpha ?? decodeAlpha(bytes)); }
         const tga = !im && archive.map((d) => d + base + '.tga').find(existsSync); if (tga) im = plainTGA(readFileSync(tga));   // a few game pictures are only there as .tga
       } catch { im = null; }
       if (!im) missing.add(name);
@@ -112,14 +113,15 @@ export function renderSheet(houses, ownDDS, outPath, W = 640, H = 440, angles = 
           const light3 = light && c3.map((c) => c.li);
           const S = c3.map(({ p, uv: q2 }) => { const d = p.map((q, i) => q - cam[i]), z = dot(d, f); return [W / 2 + F * dot(d, r) / z, H / 2 - F * dot(d, u) / z, 1 / z, q2[0] / z, q2[1] / z]; });
           const area = (S[1][0] - S[0][0]) * (S[2][1] - S[0][1]) - (S[2][0] - S[0][0]) * (S[1][1] - S[0][1]); if (Math.abs(area) < 1e-9) continue;
+          const holes = m.cut?.[m.shaderId ?? 0] ? im?.holes?.() : im?.alpha && [0, 1].some((k) => Math.max(...uv.map((p) => p[k])) - Math.min(...uv.map((p) => p[k])) > 0.85) ? im.alpha : null;
           for (let y = Math.max(0, Math.floor(Math.min(...S.map((s) => s[1])))); y <= Math.min(H - 1, Math.max(...S.map((s) => s[1]))); y++)
             for (let x = Math.max(0, Math.floor(Math.min(...S.map((s) => s[0])))); x <= Math.min(W - 1, Math.max(...S.map((s) => s[0]))); x++) {
               const w0 = ((S[1][0] - x) * (S[2][1] - y) - (S[2][0] - x) * (S[1][1] - y)) / area, w1 = ((S[2][0] - x) * (S[0][1] - y) - (S[0][0] - x) * (S[2][1] - y)) / area, w2 = 1 - w0 - w1;
               if (w0 < -1e-6 || w1 < -1e-6 || w2 < -1e-6) continue;
               const iz = w0 * S[0][2] + w1 * S[1][2] + w2 * S[2][2]; if (iz <= depth[y * W + x]) continue;
-              if (im?.alpha && [0, 1].some((k) => Math.max(...uv.map((p) => p[k])) - Math.min(...uv.map((p) => p[k])) > 0.85)) {
+              if (holes) {
                 const au = (w0 * S[0][3] + w1 * S[1][3] + w2 * S[2][3]) / iz, av = (w0 * S[0][4] + w1 * S[1][4] + w2 * S[2][4]) / iz;
-                if (im.alpha[Math.floor(((1 - av) % 1 + 1) % 1 * im.h) * im.w + Math.floor(((au % 1) + 1) % 1 * im.w)] < 100) continue;   // a hole: what is behind shows
+                if (holes[Math.floor(((1 - av) % 1 + 1) % 1 * im.h) * im.w + Math.floor(((au % 1) + 1) % 1 * im.w)] < 100) continue;   // a hole: what is behind shows
               }
               if (!sheer) depth[y * W + x] = iz;
               let c = m.names.length ? [255, 0, 255] : m.colour ?? [140, 140, 140];

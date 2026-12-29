@@ -1,4 +1,5 @@
-import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { edit, EDITS } from './edit-map.mjs'; import { ask, toolkit, wantsOriginal } from './ask-agent.mjs';
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { edit, EDITS, change, CHANGES } from './edit-map.mjs'; import { ask, toolkit, wantsOriginal, aboutMap, changesIn, notHere } from './ask-agent.mjs';
+import { readConfig } from './config.mjs'; import { findMap, readBuilt } from './read-map.mjs'; import { meshes } from '../renegade-builder/house-view.mjs'; import { assetBuffer } from '../renegade-builder/object-ground-check.mjs'; import { readMix } from '../renegade-builder/mix-lib.mjs'; import { flies } from '../renegade-builder/fly-map.mjs'; import { editorFiles, inFolder } from './editor-files.mjs';
 test('a change to a map of the game: refuses what it cannot do, makes what it can', async () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'edit-')); try {
     assert.match((await edit('field', { name: 'a', out })).why, /no ready change/); assert.match((await edit('hourglass', { out })).why, /new name/); assert.match((await edit('hourglass', { name: 'Hourglass', out })).why, /map of the game/); assert.equal(fs.readdirSync(out).length, 0);
@@ -24,4 +25,35 @@ test('no ready change for that original: the program says so itself, no model is
 });
 test('a map without a real name gets one out of the wish', async () => {
   const got = []; const P = { ideas: [], themes: {}, shapes: {}, exists: () => false, make: async (w, o) => { got.push(o.name); return { ok: true, name: o.name }; } }, k = toolkit(P, { request: 'a desert at dusk with oil wells beside the road' }); await k.call('make_map', { wish: 'a desert at dusk with oil wells beside the road', name: 'map' }); assert.deepEqual(got, ['desertwells']);
+});
+const HAVE = [{ id: '@hourglasspad3', title: 'C&C_HourglassPad3' }, { id: 'junglefalls', title: 'C&C_Junglefalls' }, { id: '@field2', title: 'C&C_Field2' }];
+test('29 Dec: a request about a finished map is about that map, and never makes a new one', async () => {
+  const id = (t, open) => aboutMap(t, HAVE, open)?.id ?? null;
+  for (const [t, open, want] of [['swap buildings in C&C_HourglassPad3 for their flying variants', undefined, '@hourglasspad3'], ['swap the buildings for their flying variants', '@hourglasspad3', '@hourglasspad3'], ['make it a flying map', '@hourglasspad3', '@hourglasspad3'], ['add helicopters to this map', 'junglefalls', 'junglefalls'], ['please change hourglasspad3 so we can fly', undefined, '@hourglasspad3'], ['make junglefalls flyable', 'junglefalls', 'junglefalls'], ['make junglefalls flyable', undefined, 'junglefalls'],
+    ['a snow valley at night with a lab', '@hourglasspad3', null], ['a new map like this one but in snow', '@hourglasspad3', null], ['a desert with a crashed helicopter and a bridge', '@hourglasspad3', null], ['make a map with jungle falls and a cave', undefined, null], ['make it a flying map', undefined, null], ['make air version', '@hourglasspad3', '@hourglasspad3'], ['put the flying buildings instead', '@hourglasspad3', '@hourglasspad3'], ['C&C_HourglassPad3 flying', undefined, '@hourglasspad3'], ['c&c_hourglasspad3.mix flying version please', undefined, '@hourglasspad3'], ['make a map with two bases and a helicopter pad', '@hourglasspad3', null], ['a flying map with a volcano', '@hourglasspad3', null]]) assert.equal(id(t, open), want, t);
+  const did = [], P = { maps: () => HAVE, changes: CHANGES, change: async (m, o) => { did.push([m, o.name]); return { ok: true, name: o.name, map: 'C&C_X', ramps: ['GDI Barracks'], noRamp: [], lid: '46 m' }; }, exists: () => false, make: () => assert.fail('a new map was made'), edits: EDITS, ideas: [], themes: {}, shapes: {} }, no = { chat: () => assert.fail('a model was asked') };
+  const r = await ask('swap buildings in C&C_HourglassPad3 for their flying variants', P, no); assert.equal(r.ok, true); assert.deepEqual(did, [['@hourglasspad3', 'hourglasspad3fly']]); assert.match(r.says, /Nobody has played it/);
+  for (const [t, open, says] of [['add a disco ball to C&C_HourglassPad3', undefined, /cannot make that change/], ['swap buildings in C&C_Nowhere9 for their flying variants', undefined, /do not have C&C_Nowhere9/], ['turn this map into winter', 'junglefalls', /C&C_Junglefalls is as it was/]]) { const q = await ask(t, { ...P, open }, no); assert.equal(q.ok, false, t); assert.match(q.says, says); assert.equal(q.maps.length, 0); } assert.equal(did.length, 1);
+  await ask('make Field a flying map', P, no); assert.equal(did.at(-1)[0], 'field'); assert.equal(changesIn('swap the guns, no helicopters please', CHANGES).length, 0); assert.equal(notHere('make a city called C&C_Foo_1 with a bank', []), null);
+});
+test('a flying version of the maps of the game: the switch, the ramps, the lid, and nothing else', async (t) => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'fly-')), G = [readConfig().gameFolder].filter(Boolean); try {
+    let field; try { field = findMap('Field', G); } catch { return t.skip('the game folder is not known'); }
+    const r = await change('Hourglass', { name: 'flytry', out, folders: G }); assert.equal(r.ok, true, JSON.stringify(r)); assert.equal(r.ramps.length, 8); assert.deepEqual(r.noRamp, []); const { entries } = readMix(r.play); assert.ok(flies(entries.find((e) => /\.lsd$/i.test(e.name)).data)); assert.ok(flies(entries.find((e) => /\.ldd$/i.test(e.name)).data));
+    assert.match((await change(r.play, { name: 'flytwice', out })).why, /allowed in this map already/); assert.match((await change('Hourglass', { name: 'flytry', out, folders: G })).why, /already/); assert.match((await change('Hourglass', { name: 'Hourglass', out, folders: G })).why, /map of the game/); assert.ok(!fs.existsSync(path.join(out, 'flytwice')));
+    // Islands: the harvester drives where the ramp of the GDI Refinery would stand
+    const i = await change('Islands', { name: 'flyisle', out, folders: G }); assert.equal(i.ok, true, JSON.stringify(i)); assert.match(i.noRamp.join(), /GDI Refinery: it would stand on the way of the harvester/); assert.equal(flies(readMix(field).entries.find((e) => /\.ldd$/i.test(e.name)).data), false);
+  } finally { fs.rmSync(out, { recursive: true, force: true }); }
+});
+test('Hourglass with pads in the Level Editor: light pictures in their folder with a .tga, and no pad left out', async (t) => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'pad-')); try {
+    const r = await edit('hourglass', { name: 'padlvl', out, tests: false }); assert.equal(r.ok, true, JSON.stringify(r)); assert.ok(r.play.includes('with-base-spawns'), 'where the window finds it'); const e = editorFiles(r.play, { to: path.join(out, 'le'), extra: false }); assert.equal(e.ok, true, JSON.stringify(e.why)); assert.deepEqual(e.left, []); assert.equal(e.count.buildings, 12);
+    const d = path.join(out, 'le/C&C_Padlvl/Levels/C&C_Padlvl'); for (const f of ['mp_hrglas+/28.tga', 'mp_hrglas+/28.dds']) assert.ok(fs.existsSync(path.join(d, f)), f); assert.ok(!fs.existsSync(path.join(d, '28.dds'))); const b = fs.readFileSync(path.join(d, 'mp_hrglas+/28.tga')); assert.equal(b.length, 18 + b.readUInt16LE(12) * b.readUInt16LE(14) * 3);
+    assert.deepEqual(inFolder('mp_hrglas+\\28.dds'), ['mp_hrglas+', '28.dds']); assert.deepEqual(inFolder('..\\..\\x.dds'), ['x.dds']);
+  } finally { fs.rmSync(out, { recursive: true, force: true }); }
+});
+test('29 Dec: pictures of a map of the game show every layer of its ground, its shadows, and leaves with holes', async (t) => {
+  let file; try { file = findMap('Hourglass', [readConfig().gameFolder].filter(Boolean)); } catch { return t.skip('the game folder is not known'); }
+  const g = (await readBuilt(file)).groundMeshes; assert.ok(g.some((m) => (m.layers ?? []).length), 'more than the one rock'); assert.ok(g.some((m) => m.shade), 'light and shadow'); assert.ok(g.every((m) => m.v.every((p) => p.every(Number.isFinite))));
+  const palm = meshes(assetBuffer('PALM_C-L', readMix(file))); assert.equal(palm.find((m) => /FROND/.test(m.name)).cut[0], true); assert.equal(palm.find((m) => /TRNK/.test(m.name)).cut[0], false);
 });

@@ -70,6 +70,35 @@ function inPassing(t) {
 export const strayTheme = (request, a) => { const said = themeOf(String(request)), wish = themeOf(String(a.wish ?? '')); return !!(said && said === wish && THEMES[a.theme] && THEMES[a.theme].look !== THEMES[said].look); };
 // 29 Dec: "something cool in a ruined city" became four maps, ten minutes each. One map is meant unless the words say more
 export const oneMap = (request) => { const t = String(request).toLowerCase(); return !/\bmaps\b|\b(?:another|each|both|several|few|different ones|two|three|four|five|six|[2-6])\b/.test(t) && (t.match(/\bmap\b/g) ?? []).length < 2; };
+// 29 Dec, a player: a map was dropped into the window, then "swap the buildings in C&C_HourglassPad3 for their flying variants". The model was never told which map lay open:
+// it said there was no tool, or made three new maps. A request that speaks of a finished map is about that map, and the program answers it.
+// maps: [{ id, title }] the finished maps this computer has; open: the id of the one on the screen
+const bare = (t) => String(t).toLowerCase().replace(/^c&c[_ ]/, '').replace(/[^a-z0-9]/g, '');
+export function aboutMap(request, maps = [], open) {
+  const t = String(request), words = t.toLowerCase().match(/[a-z0-9&_]+/g) ?? [], near = new Set(words.flatMap((w, i) => [bare(w), bare(w + (words[i + 1] ?? '')), bare(w + (words[i + 1] ?? '') + (words[i + 2] ?? ''))]));
+  const full = (m) => [m.title, m.id].filter(Boolean).map((q) => bare(q)).filter((q) => q.length > 3), hit = maps.filter((m) => full(m).some((q) => near.has(q))).sort((a, b) => full(b)[0].length - full(a)[0].length || (b.id === open) - (a.id === open));
+  const fresh = /\b(?:new|another|different) map\b|\b(?:like|as in|similar to|inspired by|in the style of)\b/i.test(t), does = /\b(?:swap|change|replace|add|remove|delete|convert|turn|edit|modify|put|move|enable|allow|give|take out|get rid|make (?:it|this|that|them|the)|fix|with(?:out)?|for)\b/i.test(t);
+  const direct = !fresh && hit.find((m) => full(m).some((q) => new RegExp('\\b(?:make|turn|convert|edit|change|modify|version of|copy of)\\s+(?:the\\s+map\\s+|map\\s+)?(?:c&c[_ ])?' + q + '\\b(?!\\s+map\\s+with)', 'i').test(t))); if (direct) return direct;
+  const named = hit.find((m) => /[_\d]|c&c/i.test(m.title ?? '') && new RegExp('c&c[_ ]', 'i').test(t)) ?? hit.find((m) => /\d/.test(m.id) || m.id === open || m.id === '@' + open); if (named && !fresh && does) return named;
+  // "C&C_HourglassPad3 flying", "the flying buildings instead", "make air version": the flying version of the map that is named or open
+  const air = /\b(?:fly(?:ing)?|air|helicopter|heli|chopper|vtol) (?:version|variants?|buildings?|ones?|mode|map)\b|\bramps?\b.*\broofs?\b/i.test(t) && !/\bmap (?:with|that|in|of)\b/i.test(t), on = maps.find((m) => m.id === open); if (named && !fresh && (air || /^\W*c&c_\S+\s+(?:fly|flying|helicopters?)\W*$/i.test(t))) return named;
+  if (on && !fresh && air) return on;
+  return on && !fresh && (/\b(?:this|that|the|my|opened|same) (?:map|level|one|file|mix)\b|\b(?:in|on|to|of) it\b|\bmake it\b/i.test(t) || /^\W*(?:please |can you |could you |now |just |ok(?:ay)? )*(?:swap|change|replace|add|remove|delete|convert|turn|edit|modify|move|enable|allow|fix)\b/i.test(t)) ? on : null;
+}
+// "swap the buildings in C&C_HourglassPad3" on a computer that has no such map: not the original Hourglass, and not a new map
+export function notHere(request, maps = []) {
+  const t = String(request); if (/\b(?:call(?:ed|ing)?|named?|new map)\b/i.test(t) || !/\b(?:swap|change|replace|add|remove|delete|convert|turn|edit|modify|move|enable|fix|make)\b/i.test(t)) return null;
+  const n = /\bc&c[_ ]([a-z0-9_-]+)/i.exec(t)?.[1]; return n && !new RegExp('^(?:' + STOCK + '|walls_flying|city_flying|glacier_flying)$', 'i').test(n) && !maps.some((m) => [m.title, m.id].some((q) => bare(q ?? '') === bare(n))) && (/[_\d]/.test(n) || /^c&c_/i.test(t.slice(t.toLowerCase().indexOf('c&c')))) ? 'C&C_' + n : null;
+}
+// the changes for any finished map that the words ask for
+export const changesIn = (request, changes = {}) => Object.entries(changes).filter(([, c]) => { const w = c.words.exec(request)?.[0]; return w && !refused(request, w.toLowerCase()); }).map(([k]) => k);
+export async function changeMap(request, m, { change, changes = {}, exists }) {
+  const title = m.title ?? m.id, able = Object.values(changes).map((c) => c.says).join('; '), want = changesIn(request, changes);
+  if (!want.length) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. I cannot make that change to a finished map yet. What I can add to one: ' + able + '. If you want a new map instead, say "a new map" and what should be on it.' };
+  const base = bare(title).slice(0, 14) + 'fly'; let name = base, n = 2; while (exists(name)) name = base + n++; const r = await change(m.path ?? m.id, { name });
+  if (!r.ok) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. ' + r.why + (r.failed ? ': ' + r.failed.join('; ') : '') + '.' };
+  return { ok: true, maps: [{ ...r, passed: undefined }], about: title, says: 'Made ' + r.map + ' out of ' + title + '. Both teams can now buy helicopters. ' + (r.ramps.length ? 'Ramps to the roof: ' + r.ramps.join(', ') + '. ' : '') + (r.noRamp.length ? 'No ramp: ' + r.noRamp.join('; ') + '. ' : '') + 'An unseen lid ' + r.lid + ' up keeps the helicopters over the map. Nothing else was changed, and ' + title + ' itself is as it was. Nobody has played it yet.' };
+}
 export function toolkit({ make, check, explain, ideas, themes, shapes, exists, edit, edits = {} }, { most = 4, say = () => {}, request = '' } = {}) {
   const done = [], again = new Set(), FAILS = 3, plain = (t) => stems(t).join(' '); let finished = null, told = false, enough = false, reminded = 0, boasted = false;
   const tools = [
@@ -133,6 +162,10 @@ export const missingIn = (done) => done.filter((d) => d.ok && d.notInThisMap?.le
 // a model that made the map and then only said "done" has done the job: the program writes the report from what it measured
 export const report = (done) => { const good = done.filter((d) => d.ok), bad = done.filter((d) => !d.ok); return done.length ? [good.length && 'Made: ' + good.map((d) => d.name + (d.passed ? ' (' + d.passed + ')' : '')).join(', ') + '. Nobody has played ' + (good.length > 1 ? 'them' : 'it') + ' yet.', bad.length && 'Did not pass: ' + bad.map((d) => d.name ?? 'a map').join(', ') + '.'].filter(Boolean).join(' ') : 'the model stopped without making a map'; };
 export async function ask(request, parts, { root, model, steps = 14, chat, guide } = {}) {
+  const have = parts.maps?.() ?? [], about = parts.change && aboutMap(request, have, parts.open); if (about) return changeMap(request, about, parts);
+  const gone = parts.change && notHere(request, have); if (gone) return { ok: false, maps: [], about: gone, says: 'No map was made. I do not have ' + gone + ' here. Drop its .mix file into the window first (or give the file to: node map.mjs edit <file.mix> flying=yes name=<new name>), then ask again.' };
+  // the same for a map of the game: "make Field a flying map"
+  const g = parts.change && changesIn(request, parts.changes).length ? wantsOriginal(request) ?? new RegExp('\\b(?:make|turn|convert|(?:version|variant|copy) of|helicopters? (?:on|in|to|for))\\s+(?:the\\s+)?(?:map\\s+)?(?:c&c[_ ])?(' + STOCK + ')\\b(?!\\w)', 'i').exec(request)?.[1].toLowerCase() : null; if (g) { return changeMap(request, { id: g, title: 'C&C_' + g[0].toUpperCase() + g.slice(1) }, parts); }
   // an original map we have no change for: a small model gave up here or drew a new map, so the program answers
   const ready = Object.keys(parts.edits ?? {}), original = wantsOriginal(request); if (original && !ready.includes(original)) return { ok: false, maps: [], original, says: 'No map was made. You asked for the original ' + original[0].toUpperCase() + original.slice(1) + ' with a change, and there is no ready change for that map yet' + (ready.length ? ' (there is one for: ' + ready.join(', ') + ')' : '') + '. guides/EDIT-A-MAP.md explains how one is written. If you want a new map instead, say "a new map" and what should be on it.' };
   model ??= await localModel().catch(() => null); if (!model && !chat) return { ok: false, why: 'no local model answered at ' + HOST + '. Start Ollama and install one, for example: ollama pull qwen3.5:9b. Another program or address: localAi in config.json' };

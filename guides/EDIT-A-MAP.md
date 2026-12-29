@@ -4,6 +4,24 @@
 
 This makes the game's own Hourglass with both bases wider, a working repair pad in each, and two guard towers for GDI (Nod has its two turrets from the start). All else stays the same. The original is only read.
 
+## Helicopters for any map
+
+    node map.mjs edit <map, or file.mix> flying=yes name=<new name>
+
+A flying map is an ordinary map with three things more. All three are needed:
+
+1. **The switch.** One byte, `EnableVTOL`: chunk 0x40147, inside it 0x7020522, entry 6. It is in the `.ldd` and in the `.lsd`. The buy menu, the War Factory and the Airstrip all go by it. The buildings are the same ones as in other maps: there is no other "flying" building to put in.
+2. **The ramps to the roofs**, which people call the flying variants of the buildings. They come from `wallfly_ramp.w3d` of Walls_Flying, with the unseen parts of `mpwalls_airfix.w3d` a person walks on. The place of each building is measured by laying the building of Walls over it. A ramp is left out when it would stand in a rock, on the way of the harvester, or where people appear.
+3. **An unseen lid and walls** (kind 0x1100: only vehicles feel them). City_Flying has its lid at 48 m. Without one, helicopters leave the map.
+
+The table of what is seen from where (chunk 4700) is taken out, or things vanish when seen from the air. Code: `source/tools/renegade-builder/fly-map.mjs`. The checks (`flyChecks` in `edit-map.mjs`) compare the new file with the old one: nothing old may have moved, changed or gone.
+
+A new change for finished maps goes into `CHANGES` in `edit-map.mjs`, with the words people use for it.
+
+## Pictures of light and shadow in the Level Editor
+
+They are named with a folder: `mp_hrglas+\28.dds`. For the editor they must lie in the folder `mp_hrglas+` beside the model, each with a `.tga` of the same name. Lying loose, they are not found, and the ground looks flat and ugly.
+
 ## Rules
 
 1. **An exact copy but for what was asked.** No extra plants, objects or textures. Count the trees and list the files before and after: only the wanted ones may differ.

@@ -13,7 +13,8 @@
 | **Open a map in the Level Editor**: the `.lvl` and all it needs | `node map.mjs editor <map.mix or name>`, or the button in the window |
 | **Take a finished map apart** and read what was built, the game's own maps too | `node map.mjs read <map.mix or name>` |
 | See one building inside and out | `node map.mjs building "sushi bar"` |
-| Change one of the game's own maps (only Hourglass so far) | `node map.mjs edit hourglass name=<new name>` |
+| Turn any finished map into a flying map: helicopters, roof ramps, an unseen lid | `node map.mjs edit <map or file.mix> flying=yes name=<new name>` |
+| Repair pads and guard towers in the game's own Hourglass | `node map.mjs edit hourglass name=<new name>` |
 | Test a finished map: 35 or 36 checks | `node map.mjs check <name>` |
 | Know why a map failed and what to do | `node map.mjs explain <name>` |
 | Review pictures of every tunnel and scene | `node map.mjs pictures <name>` |
@@ -38,4 +39,4 @@ Holes and gaps, floating objects, objects in the rock, places a player gets stuc
 - It cannot play the map. **A map is done only after a person has played it.**
 - It does not hold the game. You need your own copy of C&C Renegade. The game's code was made public by EA; its art, sounds and maps were not.
 - It makes base maps for the Command & Conquer mode, not missions with a story.
-- Another of the game's own maps than Hourglass needs a new edit written first: `guides/EDIT-A-MAP.md`.
+- Of a finished map it can change two things: any map can become a flying map, and Hourglass can get repair pads. Another change has to be written first: `guides/EDIT-A-MAP.md`.

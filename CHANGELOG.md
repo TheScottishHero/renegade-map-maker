@@ -1,5 +1,14 @@
 # Changes
 
+## 1.5.0 (29 December 2026)
+
+- **Flying maps.** Any finished map can get helicopters: one from the game, one from another player, or your own. Drop the `.mix` in and press **Make a flying version**, or type "swap the buildings for their flying variants". Both teams can then buy helicopters, every base building gets the ramp to its roof from the game's own flying maps, and an unseen lid keeps the helicopters over the map. A ramp that would stand in a rock or in the harvester's way is left out, and it tells you. Your file is copied, never changed. By command: `edit <map or .mix> flying=yes name=<new name>`.
+- **A map you open is the map you talk about.** Asked to change an opened map, it used to say it had no tool, or made new maps nobody asked for. The page now shows which map is open. A change it cannot make yet gets a plain answer and no map.
+- **Much better pictures of maps you open.** They showed the ground as one plain rock, without shadows, and trees as solid green shapes. Now you see the real rock, roads and grass, light and shadow, and leaves.
+- **Level Editor: the light and shadow are back.** On Windows the pictures of light and shadow lost their folder, so the ground of maps such as Hourglass looked flat and ugly in the editor. Press the button again, or run `editor <map>`, to write the files anew.
+- Repair pads of a changed Hourglass are now in its Level Editor files too.
+- A changed Hourglass now shows up in the window, with its pictures.
+
 ## 1.4.1 (29 December 2026)
 
 - **Local AIs make fewer mistakes.** Found by giving Qwen 3.5 and Neutrino-2 the same jobs:
