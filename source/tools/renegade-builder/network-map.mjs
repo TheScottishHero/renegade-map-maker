@@ -914,7 +914,7 @@ function allMeshes(d, half = 0) {
         // coordinates agree at the join, and each metre down adds 1/8 repeat.
         const roof = open.air.find(([lo, hi]) => mid > (lo(...e[0]) + lo(...e[1])) / 2 && mid < (hi(...e[0]) + hi(...e[1])) / 2)[1];
         const roofZ = e.map(([x, y]) => z4(roof, x, y));
-          const archBox = open.cavernConnector || open.roomUv ? null : open.cavernArch;
+          const archBox = open.cavernConnector ? null : open.cavernArch;   // 29 Dec: the same rule as the roof above; a room in a cavern had another one, and its walls did not meet the roof
           const uv = (p) => {
           const dz = p[2] - (p[0] === e[0][0] && p[1] === e[0][1] ? roofZ[0] : roofZ[1]);
             // 26 Dec: the wall starts from the roof's own picture at the edge they share (it used the map position, so the pattern jumped)

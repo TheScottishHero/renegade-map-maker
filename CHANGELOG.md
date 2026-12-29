@@ -1,5 +1,15 @@
 # Changes
 
+## 1.6.0 (29 December 2026)
+
+- **A new front page.** Make a map by pressing pictures: eight lands, day, dusk or night, and up to four things such as a castle, a bridge or a crashed ship. The line at the bottom always says what will be made. Your own words and pictures still work as before.
+- **Your maps are on the left with a picture each.** Look at any of them while a new one is being made.
+- **A finished map fills the page**, with its buttons beside it: put it in the game, make a flying version, put it in the Level Editor, open its folder.
+- **While it works** you see each step and the time, and you can stop it.
+- **The breakdown names the right land.** A jungle or a rocky map was called a city.
+- **Rock patterns meet in every cavern.** In a room inside a cavern the wall did not follow the roof, and such a map failed its last check.
+- Shorter, plainer answers when a change cannot be made.
+
 ## 1.5.0 (29 December 2026)
 
 - **Flying maps.** Any finished map can get helicopters: one from the game, one from another player, or your own. Drop the `.mix` in and press **Make a flying version**, or type "swap the buildings for their flying variants". Both teams can then buy helicopters, every base building gets the ramp to its roof from the game's own flying maps, and an unseen lid keeps the helicopters over the map. A ramp that would stand in a rock or in the harvester's way is left out, and it tells you. Your file is copied, never changed. By command: `edit <map or .mix> flying=yes name=<new name>`.

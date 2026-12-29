@@ -55,3 +55,9 @@ test('the window: a dropped .mix is copied, opened and taken apart; anything els
     const j = await send('..\\..\\C&C_My Map.mix', 'MIX1abc'), r = (await w.done(j.job)).result; assert.equal(r.name, '@my-map'); assert.equal(fs.readFileSync(path.join(w.base, 'output/opened/my-map/C&C_My Map.mix'), 'latin1'), 'MIX1abc'); assert.equal((await w.api('state')).maps[0].name, '@my-map');
     assert.equal((await w.done((await send('C&C_My Map.mix', 'MIX1abc')).job)).result.name, '@my-map2', 'the first one stays');
   } finally { w.close(); } });
+test('29 Dec: every land, time and thing to press on the page is a word the map maker reads, and every land has its picture', async () => {
+  const { brief } = await import('./expand.mjs'), { namedScenes } = await import('./scene-names.mjs'), h = fs.readFileSync(new URL('./window.html', import.meta.url), 'utf8'), from = (n) => new Function('return ' + h.match(new RegExp('const ' + n + '=(\\[.*\\]);'))[1])(), LANDS = from('LANDS'), TIMES = from('TIMES'), THINGS = from('THINGS');
+  assert.equal(new Set(LANDS.map(([, , w]) => brief(w, {}).theme)).size, LANDS.length, 'each land is another theme'); for (const [id] of LANDS) assert.ok(fs.existsSync(new URL('../../../pictures/lands/' + id + '.jpg', import.meta.url)), id);
+  assert.deepEqual(TIMES.map(([, w]) => brief('a desert ' + w, {}).time), ['day', 'dusk', 'night']); for (const t of THINGS) assert.ok(brief('a green valley by day with ' + t, {}).places.some((p) => p.asked) || namedScenes('a green valley with ' + t).length, t);
+  const w = await open(); try { assert.equal((await fetch(w.at + '/land?name=snow')).headers.get('content-type'), 'image/jpeg'); assert.equal((await fetch(w.at + '/land?name=../../config')).status, 404); } finally { w.close(); }
+});

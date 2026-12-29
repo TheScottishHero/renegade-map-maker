@@ -93,11 +93,11 @@ export function notHere(request, maps = []) {
 // the changes for any finished map that the words ask for
 export const changesIn = (request, changes = {}) => Object.entries(changes).filter(([, c]) => { const w = c.words.exec(request)?.[0]; return w && !refused(request, w.toLowerCase()); }).map(([k]) => k);
 export async function changeMap(request, m, { change, changes = {}, exists }) {
-  const title = m.title ?? m.id, able = Object.values(changes).map((c) => c.says).join('; '), want = changesIn(request, changes);
-  if (!want.length) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. I cannot make that change to a finished map yet. What I can add to one: ' + able + '. If you want a new map instead, say "a new map" and what should be on it.' };
+  const title = m.title ?? m.id, able = Object.values(changes).map((c) => c.short ?? c.says).join('; '), want = changesIn(request, changes);
+  if (!want.length) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. I cannot make that change to a finished map yet. What I can do: ' + able + '. For a new map, say "a new map" and what should be on it.' };
   const base = bare(title).slice(0, 14) + 'fly'; let name = base, n = 2; while (exists(name)) name = base + n++; const r = await change(m.path ?? m.id, { name });
   if (!r.ok) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. ' + r.why + (r.failed ? ': ' + r.failed.join('; ') : '') + '.' };
-  return { ok: true, maps: [{ ...r, passed: undefined }], about: title, says: 'Made ' + r.map + ' out of ' + title + '. Both teams can now buy helicopters. ' + (r.ramps.length ? 'Ramps to the roof: ' + r.ramps.join(', ') + '. ' : '') + (r.noRamp.length ? 'No ramp: ' + r.noRamp.join('; ') + '. ' : '') + 'An unseen lid ' + r.lid + ' up keeps the helicopters over the map. Nothing else was changed, and ' + title + ' itself is as it was. Nobody has played it yet.' };
+  return { ok: true, maps: [{ ...r, passed: undefined }], about: title, says: 'Made ' + r.map + ' out of ' + title + '. Both teams can now buy helicopters. ' + (r.ramps.length ? (r.noRamp.length ? 'Ramps to the roof: ' + r.ramps.join(', ') : 'All ' + r.ramps.length + ' base buildings have a ramp to the roof') + '. ' : '') + (r.noRamp.length ? 'No ramp: ' + r.noRamp.join('; ') + '. ' : '') + 'An unseen lid ' + r.lid + ' up keeps the helicopters over the map. Nothing else was changed, and ' + title + ' itself is as it was. Nobody has played it yet.' };
 }
 export function toolkit({ make, check, explain, ideas, themes, shapes, exists, edit, edits = {} }, { most = 4, say = () => {}, request = '' } = {}) {
   const done = [], again = new Set(), FAILS = 3, plain = (t) => stems(t).join(' '); let finished = null, told = false, enough = false, reminded = 0, boasted = false;

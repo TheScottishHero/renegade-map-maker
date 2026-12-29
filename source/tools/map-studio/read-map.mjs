@@ -21,7 +21,7 @@ const KINDS = [['players start', /^(GDI|Nod|Renegade) Spawner|^Commando Start|Sp
 export const kindOfSpawner = (preset) => KINDS.find(([, re]) => re.test(preset ?? ''))?.[0] ?? 'other';
 let tints = null; const untinted = (n) => { if (!/^pwt/.test(n)) return n; if (!tints) { tints = new Map(); for (const d of ['always', 'Always2', 'always3']) if (fs.existsSync(path.join(GAME, d))) for (const f of fs.readdirSync(path.join(GAME, d))) if (/\.w3d$/i.test(f)) { const k = f.toLowerCase().replace(/\.w3d$/, ''); tints.set(tintName(k, 0.5).toLowerCase().slice(0, -2), k); } } return tints.get(n.slice(0, -2)) ?? n; };
 const tally = (list) => Object.entries(list.reduce((o, k) => ({ ...o, [k]: (o[k] ?? 0) + 1 }), {})).sort((a, b) => b[1] - a[1]);
-const GROUNDS = [['snow', /snow|ice/i], ['desert', /sand|desert|dune/i], ['city', /road|tarmac|tarmak|cement|cmnt|concrete|asphalt|cement|cc_/i], ['grass', /grass|grs|moss|leaf/i], ['rock and earth', /rock|rck|stone|dirt|earth|mud|cliff|gravel/i]];
+const GROUNDS = [['snow', /snow|ice/i], ['desert', /sand|desert|dune/i], ['city', /road|tarmac|tarmak|cement|cmnt|concrete|asphalt|conc\d/i], ['grass', /grass|grs|moss|leaf/i], ['rock and earth', /rock|rck|mnt|mtn|lava|drt|stone|dirt|earth|mud|cliff|gravel/i]];
 export function findMap(name, folders = []) {
   if (fs.existsSync(name) && fs.statSync(name).isFile()) return path.resolve(name);
   const own = path.join(OUT, name); if (fs.existsSync(own)) { const play = path.join(own, 'with-base-spawns'), dir = fs.existsSync(play) ? play : own, f = fs.readdirSync(dir).find((q) => /\.mix$/i.test(q)); if (f) return path.join(dir, f); }

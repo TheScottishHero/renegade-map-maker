@@ -88,6 +88,8 @@ export function studio({ see = seePhoto, run, base = ROOT, config = readConfig, 
     const port = server.address().port, url = new URL(q.url, 'http://127.0.0.1'); if (![`127.0.0.1:${port}`, `localhost:${port}`].includes(q.headers.host)) return send(403, { ok: false });
     if (q.method === 'GET' && url.pathname === '/') return send(200, fs.readFileSync(PAGE, 'utf8').replace('__KEY__', key), 'text/html; charset=utf-8');
     if (q.method === 'GET' && url.pathname === '/picture') { const f = pictureOf(url.searchParams.get('name') ?? '', url.searchParams.get('n'), out); return f ? send(200, fs.readFileSync(f), 'image/png') : send(404, { ok: false }); }
+    // the pictures of the lands on the page for a new map: pictures/lands/<name>.jpg
+    if (q.method === 'GET' && url.pathname === '/land') { const f = at('pictures/lands', String(url.searchParams.get('name')).replace(/[^a-z]/g, '') + '.jpg'); return fs.existsSync(f) ? send(200, fs.readFileSync(f), 'image/jpeg') : send(404, { ok: false }); }
     const act = url.pathname.slice(5); if (q.method !== 'POST' || !url.pathname.startsWith('/api/') || !(act === 'drop' || Object.hasOwn(acts, act))) return send(404, { ok: false }); if (q.headers['x-key'] !== key) return send(403, { ok: false, why: 'Open the window again.' });
     if (LONG.has(act) && job?.going) return q.resume(), send(200, { ok: false, why: 'I am still busy with the last one.' });
     if (act === 'drop') { try { return send(200, await dropped(q, url.searchParams.get('name') ?? '')); } catch (e) { return send(200, { ok: false, why: e.message }); } }

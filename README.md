@@ -20,7 +20,7 @@ Maps made with this package, photographed by its own picture tool, not in the ga
 
 ## For a person
 
-**Windows, the easy way:** [download the map maker](https://github.com/TheScottishHero/renegade-map-maker/releases/latest), unpack the zip (right-click, Extract All) and double-click **START.bat**. It installs what is missing and opens a chat window: type what you want, drop a picture in, press Make map. It shows the overview and the screenshots, puts the map in the game or in the Level Editor, and opens any `.mix` you drop on it.
+**Windows, the easy way:** [download the map maker](https://github.com/TheScottishHero/renegade-map-maker/releases/latest), unpack the zip (right-click, Extract All) and double-click **START.bat**. It installs what is missing and opens the map maker: press a land, a time and what should be on it, or write it in your own words, or add a picture, then press Make map. It shows the overview and the screenshots, puts the map in the game or in the Level Editor, and opens any `.mix` you drop on it.
 
 ![The map maker with a finished map](pictures/window-map.jpg)
 
