@@ -9,6 +9,8 @@
 | A free AI on your own computer that does the whole job | `node map.mjs ask "make me two desert maps for tanks"` |
 | Only the layout, quickly | `node map.mjs design "<wish>"`, later `node map.mjs build <name>` |
 | **A whole city** with shops to walk into, cars to drive and power-ups that move about | `node map.mjs city "grand theft" name=mycity`, `guides/CITIES.md` |
+| **Show a finished map**: the overview, both bases and the best places, any `.mix` too | `node map.mjs album <map.mix or name>`, or the window |
+| **Open a map in the Level Editor**: the `.lvl` and all it needs | `node map.mjs editor <map.mix or name>`, or the button in the window |
 | **Take a finished map apart** and read what was built, the game's own maps too | `node map.mjs read <map.mix or name>` |
 | See one building inside and out | `node map.mjs building "sushi bar"` |
 | Change one of the game's own maps (only Hourglass so far) | `node map.mjs edit hourglass name=<new name>` |

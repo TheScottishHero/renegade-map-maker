@@ -1,5 +1,15 @@
 # Changes
 
+## 1.4.0 (29 December 2026)
+
+- **A new window**, in the colours of Renegade: GDI gold, Nod red, and Tiberium green while it works.
+- **You see your map in the window.** The overview comes first, then both bases and the best places, one by one as they are taken. Press a picture to fill the screen. `album <map>` does the same without the window.
+- **Drop a `.mix` on the page**, from the game or from another player: it shows the pictures and the breakdown of what is in it, and writes its Level Editor files. Your file is copied, never changed.
+- **Level Editor files with every map**: the `.lvl` and everything it needs, in `level-editor/` beside the `.mix`, with a READ-ME that says what each file is. A button puts them in the Level Editor of your game. `editor <map or .mix>` makes them for older maps. Tried in the real editor: a map opens with its ground, buildings, spawners, scenery, harvester routes and sounds. Not tried yet: a new `.mix` exported from the editor.
+- **It says where everything is saved**, under each map and in Settings.
+- `read` now finds the right ground in maps of the game that have two ground models, such as Field.
+- START-HERE.pdf has three new pages about all this.
+
 ## 1.3.0 (28 December 2026)
 
 - **START.bat**: double-click it on Windows. It asks before it installs Node.js, Ollama and the AI model if they are missing, then opens the map maker.

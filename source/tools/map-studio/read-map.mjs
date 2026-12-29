@@ -10,6 +10,7 @@ import { levelData, geometry } from '../renegade-builder/map-miner.mjs';
 import { meshes } from '../renegade-builder/house-view.mjs';
 import { rideReport } from '../renegade-builder/tank-study.mjs';
 import { REAL_PIECES } from '../renegade-builder/real-pieces.mjs';
+import { contents } from './editor-files.mjs';
 import { tintName } from '../renegade-builder/tint-names.mjs';
 const ROOT = fileURLToPath(new URL('../../../', import.meta.url)), OUT = path.join(ROOT, 'output/maps'), GAME = path.join(ROOT, 'source/tools/game-data/Archive'), n1 = (v) => +(+v).toFixed(1), at = (p) => p.map(n1);
 export const SHELLS = { MGPWR: 'GDI Power Plant', MGREF: 'GDI Refinery', MGBAR: 'GDI Barracks', MGWEP: 'GDI Weapons Factory', MGAGD: 'GDI Advanced Guard Tower', MNPWR: 'Nod Power Plant', MNREF: 'Nod Refinery', MNHND: 'Hand of Nod', MNATR: 'Nod Airstrip', MNOBL: 'Obelisk of Light' };
@@ -31,7 +32,9 @@ export async function readBuilt(file) {
   // the ground is the model with the map's own name, else the biggest one
   const models = entries.filter((e) => /\.w3d$/i.test(e.name)).sort((a, b) => b.data.length - a.data.length), counts = {}; for (const s of still.statics ?? []) { const k = s.name.split('.')[0].toLowerCase(); if (s.name.includes('.')) counts[k] = (counts[k] ?? 0) + 1; }
   // the ground is the model with the most meshes in the level that is no building and no drawn piece. Some stock maps (Under) keep it in the game's own files
-  const name = Object.entries(counts).filter(([k]) => !/^(rl|r[a-z])-|^m[gn][a-z]{3}/.test(k)).sort((a, b) => b[1] - a[1])[0]?.[0], kept = name && ['always', 'Always2', 'always3'].map((d) => path.join(GAME, d, name + '.w3d')).find((f) => fs.existsSync(f));
+  // 29 Dec: a stock map can have two ground models (Field: the land, and its lamps). The bigger file is the land; both are drawn
+  let grounds = []; try { grounds = contents(readMix(file)).terrain.map((k) => { const e = models.find((q) => q.name.toLowerCase() === k + '.w3d'), f = ['always', 'Always2', 'always3'].map((d) => path.join(GAME, d, k + '.w3d')).find((q) => fs.existsSync(q)); return e ?? (f && { name: k + '.w3d', data: fs.readFileSync(f), kept: true }); }).filter(Boolean).sort((a, b) => b.data.length - a.data.length); } catch { /* the old way below */ }
+  const name = grounds[0]?.name.toLowerCase().slice(0, -4) ?? Object.entries(counts).filter(([k]) => !/^(rl|r[a-z])-|^m[gn][a-z]{3}/.test(k)).sort((a, b) => b[1] - a[1])[0]?.[0], kept = name && ['always', 'Always2', 'always3'].map((d) => path.join(GAME, d, name + '.w3d')).find((f) => fs.existsSync(f));
   const land = models.find((e) => e.name.toLowerCase() === name + '.w3d') ?? (kept ? { name: name + '.w3d', data: fs.readFileSync(kept) } : models[0]); if (!land) throw new Error('no ground model in this map, and the game files have none called ' + name);
   const all = meshes(land.data).filter((m) => m.v.length && m.v.every((p) => p.every(Number.isFinite))), drawn = all.filter((m) => !/VIS|COLL/i.test(m.name ?? '')), geo = geometry(drawn);
   const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; for (const m of drawn) for (const p of m.v) for (let k = 0; k < 3; k++) { lo[k] = Math.min(lo[k], p[k]); hi[k] = Math.max(hi[k], p[k]); }
@@ -50,7 +53,7 @@ export async function readBuilt(file) {
   const paved = drawn.filter((m) => /^PW_S[RLP]\d/.test(m.name ?? '')).length; if (paved > 6) share.city = Infinity;   // our own streets
   let ways; try { ways = rideReport(file); } catch (e) { const why = e.message.split(file).join(path.basename(file)); ways = { ok: false, why: kept ? 'not measured: this map keeps its ground in the game files' : why }; notRead.push('ways for tanks: ' + ways.why); }
   const files = Object.fromEntries(tally(entries.map((e) => path.extname(e.name).toLowerCase() || 'no name'))), scripts = tally((dyn.scripts ?? []).map((s) => s.name));
-  return { map: path.basename(file), ground: land.name, size: { metres: [n1(hi[0] - lo[0]), n1(hi[1] - lo[1])], lowest: n1(lo[2]), highest: n1(hi[2]), triangles: drawn.reduce((a, m) => a + m.t.length, 0) }, looksLike: Object.entries(share).sort((a, b) => b[1] - a[1])[0]?.[0] ?? 'not known', buildings, guns: Object.fromEntries(guns), spawners: kinds, tiberium, harvesterPaths: (still.paths ?? []).length, tanks: ways, objects: titles, places: things, sounds: tally((still.sounds ?? []).map((s) => s.name)), textures, scripts, files, notRead, landData: land.data };
+  return { map: path.basename(file), ground: land.name, size: { metres: [n1(hi[0] - lo[0]), n1(hi[1] - lo[1])], lowest: n1(lo[2]), highest: n1(hi[2]), triangles: drawn.reduce((a, m) => a + m.t.length, 0) }, looksLike: Object.entries(share).sort((a, b) => b[1] - a[1])[0]?.[0] ?? 'not known', buildings, guns: Object.fromEntries(guns), spawners: kinds, tiberium, harvesterPaths: (still.paths ?? []).length, tanks: ways, objects: titles, places: things, sounds: tally((still.sounds ?? []).map((s) => s.name)), textures, scripts, files, notRead, landData: land.data, groundMeshes: [...drawn, ...grounds.slice(1).flatMap((g) => meshes(Buffer.from(g.data)).filter((m) => m.v.length && !/VIS|COLL/i.test(m.name ?? '')))] };
 }
 // what somebody would ask for to get a map of this kind; never the map itself
 export function wishFor(r) {
@@ -63,7 +66,7 @@ export function reportOf(r) {
 }
 export async function readCommand(name, { run, folders = [] } = {}) {
   const file = findMap(name, folders), r = await readBuilt(file), id = path.basename(file).replace(/\.mix$/i, '').replace(/^C&C_/i, '').toLowerCase(), dir = path.join(ROOT, 'output/read', id); fs.mkdirSync(dir, { recursive: true });
-  const { landData, ...facts } = r; fs.writeFileSync(path.join(dir, 'map.json'), JSON.stringify(facts, null, 1)); fs.writeFileSync(path.join(dir, 'REPORT.md'), reportOf(r));
+  const { landData, groundMeshes, ...facts } = r; fs.writeFileSync(path.join(dir, 'map.json'), JSON.stringify(facts, null, 1)); fs.writeFileSync(path.join(dir, 'REPORT.md'), reportOf(r));
   let picture = null; if (run) { const tmp = path.join(dir, 'ground.w3d'); fs.writeFileSync(tmp, landData); await run(['terrain-study.mjs', 'ours:' + tmp, '--png=' + dir, '--top']); fs.rmSync(tmp, { force: true }); const png = fs.readdirSync(dir).find((f) => /^ours_.*\.png$/.test(f)); if (png) { fs.renameSync(path.join(dir, png), path.join(dir, 'overhead.png')); } if (fs.existsSync(path.join(dir, 'overhead.png'))) picture = path.relative(ROOT, path.join(dir, 'overhead.png')); }
   return { ok: true, map: r.map, metres: r.size.metres, looksLike: r.looksLike, buildings: r.buildings.map((b) => b.is), guns: r.guns, appears: Object.fromEntries(Object.entries(r.spawners).map(([k, l]) => [k, l.length])), tiberiumFields: r.tiberium.length, tanks: r.tanks.says ?? r.tanks.why, objects: r.places.length, mostOf: r.objects.slice(0, 8).map((o) => o.count + ' x ' + (o.title ?? o.is)), notRead: r.notRead, report: path.relative(ROOT, path.join(dir, 'REPORT.md')), everything: path.relative(ROOT, path.join(dir, 'map.json')), picture, wish: wishFor(r) };
 }

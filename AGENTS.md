@@ -13,6 +13,8 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
     node map.mjs explain <name>                 why it failed and what to do
     node map.mjs tanks <name>                   how a finished map drives
     node map.mjs pictures <name>                photographs to look at
+    node map.mjs album <map.mix | name>         the whole map, both bases and the best places, a dozen pictures to show a person (output/maps/<name>/pictures/)
+    node map.mjs editor <map.mix | name>        the files for the Renegade Level Editor (level-editor/ beside the .mix; every build writes them by itself)
     node map.mjs read <map.mix | name>          takes a finished map apart: what is in it, where, and how tanks get across (output/read/<map>/REPORT.md)
     node map.mjs city "<plan>" name= map=       a whole city from presets/cities.json (guides/CITIES.md)
     node map.mjs gaps [<map> | <object>]        can anybody see through an object we built? One map, one object, or all

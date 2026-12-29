@@ -20,7 +20,9 @@ Maps made with this package, photographed by its own picture tool, not in the ga
 
 ## For a person
 
-**Windows, the easy way:** [download the map maker](https://github.com/TheScottishHero/renegade-map-maker/releases/latest), unpack the zip (right-click, Extract All) and double-click **START.bat**. It installs what is missing and opens a chat window: type what you want, drop a picture in, press Make map.
+**Windows, the easy way:** [download the map maker](https://github.com/TheScottishHero/renegade-map-maker/releases/latest), unpack the zip (right-click, Extract All) and double-click **START.bat**. It installs what is missing and opens a chat window: type what you want, drop a picture in, press Make map. It shows the overview and the screenshots, puts the map in the game or in the Level Editor, and opens any `.mix` you drop on it.
+
+![The map maker with a finished map](pictures/window-map.jpg)
 
 With an AI that can run commands:
 
@@ -38,7 +40,7 @@ The chat window of Ollama cannot build maps: it cannot run the tools. Use the wi
 
 **You have a drawing?** `node map.mjs ask "green valley at dusk" picture="plan.jpg" name=myvalley`. Your AI must be able to see pictures.
 
-**A whole city?** `node map.mjs city "grand theft" name=mycity`. **Curious what is in a map you have?** `node map.mjs read Under`, or give it any `.mix`.
+**A whole city?** `node map.mjs city "grand theft" name=mycity`. **Curious what is in a map you have?** `node map.mjs read Under`, or give it any `.mix`. **Pictures of a map?** `node map.mjs album <name or .mix>`. **Change it by hand?** `node map.mjs editor <name or .mix>` writes the files for the Renegade Level Editor; every new map has them already, in `level-editor/` beside the `.mix`.
 
 It takes about ten minutes. The map is then in `output/maps/<name>/with-base-spawns/`: copy the `.mix` into the `Data` folder of your game. More: `INSTALL.md`.
 

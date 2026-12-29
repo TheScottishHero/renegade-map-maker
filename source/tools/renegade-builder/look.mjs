@@ -14,10 +14,11 @@ import { HELPER } from './sound-check.mjs';
 import { particlesOf, readEffect } from './effects.mjs';
 import { outdoorPieces, hueOf, isGlass } from './tint-names.mjs';
 
-export function sceneOf(design, mixFile) {
-  const d = loadDesignFile(design), mix = readMix(mixFile), get = (re) => Buffer.from(mix.entries.find((e) => re.test(e.name)).data);
-  const all = networkMeshes(d).map((m) => ({ name: m.name, v: m.verts, t: m.tris, names: [], layers: m.passes, light: m.light, ground: true }));
-  for (const m of meshes(get(/^c&c_.*\.w3d$/i))) if (!/^PW_/i.test(m.name) && !/#|VIS/i.test(m.name)) all.push(m);
+// ground = the meshes of the ground of a map that has no design here (a .mix somebody dropped in)
+export function sceneOf(design, mixFile, ground = null) {
+  const d = ground ? {} : loadDesignFile(design), mix = readMix(mixFile), get = (re) => Buffer.from(mix.entries.find((e) => re.test(e.name)).data);
+  const all = ground ? ground.map((m) => ({ ...m })) : networkMeshes(d).map((m) => ({ name: m.name, v: m.verts, t: m.tris, names: [], layers: m.passes, light: m.light, ground: true }));
+  if (!ground) for (const m of meshes(get(/^c&c_.*\.w3d$/i))) if (!/^PW_/i.test(m.name) && !/#|VIS/i.test(m.name)) all.push(m);
   const cache = new Map(), outside = outdoorPieces(d);
   const particles = [], once = new Set();   // a model of several meshes has a record for each: draw it once
   for (const o of listStaticObjects(get(/\.lsd$/i))) {
