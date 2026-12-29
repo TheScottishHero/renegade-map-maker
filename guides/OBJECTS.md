@@ -1,6 +1,6 @@
 # Objects built for these maps
 
-Written by `node map.mjs structures guide`. 641 separate designs, 2977 objects with their versions.
+Written by `node map.mjs structures guide`. 642 separate designs, 2978 objects with their versions.
 
 To get one, name its scene in the wish ("with a fallen meteor"). The program also picks scenes itself where the land and the spot give a reason.
 
@@ -10,6 +10,7 @@ Versions have the same size: `rs-` snow lies on it, `rd-` desert sand, `rm-` mos
 |---|---|---|---|---|
 | rl-tibsilo | Tiberium silo of GDI | beside the Refinery: it keeps the Tiberium the harvester brings | tiberium silo | - |
 | rl-tibsilonod | Tiberium silo of Nod | beside the Refinery: it keeps the Tiberium the harvester brings | - | - |
+| rl-telepad | Ring gate, a teleporter that works | one of a pair: a soldier walks up into the blue, presses E and steps out of the other one | - | - |
 | rl-villagepub | Village pub, bar, hearth and cellar hatch inside | the middle of a village, by the green or a crossing | pub with a cellar | s d m b |
 | rl-pewchapel | Chapel, pews and altar inside, bell over the door | a village, a hill above it or beside a graveyard | chapel with pews | s d m b |
 | rl-schoolroom | Village school, desks and blackboard inside | a village or a small town, a little way back from the road | village school | s d m b |

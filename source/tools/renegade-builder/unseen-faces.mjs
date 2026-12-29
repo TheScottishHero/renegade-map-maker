@@ -7,7 +7,7 @@ const NEAR = 0.004, EVERY = 0.1, MOST = 30, CLOSE = 0.6, WITHIN = 4, CELL = 0.5,
 // places on a triangle, close to the edges too: a big one gets more
 const PLACES = new Map(), places = (n) => { if (!PLACES.has(n)) { const out = [], e = 0.012; for (let i = 0; i <= n; i++) for (let j = 0; i + j <= n; j++) out.push([i / n, j / n, (n - i - j) / n].map((w) => e + w * (1 - 3 * e))); PLACES.set(n, out); } return PLACES.get(n); };
 const WAYS = [0.12, 0.6, 1.4].flatMap((h) => Array.from({ length: 8 }, (_, k) => [Math.cos(k * Math.PI / 4 + 0.13), Math.sin(k * Math.PI / 4 + 0.13), h])).map((w) => { const l = Math.hypot(...w); return w.map((q) => q / l); });
-const clearGlass = (tex) => typeof tex !== 'string' || /[*~]/.test(tex) || /glas|light|holo/i.test(tex);
+const clearGlass = (tex) => typeof tex !== 'string' || /[*~=]/.test(tex) || /glas|light|holo/i.test(tex);
 function hit(p, d, t) { const h = cross(d, t.v), a = dot(t.u, h); if (Math.abs(a) < 1e-9) return null; const s = sub(p, t.a), q = dot(s, h) / a; if (q < -1e-6 || q > 1 + 1e-6) return null; const r = cross(s, t.u), w = dot(d, r) / a; if (w < -1e-6 || q + w > 1 + 1e-6) return null; const L = dot(t.v, r) / a; return L > 1e-4 ? L : null; }
 export function work(faces) {   // faces: [{ tex, c: corners }] -> the set of numbers that can go
   const tris = [], grid = new Map(), key = (i, j) => i * 4096 + j; let low = Infinity; for (const f of faces) for (const p of f.c) low = Math.min(low, p[2]);

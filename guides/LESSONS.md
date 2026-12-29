@@ -276,3 +276,21 @@ How it is done: `EDIT-A-MAP.md`. What went wrong on the way:
 - **New decoration costs drawing work.** Tufts pushed a full city over the limit. Street cities get none.
 - **Grass grows in clumps, at the foot of a wall.** Single tufts spread evenly over a slope look like darts.
 - **Never put a stand-in on the screen.** Four lands showed the city until their own pictures were ready, and the owner saw it first. `landpicture check` refuses that now.
+
+## Teleporters: made from the game's own ladders (29 December)
+
+- **The look is the blue ring gate (`rl-telepad`), always.** The owner chose it. Do not draw another pad.
+- **Only when somebody asks.** "with teleporters": each half gets one pair, a gate outside a way into the base and one far off near the middle. "with teleporters from the base to the castle": the gates stand there. The program places them last, on ground that is still free.
+- **A finished map:** `node map.mjs teleporter <map>` lists its places. Then `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`. A place is a word from that list or two numbers x,y in metres. `try=yes` only tries; `both=no` makes one pair for everybody; `keep=yes` keeps the gates that are there.
+- **Inside a base the base's own rules count first**: 4.5 m free beside every harvester road, no door blocked, tanks can still drive round every building. The placer asks them before it puts a gate down. Before it did, 4 of 5 layouts of "from the base to the castle" were thrown away.
+- **A place can have no room.** The answer names what is in the way (steep ground, a road tanks need, a building). Tell the person that, and offer a place that works. A new map then has its gates in the usual places, and `askedButLeftOut` says so: never report such a map as "with a gate to the castle".
+- **No player downloads anything.** Before you say "the game cannot do that", read its source: a ladder is a box that says "who presses E here stands there", and it never asks how far away "there" is. A pair of gates is one ladder with its two ends at two places (`telepads.mjs`).
+- The game's scripts can move a player too, but only those of the single player missions, to spots of those missions. They are no use here.
+- **Four things from the game's code. Break one and somebody is trapped:**
+  1. Who arrives hangs on a ladder and has no weight. Round every arrival there must be a box that lets go, for up and for down.
+  2. E counts as long as it is held. The spot where he is let go must lie outside the gate, or he goes back and forth.
+  3. The ladder number must be -1. With any other number only one player at a time gets on.
+  4. Nothing asks whether the arrival is free. We do: 5 m of level ground in front of each gate.
+- **How it plays:** walk up the ramp into the blue and press E. A very short tap can leave a player holding on: one step forward and he stands on the ground. Vehicles cannot use it. Soldiers walk through each other on the ground between two linked gates; bullets and tanks hit them as always.
+- **Anybody may use any gate.** That is meant: a gate left alone brings the enemy close to your base. In the usual places never into it; a gate somebody chose may lead there.
+- `teleport-check.mjs` reads the gates from the finished file and tries the ground there. It judges the file. Whether it feels right only a game with players can tell.

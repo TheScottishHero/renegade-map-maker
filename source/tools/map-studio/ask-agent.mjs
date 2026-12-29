@@ -1,6 +1,7 @@
 // ask-agent.mjs (26 Dec 2026): node map.mjs ask "<what you want>"  -> a model on THIS computer does the job from start to finish.
 // It gets six tools and nothing else: it cannot edit a file, overwrite a map, loosen a check or write into the game. The report at the end is made
 // from what the program measured, not from what the model says, so a small model cannot claim a pass that did not happen.
+import { wantsTeleporters, waysIn } from './teleport-words.mjs';
 import { HOST, WANT, pick, talk } from './local-model.mjs';
 import { SAID } from './scene-names.mjs';
 import fs from 'node:fs';
@@ -94,8 +95,13 @@ export function notHere(request, maps = []) {
 }
 // the changes for any finished map that the words ask for
 export const changesIn = (request, changes = {}) => Object.entries(changes).filter(([, c]) => { const w = c.words.exec(request)?.[0]; return w && !refused(request, w.toLowerCase()); }).map(([k]) => k);
-export async function changeMap(request, m, { change, changes = {}, exists }) {
-  const title = m.title ?? m.id, able = Object.values(changes).map((c) => c.short ?? c.says).join('; '), want = changesIn(request, changes);
+export async function changeMap(request, m, { change, changes = {}, exists, teleport }) {
+  // "put a teleporter from the base to the castle in this map": the program builds the map once more with it
+  if (teleport && wantsTeleporters(request) && !changesIn(request, changes).length) {
+    const title = m.title ?? m.id, ways = waysIn(request), r = await teleport(m.id, ways ? { ...ways, both: !/\b(?:only one|just one|one pair|one team|single)\b/i.test(request) } : { auto: true });
+    return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ': ' + r.teleporters.says + '.' + (r.teleporters.moved?.length ? ' ' + r.teleporters.moved.join('; ') + '.' : '') + ' ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No gate was made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.name ?? '')).join('; ') + '.' };
+  }
+  const title = m.title ?? m.id, able = [...Object.values(changes).map((c) => c.short ?? c.says), ...(teleport ? ['put in a teleporter from one place to another'] : [])].join('; '), want = changesIn(request, changes);
   if (!want.length) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. I cannot make that change to a finished map yet. What I can do: ' + able + '. For a new map, say "a new map" and what should be on it.' };
   const base = bare(title).slice(0, 14) + 'fly'; let name = base, n = 2; while (exists(name)) name = base + n++; const r = await change(m.path ?? m.id, { name });
   if (!r.ok) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. ' + r.why + (r.failed ? ': ' + r.failed.join('; ') : '') + '.' };

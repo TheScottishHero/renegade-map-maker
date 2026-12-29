@@ -115,6 +115,8 @@ export function basePiece(name, stem) {
   const tpl = { ...loadTemplates(TEMPLATE), flatMaterials: true, meshAttributes: 0xb0 };
   // 28 Dec: a picture with a star behind its name is glass: drawn as light over what stands behind it, last of all
   // with a wave after the star it is water to wade in: seen, and nobody runs into it
+  // 29 Dec: with = and a wave it is a gate one walks into: blue light, waves of light that run over it, and a white burst in the middle
+  const gate = (m) => [{ texture: 'bluetibeffect.tga', uvs: m.uvs }, { texture: 'e_beam_noise.tga', uvs: m.uvs.map(([u, v]) => [u * 2.6, v * 2.6]), add: true, scroll: -0.11 }, { texture: 'e_beam_noise.tga', uvs: m.uvs.map(([u, v]) => [v * 1.7 + 0.3, -u * 1.7]), add: true, scroll: -0.07 }, { texture: 'w_bluflare.tga', uvs: m.uvs.map(([u, v]) => [(u - 0.5) * 0.98 + 0.5, (v - 0.5) * 0.98 + 0.5]), add: true }];
   const glass = (q) => q.includes('*'), list = [...s.meshes].sort((p, q) => glass(p[0]) - glass(q[0]));
-  return Buffer.concat(list.map(([texture, m], i) => { const name = texture.replace(/[*~]/g, ''); return meshChunk({ ...m, name: 'PIECE' + i, container: stem.toUpperCase(), texture: name, surface: SURFACE_CONCRETE, ...(glass(texture) && { passes: [{ texture: name, uvs: m.uvs, alpha: m.verts.map(() => 0.4), add: true }] }) }, texture.endsWith('~') ? { ...tpl, meshAttributes: 0 } : tpl); }));
+  return Buffer.concat(list.map(([texture, m], i) => { const name = texture.replace(/[*~=]/g, ''); return meshChunk({ ...m, name: 'PIECE' + i, container: stem.toUpperCase(), texture: name, surface: SURFACE_CONCRETE, ...(glass(texture) && { passes: [{ texture: name, uvs: m.uvs, alpha: m.verts.map(() => 0.4), add: true }] }), ...(texture.includes('=') && { passes: gate(m) }) }, texture.endsWith('~') ? { ...tpl, meshAttributes: 0 } : tpl); }));
 }

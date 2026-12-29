@@ -1,5 +1,15 @@
 # Changes
 
+## 1.8.0 (29 December 2026)
+
+- **Teleporters: ring gates.** A dark ring with amber lamps and a blue surface. A soldier walks into the blue, presses E and steps out of the other gate. It works both ways.
+- **Ask for them** ("a green valley with teleporters") or press the button on the main screen. Each half of the map gets two gates: one outside a way into the base, one far off near the middle.
+- **Choose where a gate leads.** In a wish ("with teleporters from the base to the castle"), in the window (click two places on the map of a finished map), or with `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`. The map you had stays as it is.
+- **Players download nothing.** The gates are made from the game's own ladders, and the server moves the player, so everybody sees the same.
+- **Both teams get the same** (or one pair for everybody, with `both=no`). Any player may use any gate. Vehicles cannot.
+- **If a place has no room the answer says why**, and a new map gets its gates in the usual places instead.
+- **Every finished map with teleporters is tried**: each gate leads to the other one and back, the ground in front of it is free and level, and both can be reached on foot. Nobody has used one in a game with players yet.
+
 ## 1.7.1 (29 December 2026)
 
 - **No lines in the ground.** Every finished map is now read with its real textures and light, and fails if two pieces of ground meet in a hard line. The check found real ones: the ground stopped in one straight edge at every tunnel mouth. The ground and its daylight now run in over the tunnel floor and thin out.

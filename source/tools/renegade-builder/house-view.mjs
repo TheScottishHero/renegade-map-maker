@@ -27,6 +27,7 @@ export function meshes(b) {
         if (t === 0x29) m.blend = Array.from({ length: (q - p) / 16 }, (_, i) => b[p + i * 16 + 3] === 1 && b[p + i * 16 + 7] === 1);
         if (t === 0x29 && !m.cut) m.cut = Array.from({ length: (q - p) / 16 }, (_, i) => b[p + i * 16 + 12] === 1);   // 29 Dec: the game cuts the holes of the picture out (leaves, fences)
         if (t === 0x38) m.passes = (m.passes ?? 0) + 1;
+        if (t === 0x3a) (m.sh ??= []).push(b.readUInt32LE(p)); if (t === 0x49) (m.tx ??= []).push(b.readUInt32LE(p)); if (t === 0x4a) { const l = []; for (let i = p; i + 8 <= q; i += 8) l.push([b.readFloatLE(i), b.readFloatLE(i + 4)]); (m.uvs ??= []).push(l); }
         if (t === 0x3a && m.shaderId === undefined) m.shaderId = b.readUInt32LE(p);
         if (t === 0x3b && !m.dcg) { m.dcg = []; for (let i = p; i + 4 <= q; i += 4) m.dcg.push(b[i] / 255); }
         if (t === 0x32) m.names.push(text(b, p, q).toLowerCase());
@@ -38,7 +39,9 @@ export function meshes(b) {
       });
     })(s, e);
     if (m.passes === 1 && m.blend?.[m.shaderId ?? 0] && m.uv?.length === m.v.length && m.names.length === 1) m.layers = [{ texture: m.names[0], uvs: m.uv, alpha: m.dcg?.length === m.v.length ? m.dcg : null, add: true }];
-    out.push(m);
+    // 29 Dec: light over an opaque picture in several layers, each with its own places (the blue of the ring gate)
+    if (m.passes > 1 && !m.blend?.[m.sh?.[0]] && [m.sh, m.tx, m.uvs].every((l) => l?.length === m.passes) && m.sh.slice(1).every((k) => m.blend?.[k]) && m.uvs.every((l) => l.length === m.v.length)) m.layers = m.uvs.map((l, k) => ({ texture: m.names[m.tx[k]], uvs: l, ...(k && { add: true }) }));
+    delete m.sh; delete m.tx; delete m.uvs; out.push(m);
   });
   return out;
 }

@@ -224,7 +224,7 @@
     "solar field": "solar (parks?|arrays?)",
     "tesla yard": "tesla(?! yard)",
     "beam laboratory": "lasers?|laser beams?",
-    "ring machine": "portals?(?! yard)|stargates?|teleport(er|ers)?",
+    "ring machine": "ring frames?",
     "fusion ring": "fusion(?! ring)|tokamaks?",
     "plasma core": "plasma(?! core)",
     "spin room": "centrifuges?",

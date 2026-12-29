@@ -30,6 +30,7 @@ import { writeMix, readMix } from './mix-lib.mjs';
 import { patchLevelStatics } from './lsd-gen.mjs';
 import { doorStatics, addVaultSpawners, addSpawnerDefs, spawnerDefs } from './vaults.mjs';
 import { missingFrom, removeBuildings, ownUsed } from './small-base.mjs';
+import { linksOf, addTelepadRecords, addTelepadDefs } from './telepads.mjs';
 import { takeSilos, addSiloRecords, addSiloDefs, lightObjects, lightFile, siloTeam } from './silos.mjs';
 import { generateDesign } from './design-gen.mjs';
 import { addZones } from './ldd-add-zones.mjs';
@@ -826,11 +827,12 @@ if (DESIGN && DESIGN.sky_time !== undefined) {
 }
 
 // ---- 4. package
+const links = DESIGN ? linksOf(DESIGN) : []; if (links.length) say('teleporters: ' + links.map((l) => l.name + ' ' + l.pads.map((p) => '(' + p.at.map((v) => v.toFixed(1)).join(', ') + ')').join(' <-> ')).join('; '));
 const out = [
-  { name: MAP_FILE+'.ldd', data: swapLddHeader(addSiloRecords(readFileSync(lddS), readFileSync(lddIn), silos), MAP_NAME+'.lsd') },
+  { name: MAP_FILE+'.ldd', data: swapLddHeader(addTelepadRecords(addSiloRecords(readFileSync(lddS), readFileSync(lddIn), silos), links), MAP_NAME+'.lsd') },
   { name: MAP_FILE+'.lsd', data: lsdFixed },
   { name: MAP_FILE+'.dep', data: UNDER ? readFileSync(UNDER_DIR + 'C&C_TestSpawn.dep') : DEP },
-  { name: MAP_FILE+'.ddb', data: addSiloDefs(DESIGN?.vaults || ownUsed(DESIGN).length ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), [...(DESIGN.vaults ? spawnerDefs() : []), ...ownUsed(DESIGN)]) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), siloTeams) },
+  { name: MAP_FILE+'.ddb', data: addTelepadDefs(addSiloDefs(DESIGN?.vaults || ownUsed(DESIGN).length ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), [...(DESIGN.vaults ? spawnerDefs() : []), ...ownUsed(DESIGN)]) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), siloTeams), links) },
   { name: INNER_FILE+'.w3d', data: terrainFinal },
   { name: 's_a_human.w3d', data: get('s_a_human.w3d').data },
   ...[...[...tintedModels.values()].filter(Boolean)].map(({ name, data }) => ({ name, data })),

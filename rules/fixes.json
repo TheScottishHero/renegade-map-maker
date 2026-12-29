@@ -171,6 +171,11 @@
    "two halls whose floors differ where they meet (z in tunnel-kinds.mjs), or a crater dug over a link (join-up.mjs)",
    "again"
   ],
+  "teleporters work both ways and let go on free ground": [
+   "a ring gate leads nowhere, sends a player into a rock, or would hold him on a ladder of air; the answer names the gate",
+   "something was put on the ground in front of a gate after the gates were placed (teleporters.mjs places them last), or a gate was moved by hand: each gate needs 5 m of free level ground in front of it. Make the map once more with another seed, or choose another place with the command teleporter",
+   "again"
+  ],
   "no lines in the finished ground": [
    "two pieces of ground, a tunnel floor or a rock meet in a hard line that a player sees; the answer names the place and the pieces",
    "the join was not melted (soft-joins.mjs), or two pictures of the set are too far apart (guides/TEXTURES.md, No lines): make the map once more with another shape or ground. It comes back? Tell the person the line it prints. Never loosen the check",

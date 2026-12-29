@@ -7,7 +7,7 @@ export const X = {
   steel: T('cht_steel_5'), light: T('cht_steel_1'), plate: T('shp_bigpipe'), dark: T('l01-metal-dark'), beam: T('pwr_mtl_beam01'), pipe: T('ref_pipe'), tread: T('shp_bplat'), vent: T('pwr_vent'), grille: T('lv8_vent01'), panel: T('com_wall_pipes'), slate: T('lv8_lab4'), lab: T('lv8_xlab'), army: T('ref_glass'), alien: T('l10_alienmtl'),
   warn: T('lv8_wrng'), stripe: T('stp_arrow'), yellow: T('gdi_trim'), red: T('ref_red'), paint: T('pwr_red'), gold: T('gdi_gold'), glass: T('pwr_emisv_light01'), window: T('lv8_bglas'), pane: T('lv8_bglas') + '*', wade: T('l05_creek') + '*~', desk: T('pwr_con-panel01'), map: T('com_holo'), signs: T('dsp_signs'),
   canvas: T('l10_sandsmth'), hay: T('l01-bail5'), roof: T('l01-shingle'), shake: T('l05_shng01'), snow: T('l02_snow'), coal: T('cc_lavarck'), moss: T('l03_mossrock'), brick: T('l01-brick'), cobble: T('l05_cbble01'), sand: T('l10_wall1'), relief: T('lv8_wall3'), ruin: T('lv8_ruinwall2'), sphinx: T('lv8_spnx'), trim: T('lv8_trim'), figure: T('lv8_stat2'), star: T('l05_cathceil'), tile: T('cht_tile01'),
-  water: T('l05_creek'), goo: T('ref_win4'), hot: T('19_lava1'), crystal: T('l03_tibcrys'), tyre: T('v_tire_heavy2'),
+  water: T('l05_creek'), goo: T('ref_win4'), hot: T('19_lava1'), gate: T('bluetibeffect') + '=~', crystal: T('l03_tibcrys'), tyre: T('v_tire_heavy2'),
 };
 const PI2 = Math.PI * 2, cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 export const ring = (r, k, n, z = 0, x = 0, y = 0, turn = 0) => [x + r * Math.cos(PI2 * k / n + turn), y + r * Math.sin(PI2 * k / n + turn), z];

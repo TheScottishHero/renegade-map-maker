@@ -41,7 +41,7 @@ export function studio({ see = seePhoto, run, base = ROOT, config = readConfig, 
   // a map made before keeps its count beside it
   const loadIn = (id) => { try { return JSON.parse(fs.readFileSync(path.join(out, id, 'CHECKS.json'), 'utf8')).load ?? undefined; } catch { return undefined; } };
   const plain = (r, name) => { const m = r.maps?.at(-1) ?? r, id = m.name ?? name, mix = mixOf(id, out); return { ok: !!r.ok, name: id, checks: m.checks, passed: m.passed, says: r.says, about: r.about, leftOut: m.leftOut, saw: r.saw, why: r.ok ? undefined : [].concat(r.why ?? m.why ?? m.failed ?? r.says ?? 'it did not work').map((x) => (typeof x === 'string' ? x : JSON.stringify(x))).slice(0, 5), ...(mix && { file: path.basename(mix), folder: path.dirname(mix) }), load: m.load ?? loadIn(id), thinned: m.thinned, blendScore: m.blendScore }; };
-  const where = (name) => { const mix = mixOf(name, out); if (!mix) return {}; const title = path.basename(mix, '.mix'), e = path.join(path.dirname(mix), 'level-editor', title), lvl = path.join(e, 'Levels', title + '.lvl'); return { file: path.basename(mix), folder: path.dirname(mix), ...(fs.existsSync(lvl) && { lvl, editorFolder: path.dirname(e) }), pictures: albumOf(name, out) }; };
+  const where = (name) => { const mix = mixOf(name, out); if (!mix) return {}; const title = path.basename(mix, '.mix'), e = path.join(path.dirname(mix), 'level-editor', title), lvl = path.join(e, 'Levels', title + '.lvl'); return { file: path.basename(mix), folder: path.dirname(mix), ours: name[0] !== '@' && gates(path.join(path.dirname(mix), '..')), ...(fs.existsSync(lvl) && { lvl, editorFolder: path.dirname(e) }), pictures: albumOf(name, out) }; };
   // everything a person wants to see of a finished map: pictures one by one, what is in it, and the files for the Level Editor
   const show = async (name, say, j, first = {}) => {
     const mix = mixOf(name, out); if (!mix) return first; j.early = { ok: true, name, ...first, ...where(name), pictures: [] };
@@ -50,6 +50,7 @@ export function studio({ see = seePhoto, run, base = ROOT, config = readConfig, 
     if (!where(name).lvl) { say('Writing the files for the Level Editor'); const e = await run(['editor', mix], say); if (!e.ok) notes.push('No Level Editor files: ' + [].concat(e.why ?? e.error ?? 'they could not be made').join('; ')); }
     return { ok: true, name, ...first, ...where(name), ...(facts.ok && { facts, report }), notes };
   };
+  const gates = (dir) => fs.existsSync(path.join(dir, 'placements.design.json'));   // made here, so a gate can be put in
   const openedMaps = () => opened(out);
   const acts = {
     state: async () => ({ ...(await doctor()), ...(await modelOf()), game: config().gameFolder, address: config().localAi?.address, data: dataFolder(config().gameFolder), maps: [...finished(out), ...openedMaps()].sort((a, b) => b.when - a.when).slice(0, 40), saved: out, editor: !!editorFolder(config().gameFolder), job: job && job.going ? job.id : null }),
@@ -63,6 +64,9 @@ export function studio({ see = seePhoto, run, base = ROOT, config = readConfig, 
     },
     album: async ({ name }) => { const w = where(String(name)); return w.file ? { ok: true, name, ...w, load: loadIn(String(name)), flying: isFlying(path.join(w.folder, w.file)) } : { ok: false, why: 'There is no finished map of that name.' }; },
     shoot: async ({ name }) => (mixOf(String(name), out) ? start('shoot', (say, j) => show(String(name), say, j)) : { ok: false, why: 'There is no finished map of that name.' }),
+    // a gate from one place to another: x,y in metres where somebody clicked, or a word (base, castle)
+    gate: async ({ name, from, to, both = true, build = false }) => { name = String(name); const ok = (p) => typeof p === 'string' && /^[\w ,.'-]{2,40}$/.test(p); if (!mixOf(name, out) || !ok(from) || !ok(to)) return { ok: false, why: 'Click two places on the map first.' };
+      const args = ['teleporter', name, 'from=' + from, 'to=' + to, 'both=' + (both ? 'yes' : 'no')]; if (!build) return run([...args, 'try=yes'], () => {}); return start('make', async (say, j) => { say('Building the map once more, with the gate'); const r = await run(args, say), p = plain(r, r.name); if (r.teleporters?.says) p.says = 'Now with ' + r.teleporters.says + '.'; return p.file ? show(p.name, say, j, p) : p; }); },
     settings: async ({ address }) => { let u; try { u = new URL(String(address ?? '').trim()); } catch { u = null; } if (!u || !/^https?:$/.test(u.protocol)) return { ok: false, why: 'The address of the AI looks like this: http://localhost:11434' }; keep({ address: u.href.replace(/\/+$/, '') }); const m = await modelOf(); return { ok: true, ...m, says: m.model ? 'Saved. ' + m.models.length + ' AI model' + (m.models.length > 1 ? 's' : '') + ' found.' : 'Saved, but nothing answers at that address. Is Ollama running?' }; },
     pick: async ({ model }) => { const { list } = await modelsOf(); if (!list.some((m) => m.name === model)) return { ok: false, why: 'Ollama does not have that model.' }; keep({ model }); return { ok: true, ...(await modelOf()) }; },
     getmodel: async () => { const c = new AbortController(), r = start('getmodel', (say) => fetchModel(BEST, say, c.signal)); job.stop = () => c.abort(); return r; },

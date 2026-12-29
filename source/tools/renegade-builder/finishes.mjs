@@ -26,7 +26,7 @@ export function finished(draw, how) {
 }
 // a silo is a base building: like the others it keeps its team colours in sand and snow (29 Dec: sand hid the gold and the red)
 // tunnel fronts and flat yards have their own look; a rail with lamps must stay readable
-export const canChange = (n) => /^rl-/.test(n) && !/^rl-((conc|brick|timb|blast|rock)-\d+|tibsilo|tibsilonod|apron|tarmac|bay|paved|lightrail|bollards|icespires|igloo|snowpole)$/.test(n);
+export const canChange = (n) => /^rl-/.test(n) && !/^rl-((conc|brick|timb|blast|rock)-\d+|tibsilo|tibsilonod|telepad|apron|tarmac|bay|paved|lightrail|bollards|icespires|igloo|snowpole)$/.test(n);
 // stone does not burn: an object that is mostly stone has no burnt version
 export function burns(draw) { let all = 0, stone = 0; draw({ face: (tex, c) => { const { area } = normal(c); all += area; if (STONE.test(tex)) stone += area; } }); return stone < all * 0.6; }
 // moss grows on what has stood there for years, not on a lorry in use
