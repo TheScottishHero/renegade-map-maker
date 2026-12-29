@@ -48,11 +48,11 @@ export function importGame(game, to, { tables, say = () => {} } = {}) {
 
 // textures/: pictures of our own. They are laid beside the game's, so every tool finds them. One with the name of a game picture is refused: it would change the game's own look
 export function addTextures(root) {
-  const from = path.join(root, 'textures'), A = path.join(root, 'data/tools/game-data/Archive'), added = [], refused = [], list = path.join(A, 'own-textures.json'), had = fs.existsSync(list) ? JSON.parse(fs.readFileSync(list, 'utf8')) : [];
+  const A = path.join(root, 'data/tools/game-data/Archive'), added = [], refused = [], list = path.join(A, 'own-textures.json'), had = fs.existsSync(list) ? JSON.parse(fs.readFileSync(list, 'utf8')) : [];
   if (!fs.existsSync(A)) return { added, refused };
   const base = (f) => f.toLowerCase().replace(/\.(dds|tga)$/, ''), game = new Set(['always', 'Always2', 'always3'].flatMap((d) => fs.existsSync(path.join(A, d)) ? fs.readdirSync(path.join(A, d)) : []).filter((f) => /\.(dds|tga)$/i.test(f) && !had.includes(f)).map(base));
   for (const f of had) fs.rmSync(path.join(A, 'always', f), { force: true });
-  for (const f of fs.existsSync(from) ? fs.readdirSync(from).filter((q) => /\.(dds|tga)$/i.test(q)) : []) {
+  for (const from of [path.join(root, 'textures'), path.join(root, 'data/textures-pack')]) for (const f of fs.existsSync(from) ? fs.readdirSync(from).filter((q) => /\.(dds|tga)$/i.test(q)) : []) {
     const why = game.has(base(f)) ? 'the game has a picture of that name' : !/^[a-z0-9_-]{1,27}\.(dds|tga)$/i.test(f) ? 'a name of at most 27 letters, digits, _ and -' : /\.dds$/i.test(f) && fs.readFileSync(path.join(from, f)).toString('latin1', 0, 4) !== 'DDS ' ? 'not a DDS picture' : null;
     if (why) { refused.push(f + ': ' + why); continue; } fs.copyFileSync(path.join(from, f), path.join(A, 'always', f.toLowerCase())); added.push(f.toLowerCase());
   }

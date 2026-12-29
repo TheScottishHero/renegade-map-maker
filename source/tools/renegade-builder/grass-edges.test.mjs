@@ -1,0 +1,11 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
+import { grassEdges, tuftsFor, recolour, tuftPicture, TUFTS, MOST } from './grass-edges.mjs'; import { lookOf } from './themes.mjs';
+const land = (d, road = 0) => { const L = lookOf(d), verts = [], tris = [], N = 40; for (let i = 0; i <= N; i++) for (let j = 0; j <= N; j++) verts.push([i, j, 0]); for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) { const a = i * 41 + j; tris.push([a, a + 41, a + 42], [a, a + 42, a + 1]); }
+  return [{ name: 'PW_FG0001', verts, tris, light: null, passes: [{ texture: L.ground }, { texture: L.rock, alpha: verts.map((v) => Math.max(0, Math.min(1, (v[0] - 15) / 10))) }, { texture: L.dirt, alpha: verts.map(() => road) }] }]; };
+test('every land has tufts of its own, and they stand only where the ground meets the stone', () => {
+  for (const theme of Object.keys(TUFTS)) { const d = { look: { theme, time: 'day' } }, made = grassEdges(land(d), d), feet = made.flatMap((m) => m.verts); assert.ok(feet.length > 0, theme); for (const m of made) { assert.equal(m.solid, false); assert.equal(m.cut, true); assert.equal(m.passes[0].texture, TUFTS[theme].picture + '.tga'); }
+    assert.ok(feet.every((v) => v[0] > 15.5 && v[0] < 24.5), theme + ': none out in the open and none on the bare rock'); }
+});
+test('none on a road, none on lava', () => { const d = { look: { theme: 'grass', time: 'day' } }; assert.equal(grassEdges(land(d, 0.6), d).length, 0); assert.equal(tuftsFor({ look: { theme: 'city', ground: 'ash land', time: 'day' } }), null); });
+test('never too many', () => { const d = { look: { theme: 'grass', time: 'day' } }, one = land(d), many = Array.from({ length: 30 }, (_, k) => ({ ...one[0], verts: one[0].verts.map(([x, y, z]) => [x, y + 41 * k, z]) })); const n = grassEdges(many, d).reduce((s, m) => s + m.tris.length / 4, 0); assert.ok(n > MOST * 0.7 && n < MOST * 1.3, String(n)); });
+test('another colour changes only the colours, never the see-through part', () => { const b = Buffer.alloc(160, 0xab); b.write('DXT5', 84, 'latin1'); const c = recolour(b, [0.5, 1, 0.5]); assert.deepEqual([...b.keys()].filter((i) => b[i] !== c[i]).every((i) => i >= 128 && (i - 128) % 16 >= 8 && (i - 128) % 16 < 12), true); assert.notDeepEqual(b, c); assert.equal(tuftPicture('l02_snow.tga'), null); });

@@ -1,5 +1,6 @@
 // house-view.mjs (7 Dec 2026): draw each building in a BUILT map from outside, with its textures, the way the game culls faces. A texture
 // that cannot be found is painted magenta and listed. Usage: node house-view.mjs <built mix> <out.png>
+import { skyAt, PLAIN } from './sky.mjs';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { readMix } from './mix-lib.mjs';
@@ -86,7 +87,7 @@ export function renderSheet(houses, ownDDS, outPath, W = 640, H = 440, angles = 
       const unit = (v) => { const l = Math.hypot(...v); return v.map((x) => x / l); }, cross = (u, v) => [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], dot = (u, v) => u[0] * v[0] + u[1] * v[1] + u[2] * v[2];
       const f = unit((item.look ?? mid).map((v, i) => v - cam[i])), r = unit(cross(f, [0, 0, 1])), u = cross(r, f), F = W * 0.95;
       const depth = new Float64Array(W * H), img = Buffer.alloc(W * H * 3);
-      for (let i = 0; i < W * H; i++) img.set([150, 180, 210], i * 3);
+      for (let i = 0; i < W * H; i++) img.set(item.sky ? skyAt(item.sky, unit(f.map((v, k) => v + r[k] * (i % W - W / 2) / F - u[k] * (Math.floor(i / W) - H / 2) / F))) : PLAIN, i * 3);
       for (const m of [...house.m].sort((p, q) => !!p.layers?.[0]?.add - !!q.layers?.[0]?.add)) {   // see-through light is drawn last
         if (m.attr & 0x1000) continue;
         
@@ -147,6 +148,8 @@ export function renderSheet(houses, ownDDS, outPath, W = 640, H = 440, angles = 
           }
         });
       }
+      // for whoever chooses a camera: how much of the picture is sky, and how much stands right before the lens
+      if (item.info) { let sky = 0, close = 0; for (const v of depth) { if (!(v > 0)) sky++; else if (v > 1 / 9) close++; } Object.assign(item.info, { sky: sky / depth.length, close: close / depth.length }); }
       if (item.particles) drawParticles(item.particles, { W, H, F, cam, f, r, u, depth, img, texture });
       const n = row * angles.length + col, cx = n % columns, cy = Math.floor(n / columns);
       for (let y = 0; y < H; y++) img.copy(sheet, ((cy * H + y) * W * columns + cx * W) * 3, y * W * 3, (y + 1) * W * 3);

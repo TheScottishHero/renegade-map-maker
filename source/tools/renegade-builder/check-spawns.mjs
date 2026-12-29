@@ -5,6 +5,7 @@
 //   room     nobody comes to life inside a wall or a crate, and there is room for the head
 //   homes    every building people can be in has at least three, for both teams; those of the airstrip are in its control tower, never on the runway
 //   node check-spawns.mjs <design> <mix> <spawns.json>        exit 0 pass, 1 problems
+import { missingFrom } from './small-base.mjs';
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { readMix } from './mix-lib.mjs';
@@ -26,7 +27,7 @@ export function standing([x, y, z], tris) {
 }
 const inLevel = (b, [x, y, z]) => { const f = Buffer.alloc(4); f.writeFloatLE(x); for (let i = b.indexOf(f); i >= 0; i = b.indexOf(f, i + 1)) if (i + 36 <= b.length && Math.abs(b.readFloatLE(i + 16) - y) < 0.01 && Math.abs(b.readFloatLE(i + 32) - z) < 0.01) return true; return false; };
 // 28 Dec, the owner: "should be in the control tower not on the airstrip". The tower stands beside the runway; on the runway itself the plane drops the vehicles
-export const homesOf = (d) => HOMES.flatMap(([team, side, re]) => (d.terrain.flat ?? []).filter((f) => re.test(f.key)).map((f) => ({ team, side, key: f.key, min: /Airstrip/.test(f.key) ? [f.min[0], f.max[1] + 3] : f.min, max: /Airstrip/.test(f.key) ? [f.max[0], f.max[1] + 20] : f.max, ...(/Airstrip/.test(f.key) && { runway: [f.min, f.max] }) })));
+export const homesOf = (d) => HOMES.flatMap(([team, side, re]) => (d.terrain.flat ?? []).filter((f) => re.test(f.key) && !missingFrom(d).includes(f.key)).map((f) => ({ team, side, key: f.key, min: /Airstrip/.test(f.key) ? [f.min[0], f.max[1] + 3] : f.min, max: /Airstrip/.test(f.key) ? [f.max[0], f.max[1] + 20] : f.max, ...(/Airstrip/.test(f.key) && { runway: [f.min, f.max] }) })));
 export function strayStarts(starts, homes) {
   return starts.flatMap((s) => (s.spawnPoints?.length ? s.spawnPoints : [s.at]).flatMap((p) => { const [x, y] = Array.isArray(p) ? p : p.at ?? s.at, team = /^GDI/.test(s.preset) ? 'GDI' : 'Nod'; return homes.some((h) => h.team === team && x > h.min[0] - 3 && x < h.max[0] + 3 && y > h.min[1] - 3 && y < h.max[1] + 3) ? [] : [team + ' can start at ' + [x, y].map((v) => v.toFixed(1)).join(', ') + ', outside the buildings of its base']; }));
 }

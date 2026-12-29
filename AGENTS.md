@@ -13,6 +13,8 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
     node map.mjs explain <name>                 why it failed and what to do
     node map.mjs tanks <name>                   how a finished map drives
     node map.mjs pictures <name>                photographs to look at
+    node map.mjs landpicture "<land>" map=<name>  8 views for the main screen, marked by the AI; you cross-check, then use=<n> (guides/LAND-PICTURES.md)
+    node map.mjs textures "<pack.zip>"           read a texture pack from this computer (guides/TEXTURES.md)
     node map.mjs album <map.mix | name>         the whole map, both bases and the best places, a dozen pictures to show a person (output/maps/<name>/pictures/)
     node map.mjs editor <map.mix | name>        the files for the Renegade Level Editor (level-editor/ beside the .mix; every build writes them by itself)
     node map.mjs read <map.mix | name>          takes a finished map apart: what is in it, where, and how tanks get across (output/read/<map>/REPORT.md)
@@ -37,18 +39,22 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
 4. Not one open field: narrow bent roads, arenas and at least two tunnels. A base has three ways in: gate, front tunnel, back road (`routes-check.mjs`). Draw new ground plans in `presets/shapes.json` and look at them with `node map.mjs routes <shape>`.
 5. Both bases stay the same; the ground between them differs left and right, and must stay fair (`halves-check.mjs`). Nod: Obelisk and 2 turrets. GDI: Advanced Guard Tower and 2 guard towers. Only a city has small bases: three buildings and two guns each (`guides/CITIES.md`).
 6. Only things that belong: `rules/theme-fit.json` decides.
+   **Textures: the best one for the land.** Green land keeps the game's stone cliff. Of a texture pack on this computer (`node map.mjs textures`) only the sets marked better come first; equal ones take turns with the game's own. Never mix two sets, never change the textures of the base buildings: `guides/TEXTURES.md`.
 7. Every place needs a purpose: `guides/ROADMAP.md` says what belongs where. Kitchens, beds and wash rooms go in houses and castles, never in a tunnel. Do not scatter objects at random. One map tells one story: a new scene from the past, from space or from the railway gets a `story` (`presets/structures.json`).
 8. A new map gets a layout of its own: never copy a map of the game for it. But "use the original map and change ..." means that very map with only the change, under a new name: `guides/EDIT-A-MAP.md`.
 9. `data/`, `output/` and `logs/` stay on this machine. Share only what `pack` makes.
 10. The game's own files are read-only.
 11. Players start inside the buildings of their own base and nowhere else, on every map. The program places them; `check-spawns.mjs` reads the finished map and refuses any other place.
 12. **No gaps.** Nobody may see through an object we built. Every map is checked for it. After drawing or changing an object: `node map.mjs gaps <object>`. After changing how objects are drawn: `node map.mjs gaps` for all. Mend the drawing, never the check: each side needs a face, and its corners run against the clock as you look at it from outside.
+13. **No lines.** No hard line where two pieces of ground meet, on any map: `line-check.mjs` reads the finished map and fails it (`guides/TEXTURES.md`). Mend the builder, never the check.
+14. **Infantry only** when the wish says so ("infantry only", "no vehicles"): Power Plant, Refinery and Barracks or Hand of Nod. The program takes the War Factory and the Airstrip away, leaves their yards empty and lets the harvesters drive from there. Do not move buildings yourself (`infantry-map.mjs`).
+15. **Read `load` in the answer of every build.** It counts what the map asks of the graphics card: 100% is the most we allow. Over it, the build takes the tufts and every second plant away by itself and builds once more (`thinned` says so). "Nearly full" (over 85%)? Add nothing more; for the next one ask for fewer places.
 
 How to work, step by step, and how to mend a fault: `guides/WORK-LIKE-THIS.md`.
 
 ## How a map is made
 
-wish → `expand.mjs` (theme, shape, choices) → `compose.mjs` (bases, tunnels and the middle once; then the west half and the east half apart, joined at the middle) → `field-dress.mjs` and `fit-out.mjs` (scenes, rooms) → `settle.mjs` (stands every object on the real ground) → the builder → 35 or 36 checks on the finished file → `repair.mjs` (takes out a prop that still fails, with its twin, and builds once more).
+wish → `expand.mjs` (theme, shape, choices) → `compose.mjs` (bases, tunnels and the middle once; then the west half and the east half apart, joined at the middle) → `field-dress.mjs` and `fit-out.mjs` (scenes, rooms) → `settle.mjs` (stands every object on the real ground) → the builder → 36 or 37 checks on the finished file → `repair.mjs` (takes out a prop that still fails, with its twin, and builds once more).
 
 ## Rules for a new outline
 
@@ -68,6 +74,7 @@ First `node map.mjs explain <name>` (from `rules/fixes.json`). Past faults and t
 | player stuck | a hollow or shelf in `PEAKS` in `network-map.mjs` |
 | open edge | a surface with no side, such as `city-street.mjs` |
 | the two halves | `fairness` and `joinHalves` in `compose.mjs`; ground at the middle line: `N.join` in `network-map.mjs` |
+| lines in the finished ground | `soft-joins.mjs`; two pictures of one set too far apart, `guides/TEXTURES.md` |
 | hard line on the ground | `spread`, `looks` and the seam in `networkMeshes`, `network-map.mjs` |
 | objects too bright at night | `HOURS` in `tint-names.mjs` |
 | cannot sneak to the Power Plant | a big place blocking the back road, in `compose.mjs` |

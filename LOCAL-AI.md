@@ -69,7 +69,8 @@ Good: `ruined city by night with streets, bunkers and a cave`. Too thin: `a cool
 | tunnels into the bases | `entrance=` concrete, brick, timber, blast, rockcut, highway, ice (snow only), vault |
 | base gates | `gate=` checkpoint, gantry, chicane, strongpoint, bunkers, logs, pass, street |
 | kind of base | `base=` works, airbase, depot, outpost, freight, science, farmstead, railhead, quarry, construction, fieldcamp, motorpool, poweryard, sawmill, townbase |
-| ground | `ground="red canyon"`, `"grey peaks"`... |
+| infantry only | write "infantry only" in the wish. The program does the rest: do not name buildings |
+| ground | leave it out: the program takes the best one (`guides/TEXTURES.md`). Only if the person names one: `ground="red canyon"`, `"badlands"`... "With the old textures" in the wish gives the pictures of the game |
 
 What each of these looks like: `node map.mjs pieces`. If you leave them out, ones that suit the place are chosen. More ideas: `guides/DESIGN-IDEAS.md`.
 

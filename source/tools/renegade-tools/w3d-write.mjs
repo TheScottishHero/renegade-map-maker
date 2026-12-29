@@ -187,7 +187,8 @@ export function meshChunk(m, tpl) {
     const P = m.passes, sh = (bytes) => { const s = Buffer.from(tpl.shader); Buffer.from(bytes).copy(s, 0); return s; };
     // 8 Dec (waterfall): a pass may be add (its picture adds light: foam, spray) and may scroll (VPerSec, as stock screens do)
     const glows = P.some((p) => p.add);
-    const shaders = Buffer.concat([sh([3, 1, 0, 0, 2, 1, 0, 1, 1, 0, 0, 2]), sh([3, 0, 0, 5, 2, 1, 0, 2, 1, 0, 0, 2]), ...(glows ? [sh([3, 0, 0, 1, 2, 1, 0, 1, 1, 0, 0, 2])] : [])]);
+    const shaders = Buffer.concat([sh([3, 1, 0, 0, 2, 1, 0, 1, 1, 0, 0, 2, m.cut ? 1 : 0]),   // cut: the empty part of the picture is a hole (leaves, grass), as on the game's own fern
+      sh([3, 0, 0, 5, 2, 1, 0, 2, 1, 0, 0, 2]), ...(glows ? [sh([3, 0, 0, 1, 2, 1, 0, 1, 1, 0, 0, 2])] : [])]);
     const texs = container(T.TEXTURES, P.map((p) => container(T.TEXTURE, [nameChunk(T.TEXTURE_NAME, p.texture), leaf(T.TEXTURE_INFO, texInfo)])));
     const dcg = (p, k) => Buffer.concat(verts.map((_, v) => Buffer.from([...[0, 1, 2].map((ch) => Math.max(0, Math.min(255, Math.round((m.light ? m.light[v][ch] : 1) * (p.add && p.alpha ? p.alpha[v] : 1) * 255)))), k === 0 ? 255 : Math.max(0, Math.min(255, Math.round((p.alpha ? p.alpha[v] : 1) * 255)))])));
     const VM = tpl.blendVmats || [tpl.vmat, tpl.vmat];

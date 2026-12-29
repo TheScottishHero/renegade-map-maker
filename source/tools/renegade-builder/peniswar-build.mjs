@@ -6,9 +6,11 @@ import { KIT_ROOT } from './kit-root.mjs';
 //  3. level data: move the building records, the two team spawners and the pickups to match (ldd tools, in place)
 //  4. pack C&C_Peniswar.mix with the terrain included (it was a loose file before)
 // Usage: node peniswar-build.mjs <out-dir>
+import { tuftPicture } from './grass-edges.mjs';
 import { extraDefences, cloneDefenceControllers, nameExtraShell } from './extra-defences.mjs';
 import { switchOff } from './pickups-off.mjs';
 import { oneMesh } from './one-mesh.mjs';
+import { swapsFor, swapPictures } from './texture-pack.mjs';
 import { tintName, SHINES, outdoorPieces, hueOf, glassMesh } from './tint-names.mjs';
 import { addTurrets, turretList, towerFiles } from './turrets.mjs';
 import { fields, fieldFor, zoneCentre } from './tiberium.mjs';
@@ -84,6 +86,7 @@ if (di >= 0) {
   DESIGN = limitStreetLamps(JSON.parse(readFileSync(process.argv[di + 1], 'utf8')));
   if (DESIGN.terrain) reserveRouteMargins(DESIGN);
   mission = loadMissionModels(DESIGN.extra_models, T + '/game-data');
+  { const swaps = swapsFor(DESIGN); let n = 0; if (swaps) for (const f of mission.files) if (/^r[lsdmb]-/i.test(f.name)) { const r = swapPictures(f.data, swaps); f.data = r.data; n += r.changed; } if (swaps) say('texture pack: ground ' + DESIGN.look.ground + ', ' + n + ' pictures changed on built things'); }
   for (const [name, factor] of outdoorPieces(DESIGN)) { const f = mission.files.find((q) => q.name.toLowerCase() === name + '.w3d'); if (f) f.data = tintW3d(Buffer.from(f.data), factor); }   // built pieces outdoors are as dark as the ground
   if (UNDER && mission.placements.length) throw new Error('extra_models requires generated level statics (omit --under)');
   if (DESIGN.terrain && DESIGN.terrain.scatter) DESIGN.props = [...(DESIGN.props || []), ...scatterProps(DESIGN)];   // rule-placed props (prop-scatter.mjs)
@@ -700,6 +703,8 @@ if (DESIGN && DESIGN.tiberium && !UNDER && !process.argv.includes('--no-waypaths
     // nearest by the building's GAME RECORD (where vehicles come from), not its shell (22 Nov: Under's War Factory route was matched to the Barracks)
     const b = uP.map((x) => { const r = UNDER_REC[x.key] || x.underOrigin; return { x, d: Math.hypot(pts[0][0] - r[0], pts[0][1] - r[1]) }; }).sort((a, c) => a.d - c.d)[0];
     if (!b || b.d > 60) continue;
+    // 29 Dec, infantry only: a road that belongs to a building we left out is no road of the building beside it (Nod's harvester was sent past the Hand of Nod)
+    if (DESIGN.vehicleYards && Object.entries(UNDER_REC).some(([k, r]) => !uP.some((x) => x.key === k) && Math.hypot(pts[0][0] - r[0], pts[0][1] - r[1]) < b.d)) continue;
     const toField = Math.hypot(pts[pts.length - 1][0] - UF[0], pts[pts.length - 1][1] - UF[1]) < 25 || (/War_Factory/.test(b.x.key) && pts.length >= 6);
     if (!toField) { routes.push({ points: pts.map((p) => mapP(p, b.x)), label: `${b.x.key} pad exit` }); continue; }
     // keep Under's first ~22 m (the dock / pad exit), then our own layout: design.harvester_via[building] points, then the field
@@ -746,6 +751,12 @@ if (DESIGN && DESIGN.tiberium && !UNDER && !process.argv.includes('--no-waypaths
     }
     const { points, blocked, length, prefixLength } = route;
     routes.push({ points, label: `${b.x.key} -> Tiberium field (${prefixLength} points from Under, ${via.length} via, ${points.length - prefixLength} to the field, ${length.toFixed(0)} m${blocked.length ? ', BLOCKED BY ' + blocked.join(' ') : ', clear'})` });
+  }
+  // infantry only: the harvester starts on the empty yard and drives from there to its field over open ground
+  for (const [team, at] of Object.entries(DESIGN.vehicleYards ?? {})) {
+    const f = fieldFor(DESIGN, team + '_Refinery'), end = [f[0] + (team === 'Nod' ? 1 : -1) * (DESIGN.harvest_offset ?? 10), f[1]], z = (x, y) => (ground2.height(x, y, 'top') ?? f[2]) + 0.5;
+    const way = plannerFor(team + '_yard')(at, end), points = [at, ...(way ?? [end])].map(([x, y]) => [x, y, z(x, y)]); let length = 0; points.forEach((p, i) => { if (i) length += Math.hypot(p[0] - points[i - 1][0], p[1] - points[i - 1][1]); });
+    routes.push({ points, label: `${team} vehicle yard -> Tiberium field (0 points from Under, 0 via, ${points.length} to the field, ${length.toFixed(0)} m${way ? ', clear' : ', BLOCKED BY NO OPEN GROUND PATH'})` });
   }
   const wp = addWaypaths(lsdFixed, routes); lsdFixed = wp.data;
   writeFileSync(join(outDir, 'routes.json'), JSON.stringify(routes));   // 3 Dec: read by check-harvester-path.mjs
@@ -834,9 +845,10 @@ const out = [
   const names = [...new Set((Buffer.concat([terrainFinal, ...[...[...tintedModels.values()].filter(Boolean)].map(({ data }) => data)]).toString('latin1').match(/[A-Za-z0-9_+\\\-]+\.(tga|dds)/gi) || []).map((n) => n.toLowerCase()))];
   const inArchive = (n) => ['always', 'Always2', 'always3'].some((d) => ['.dds', '.tga'].some((x) => existsSync(T + '/game-data/Archive/' + d + '/' + n.replace(/\\/g, '_').replace(/\.(tga|dds)$/i, '') + x)));
   // pictures from textures/ are not in the game: they travel inside the map
-  const OWN = join(import.meta.dirname, '../../../textures'), own = new Map((existsSync(OWN) ? readdirSync(OWN) : []).filter((f) => /\.(dds|tga)$/i.test(f)).map((f) => [f.toLowerCase().replace(/\.(dds|tga)$/, ''), f]));
-  for (const n of new Set(names.map((q) => q.replace(/\.(tga|dds)$/i, '')))) if (own.has(n)) { out.push({ name: own.get(n).toLowerCase(), data: readFileSync(join(OWN, own.get(n))) }); say(`texture ${n}: from the folder textures, put into the map`); }
-  const missing = names.filter((n) => !inArchive(n) && !own.has(n.replace(/\.(tga|dds)$/i, '')));
+  const own = new Map(['../../../data/textures-pack', '../../../textures'].map((d) => join(import.meta.dirname, d)).flatMap((d) => (existsSync(d) ? readdirSync(d) : []).filter((f) => /\.(dds|tga)$/i.test(f)).map((f) => [f.toLowerCase().replace(/\.(dds|tga)$/, ''), [d, f]])));
+  for (const n of new Set(names.map((q) => q.replace(/\.(tga|dds)$/i, '')))) if (own.has(n)) { out.push({ name: own.get(n)[1].toLowerCase(), data: readFileSync(join(...own.get(n))) }); say(`texture ${n}: not in the game, put into the map`); }
+  const made = new Set(); for (const n of new Set(names.map((q) => q.replace(/\.(tga|dds)$/i, '')))) { const tuft = tuftPicture(n); if (tuft) { made.add(n); out.push({ name: n + '.dds', data: tuft }); say(`texture ${n}: made from the game's tuft of grass, put into the map`); } }
+  const missing = names.filter((n) => !inArchive(n) && !made.has(n.replace(/\.(tga|dds)$/i, '')) && !own.has(n.replace(/\.(tga|dds)$/i, '')));
   if (missing.length) {
     const DD = ROOT + '/InstallDisk/Data/'; const found = new Map();
     for (const f of readdirSync(DD).filter((x) => /\.mix$/i.test(x))) {

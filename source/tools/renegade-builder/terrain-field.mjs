@@ -13,6 +13,8 @@
 //   layers: { rock, ground, accent, road, tib } texture names }
 // exports heightAt(d, x, y) (the exact surface, for checks) and terrainMeshes(d) -> [{ name, verts, tris, passes, light, surfaces }]
 import { networkHeight, networkMeshes } from './network-map.mjs';
+import { settle } from './soft-joins.mjs';
+import { grassEdges } from './grass-edges.mjs';
 import { fewer, lighten } from './lighter-ground.mjs';
 // 12 Dec 2026 (Faultline had NO tunnels): map-recipe adds an EMPTY terrain.network wrapper to legacy designs for routing;
 // testing only "network exists" switched the generator to tunnel-first mode, which ignores terrain.tunnels. Network mode now
@@ -85,7 +87,7 @@ export function heightAt(d, x, y, nocarve = false) {
 export const usesSoftTransitions = terrain => terrain?.soft_transitions === 'experimental';
 
 export function terrainMeshes(d) {
-  if (usesNetwork(d)) return lighten(fewer(networkMeshes(d)), { cell: d.terrain.network?.grid ? 130 : 64, few: 100 });   // 28 Dec: the same ground in a little over half the drawing work
+  if (usesNetwork(d)) { const all = lighten(settle(fewer(networkMeshes(d))) /* joining triangles makes new slivers */, { cell: d.terrain.network?.grid ? 130 : 64, few: 100 }); return [...all, ...grassEdges(all, d)]; }   // 28 Dec: the same ground in a little over half the drawing work
   // 26 Nov GUIDELINES (bible/core/MAP-TEXTURE-GUIDELINES.md): rock only on steep faces (rock_blend default [30,55]); snow maps use an ice band instead of rock/dirt on gentle slopes and the ground texture at tunnel mouths
   const t = { ...T0(d) }, g = t.cell ?? 4, ex = d.extent, L = { ...(t.layers || {}) }, tile = t.tile ?? 16, GT = expand(d).tunnels || [];
   const soft = usesSoftTransitions(t);

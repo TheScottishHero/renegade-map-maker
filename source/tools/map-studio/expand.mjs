@@ -1,5 +1,6 @@
 // expand.mjs (25 Dec 2026): a one-line wish becomes a full map brief. Every question card gets an answer: from the words of the wish,
 // else from a model (if one is used), else from the theme. The brief says where each answer came from.
+import { wantsInfantry } from './infantry-map.mjs';
 import { ALL, some, NOT, refused } from './structures.mjs';
 export { refused };
 import { GROUNDS } from '../renegade-builder/themes.mjs';
@@ -24,6 +25,7 @@ const ANYWHERE = new Set(['fuel', 'oil', 'convoy', 'supply', 'farm', 'bunker', '
 // 28 Dec: the name of a kind of tunnel says less than the land: "a desert with an ice tunnel" is a desert (and there the ice tunnel is left out, and said)
 const LINED = Object.values(CARDS.entrance.options).flatMap((o) => o.words ?? []).sort((a, b) => b.length - a.length);
 export function themeOf(wish) {
+  wish = wish.replace(/\b(?:tiberium )?silos?\b(?: in the bases?)?/gi, ' , ');   // 29 Dec: a volcano with Tiberium silos became a Tiberium waste
   const bare = LINED.reduce((s, w) => s.replace(new RegExp('\\b' + some(w) + '\\b', 'gi'), ' , '), wish);
   if (bare !== wish) { const land = Object.keys(THEMES).some((id) => THEMES[id].words.some((w) => !ANYWHERE.has(w) && has(bare, w) && !refused(bare, w))); if (land) return themeOf(bare); }
   const said = (w) => has(wish, w) && !refused(wish, w), score = (id) => (said(id.replaceAll('-', ' ')) ? 6 : 0) + THEMES[id].words.reduce((n, w) => n + (said(w) ? (ANYWHERE.has(w) ? 1 : 3) : 0), 0);
@@ -97,7 +99,7 @@ export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
   const lost = dropped(plain), mid = CARDS.bridges.options[cards.bridges.pick]; if (cards.bridges.from === 'wish' && !['none', 'plain', 'tower', 'high', 'canyon', 'lake'].includes(cards.bridges.pick) && has(plain, 'bridge') && !refused(plain, 'bridge') && !lost.some((l) => /bridge/.test(l.kind))) lost.push({ card: 'bridges', kind: 'bridge', why: 'a map has room for one of these: ' + mid.kinds[0] + ' was taken' });
   for (const l of lost) (cards[l.card].dropped ??= []).push(l.kind);
   const clock = /\b(night|midnight|after dark|moonlit)\b/i.test(wish) ? 'night' : /\b(dusk|sunset|evening|dawn|sunrise)\b/i.test(wish) ? 'dusk' : /\b(day|noon|daylight|midday)\b/i.test(wish) ? 'day' : null;
-  const out = { wish, shape: shapeOf(plain), theme: id, look: T.look, time: clock ?? (['day', 'dusk', 'night'].includes(time) ? time : T.time), cards, places: [], outposts: [], outpostCount: 2, vaults: false, swell: 0, high: 'mounds', fixed: FIXED, ...(ways.length > 1 && { between: ways[1] }), ...(T.never && { never: T.never }), ...(T.ground && { ground: Object.keys(GROUNDS[T.look] ?? {}).find((g) => has(wish, g) && !refused(wish, g)) ?? T.ground }), ...(lost.length && { dropped: lost }) };   // a theme may have a ground of its own; one named in the wish wins, and ground= is put over it later (realism.mjs)
+  const out = { wish, shape: shapeOf(plain), theme: id, look: T.look, time: clock ?? (['day', 'dusk', 'night'].includes(time) ? time : T.time), cards, places: [], outposts: [], outpostCount: 2, vaults: false, swell: 0, high: 'mounds', fixed: FIXED, ...(wantsInfantry(wish) && { infantry: true }), ...(ways.length > 1 && { between: ways[1] }), ...(T.never && { never: T.never }), ...(groundOf(wish, T) && { ground: groundOf(wish, T) }), ...(lost.length && { dropped: lost }) };   // a theme may have a ground of its own; one named in the wish wins, and ground= is put over it later (realism.mjs)
   for (const [card, { pick, from }] of Object.entries(cards)) {
     const o = CARDS[card].options[pick], asked = from === 'wish';
     if (o.names) out.places.push({ card, names: o.names, asked });
@@ -146,6 +148,8 @@ export function askLocal(wish) {
   let o; try { o = JSON.parse(r.stdout); } catch { return { error: 'no local model answered: ' + (r.stderr || String(r.error ?? '')).trim().slice(-160) }; }
   const reply = o.text && readReply(o.text); return reply ? { reply, by: 'local ' + o.model } : { error: o.error ?? 'the local model gave no usable answer' };
 }
+// the ground: one named in the wish, else that of the theme. Everything else is for realism.mjs (firstGrounds): with a texture pack on this computer, its grounds first
+export function groundOf(wish, T) { return Object.keys(GROUNDS[T.look] ?? {}).find((g) => has(wish, g) && !refused(wish, g)) ?? T.ground; }
 export function expand(wish, { ai = 'none', theme, time } = {}) {
   if (!['none', 'antigravity', 'local'].includes(ai)) throw new Error('ai= is local, antigravity or none');
   if (theme && !THEMES[theme]) throw new Error('theme= is one of ' + Object.keys(THEMES).join(', '));

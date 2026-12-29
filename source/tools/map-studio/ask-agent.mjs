@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { themeOf, refused, THEMES } from './expand.mjs';
 const REAL = JSON.parse(fs.readFileSync(new URL('../../../presets/real-life.json', import.meta.url), 'utf8'));   // not through realism.mjs: that needs the game data, and setup runs before it is there
+import { keepInfantry } from './infantry-map.mjs';
 import { answerTo, tooVague, keepRefusals, foreign, never } from './plain-answers.mjs';
 export { HOST } from './local-model.mjs';
 export const localModel = (want = WANT) => pick(want);
@@ -117,7 +118,7 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
   // a map called "map" tells nobody anything: then its name comes out of the wish
   const fromWish = (w) => String(w ?? '').toLowerCase().replace(/[^a-z ]/g, ' ').split(/\s+/).filter((q) => q.length > 3 && !/^(?:with|that|from|beside|under|over|through|into|where|make|made|some|their|there|and|day|night|dusk|dawn|crossing|tanks?|maps?|big|wide)$/.test(q)).slice(0, 2).join('').slice(0, 16);
   const fresh = (name, wish) => { const own = String(name ?? '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 16), base = (/^(?:|(?:my|new|the|a|test)?map\d*|name|test)$/.test(own) ? fromWish(wish) : own) || 'map'; let id = base, n = 2; while (exists(id)) id = base + n++; return id; };
-  const short = (r) => ({ ok: r.ok, name: r.name, passed: r.build && r.build.passed + ' of ' + r.build.checks + ' checks', places: r.design?.placed ?? r.placed, scenes: r.design?.beside_the_roads, rooms: r.design?.structures?.caves_and_tunnels, leftOut: r.design?.askedButLeftOut, notInThisMap: r.ok && r.design ? notIn(request, r.design) : undefined, why: r.why ?? r.build?.why, failed: r.build?.failed?.map((f) => f.check), play: r.ok ? r.play : undefined });
+  const short = (r) => ({ ok: r.ok, name: r.name, passed: r.build && r.build.passed + ' of ' + r.build.checks + ' checks', load: r.build?.load ?? r.load, thinned: r.build?.thinned ?? r.thinned, places: r.design?.placed ?? r.placed, scenes: r.design?.beside_the_roads, rooms: r.design?.structures?.caves_and_tunnels, leftOut: r.design?.askedButLeftOut, notInThisMap: r.ok && r.design ? notIn(request, r.design) : undefined, why: r.why ?? r.build?.why, failed: r.build?.failed?.map((f) => f.check), play: r.ok ? r.play : undefined });
   const LISTS = { theme: Object.keys(themes ?? {}), shape: Object.keys(shapes ?? {}), time: ['day', 'dusk', 'night'], entrance: Object.keys(REAL.entrances), gate: Object.keys(REAL.gates), base: Object.keys(REAL.bases) };
   const ignoredOf = (a) => Object.entries(a).filter(([k, v]) => v !== undefined && v !== null && v !== '' && !['wish', 'name'].includes(k) && !LISTS[k]?.includes(v)).map(([k, v]) => (LISTS[k] ? k + '=' + v : k));
   // the advice of `explain` is written for the command line: this tool takes no seed
@@ -133,7 +134,7 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
       if (original) return { ok: false, why: known.length ? 'the person wants the original ' + original + ' with a change, not a new map: call edit_map' : 'the person wants the original ' + original + ' with a change, and there is no ready change for that map. A new map is not what was asked. Call finish and say so: the change has to be written first, as guides/EDIT-A-MAP.md explains' };
       if (!a.wish || String(a.wish).trim().split(/\s+/).length < 4) return { ok: false, why: 'the wish is too thin: give the look and at least two things to find' };
       if (!english && foreign(a.wish)) { english = true; return { ok: false, why: 'the map maker reads English only. Write the same wish in English, every thing the person named, and call make_map again' }; }
-      if (oneMap(request)) a = { ...a, wish: keepRefusals(request, a.wish) };
+      if (oneMap(request)) a = { ...a, wish: keepInfantry(request, keepRefusals(request, a.wish)) };
       const gone = lost(request, a.wish), copied = (ideas.ideas ?? ideas).some?.((i) => i.wish?.trim().toLowerCase() === String(a.wish).trim().toLowerCase());
       if (!told && copied && gone.length && named(request).length > 1) { told = true; return { ok: false, why: 'that is a ready idea word for word, and the person asked for something else: "' + request + '". Missing from your wish: ' + gone.join(', ') + '. Write the wish with their own words and call make_map again' }; }
       const left = forgotten(request, a.wish);

@@ -263,3 +263,16 @@ How it is done: `EDIT-A-MAP.md`. What went wrong on the way:
 - The silo stands as level with the middle of the Refinery as there is room for (`"level": true` in `structures.json`). The game turns Nod's Refinery round and does not mirror it: at one end, one team would stand by the round tank and get pipes, and the other would not.
 - Pipes to the Refinery: only if a solid wall of it is within 20 m of the dome, 6 m above the ground or higher, and square to the pipe. No such wall, no pipes. The build says which: look for "Tiberium silos:" in `build.log`.
 
+
+## Lines in the ground, and pictures that show the wrong thing (29 December)
+
+- **Two checks said the ground was fine, and the owner saw lines.** Both read the design. The straight edge at every tunnel mouth was only seen when the finished file was read, with every picture, its fading and its light. A check must read what the player gets.
+- **A check that reads half of a file raises false alarms.** With only the first picture of each piece it found 177 lines in a clean map. Before you mend 177 things, look at one of them.
+- **Lines in a photograph can be the camera.** From inside a hill one sees the edges of its skin as bright streaks. `outside()` in `look.mjs` lifts such a camera out.
+- **An average can look right while a piece is wrong.** At one tunnel corner the wall and the ceiling differed, their average was fine, and the line stayed. Measure each piece.
+- **Mend one thing after the other.** Melting ground and rock together in one go pulled two points half a metre apart to different sides, and made new strips. First everything runs into the ground, then the rest melts.
+- **The build counts what it placed** (`load` in its answer, `draw-work.mjs`): things, triangles, layers, in percent of the most we allow. Over 100% it takes the tufts and every second plant with its twin away and builds once more. Cover, roads, buildings and rooms stay. Our limits are far above the game's own maps (21,000 to 32,000 layers), so "light" does not promise a smooth game.
+- **A building that is taken away leaves its roads behind.** On infantry maps the Airstrip's harvester road was given to the nearest building, so Nod's harvester was sent past the Hand of Nod and a tent there stood in its way. Now it drives from the empty yard, where it starts. Look at `routes.json` after any change to the bases.
+- **New decoration costs drawing work.** Tufts pushed a full city over the limit. Street cities get none.
+- **Grass grows in clumps, at the foot of a wall.** Single tufts spread evenly over a slope look like darts.
+- **Never put a stand-in on the screen.** Four lands showed the city until their own pictures were ready, and the owner saw it first. `landpicture check` refuses that now.

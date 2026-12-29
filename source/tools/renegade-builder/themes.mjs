@@ -8,6 +8,7 @@
 import { readFileSync } from 'node:fs';
 import fs from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { packGrounds } from './texture-pack.mjs';
 import { heightAt } from './terrain-field.mjs';   // only used inside dress(), so the import loop through network-map is harmless
 
 const SNOW = {
@@ -57,11 +58,13 @@ export const GROUNDS = {
     'autumn moor': { ground: 'l03_wetdrt.tga', dirt: 'l11_gravel.tga', rock: 'cc_mnt1.tga', gravel: 'l03_wetdrt.tga', caveFloor: 'l03_wetdrt.tga', caveRock: 'l01-rock2.tga' } },
   city: { tarmac: { dirt: 'l02_road01.tga', conc: 'cement5.tga' }, 'old quarter': { dirt: 'l05_cbble01.tga', rock: 'l03_rock02.tga' },
     'ash land': { ground: 'l03_lvrock.tga', dirt: 'cc_lavarck.tga', gravel: 'cc_lavarck.tga', rock: 'l01-rock2.tga', caveFloor: 'l03_lvrock.tga', caveRock: 'l01-rock2.tga' } },
-  town: { cobbles: { dirt: 'l05_cbble01.tga', rock: 'l03_mossrock.tga' } },
-  village: { 'mossy hills': { rock: 'l03_mossrock.tga', dirt: 'l03_wetdrt.tga' }, 'muddy lanes': { dirt: 'l03_mud.tga' } },
+  town: { cobbles: { dirt: 'l05_cbble01.tga', rock: 'l03_rock02.tga' } },
+  village: { 'mossy hills': { rock: 'l03_mossrock.tga', dirt: 'l03_wetdrt.tga' }, 'muddy lanes': { dirt: 'l03_mud.tga', rock: 'l03_rock02.tga' } },
 };
 // grounds made in the workshop and approved (presets/grounds.json)
 for (const [look, G] of Object.entries(JSON.parse(readFileSync(new URL('../../../presets/grounds.json', import.meta.url), 'utf8')).grounds)) GROUNDS[look] = { ...G, ...GROUNDS[look] };
+// grounds made with a pack of pictures that this person downloaded (texture-pack.mjs)
+for (const [look, G] of Object.entries(packGrounds())) GROUNDS[look] = { ...G, ...GROUNDS[look] };
 export const TIMES = { day: [1, 1, 1], dusk: [1, 0.7, 0.52], night: [0.34, 0.42, 0.62] };
 
 export function lookOf(d) {

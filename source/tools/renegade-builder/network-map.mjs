@@ -1,4 +1,5 @@
 import { glowPatches, BLUE_GROUND } from './crystal-glow.mjs';
+import { softJoins } from './soft-joins.mjs';
 import { slideOf } from './slide.mjs';
 import { openness } from './outline.mjs';
 import { fileURLToPath as toPath } from 'node:url';
@@ -482,7 +483,9 @@ export function networkHeight(d, x, y) {
   return ramp ? L.rampZ(ramp, x, y) : L.height(x, y);
 }
 
-export function networkMeshes(d) {
+// what every builder and check gets: the pieces, with their joins softened (soft-joins.mjs)
+export const networkMeshes = (d) => softJoins(bothSides(d));
+function bothSides(d) {
   const two = sides(d); if (!two) return allMeshes(d);
   const out = [];
   for (const [half, s] of [[two.w, -1], [two.e, 1]]) for (const m of allMeshes(half, s)) {
@@ -513,7 +516,7 @@ export function networkMeshes(d) {
 }
 function allMeshes(d, half = 0) {
   const L = layout(d), { xs, ys, N } = L;
-  const { ground: SNOW, rock: ROCK, dirt: DIRT, gravel: GRAVEL, stone: STONE, conc: CONC, tib: TIB, caveFloor: CAVE_FLOOR, caveRock: CAVE_ROCK, tint, tone } = lookOf(d);
+  const { ground: SNOW, rock: ROCK, dirt: DIRT, gravel: GRAVEL, stone: STONE, conc: CONC, tib: TIB, caveFloor: CAVE_FLOOR, caveRock: CAVE_ROCK, accent: ACCENT = d.terrain?.layers?.accent2, tint, tone } = lookOf(d);
   const lit = (l) => { if (!tone) return tint.map((t) => l * t); const w = Math.max(0, Math.min(1, (l / (N.snow_light ?? 1) - 0.6) / 0.35)); return tone.sun.map((s, k) => l * (tone.shade[k] + (s - tone.shade[k]) * w)); };
   const glowing = lighter(d);   // lamps and fires light the ground round them
   // 27 Dec: at night the lamps still burn underground. The night's blue is let in only part of the way there
@@ -676,8 +679,8 @@ function allMeshes(d, half = 0) {
     // 2026-12-07 blend fix: the fourth pass is the design's blend texture (terrain.layers.accent2, e.g. cht_cornsnow2 from blend-presets) when set.
     // Gravel covered 0 % of walkable ground in blend-score, so it gives its slot up. Alpha is a broad patch on snow, away from rock and dirt.
     // Without accent2 the gravel pass is unchanged.
-    d.terrain?.layers?.accent2
-      ? { tex: d.terrain.layers.accent2, uv: flat(28), a: (p) => (N.blend === 2 ? 0.85 * ss(0.36, 0.64, cloud(p[0] + 700, p[1] + 300, 58)) : 0.8 * ss(0.3, 0.7, noise(p[0] / 40, p[1] / 40))) * (1 - surface(p[0], p[1]).rock) * (1 - surface(p[0], p[1]).dirt) }
+    ACCENT
+      ? { tex: ACCENT, uv: flat(28), a: (p) => (N.blend === 2 ? 0.85 * ss(0.36, 0.64, cloud(p[0] + 700, p[1] + 300, 58)) : 0.8 * ss(0.3, 0.7, noise(p[0] / 40, p[1] / 40))) * (1 - surface(p[0], p[1]).rock) * (1 - surface(p[0], p[1]).dirt) }
       : { tex: GRAVEL, uv: flat(7), a: (p) => surface(p[0], p[1]).gravel },
   ];
   // 25 Dec: rock drawn from above smears down a steep face. On mountains it is drawn from the side instead, twice, once facing each way,

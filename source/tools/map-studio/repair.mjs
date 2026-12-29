@@ -22,3 +22,12 @@ export function dropProps(design, bad) {
   d.models = (d.models ?? []).filter((m) => !gone.has(m));
   return { design: d, dropped: [...gone].map((m) => m.model + ' at ' + m.at.map((v) => +v.toFixed(1)).join(', ')), left };
 }
+
+// a map that is too full to draw smoothly (29 Dec): first the tufts on the cliffs go, then every second plant with its twin. Nothing a player hides behind, walks through or fights over is touched
+const PLANT = /^dsp_.*(bush|dead|fern|flower|grass|tropic|weed)/i;
+export function lighterDesign(design) {
+  const d = structuredClone(design), done = []; if (d.terrain && d.terrain.tufts !== false) { d.terrain.tufts = false; done.push('no tufts on the cliffs'); }
+  const west = (d.models ?? []).filter((m) => m.at && PLANT.test(m.model ?? '') && !m.own_spot && m.at[0] <= 0).filter((_, i) => i % 2), { design: out, dropped } = dropProps(d, west.map((m) => ({ model: m.model.toLowerCase(), at: m.at })));
+  if (dropped.length) done.push(dropped.length + ' plants fewer');
+  return { design: out, done };
+}

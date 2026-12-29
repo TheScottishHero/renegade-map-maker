@@ -16,11 +16,11 @@ function chunks(buffer) {
 
 const get = (entries, type) => entries.find(entry => entry.type === type)?.data;
 
-export function packageGroundMaterials(file) {
+export function packageGroundMaterials(file, which = /^PW_T(?:\d|UN\d+_LID)/i) {
   const entry = readMix(file).entries.find(item => /^c&c_.*\.w3d$/i.test(item.name));
   if (!entry) throw Error('Package terrain W3D is missing');
   const buffer = Buffer.from(entry.data);
-  const meshes = listMeshes(buffer).filter(mesh => /^PW_T(?:\d|UN\d+_LID)/i.test(mesh.name));
+  const meshes = listMeshes(buffer).filter(mesh => which.test(mesh.name));
   if (!meshes.length) throw Error('Package contains no generated ground meshes');
   return meshes.map(({ name, ds, de }) => {
     const mesh = chunks(buffer.subarray(ds, de));
@@ -51,6 +51,7 @@ export function packageGroundMaterials(file) {
       return { texture, alpha };
     });
     if (!passes.length) throw Error(`Missing material passes in ${name}`);
-    return { name, verts, tris, passes };
+    const lit = materials.filter(({ type }) => type === 0x38).map(({ data }) => get(chunks(data), 0x3b))[0], light = lit?.length === verts.length * 4 ? verts.map((_, v) => [0, 1, 2].map((k) => lit[4 * v + k] / 255)) : null;
+    return { name, verts, tris, passes, light };
   });
 }

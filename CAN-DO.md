@@ -14,9 +14,12 @@
 | **Take a finished map apart** and read what was built, the game's own maps too | `node map.mjs read <map.mix or name>` |
 | See one building inside and out | `node map.mjs building "sushi bar"` |
 | Turn any finished map into a flying map: helicopters, roof ramps, an unseen lid | `node map.mjs edit <map or file.mix> flying=yes name=<new name>` |
+| **Infantry only maps**: Power Plant, Refinery, Barracks or Hand of Nod. No vehicles to buy; the harvesters still drive | "infantry only" in the wish, or press it on the main screen |
+| **Grass, frost, straw or weeds** along the cliffs, by the land | by itself |
+| **Better ground, cliffs, brick and wood** from a texture pack you download yourself. Only the sets that look better than the game's come first | `node map.mjs textures "<the zip>"`, `guides/TEXTURES.md` |
 | **Tiberium silos that work**: name, health bar, credits, can be destroyed and repaired | say "with tiberium silos in the bases" in the wish |
 | Repair pads and guard towers in the game's own Hourglass | `node map.mjs edit hourglass name=<new name>` |
-| Test a finished map: 35 or 36 checks | `node map.mjs check <name>` |
+| Test a finished map: 35 or 37 checks | `node map.mjs check <name>` |
 | Know why a map failed and what to do | `node map.mjs explain <name>` |
 | Review pictures of every tunnel and scene | `node map.mjs pictures <name>` |
 | See how tanks get across the map | `node map.mjs tanks <name>` |

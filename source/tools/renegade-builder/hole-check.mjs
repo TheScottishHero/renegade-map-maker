@@ -107,7 +107,7 @@ export const underBuilding = (d, [x, y]) => (d.extra_models ?? []).some((m) => m
 export function solid(meshes) {
   const out = [];
   for (const m of meshes) {
-    if (!m.passes || !m.tris || m.passes[0].add || /^PW_(WF|WP|WS|SL)/.test(m.name)) continue;
+    if (!m.passes || !m.tris || m.passes[0].add || /^PW_(WF|WP|WS|SL|TUFT)/.test(m.name)) continue;
     for (const t of m.tris) out.push(t.map((i) => m.verts[i]));
   }
   return out;

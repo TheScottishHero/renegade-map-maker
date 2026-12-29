@@ -109,7 +109,7 @@ export function moveCheck(d) {
     if (group.length >= LIMITS.trapCells) { const p = group.map((g) => at(g % nx, (g - g % nx) / nx)); traps.push({ at: [0, 1].map((k) => Math.round(p.reduce((s, q) => s + q[k], 0) / p.length)), m2: group.length * G * G }); }
   }
   // tanks: from each base's vehicle building to the middle and over
-  const doors = decks.length ? ['GDI_Refinery', 'Nod_Refinery'].map((k) => near([d.pads[k][0] - Math.sign(d.pads[k][0]) * 36, 4], tank)) : ['GDI_War_Factory', 'Nod_Airstrip'].map((k) => d.pads?.[k]).filter(Boolean).map((p) => near([p[0] - Math.sign(p[0]) * 60, p[1]], tank));
+  const doors = decks.length ? ['GDI_Refinery', 'Nod_Refinery'].map((k) => near([d.pads[k][0] - Math.sign(d.pads[k][0]) * 36, 4], tank)) : [['GDI_War_Factory', 'GDI'], ['Nod_Airstrip', 'Nod']].map(([k, t]) => d.pads?.[k] ?? d.vehicleYards?.[t]).filter(Boolean).map((p) => near([p[0] - Math.sign(p[0]) * 60, p[1]], tank));
   const drive = flood(doors.slice(0, 1), tank, LIMITS.driveUp, false, true);
   const crossTank = doors.length === 2 && !!drive[doors[1]];
   const mid = Math.round(W / G), lanesOf = (seen, wide) => { let n = 0, run = 0; for (let j = 0; j <= ny; j++) { if (j < ny && seen[j * nx + mid]) run++; else { if (run * G >= wide) n++; run = 0; } } return n; };

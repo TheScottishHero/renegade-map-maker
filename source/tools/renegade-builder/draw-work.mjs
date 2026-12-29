@@ -5,6 +5,12 @@
 import fs from 'node:fs'; import path from 'node:path'; import { pathToFileURL } from 'node:url';
 import { KIT_ROOT } from './kit-root.mjs'; import { readMix } from './mix-lib.mjs'; import { readStatics } from './lsd-statics-survey.mjs';
 export const LIMIT = { layers: 480000, meshes: 4600, water: 6500 };
+// the count in words, for the result of every build (29 Dec, the owner: "can we do this as part of the build of the map")
+export function loadOf(w) {
+  const percent = Math.round(Math.max(...Object.entries(LIMIT).map(([k, v]) => (w[k] ?? 0) / v)) * 100);
+  return { percent, says: percent > 100 ? 'too full' : percent > 85 ? 'nearly full' : percent > 60 ? 'well filled' : 'light', placed: w.objects, pieces: w.meshes, triangles: w.triangles, layers: w.layers, water: w.water };
+}
+export const countIn = (text) => { const m = /DRAW WORK .*?(\{.*\})/.exec(text ?? ''); try { return m ? loadOf(JSON.parse(m[1])) : null; } catch { return null; } };
 const IN = new Set([0x23, 0x24, 0x25, 0x26, 0x30, 0x31, 0x38, 0x48]), DIRS = ['always', 'Always2', 'always3'].map((d) => KIT_ROOT + '/tools/game-data/Archive/' + d + '/');
 export function meshesOf(b) {   // [{ name, tris, passes, water }] of one model file
   const out = [], walk = (s, e, f) => { for (let p = s; p + 8 <= e;) { const t = b.readUInt32LE(p), l = b.readUInt32LE(p + 4) & 0x7fffffff; if (p + 8 + l > e) break; f(t, p + 8, p + 8 + l); p += 8 + l; } };

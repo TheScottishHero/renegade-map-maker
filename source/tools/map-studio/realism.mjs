@@ -7,7 +7,7 @@ import { solids } from '../renegade-builder/move-check.mjs';
 import fs from 'node:fs';
 import { REAL_PIECES, putReal, realBox, realBlocks, realSize, frontName, isReal } from '../renegade-builder/real-pieces.mjs';
 import { heightAt } from '../renegade-builder/terrain-field.mjs';
-import { GROUNDS } from '../renegade-builder/themes.mjs';
+import { GROUNDS } from '../renegade-builder/themes.mjs'; import { PACKS, packGrounds } from '../renegade-builder/texture-pack.mjs';
 import { yardRules } from './fit-out.mjs';
 import { TUNNEL_KINDS } from '../renegade-builder/tunnel-kinds.mjs';
 import { ALL, layout, fitting, wished } from './structures.mjs';
@@ -27,11 +27,16 @@ export function lineSystems(d, brief) {
     if (n) done.push(l.kind); }
   return done;
 }
+// 29 Dec, the owner: "use these over others", "if they are better then we can use these". With a texture pack on this computer the sets that are better
+// go first; those that are only as good take turns with the game's own. The game's own alone when the wish asks for them, or without a pack
+export const OLD_TEXTURES = /\b(old|original|stock|classic|normal|game'?s?( own)?)\b.{0,8}\btextures?\b|\bwithout (the )?(new|hd|extra) textures?\b|\bno (new|hd|extra) textures?\b/i;
+export const BETTER = new Set(Object.values(PACKS).flatMap((p) => p.better ?? []));
+export function firstGrounds(brief, pack = packGrounds()) { const own = (REAL.looks[brief.look] ?? REAL.looks.grass).grounds, sets = OLD_TEXTURES.test(brief.wish ?? '') ? [] : Object.keys(pack[brief.look] ?? {}), better = sets.filter((g) => BETTER.has(g)); return better.length ? better : [...own, ...sets]; }
 // what was asked for, else one that suits the place; the seed picks, so two maps of one theme differ
 export function kindsFor(brief, seed) {
   const L = REAL.looks[brief.look] ?? REAL.looks.grass, asked = (card) => { const c = brief.cards?.[card]; return c && c.from !== 'default' && c.pick !== 'any' ? c.pick : null; };
   const turn = (list, k) => list[(seed * (list.length % 7 ? 7 : 5) + k + Math.floor(seed / list.length)) % list.length];
-  const wantedWay = asked('entrance'), entrance = wantedWay && suitsLook(wantedWay, brief.look) ? wantedWay : turn(L.entrances, 0), gate = asked('gate') ?? turn(L.gates.filter((g) => !brief.never?.gate?.includes(g)), 1), base = asked('base') ?? turn(L.bases, 2), ground = brief.ground ?? turn(L.grounds, 3);
+  const wantedWay = asked('entrance'), entrance = wantedWay && suitsLook(wantedWay, brief.look) ? wantedWay : turn(L.entrances, 0), gate = asked('gate') ?? turn(L.gates.filter((g) => !brief.never?.gate?.includes(g)), 1), base = asked('base') ?? turn(L.bases, 2), ground = brief.ground ?? turn(firstGrounds(brief), 3);
   return { entrance, gate, base, ground };
 }
 

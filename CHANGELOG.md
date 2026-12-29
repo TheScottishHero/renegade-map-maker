@@ -1,5 +1,17 @@
 # Changes
 
+## 1.7.1 (29 December 2026)
+
+- **No lines in the ground.** Every finished map is now read with its real textures and light, and fails if two pieces of ground meet in a hard line. The check found real ones: the ground stopped in one straight edge at every tunnel mouth. The ground and its daylight now run in over the tunnel floor and thin out.
+- **Grass on the cliffs.** Tufts grow where soft ground meets stone: green grass, frosted grass in snow, dry straw in deserts, weeds in cities.
+- **Green lands have the stone cliff** with grass running over it.
+- **Infantry only maps.** Power Plant, Refinery and Barracks or Hand of Nod, no vehicles to buy. The harvesters still drive.
+- **More on the main screen**: twelve lands with new pictures, full bases or infantry only, the shape of the map, what stands beside the roads, and Tiberium silos.
+- **Every build counts what is in the map.** The result and the window say how full it is, in percent of what we allow. A map that is too full is thinned out and built again by itself: no tufts, half the plants.
+- **Texture packs.** Download "C&C Renegade Textures" from ModDB and run `node map.mjs textures "<the zip>"`. Sets that look better than the game's come first, equal ones take turns. The pictures are not in this package. Ask their makers before you share a map that uses them.
+- **The AI on your computer picks the pictures of the main screen**: `node map.mjs landpicture "<land>" map=<name>` finds eight views and marks them. The guide says how to cross-check its choice.
+- **Better photographs**: a real sky for day, dusk and night, and the camera no longer stands inside a hill, which drew bright streaks.
+
 ## 1.7.0 (29 December 2026)
 
 - **Tiberium silos.** Ask for them ("a desert canyon with tiberium silos in the bases") and each base gets one beside its Refinery: gold for GDI, red for Nod, in the pictures of the game's own buildings, with green Tiberium behind the windows.

@@ -419,7 +419,7 @@ function finish(d, meshes, tun, str, hil) {
   const parts = [hierarchyChunk(hier, null)];
   let tris = 0, verts = 0;
   for (const m of meshes) {
-    parts.push(meshChunk({ name: m.name, container: hier, verts: m.verts, tris: m.tris, uvs: m.uvs, texture: m.texture, surface: m.texture ? surfaceOf(m.texture) : 0, surfaces: m.surfaces, passes: m.passes, light: m.light }, { ...tpl, flatMaterials: true, meshAttributes: m.solid === false ? 0 : (d.mesh_attr ? Number(d.mesh_attr) : SOLID) }));   /* 25 Nov experiment R2: stock terrain meshes carry 0x0e0000b0, ours 0xb0; design field mesh_attr (e.g. "0x0e0000b0") overrides */
+    parts.push(meshChunk({ name: m.name, container: hier, verts: m.verts, tris: m.tris, uvs: m.uvs, texture: m.texture, surface: m.texture ? surfaceOf(m.texture) : 0, surfaces: m.surfaces, passes: m.passes, cut: m.cut, light: m.light }, { ...tpl, flatMaterials: true, meshAttributes: m.cut ? 0x2000 : m.solid === false ? 0 : (d.mesh_attr ? Number(d.mesh_attr) : SOLID) }));   /* 25 Nov experiment R2: stock terrain meshes carry 0x0e0000b0, ours 0xb0; design field mesh_attr (e.g. "0x0e0000b0") overrides */
     tris += m.tris.length; verts += m.verts.length;
   }
   return { data: Buffer.concat(parts), stats: { meshes: meshes.length, tris, verts, names: meshes.map((m) => `${m.name}(${m.tris.length})`), tunnels: tun.flatMap((t) => (t.plans ? t.plans.map((p) => p.info) : [t.info])), structures: str.map((x) => x.info), hills: hil.map((x) => x.info), ladders: str.flatMap((x) => x.objects) } };

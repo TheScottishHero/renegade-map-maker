@@ -70,7 +70,10 @@ test('cliff faces and the rock over the arch are stone, with no grass painted do
   assert.ok(meshes.some((m) => /^PW_FGC/.test(m.name)), 'no rock faces');
   const hall = layout(d).caves.find((c) => c.cliff && c.min[0] < 0);
   const atEnd = (v) => near(v) && (Math.abs(v[0] - hall.min[0]) < 0.1 || Math.abs(v[0] - hall.max[0]) < 0.1);
-  const over = meshes.filter((m) => /^PW_C[MW]/.test(m.name) && m.passes.length > 1 && m.verts.some((v, i) => atEnd(v) && m.passes[1].alpha?.[i] > 0.1));
+  // since 29 Dec two kinds of stone may melt together here (soft-joins.mjs), so it is the picture of the soft ground that counts, not the number of layers. At the foot of a wall, below 1 m, the ground may run up
+  const { mixAt } = await import('./soft-joins.mjs'), soft = (mix) => Object.entries(mix).reduce((n, [t, w]) => n + (/snow\.|grass|sand|drt|dirt/i.test(t) ? w : 0), 0);
+  assert.ok(soft({ 'l02_snow.tga': 0.5 }) && meshes.some((m) => /^PW_FG\d/.test(m.name) && m.passes.some((q) => soft({ [q.texture]: 1 }))), 'the ground of this map has a soft picture');
+  const over = meshes.filter((m) => /^PW_C[MW]/.test(m.name) && m.verts.some((v, i) => atEnd(v) && v[2] > (/^PW_CM/.test(m.name) ? -9 : 1) && soft(mixAt(m, i)) > 0.1));
   assert.equal(over.length, 0, 'grass fades down the rock over the arch');
 });
 

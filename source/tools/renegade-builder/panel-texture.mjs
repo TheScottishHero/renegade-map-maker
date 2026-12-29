@@ -61,8 +61,10 @@ const half = ({ w, h, rgb }) => {
   return { w: W, h: H, rgb: out };
 };
 
-export function panelTexture() {
-  let level = panelPixels();
+export const panelTexture = () => ddsFile(panelPixels());
+// a picture as a DDS file of the game's kind (DXT1), with all its smaller copies
+export function ddsFile(picture) {
+  let level = picture;
   const { w, h } = level, levels = [];
   for (;;) { levels.push(dxt1(level)); if (level.w === 1 && level.h === 1) break; level = half(level); }
   const head = Buffer.alloc(128);

@@ -1,0 +1,28 @@
+{
+ "_about": "Packs of pictures that other people made. This file holds only names: the pictures are not in this package and may not be put in it. Whoever wants them downloads the pack from its own page and gives the file to the program: node map.mjs textures \"<the zip>\". pictures = our short name: the name in the pack. grounds = ground, cliffs and paths made with them (tp_... is a picture of the pack, anything else is one of the game). better = the sets that looked better than the game's own on the same map, side by side: they go first. The others take turns with the game's own. swaps = pictures on our own built houses and things that are changed on such a map: the new name may not be longer than the old one.",
+ "packs": {
+  "renegadetextures": {
+   "says": "ground, cliffs, brick, wood and metal for Renegade, collected on ModDB",
+   "page": "https://www.moddb.com/games/cc-renegade/addons/cc-renegade-textures",
+   "pictures": {
+    "tp_grass": "tx_tmp_highgrs1", "tp_wild": "tx_tmp_highgrs2", "tp_worn": "grass_03", "tp_soil": "tx_tmp_grnd1", "tp_path": "ren_drt_02", "tp_earth": "ren_drt_01", "tp_wet": "08wetdrt",
+    "tp_bad": "grnd_rot2", "tp_red": "dirt_01", "tp_clod": "tx_tmp_grnd4", "tp_tib": "tibground", "tp_slab": "conc_02", "tp_dark": "conc_03", "tp_mine": "tx_strpmine2",
+    "tp_cliff7": "01lv1-cliff7", "tp_crag": "bbnrock", "tp_icerock": "cht_snwmts",
+    "tp_brick": "brick004r", "tp_wood": "0201oldwood", "tp_planks": "pine2", "tp_deck": "oldfloor"
+   },
+   "better": ["highland", "bombed city"],
+   "grounds": {
+    "grass": {
+     "highland": { "ground": "tp_grass.tga", "accent": "tp_worn.tga", "dirt": "tp_path.tga", "gravel": "tp_soil.tga", "rock": "l03_rock02.tga", "caveFloor": "tp_wet.tga", "tib": "tp_tib.tga" },
+     "deep wood": { "ground": "tp_worn.tga", "accent": "tp_wild.tga", "dirt": "tp_path.tga", "gravel": "tp_soil.tga", "rock": "tp_crag.tga", "caveFloor": "tp_wet.tga", "caveRock": "tp_crag.tga", "tib": "tp_tib.tga" }
+    },
+    "village": { "stone dale": { "ground": "tp_worn.tga", "accent": "tp_grass.tga", "dirt": "tp_path.tga", "gravel": "tp_soil.tga", "rock": "l03_rock02.tga", "caveFloor": "tp_wet.tga", "tib": "tp_tib.tga" } },
+    "town": { "old dale": { "ground": "tp_grass.tga", "accent": "tp_worn.tga", "dirt": "tp_path.tga", "gravel": "tp_soil.tga", "rock": "l03_rock02.tga", "caveFloor": "tp_wet.tga", "tib": "tp_tib.tga" } },
+    "desert": { "badlands": { "ground": "tp_red.tga", "accent": "tp_bad.tga", "dirt": "tp_clod.tga", "gravel": "tp_clod.tga", "rock": "tp_cliff7.tga", "caveFloor": "tp_path.tga", "caveRock": "tp_cliff7.tga", "tib": "tp_tib.tga" } },
+    "snow": { "frozen crags": { "rock": "tp_icerock.tga", "gravel": "tp_wet.tga", "caveRock": "tp_icerock.tga", "tib": "tp_tib.tga" } },
+    "city": { "bombed city": { "ground": "tp_dark.tga", "accent": "tp_slab.tga", "dirt": "tp_mine.tga", "gravel": "tp_mine.tga", "conc": "tp_slab.tga", "rock": "tp_crag.tga", "caveFloor": "tp_earth.tga", "caveRock": "tp_crag.tga", "tib": "tp_tib.tga" } }
+   },
+   "swaps": { "l01-brick.tga": "tp_brick.tga", "l03_wood01.tga": "tp_wood.tga", "l01-woodplanks.tga": "tp_planks.tga", "l05_wood01.tga": "tp_deck.tga" }
+  }
+ }
+}
