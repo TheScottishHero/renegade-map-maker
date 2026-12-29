@@ -23,7 +23,7 @@
 | **Choose where a gate leads**, both ways, the same for both teams | "with teleporters from the base to the castle", or `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`, or click two places in the window ("Choose where a gate leads") |
 | **Map effects**: an ion storm, a rocket bombardment, a meteor shower, air strikes, Tiberium gas shells, nuclear strikes. All over the map, outside the bases; they hurt both teams, not the base buildings. All inside the map file | say it in the wish, press it on the main screen, or `node map.mjs strike <map> kind=meteor,airstrike name=<new name>` (kinds: meteor, gas, airstrike, nuke), `storm <map>`, `rockets <map>` |
 | **Switch off falling snow, rain and map effects** in any finished `.mix`, for more frames per second. New maps have no falling snow | `node map.mjs edit <map or file.mix> effects=no name=<new name>`, or "Switch off weather and effects" in the window |
-| **Choose from everything there is**: 291 to 405 things for each land, and eleven questions about the lay of the land | the lists in the window; in a wish: `Things to see: oil field, wind turbine. Gate of the bases: pillbox gate.` |
+| **Choose from everything there is**: 291 to 405 things for each land, and eleven questions about the lay of the land, the shape from drawn plans | the tabs in the window; in a wish: `Things to see: oil field, wind turbine. Gate of the bases: pillbox gate.` |
 | **A gate for harvesters** to a far field and back. Fits about half of the maps | "Choose where a gate leads" in the window, or `teleporter <map> harvester=yes to="middle" name=<new name>` |
 | **A lighter city** for older computers | `node map.mjs city "grand theft light" name=<new name>` |
 | **Tiberium silos that work**: name, health bar, credits, can be destroyed and repaired | say "with tiberium silos in the bases" in the wish |
@@ -39,7 +39,7 @@
 | Check that nothing private or of the game goes up | `node map.mjs ready`, then `guides/UPDATING.md` |
 | Test the program itself | `node map.mjs test` (main tests), `node map.mjs test tools` (the single tools) |
 
-In stock: 14 themes, 32 ground plans, 103 big places, 694 ready scenes and rooms, 103 map ideas, 8 kinds of tunnel mouth.
+In stock: 14 themes, 47 ground plans, 103 big places, 694 ready scenes and rooms, 103 map ideas, 8 kinds of tunnel mouth.
 
 ## What the checks look for
 

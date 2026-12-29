@@ -1,7 +1,7 @@
 // pick-list.mjs (29 Dec 2026, the owner: "I need maybe a drop down for things to select and check off on the home page, there's only a few things, need more").
 // Every scene the map maker knows by name (structures.json) as a list to tick off, for one land. Only what belongs on that land, and only a name that changes nothing else when it is
 // said: not the land, not the shape, not the big place in the middle. So a new scene in structures.json is on the page by itself, and nothing stands there that the map maker does not read.
-import { ALL, wished } from './structures.mjs'; import { ASK, answersOf, brief, chosen } from './expand.mjs';
+import { ALL, wished } from './structures.mjs'; import { ASK, answersOf, brief, chosen, SHAPES } from './expand.mjs';
 // where it goes, and how many of it a map takes: measured by picktest (six beside the roads nearly all find a place; under the hills and in the bases there is less room)
 export const ZONES = { road: ['Beside the roads', 6], under: ['Under the hills', 2], base: ['In the bases', 2] };
 const KINDS = { encampment: 'Camps and posts', camp: 'Camps and posts', post: 'Camps and posts', military: 'Army and defences', defence: 'Army and defences', town: 'Town and shops', farm: 'Farms', industry: 'Industry and building sites', water: 'By the water', nature: 'Nature', winter: 'Snow and ice', field: 'Tiberium', ruin: 'Ruins and wrecks', ramp: 'On ramps and by tunnel mouths', entrance: 'On ramps and by tunnel mouths' };
@@ -10,7 +10,9 @@ const groupOf = (n) => ({ base: 'In the bases', under: 'In tunnels and caves' }[
 const same = (b) => JSON.stringify([b.theme, b.shape, b.time, b.look, b.infantry, b.dropped, b.places.filter((p) => p.asked).map((p) => p.kind ?? p.card)]);
 // 29 Dec, the owner: "that's the type of thing I need, things to select based on what we add". The questions of the cards (cards.json, shapes.json) as one-of-these lists, every answer of them:
 // a new answer in a card is on the page by itself. What a land cannot have is left out
-const choicesFor = (land) => Object.entries(ASK).map(([card, name]) => ({ card, name, options: answersOf(card).filter((o) => { const b = brief(land + '. ' + name + ': ' + o.name + '.', {}); return card === 'shape' ? b.shape === o.id : b.cards[card].pick === o.id; }).map((o) => ({ word: o.name, says: o.says })) })).filter((q) => q.options.length > 1);
+// the ground plan of a shape for the page: [half the width, [x, y], ...] for every road of the west half
+const planOf = (s) => [...s.strokes, ...(s.back ? [{ path: s.back, r: 9 }] : [])].map((k) => [k.r, ...k.path]);
+const choicesFor = (land) => Object.entries(ASK).map(([card, name]) => ({ card, name, options: answersOf(card).filter((o) => { const b = brief(land + '. ' + name + ': ' + o.name + '.', {}); return card === 'shape' ? b.shape === o.id : b.cards[card].pick === o.id; }).map((o) => ({ word: o.name, says: o.says, ...(card === 'shape' && { plan: planOf(SHAPES[o.id]) }) })) })).filter((q) => q.options.length > 1);
 const kept = new Map();
 export function pickList(land = 'a valley') {
   land = String(land).replace(/[^a-z ]/gi, '').slice(0, 40) || 'a valley'; if (kept.has(land)) return kept.get(land);

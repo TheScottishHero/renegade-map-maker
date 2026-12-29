@@ -11,12 +11,14 @@ test('the walls carry the name the building looks for and leave the scenery', ()
   for (const s of silos) assert.ok(s.box.max[0] - s.box.min[0] > 12 && Math.abs((s.box.min[0] + s.box.max[0]) / 2) > 190);
   assert.equal(siloTeam('rl-silo'), null); assert.equal(siloTeam('rs-tibsilonod'), 'Nod');
 });
-test('each silo gets its own record beside the refinery, which stays as it is', () => {
+test('each silo gets its own record beside the refinery, which stays as it is', async () => {
   const src = readMix(KIT_ROOT + '/LevelEdit/Renegade/Data/C&C_Peniswar.mix').entries.find((e) => /\.ldd$/i.test(e.name)).data, { silos } = two(), out = addSiloRecords(src, src, silos), a = objectList(src).records, b = objectList(out).records;
   assert.equal(b.length, a.length + 2); a.forEach((r, i) => assert.ok(src.subarray(r.p, r.de).equals(out.subarray(b[i].p, b[i].de))));
   const val = (r, c, id) => { const m = micros(out, r).find((q) => q.chunk === c && q.id === id); return out.subarray(m.off, m.off + m.len); }, own = b.slice(-2);
   own.forEach((r, i) => { const s = silos[i]; assert.equal(nodeOf(out, r), s.node); assert.equal(val(r, 0x364ca02f, 2).readUInt32LE(0), TEAMS[s.team].def); assert.equal(val(r, 0x3689a7ac, 3).readFloatLE(0), HEALTH); assert.equal(HEALTH, 500); assert.equal(val(r, 0x3689a7ac, 5).readUInt32LE(0), 30); assert.ok(Math.abs(val(r, 0xc56bd31, 1).readFloatLE(0) - s.at[0]) < 0.001); assert.equal(val(r, 0xc56bd8e, 1).readUInt32LE(0), s.team === 'GDI' ? 1 : 0); });
   const same = (data) => JSON.stringify(collisions([{ name: 'a.ldd', data }])); assert.equal(same(out), same(src), 'a silo carries a number of the refinery it was copied from');
+  const { smallBase } = await import('./defence-check.mjs'), { buildingRecords, removeBuildings } = await import('./small-base.mjs'), four = buildingRecords(src).found.map((r) => r.node).slice(0, buildingRecords(src).found.length - 6), low = removeBuildings(src, four).data;
+  assert.ok(smallBase(low)); assert.ok(smallBase(addSiloRecords(low, src, silos)), 'a small base with silos is still a small base'); assert.ok(!smallBase(out));
   assert.throws(() => addSiloRecords(out, src, silos), /taken/); assert.equal(addSiloRecords(src, src, []), src);
 });
 test('the game is told: a building of type 12 without harvester, its name and its voice lines', () => {

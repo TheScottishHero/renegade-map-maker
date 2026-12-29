@@ -67,7 +67,7 @@ const CALLED = { tunnels: { winding: 'winding tunnel', open: 'wide cavern with p
 export const answersOf = (card) => (card === 'shape' ? Object.entries(SHAPES).map(([id, S]) => ({ id, name: id.replaceAll('-', ' '), says: S.says, words: S.words ?? [] })) : Object.entries(CARDS[card].options).filter(([id]) => id !== 'any').map(([id, o]) => ({ id, name: id === 'none' ? 'none' : CALLED[card]?.[id] ?? (o.words?.[0] ?? id).replaceAll('-', ' '), says: o.says, words: o.words ?? [] })));
 const SAYS = new RegExp('(?:^|(?<=[.;,\\n]))\\s*(' + Object.values(ASK).join('|') + '):\\s*([^.;\\n]+)[.;]?', 'gi');
 export function chosen(wish) {
-  const picks = {}, said = [], rest = String(wish ?? '').replace(SAYS, (all, name, what) => { const card = Object.keys(ASK).find((c) => ASK[c].toLowerCase() === name.toLowerCase()), w = what.trim().toLowerCase(), hit = answersOf(card).find((o) => o.name === w || o.id === w || o.words.some((q) => q.toLowerCase() === w)); if (!hit) return all; picks[card] = hit.id; said.push(ASK[card] + ': ' + hit.name + '.'); return ' '; });
+  const picks = {}, said = [], rest = String(wish ?? '').replace(SAYS, (all, name, what) => { const card = Object.keys(ASK).find((c) => ASK[c].toLowerCase() === name.toLowerCase()), w = what.trim().toLowerCase(), hit = answersOf(card).find((o) => o.name === w || o.id === w || o.name === w + ' shape' || o.words.some((q) => q.toLowerCase() === w)); if (!hit) return all; picks[card] = hit.id; said.push(ASK[card] + ': ' + hit.name + '.'); return ' '; });
   return { picks, said, rest: said.length ? rest.replace(/\s+/g, ' ').trim() : String(wish ?? '') };
 }
 export function fromWords(wish) {

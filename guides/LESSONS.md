@@ -329,3 +329,6 @@ The owner: "ensure that the fps on maps is high else it's unplayable", and "no l
 - **Two lists, one number.** Definitions of strikes first had the numbers of the silos. Before you take a number, search the whole folder for it.
 - **Tell the AI what the program did.** Qwen called a meteor shower "a crashed spaceship", because the answer it got did not name the effects. They are in `mapEffects` now, and the person gets them from the program too.
 - **Loose words are heard twice.** "Pillbox gate" was a gate, a guarded cave and a bunker. A choice from a list is now a line of its own (`Gate of the bases: pillbox gate.`) that is read exactly.
+- **Count what you mean.** The defence check told a small base by its six buildings. Two silos made eight, and a good map was turned away twice. Count by what a thing is, not by how many there are.
+- **A new shape:** draw it in `presets/shapes.json`, `node map.mjs routes <shape>`, then lay out a whole map on it in a wide land (a green valley) as well as a desert. A shape that is 49% open on paper can still be 67% open with its places on it (65% at most). Thin side roads (7 m) and an arena of 20 m, not 28, bring it down.
+- **Name a shape so that no thing has its name.** "Eye" took the eye doctor and "ladder" would take every ladder: it is `eye-shape`, `ladder-shape`. The page and `Shape of the map: eye` still find it.

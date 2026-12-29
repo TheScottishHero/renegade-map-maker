@@ -1,5 +1,13 @@
 # Changes
 
+## 1.11.0 (29 December 2026)
+
+- **Fifteen new shapes, 47 in all:** star, crown, wheel, ladder, clover leaf, lightning bolt, arrow, crescent moon, infinity loop, honeycomb, eye, fishbone, dumbbell, pitchfork and castle ring. Each was laid out as a whole map in at least two lands before it went in.
+- **The page for a new map is easier to read.** Seven tabs instead of one long page: Land, Shape, Bases, Places, Ground, Teleporters, Effects. Under each name you see what you have chosen.
+- **You choose a shape from a picture.** Every shape is a small plan from above: gold is GDI, red is Nod, light is open ground.
+- **Every map effect says what it does** before you press it.
+- **Put right: a good infantry map with Tiberium silos was turned away.** The check of the base defences counted the silos as base buildings, and made the map maker build it again for nothing.
+
 ## 1.10.0 (29 December 2026)
 
 - **Maps run smoother and look the same.** The game no longer draws what stands behind walls and hills. No texture, model or plant was changed. It happens by itself in every build, so a local AI needs no extra step.

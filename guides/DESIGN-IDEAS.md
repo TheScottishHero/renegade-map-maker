@@ -39,6 +39,11 @@ Take the reason a map is fun. Never trace another map, and never use another gam
 | `box-canyon` | the classic two-base valley: a hill in the middle, caves in the walls | high steel bridge, old mine |
 | `long-mid-short` | long for snipers, middle for the brave, short for the quick | street, bunkers |
 | `serpent`, `claw`, `canyon-maze`, `hourglass` | narrow roads that bend, so you never see the whole map | canyon, tunnels |
+| `ladder-shape`, `honeycomb`, `fishbone` | many side ways and dead ends, so nobody is safe from the side | cover, small camps |
+| `wheel-shape`, `star-shape`, `clover-leaf` | every road meets in one open middle | something worth holding there: reactor, radio dish |
+| `dumbbell`, `infinity-loop` | a fight before each base, then a rush through one narrow bar | high ground at the bar |
+| `castle-ring`, `eye-shape` | roads round one great block, and a way straight through | castle, temple |
+| `crown-shape`, `pitchfork`, `arrow-shape`, `crescent-moon`, `lightning-bolt` | one long way with its own outline, and a second that is short | towers, overlooks |
 
 For an outline nobody mistakes for another map: `deep-bowl`, `high-arch`, `great-cross`, `anchor` and `heart-valley` reach 80 m further north or south than the rest and leave out the ground they do not use.
 
