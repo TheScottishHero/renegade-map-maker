@@ -67,7 +67,7 @@ export function fromWords(wish) {
     else if ((off || gone) && c.options.none) out[card] = 'none';   // refused, and nothing else of this kind is named
   }
   // 27 Dec: "a crashed spaceship with a research lab inside it": the ship has the lab. A second one in a cave took the room of the other things asked for
-  if (['ship', 'rocket', 'lake'].includes(out.bridges) && out.caves === 'lab' && !/\b(cave|cavern|mountain|underground)\b/i.test(whole)) out.caves = 'none';
+  if (['ship', 'lake'].includes(out.bridges) && out.caves === 'lab' && !/\b(cave|cavern|mountain|underground)\b/i.test(whole)) out.caves = 'none';
   return out;
 }
 
@@ -93,7 +93,9 @@ export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
     if (asked && pick === 'none' && words[card] !== 'none') pick = first;
     cards[card] = { pick, from: asked ? 'wish' : from, says: options[pick].says };
   }
-  const lost = dropped(plain); for (const l of lost) (cards[l.card].dropped ??= []).push(l.kind);
+  // 29 Dec: a castle and a bridge want the same place in the middle; the bridge was lost and nobody said so
+  const lost = dropped(plain), mid = CARDS.bridges.options[cards.bridges.pick]; if (cards.bridges.from === 'wish' && !['none', 'plain', 'tower', 'high', 'canyon', 'lake'].includes(cards.bridges.pick) && has(plain, 'bridge') && !refused(plain, 'bridge') && !lost.some((l) => /bridge/.test(l.kind))) lost.push({ card: 'bridges', kind: 'bridge', why: 'a map has room for one of these: ' + mid.kinds[0] + ' was taken' });
+  for (const l of lost) (cards[l.card].dropped ??= []).push(l.kind);
   const clock = /\b(night|midnight|after dark|moonlit)\b/i.test(wish) ? 'night' : /\b(dusk|sunset|evening|dawn|sunrise)\b/i.test(wish) ? 'dusk' : /\b(day|noon|daylight|midday)\b/i.test(wish) ? 'day' : null;
   const out = { wish, shape: shapeOf(plain), theme: id, look: T.look, time: clock ?? (['day', 'dusk', 'night'].includes(time) ? time : T.time), cards, places: [], outposts: [], outpostCount: 2, vaults: false, swell: 0, high: 'mounds', fixed: FIXED, ...(ways.length > 1 && { between: ways[1] }), ...(T.never && { never: T.never }), ...(T.ground && { ground: Object.keys(GROUNDS[T.look] ?? {}).find((g) => has(wish, g) && !refused(wish, g)) ?? T.ground }), ...(lost.length && { dropped: lost }) };   // a theme may have a ground of its own; one named in the wish wins, and ground= is put over it later (realism.mjs)
   for (const [card, { pick, from }] of Object.entries(cards)) {

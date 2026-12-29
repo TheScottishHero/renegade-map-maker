@@ -29,7 +29,7 @@ import { tankWays } from '../renegade-builder/tank-ways.mjs';
 import { openness, nearest } from '../renegade-builder/outline.mjs';
 import { fitOut } from './fit-out.mjs';
 import { namedScenes } from './scene-names.mjs';
-import { senseFaults, wished as wishedStructures } from './structures.mjs';
+import { senseFaults, refused, wished as wishedStructures } from './structures.mjs';
 import { soundsFor, soundFaults } from '../renegade-builder/sounds.mjs';
 import { realism, lineSystems, baseSense } from './realism.mjs';
 import { tidyBase } from '../renegade-builder/base-doors.mjs';
@@ -347,7 +347,9 @@ export function compose(brief, seed, shape = brief.shape) {
   // 27 Dec: a crashed ship or a launch pad brings its own furnished rooms, so there what was asked for goes down before the cavern every other map must have
   const wished = () => { d = addPlaces(d, brief.places.filter((p) => p.asked && p.card !== 'caves' && !(brief.look === 'city' && p.card === 'streets') && !own(p)), seed, out, shape); };
   const ship = brief.places.some((p) => p.asked && /crashed ship|launch pad|waterfall lake|temple|radio dish|forge|castle|reactor|station/.test(p.kind ?? '')); if (ship) wished();
-  for (const kind of shuffle(['mountain base', 'open cave', 'tiberium cavern'], seed)) for (let go = 0; go < 2 && !cavern(d); go++) {
+  // 29 Dec: "no caves" was read by the cards, and then this step gave the map a cave mine. The built mountain base is no cave; it gets more tries
+  const noCave = ['cave', 'cavern', 'mine'].some((w) => refused(brief.wish ?? '', w));
+  for (const kind of noCave ? ['mountain base'] : shuffle(['mountain base', 'open cave', 'tiberium cavern'], seed)) for (let go = 0; go < (noCave ? 6 : 2) && !cavern(d); go++) {
     const log = { placed: [], leftOut: [] }, next = addPlaces(d, [{ card: 'rooms', kind, avoid: brief.drawn?.avoid }], seed + 3 + go * 5, log, shape);
     if (cavern(next)) { d = next; out.placed.push(...log.placed); }
   }

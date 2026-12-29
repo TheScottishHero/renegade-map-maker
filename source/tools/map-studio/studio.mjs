@@ -44,7 +44,7 @@ async function pool(jobs, n = WORKERS) { const out = [], todo = jobs.map((j, i) 
 // ---- the package's own tests. 28 Dec: one file of them took 17 minutes in one go and was stopped at ten. Each test now runs by itself, several at once, and
 // has the ten minutes to itself; a test that did not report back counts as failed, so none can go missing
 export const testNames = (text) => { const names = [...text.matchAll(/^test\((['"`])((?:\\.|(?!\1).)*)\1/gm)].map((m) => m[2].replace(/\\(.)/g, '$1')), all = (text.match(/^test\(/gm) ?? []).length; if (names.length !== all || new Set(names).size !== all) throw new Error('a test without a plain name of its own'); return names; };
-export async function selfTest(files = ['studio.test.mjs', 'ask-agent.test.mjs', 'edit-map.test.mjs', 'dress-bugs.test.mjs', 'import-game.test.mjs'], here = path.dirname(fileURLToPath(import.meta.url))) {
+export async function selfTest(files = ['studio.test.mjs', 'ask-agent.test.mjs', 'plain-answers.test.mjs', 'edit-map.test.mjs', 'dress-bugs.test.mjs', 'import-game.test.mjs'], here = path.dirname(fileURLToPath(import.meta.url))) {
   const jobs = files.flatMap((f) => testNames(fs.readFileSync(path.join(here, f), 'utf8')).map((name) => ({ f, name })));
   const got = await pool(jobs.map(({ f, name }) => async () => {
     const r = await run(['--test', '--test-reporter=tap', '--test-name-pattern=^' + name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$', path.join(here, f)], { minutes: 10 });

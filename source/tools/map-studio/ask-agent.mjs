@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { themeOf, refused, THEMES } from './expand.mjs';
 const REAL = JSON.parse(fs.readFileSync(new URL('../../../presets/real-life.json', import.meta.url), 'utf8'));   // not through realism.mjs: that needs the game data, and setup runs before it is there
+import { answerTo, tooVague, keepRefusals, foreign, never } from './plain-answers.mjs';
 export { HOST } from './local-model.mjs';
 export const localModel = (want = WANT) => pick(want);
 // 26 Dec: answers were cut at 6000 letters and the newest ideas were never seen. A list the model reads must fit (studio.test.mjs)
@@ -100,7 +101,7 @@ export async function changeMap(request, m, { change, changes = {}, exists }) {
   return { ok: true, maps: [{ ...r, passed: undefined }], about: title, says: 'Made ' + r.map + ' out of ' + title + '. Both teams can now buy helicopters. ' + (r.ramps.length ? (r.noRamp.length ? 'Ramps to the roof: ' + r.ramps.join(', ') : 'All ' + r.ramps.length + ' base buildings have a ramp to the roof') + '. ' : '') + (r.noRamp.length ? 'No ramp: ' + r.noRamp.join('; ') + '. ' : '') + 'An unseen lid ' + r.lid + ' up keeps the helicopters over the map. Nothing else was changed, and ' + title + ' itself is as it was. Nobody has played it yet.' };
 }
 export function toolkit({ make, check, explain, ideas, themes, shapes, exists, edit, edits = {} }, { most = 4, say = () => {}, request = '' } = {}) {
-  const done = [], again = new Set(), FAILS = 3, plain = (t) => stems(t).join(' '); let finished = null, told = false, enough = false, reminded = 0, boasted = false;
+  const done = [], again = new Set(), FAILS = 3, plain = (t) => stems(t).join(' '); let finished = null, told = false, enough = false, reminded = 0, boasted = false, english = false;
   const tools = [
     T('list_ideas', 'Only when the person named nothing. Without land: the names of the ready ideas of every land. With land: the ideas of that land, each with a wish and shape (and a theme where the wish does not say it) to pass to make_map.', { land: str('The land whose ideas you want to read.', LANDS) }),
     T('list_choices', 'Every look and every ground shape.'),
@@ -131,6 +132,8 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
       const original = known[0] ?? wantsOriginal(request);
       if (original) return { ok: false, why: known.length ? 'the person wants the original ' + original + ' with a change, not a new map: call edit_map' : 'the person wants the original ' + original + ' with a change, and there is no ready change for that map. A new map is not what was asked. Call finish and say so: the change has to be written first, as guides/EDIT-A-MAP.md explains' };
       if (!a.wish || String(a.wish).trim().split(/\s+/).length < 4) return { ok: false, why: 'the wish is too thin: give the look and at least two things to find' };
+      if (!english && foreign(a.wish)) { english = true; return { ok: false, why: 'the map maker reads English only. Write the same wish in English, every thing the person named, and call make_map again' }; }
+      if (oneMap(request)) a = { ...a, wish: keepRefusals(request, a.wish) };
       const gone = lost(request, a.wish), copied = (ideas.ideas ?? ideas).some?.((i) => i.wish?.trim().toLowerCase() === String(a.wish).trim().toLowerCase());
       if (!told && copied && gone.length && named(request).length > 1) { told = true; return { ok: false, why: 'that is a ready idea word for word, and the person asked for something else: "' + request + '". Missing from your wish: ' + gone.join(', ') + '. Write the wish with their own words and call make_map again' }; }
       const left = forgotten(request, a.wish);
@@ -168,6 +171,8 @@ export async function ask(request, parts, { root, model, steps = 14, chat, guide
   const g = parts.change && changesIn(request, parts.changes).length ? wantsOriginal(request) ?? new RegExp('\\b(?:make|turn|convert|(?:version|variant|copy) of|helicopters? (?:on|in|to|for))\\s+(?:the\\s+)?(?:map\\s+)?(?:c&c[_ ])?(' + STOCK + ')\\b(?!\\w)', 'i').exec(request)?.[1].toLowerCase() : null; if (g) { return changeMap(request, { id: g, title: 'C&C_' + g[0].toUpperCase() + g.slice(1) }, parts); }
   // an original map we have no change for: a small model gave up here or drew a new map, so the program answers
   const ready = Object.keys(parts.edits ?? {}), original = wantsOriginal(request); if (original && !ready.includes(original)) return { ok: false, maps: [], original, says: 'No map was made. You asked for the original ' + original[0].toUpperCase() + original.slice(1) + ' with a change, and there is no ready change for that map yet' + (ready.length ? ' (there is one for: ' + ready.join(', ') + ')' : '') + '. guides/EDIT-A-MAP.md explains how one is written. If you want a new map instead, say "a new map" and what should be on it.' };
+  // a plain question, or nothing to build from: the program answers. Both AIs built a map for these
+  const told = Object.keys(parts.edits ?? {}).length && original ? null : answerTo(request) ?? tooVague(request, saidIn(request).size); if (told) return { ok: false, maps: [], says: told };
   model ??= await localModel().catch(() => null); if (!model && !chat) return { ok: false, why: 'no local model answered at ' + HOST + '. Start Ollama and install one, for example: ollama pull qwen3.5:9b. Another program or address: localAi in config.json' };
   const kit = toolkit(parts, { most: Math.min(6, Math.max(1, Number(parts.most ?? 4))), say: (t) => process.stderr.write(t + '\n'), request }), text = guide ?? toolGuide(['guides/ROADMAP.md', 'LOCAL-AI.md'].map((f) => fs.readFileSync(path.join(root, f), 'utf8')).join('\n\n'));
   chat ??= (messages) => talk({ model, messages, tools: kit.tools });
@@ -181,5 +186,5 @@ export async function ask(request, parts, { root, model, steps = 14, chat, guide
   // the model never started: the person still gets the map, made from their own words
   if (!kit.done.length && kit.finished === null && oneMap(request) && kit.first !== 'edit_map') { const out = await kit.call('make_map', { wish: request }); log.push({ by: 'the program, because the model made no map', tool: 'make_map', out }); }
   const dir = path.join(root, 'logs'), file = path.join(dir, 'ask-' + new Date().toISOString().replace(/[:.]/g, '-') + '.json'); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(file, JSON.stringify({ request, model, log }, null, 1));
-  return { ok: kit.done.length > 0 && kit.done.every((d) => d.ok), model: model ?? 'test', maps: kit.done, says: [kit.finished ?? report(kit.done), ...missingIn(kit.done)].join(' '), note: 'Measured by the program. No map is finished before a person has played it.', log: path.relative(root, file) };
+  return { ok: kit.done.length > 0 && kit.done.every((d) => d.ok), model: model ?? 'test', maps: kit.done, says: [kit.finished ?? report(kit.done), ...missingIn(kit.done), ...never(request)].join(' '), note: 'Measured by the program. No map is finished before a person has played it.', log: path.relative(root, file) };
 }

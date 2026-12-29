@@ -1,5 +1,19 @@
 # Changes
 
+## 1.6.1 (29 December 2026)
+
+Found by giving Qwen 3.5 and Neutrino-2 the same ten hard requests. The program now does these itself, so they work with any AI:
+
+- **A question gets an answer.** "How do I put a map into the game?" used to build a map.
+- **"Like the last one but better" is asked about**, not guessed.
+- **What you do not want stays out.** "No water, no bridges" is kept when the AI forgets it.
+- **Requests in other languages.** The AI has to write the wish in English, which is all the builder reads. A German request lost its snow, night and castle.
+- **The front page offers only what fits together**: one big place in the middle, one room under the hills, and two more. Before, you could press a launch pad, a reactor and a station, and got one of them.
+- **"No caves" means no caves.** A cave mine was still added as a room.
+- **A castle and a bridge want the same place.** The report now says that the bridge was left out.
+- A launch pad and a lab: you now get both.
+- **It says what no map can have**: other gravity, a race, new vehicles. It also says that it never deletes a map.
+
 ## 1.6.0 (29 December 2026)
 
 - **A new front page.** Make a map by pressing pictures: eight lands, day, dusk or night, and up to four things such as a castle, a bridge or a crashed ship. The line at the bottom always says what will be made. Your own words and pictures still work as before.
