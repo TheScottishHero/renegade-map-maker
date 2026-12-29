@@ -32,6 +32,7 @@ import { SCIENCE } from './cool-science.mjs';
 import { RUINS } from './cool-ruins.mjs';
 import { WATER } from './cool-water.mjs';
 import { HOMES_2 } from './cool-homes-2.mjs';
+import { SILOS } from './cool-silos.mjs';
 import { MADE } from './made-things.mjs';
 
 const T = (n) => n + '.tga';
@@ -133,6 +134,7 @@ const box20 = (t, x, y, z) => { t.b(x - 3, x + 3, y - 1.2, y + 1.2, z, z + 2.6, 
 
 // how each is drawn. use: what it is for, in plain words
 const DRAWN = {
+  ...SILOS,
   ...MADE,
   ...HOMES_2,
   ...WATER,

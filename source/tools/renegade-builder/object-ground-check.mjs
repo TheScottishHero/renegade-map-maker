@@ -74,7 +74,7 @@ export function assetBuffer(model, mix) {
 }
 
 // Building aggregates, terminals, doors and fittings (the names building-package.mjs treats as part of a building).
-export const BUILDING_PART = /^(M[NG](PWR|REF|HND|ATR|OBL|BAR|WEP|AGD)(_|$)|MPDR_|MPGDR_|DSP_PEDISTAL|REF_TIB_DUMP|WEP#|PWS[0-9A-F]{8}$)/i;   // PWS = mission pieces, checked by mission-footing.mjs
+export const BUILDING_PART = /^(M[NG](PWR|REF|HND|ATR|OBL|BAR|WEP|AGD|SIL)(_|$)|MPDR_|MPGDR_|DSP_PEDISTAL|REF_TIB_DUMP|WEP#|PWS[0-9A-F]{8}$)/i;   // PWS = mission pieces, checked by mission-footing.mjs
 
 export const NATURAL = /^(DSP_ROCK|PINE|FERN|DSP_TROPIC|DSP_(LARGE|SMALL|DEAD)_(BUSH|DEAD)|DSP_[A-Z]*_?TIB$|DSP_[LM]TIB)/i;   // rocks, plants and crystals may be bedded into a slope
 

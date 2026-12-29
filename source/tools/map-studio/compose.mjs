@@ -13,7 +13,7 @@ import { FIT, suit } from '../renegade-builder/theme-check.mjs';
 import { placeDefences } from '../renegade-builder/place-defences.mjs';
 import { slide, slideX } from '../renegade-builder/slide.mjs';
 import { HOURS } from '../renegade-builder/tint-names.mjs';
-import { dressFor } from '../renegade-builder/finishes.mjs';
+import { dressFor, teamLook } from '../renegade-builder/finishes.mjs';
 import { isHot, addEffects, effectFaults } from '../renegade-builder/effects.mjs';
 import { settle } from '../renegade-builder/settle.mjs';
 import { peaks } from '../renegade-builder/peak-check.mjs';
@@ -394,7 +394,7 @@ export function compose(brief, seed, shape = brief.shape) {
     if (bad) for (const t of tags(whole)) { const next = without(whole, t), n = fairness(next).problems.length; if (n < bad) { whole = next; bad = n; gone.push(t); if (!bad) break; } }
     if (gone.length) west.out.unfairGone = gone; }
   { const left = stillThere(whole, west.out.field?.scenes ?? []); whole = left.design; if (west.out.field) { west.out.field = { ...west.out.field, scenes: left.scenes, askedNot: [...(west.out.field.askedNot ?? []), ...left.lost.filter((n) => [...wishedStructures(brief.wish), ...namedScenes(brief.wish)].includes(n))] }; west.out.scenesLost = left.lost; for (const n of left.lost) delete west.out.field.where?.[n]; } }
-  { whole = noFirs(onItsGround(whole).design, brief.look); const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; }   // bushes and ferns behind huts, walls and boulders
+  { whole = noFirs(onItsGround(whole).design, brief.look); const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; } teamLook(whole);   // bushes and ferns behind huts, walls and boulders
   if (HOURS[whole.look?.time] < 1) whole.hour_light = HOURS[whole.look.time];   // loose objects are as dark as the ground they stand on
   // each half was looked at as a whole map of its own; the two together once more, and against each other
   const { faults, move } = faultsOf(whole, true); faults.push(...west.faults, ...east.faults.map((f) => 'east half: ' + f), ...seamFaults(west.design, east.design), ...fairness(whole, move).problems);

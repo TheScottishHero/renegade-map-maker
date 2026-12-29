@@ -1,5 +1,12 @@
 # Changes
 
+## 1.7.0 (29 December 2026)
+
+- **Tiberium silos.** Ask for them ("a desert canyon with tiberium silos in the bases") and each base gets one beside its Refinery: gold for GDI, red for Nod, in the pictures of the game's own buildings, with green Tiberium behind the windows.
+- **A silo is a real building.** It has its name, its health bar and its voice lines. It gives every player of the team 1 credit a second while the base has power. It burns when it is hurt, and goes dark and smokes when it is destroyed. An engineer can repair it.
+- **It is easier to destroy than the big buildings**: it has no rooms and no terminal, so its wall counts as the terminal does. A base is only beaten when the silo is gone too.
+- **Pipes run to the Refinery only when the silo stands right beside it.** You can drive under them.
+
 ## 1.6.2 (29 December 2026)
 
 - **Level Editor: rooms no longer stand beside their buildings.** The ground of the game's own maps marks where each room goes, and the editor put a second set of rooms there. In a changed Hourglass that was 12 m beside the walls. The editor files no longer have those marks. Press the button again, or run `editor <map>`, to write the files anew. The playable `.mix` was right all along, and maps the map maker creates never had this.

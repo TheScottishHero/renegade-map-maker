@@ -34,12 +34,14 @@ export function jointed(b) {
   const bone = new Map(); for (const l of chunks(b, L.s, L.e).filter((q) => q.t === 0x702).slice(-1)) for (const e of chunks(b, l.s, l.e)) if (e.t === 0x704) bone.set(word(b, e.s + 4, e.s + 36).split('.').pop().toLowerCase(), b.readUInt32LE(e.s));
   return all.flatMap((q) => { const i = bone.get(q.name.toLowerCase()); return i === undefined || q.attr & 0x1000 || /MUZZLE|COLL/.test(q.name) ? [] : placed([q], at[i]); });
 }
+// a silo holds all its stages in one model and the game shows one of them: the pictures show it whole, not the dark windows of a destroyed one
+const DEAD = /^M[GN]SIL\^(DARK|LIGHTOFF)$/i;
 // ground, buildings, trees, the map's own objects and the guard towers. The base's inside fittings are left out
 export function look(entries, out, views, W = 1100, H = 680) {
   const get = (n) => entries.find((e) => e.name.toLowerCase() === n.toLowerCase())?.data, lsd = entries.find((e) => /\.lsd$/i.test(e.name)).data, ldd = entries.find((e) => /\.ldd$/i.test(e.name)).data, S = readStatics(lsd);
   const model = (n) => get(n + '.w3d') ?? ['always', 'Always2', 'always3'].map((d) => fileURLToPath(new URL('../game-data/Archive/' + d + '/' + n.toLowerCase() + '.w3d', import.meta.url))).filter(existsSync).map((f) => readFileSync(f))[0];
   const land = [...new Set(S.filter((s) => s.name.includes('.')).map((s) => s.name.split('.')[0].toLowerCase()))].map((n) => get(n + '.w3d')).filter(Boolean), all = land.flatMap(layered);
-  for (const s of S) { if (s.name.includes('.')) continue; if (!get(s.name + '.w3d') && !/^(PALM|TREE|PINE|BUSH|FERN|CACT)/i.test(s.name)) continue; const m = model(s.name); if (m) all.push(...placed(jointed(m), s.t)); }
+  for (const s of S) { if (s.name.includes('.')) continue; if (!get(s.name + '.w3d') && !/^(PALM|TREE|PINE|BUSH|FERN|CACT)/i.test(s.name)) continue; const m = model(s.name); if (m) all.push(...placed(jointed(m).filter((q) => !DEAD.test(q.name)), s.t)); }
   // the base defences are objects of the level, not statics: GDI's guard towers and Nod's turrets. Both are drawn, so a missing one shows
   const towers = [], turrets = [], guns = [['gd_tower', towers], ['v_nod_turret', turrets]].map(([n, list]) => { const m = model(n); return { n, list, m: m && jointed(m).filter((q) => !/[12]$/.test(q.name) || n === 'gd_tower') }; });
   (function walk(s, e) { for (const k of chunks(ldd, s, e)) { if (ldd.readUInt32LE(k.s - 4) >>> 31) { walk(k.s, k.e); continue; } if (k.t !== 0x555040) continue; const f = {}; for (let q = k.s; q + 2 <= k.e; q += 2 + ldd[q + 1]) f[ldd[q]] = [q + 2, ldd[q + 1]]; if (!f[1] || f[2]?.[1] !== 48) continue; const name = word(ldd, f[1][0], f[1][0] + f[1][1]).toLowerCase(), g = guns.find((q) => name === q.n); if (!g?.m) continue; const t = Array.from({ length: 12 }, (_, i) => ldd.readFloatLE(f[2][0] + i * 4)); g.list.push(t); all.push(...placed(g.m, t)); } })(0, ldd.length);

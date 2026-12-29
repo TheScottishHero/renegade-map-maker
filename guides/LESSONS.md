@@ -252,3 +252,14 @@ How it is done: `EDIT-A-MAP.md`. What went wrong on the way:
 - **Check what is in the finished map, not the list you meant to put in.** All 71 start points on the list were right. Two more, left over from the blank level, pointed into the middle of the map, and no check looked at them. Read the `.mix` back and judge every one it holds.
 - **Leaving out faces nobody can see: be sure nobody can.** The first version called a face hidden when something stood close to it, and 184 pieces had slits you could look through. Now a face goes only when 25 sight lines from many places on it are all blocked. After any change to how pieces are drawn: `node map.mjs gaps`.
 - **Blue squares on the overview, under the gate towers, are no holes.** The ground is cut away there on purpose, and the tower's own floor fills it. The overview does not draw the towers.
+
+## Tiberium silos: a building the game did not have in these maps (29 December)
+
+- **Say "tiberium silos" in the wish, and only then.** The program puts one in each base beside the Refinery. Never place one by hand anywhere else: it belongs to the Refinery.
+- `cool-silos.mjs` draws it, `silos.mjs` makes it work. The walls must be named `MGSIL^...` or `MNSIL^...`: that is how the building finds its own walls (within 50 m).
+- It is building type 12, not 3. With type 3 the game may take the silo for the Refinery and send the harvester to it.
+- 500 health as every building. Its armour is that of a terminal (30), because C4 does only a tenth of its damage to the outer wall of a big building, and a silo has no inside to put it in.
+- The ten frames of the light model are the ten stages of damage. Frames 5 to 9 are "no power" or "destroyed": lights out, dark windows, smoke.
+- The silo stands as level with the middle of the Refinery as there is room for (`"level": true` in `structures.json`). The game turns Nod's Refinery round and does not mirror it: at one end, one team would stand by the round tank and get pipes, and the other would not.
+- Pipes to the Refinery: only if a solid wall of it is within 20 m of the dome, 6 m above the ground or higher, and square to the pipe. No such wall, no pipes. The build says which: look for "Tiberium silos:" in `build.log`.
+

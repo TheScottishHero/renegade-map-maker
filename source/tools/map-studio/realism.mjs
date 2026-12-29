@@ -124,7 +124,8 @@ export function realism(design, brief, seed) {
   out.groups = []; for (const name of [...asked, ...pool.slice(from), ...pool.slice(0, from)]) {
     if (out.groups.length >= asked.length) break;   // only what the wish names: a scene picked by chance is random stuff in a base
     const L = layout(name), where = ALL[name].by, pad = pads.find((p) => p.key.endsWith(where)), c = pad ? [(pad.b[0] + pad.b[1]) / 2, (pad.b[2] + pad.b[3]) / 2] : spots[where] ?? spots.back;
-    let best = null, goes = 0; const near = []; for (let dx = -58; dx <= 58; dx += 3) for (let dy = -58; dy <= 58; dy += 3) near.push([Math.hypot(dx, dy), dx, dy]); near.sort((p, q) => p[0] - q[0]);
+    // level: beside the middle of its building. The game turns the buildings of Nod round and does not mirror them, so only there both teams are equally far from the same part of it
+    let best = null, goes = 0; const near = []; for (let dx = -58; dx <= 58; dx += 3) for (let dy = -58; dy <= 58; dy += 3) near.push([Math.hypot(dx, dy * (ALL[name].level ? 3 : 1)), dx, dy]); near.sort((p, q) => p[0] - q[0]);
     find: for (const [, dx, dy] of near) for (const yaw of turns(dx, dy)) {
       const co = [1, 0, -1, 0][yaw], si = [0, 1, 0, -1][yaw], all = [], fits = L.items.every((q) => { const y = q.y - L.deep / 2, X = c[0] + dx + co * q.x - si * y, Y = c[1] + dy + si * q.x + co * y, turn = yaw + q.deg / 90, m = { ...putReal(q.model, 0, 0, turn, 0), at: [+X.toFixed(3), +Y.toFixed(3)] }, e = { ...putReal(q.model, 0, 0, (8 - turn) % 4, 0), at: [+(-X).toFixed(3), +Y.toFixed(3)] }; all.push(m, e); return ok(m, e); });
       if (!fits || !all.every((m) => m.at[0] > 0 || beside(pad, realBox(m)))) continue; if (++goes > 60) break find; if (lanes.add([], all)) { best = all; break find; }

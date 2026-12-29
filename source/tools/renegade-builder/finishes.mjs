@@ -24,12 +24,17 @@ export function finished(draw, how) {
       f.c.forEach((p, i) => { const j = (i + 1) % f.c.length, q = f.c[j]; if (key(p) === key(q) || edges.get([key(p), key(q)].sort().join('|')) > 1) return; const l = Math.hypot(...V(p, q)) / 2.5; s.face(LAYER[how], [p, q, up[j], up[i]], [[0, 0], [l, 0], [l, 0.04], [0, 0.04]]); }); }
   };
 }
+// a silo is a base building: like the others it keeps its team colours in sand and snow (29 Dec: sand hid the gold and the red)
 // tunnel fronts and flat yards have their own look; a rail with lamps must stay readable
-export const canChange = (n) => /^rl-/.test(n) && !/^rl-((conc|brick|timb|blast|rock)-\d+|apron|tarmac|bay|paved|lightrail|bollards|icespires|igloo|snowpole)$/.test(n);
+export const canChange = (n) => /^rl-/.test(n) && !/^rl-((conc|brick|timb|blast|rock)-\d+|tibsilo|tibsilonod|apron|tarmac|bay|paved|lightrail|bollards|icespires|igloo|snowpole)$/.test(n);
 // stone does not burn: an object that is mostly stone has no burnt version
 export function burns(draw) { let all = 0, stone = 0; draw({ face: (tex, c) => { const { area } = normal(c); all += area; if (STONE.test(tex)) stone += area; } }); return stone < all * 0.6; }
 // moss grows on what has stood there for years, not on a lorry in use
-const OLD = /arch|ruin|chimney|well|trough|log|plank|wood|boat|fence|gabion|teeth|stack|lookout|barricade|monument|windmill|cart|headframe|coop|silo|pipes|obelisk|stone|column|totem|altar|sarcoph|wreck|stump|tree|barn|chapel|cannon|dovecote|waterwheel|jetty|bridge|plough|catapult|ballista|pillbox|hatch|pyramid/;
+const OLD = /arch|ruin|chimney|well|trough|log|plank|wood|boat|fence|gabion|teeth|stack|lookout|barricade|monument|windmill|cart|headframe|coop|-silo|cemsilo|pipes|obelisk|stone|column|totem|altar|sarcoph|wreck|stump|tree|barn|chapel|cannon|dovecote|waterwheel|jetty|bridge|plough|catapult|ballista|pillbox|hatch|pyramid/;
+// what each team has in its own colours: a layout holds one name on both sides (so that pairs are found), and when it is finished Nod, in the east, gets its own.
+// Both have the same size and the same solid parts, or one team has the better cover
+export const TEAM_TWIN = { tibsilo: 'tibsilonod' };
+export function teamLook(design) { let n = 0; for (const m of design.extra_models ?? []) { const own = m.at?.[0] > 0 && TEAM_TWIN[String(m.model).replace(/^r[lsdmb]-/, '')]; if (own) { m.model = m.model.slice(0, 3) + own; n++; } } return n; }
 // outdoors only (under = inside a tunnel or a room). Snow covers everything in a snow map; sand and moss come on some, the same on both sides of the map
 const SHARE = { snow: ['s', 1], desert: ['d', 0.6], grass: ['m', 0.6], village: ['m', 0.5] };
 // hot(name): what burns or glows with heat melts its snow and is no old thing with sand on it (27 Dec: sand lay on a glowing meteorite)

@@ -14,6 +14,7 @@
 | **Take a finished map apart** and read what was built, the game's own maps too | `node map.mjs read <map.mix or name>` |
 | See one building inside and out | `node map.mjs building "sushi bar"` |
 | Turn any finished map into a flying map: helicopters, roof ramps, an unseen lid | `node map.mjs edit <map or file.mix> flying=yes name=<new name>` |
+| **Tiberium silos that work**: name, health bar, credits, can be destroyed and repaired | say "with tiberium silos in the bases" in the wish |
 | Repair pads and guard towers in the game's own Hourglass | `node map.mjs edit hourglass name=<new name>` |
 | Test a finished map: 35 or 36 checks | `node map.mjs check <name>` |
 | Know why a map failed and what to do | `node map.mjs explain <name>` |
@@ -26,7 +27,7 @@
 | Check that nothing private or of the game goes up | `node map.mjs ready`, then `guides/UPDATING.md` |
 | Test the program itself | `node map.mjs test` (main tests), `node map.mjs test tools` (the single tools) |
 
-In stock: 14 themes, 32 ground plans, 103 big places, 693 ready scenes and rooms, 103 map ideas, 8 kinds of tunnel mouth.
+In stock: 14 themes, 32 ground plans, 103 big places, 694 ready scenes and rooms, 103 map ideas, 8 kinds of tunnel mouth.
 
 ## What the checks look for
 

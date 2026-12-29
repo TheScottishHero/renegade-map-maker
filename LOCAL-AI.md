@@ -63,7 +63,7 @@ Good: `ruined city by night with streets, bunkers and a cave`. Too thin: `a cool
 | time | day, dusk, night |
 | big things to find | bridge over an open canyon, high steel bridge, great dam, crashed spaceship (own lab inside), rocket launch pad, lost temple (desert), giant radio dish (snow), foundry with molten metal (industry), medieval castle (green), Tiberium reactor (waste, night), train station (city), waterfall lake (`shape=lake-valley`, dusk), lab, mine, bunkers, cave, farm, streets, sniper cliffs |
 | small things in both bases | oil well, helipad, radio mast, lookout tower, fuel station, substation, water tower, crane, silo, wind turbine, satellite dish, solar panel, workshop, flagpole |
-| ready-made scenes | exact names from `guides/STRUCTURES.md` (693 groups), like `oil field`, `pit head`, `hidden camp`. By place: `node map.mjs structures look=desert at=ramp` |
+| ready-made scenes | exact names from `guides/STRUCTURES.md` (694 groups), like `oil field`, `pit head`, `hidden camp`. By place: `node map.mjs structures look=desert at=ramp` |
 | single objects | `guides/OBJECTS.md` (639 designs): name the scene, like `a tunnel borer and a fallen meteor` |
 | an unusual outline | `shape=` crash-valley, deep-bowl, high-arch, great-cross, anchor, heart-valley, spectacles, braid, paw-print, or say "heart shaped", "goggles", "braided", "paw print" in the wish (all: `node map.mjs shapes`) |
 | tunnels into the bases | `entrance=` concrete, brick, timber, blast, rockcut, highway, ice (snow only), vault |

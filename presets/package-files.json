@@ -537,6 +537,8 @@
   "source/tools/map-studio/read-map.mjs",
   "source/tools/renegade-builder/city-grid.mjs",
   "source/tools/renegade-builder/cool-avenue.mjs",
+  "source/tools/renegade-builder/cool-silos.mjs",
+  "source/tools/renegade-builder/silos.mjs",
   "source/tools/renegade-builder/small-base.mjs",
   "source/tools/renegade-builder/unseen-faces.mjs",
   "presets/ideas.json",

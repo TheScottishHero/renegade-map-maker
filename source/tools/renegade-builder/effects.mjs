@@ -25,6 +25,7 @@ import { SCIENCE_GLOW } from './cool-science.mjs';
 import { RUIN_GLOW } from './cool-ruins.mjs';
 import { WATER_GLOW } from './cool-water.mjs';
 import { HOME_GLOW_2 } from './cool-homes-2.mjs';
+import { SILO_GLOW } from './cool-silos.mjs';
 import { baseName } from './finishes.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -99,6 +100,7 @@ export function drawParticles(list, { W, H, F, cam, f, r, u, depth, img, texture
 // e_ref_fire is not for us: its flames start up to 6 m from its middle, so they burn on the bare grass round a camp fire (seen 27 Dec)
 // ---- on every map: what burns, smokes or steams, and what throws light. Offsets are in the piece's own frame (x along it, front to -y)
 export const ON_PIECES = {
+  ...SILO_GLOW.effects,
   ...HOME_GLOW_2.effects,
   ...WATER_GLOW.effects,
   ...RUIN_GLOW.effects,
@@ -128,7 +130,7 @@ export function addEffects(design) {
 // lamps burn at dusk and at night, a fire always. The light is painted into the ground and rock, so it costs nothing in the game
 const WARM = [1, 0.86, 0.6], COLD = [0.86, 0.95, 1], HOUR = { day: [0, 0.4], dusk: [0.8, 0.95], night: [0.9, 1] };
 export const isHot = (n) => /^rl-(meteor|heliwreck|jetwreck|turretoff)$/.test(n) || (ON_PIECES[n] ?? []).some(([e]) => /fire/.test(e));
-export const LAMPS = { ...HOME_GLOW_2.lamps, ...WATER_GLOW.lamps, ...RUIN_GLOW.lamps, ...SCIENCE_GLOW.lamps, ...LAND_GLOW.lamps, ...CITY_GLOW.lamps, ...SHOP_GLOW.lamps, ...SHOP_GLOW_2.lamps, ...SHOP_GLOW_3.lamps, ...SHOP_GLOW_4.lamps, ...RECIPE_GLOW.lamps, ...CENTRE_GLOW.lamps, ...AVENUE_GLOW.lamps, ...WORK_GLOW.lamps, ...TOWN_GLOW.lamps, ...WONDER_GLOW.lamps, ...WORK_GLOW_3.lamps, ...TOWN_GLOW_3.lamps, ...WONDER_GLOW_3.lamps, ...HOME_GLOW.lamps, ...GATE_GLOW.lamps, ...FRONT_LAMPS, ...TANK_GLOW.lamps, 'rl-searchlt': { x: 0, y: -7, z: 2.4, reach: 16, colour: COLD }, 'rl-lighthouse': { x: 0, y: 0, z: 9, reach: 30, colour: WARM }, 'rl-specimen': { x: 0, y: -1.4, z: 1.4, reach: 8, colour: [0.45, 1, 0.3] }, 'rl-tibpump': { x: 1.3, y: -1.6, z: 1.6, reach: 11, colour: [0.45, 1, 0.3] }, 'rl-meteor': { x: 0, y: 0, z: 1.6, reach: 13, colour: [1, 0.45, 0.15] }, 'rl-lightrail': { x: 0, y: -0.8, z: 0.8, reach: 8, colour: WARM }, 'rl-lamp': { x: 0, y: -1.9, z: 5, reach: 13, colour: WARM }, 'rl-flood': { x: 0, y: -6, z: 5, reach: 20, colour: COLD } };
+export const LAMPS = { ...SILO_GLOW.lamps, ...HOME_GLOW_2.lamps, ...WATER_GLOW.lamps, ...RUIN_GLOW.lamps, ...SCIENCE_GLOW.lamps, ...LAND_GLOW.lamps, ...CITY_GLOW.lamps, ...SHOP_GLOW.lamps, ...SHOP_GLOW_2.lamps, ...SHOP_GLOW_3.lamps, ...SHOP_GLOW_4.lamps, ...RECIPE_GLOW.lamps, ...CENTRE_GLOW.lamps, ...AVENUE_GLOW.lamps, ...WORK_GLOW.lamps, ...TOWN_GLOW.lamps, ...WONDER_GLOW.lamps, ...WORK_GLOW_3.lamps, ...TOWN_GLOW_3.lamps, ...WONDER_GLOW_3.lamps, ...HOME_GLOW.lamps, ...GATE_GLOW.lamps, ...FRONT_LAMPS, ...TANK_GLOW.lamps, 'rl-searchlt': { x: 0, y: -7, z: 2.4, reach: 16, colour: COLD }, 'rl-lighthouse': { x: 0, y: 0, z: 9, reach: 30, colour: WARM }, 'rl-specimen': { x: 0, y: -1.4, z: 1.4, reach: 8, colour: [0.45, 1, 0.3] }, 'rl-tibpump': { x: 1.3, y: -1.6, z: 1.6, reach: 11, colour: [0.45, 1, 0.3] }, 'rl-meteor': { x: 0, y: 0, z: 1.6, reach: 13, colour: [1, 0.45, 0.15] }, 'rl-lightrail': { x: 0, y: -0.8, z: 0.8, reach: 8, colour: WARM }, 'rl-lamp': { x: 0, y: -1.9, z: 5, reach: 13, colour: WARM }, 'rl-flood': { x: 0, y: -6, z: 5, reach: 20, colour: COLD } };
 export function lightsOf(d) {
   const [lamp, fire] = HOUR[d.look?.time ?? 'day'] ?? HOUR.day, out = [];
   for (const m of d.models ?? []) { const f = FIRES[m.model?.toLowerCase()]; if (f && m.at) out.push({ at: [m.at[0], m.at[1], m.z ?? null], colour: f.colour, reach: f.reach, power: f.power * fire }); }
