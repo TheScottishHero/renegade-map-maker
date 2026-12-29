@@ -176,6 +176,16 @@
    "something was put on the ground in front of a gate after the gates were placed (teleporters.mjs places them last), or a gate was moved by hand: each gate needs 5 m of free level ground in front of it. Make the map once more with another seed, or choose another place with the command teleporter",
    "again"
   ],
+  "no two moving parts share a number": [
+    "two doors, or a silo and a refinery, share the number by which the game tells the players about them: the host opens one and the others see another",
+    "build the map again with this version of the program",
+    "again"
+  ],
+  "tank gates carry a Mammoth both ways and set it down on free ground": [
+   "a big ring gate would bar the way, drop a tank into a rock or lead nowhere; the answer names the gate and the way it is driven",
+   "something hangs over a gate or stands where a tank comes out, or a gate was moved by hand: a tank gate needs 23 m of free level ground on both sides and open sky (tank-gates.mjs). Make the map once more with another seed, or choose another place with the command teleporter and tanks=yes",
+   "again"
+  ],
   "no lines in the finished ground": [
    "two pieces of ground, a tunnel floor or a rock meet in a hard line that a player sees; the answer names the place and the pieces",
    "the join was not melted (soft-joins.mjs), or two pictures of the set are too far apart (guides/TEXTURES.md, No lines): make the map once more with another shape or ground. It comes back? Tell the person the line it prints. Never loosen the check",

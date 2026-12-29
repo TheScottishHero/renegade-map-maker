@@ -31,6 +31,7 @@ import { patchLevelStatics } from './lsd-gen.mjs';
 import { doorStatics, addVaultSpawners, addSpawnerDefs, spawnerDefs } from './vaults.mjs';
 import { missingFrom, removeBuildings, ownUsed } from './small-base.mjs';
 import { linksOf, addTelepadRecords, addTelepadDefs } from './telepads.mjs';
+import { tankDoors, doorObject, doorFile, addDoorDefs } from './tank-gate.mjs';
 import { takeSilos, addSiloRecords, addSiloDefs, lightObjects, lightFile, siloTeam } from './silos.mjs';
 import { generateDesign } from './design-gen.mjs';
 import { addZones } from './ldd-add-zones.mjs';
@@ -215,6 +216,7 @@ for (const b of B) {
 }
 // box of a placed package model: the union of its mesh boxes pushed through the object transform
 // Tiberium silos are working buildings (silos.mjs): their walls go into the ground model like those of every other building
+const tankGates = DESIGN && !UNDER ? tankDoors(DESIGN) : []; if (tankGates.length) say('tank gates: ' + tankGates.map((q) => q.name + ' ' + q.at.join(', ') + ' -> ' + q.to.join(', ') + ' at height ' + q.high).join('; '));   // tank-gate.mjs
 const silos = DESIGN && !UNDER && !hidden.some((b) => /Refinery/.test(b.key)) ? takeSilos(mission, ground, parts, (b) => { const dark = [...outdoorPieces(DESIGN)].find(([n]) => siloTeam(n))?.[1] ?? 1; return dark === 1 ? b : tintW3d(Buffer.from(b), dark); }) : [], siloTeams = [...new Set(silos.map((q) => q.team))];
 if (silos.length) say(`Tiberium silos: ${silos.map((q) => `${q.team} at (${q.at.map((v) => v.toFixed(1)).join(', ')}), ${q.shells} meshes, ${q.tubes ? 'tubes of ' + q.tubes + ' m to the refinery' : 'no tubes: the refinery is not beside it'}`).join('; ')}`);
 const modelCache = new Map();
@@ -650,8 +652,8 @@ if (UNDER) {
   }
   { const ml = missionLadders(mission.placements, ground); if (ml.length) { const la = addLadders(readFileSync(lddS), ml, 311000000); writeFileSync(lddS, la.data); say(`mission ladders: ${la.added} climb objects written`); } }
   for (const placement of mission.placements) say('mission model: ' + placement.key + ', ' + placement.meshes.length + ' meshes at ' + placement.at.join(','));
-  if (silos.length || DESIGN?.vaults) { const used = new Set(objNames.filter((o) => o.raw).map((o) => { const i = o.raw.indexOf(Buffer.from([0x95, 0x2f, 0xdc, 0x00])); return i < 0 ? 0 : o.raw.readUInt32LE(i + 10); }));
-    objNames.push(...lightObjects(silos, used));
+  if (silos.length || DESIGN?.vaults || tankGates.length) { const used = new Set(objNames.filter((o) => o.raw).map((o) => { const i = o.raw.indexOf(Buffer.from([0x95, 0x2f, 0xdc, 0x00])); return i < 0 ? 0 : o.raw.readUInt32LE(i + 10); }));
+    objNames.push(...lightObjects(silos, used), ...tankGates.map((q) => doorObject(q, used)));
     if (DESIGN?.vaults) { const doors = doorStatics(DESIGN.vaults, used); for (const d of doors) objNames.push({ ...d, keep: true }); say('key card doors: ' + DESIGN.vaults.list.map((q) => q.colour).join(', ')); } }
   const cloneArg = process.argv.find((x) => x.startsWith('--clone='));   // --clone=<regex>: these models keep their exact stock record (animated parts, doors)
   if (process.argv.includes('--v17-statics')) for (const o of objNames) { if (o.keep) continue; if (!(cloneArg && o.raw && new RegExp(cloneArg.slice(8), 'i').test(o.name.split('.')[0]))) { delete o.raw; delete o.tRel; } delete o.box; }   // v17 method: generated plain records, one-box culling tree
@@ -672,7 +674,7 @@ function swapLddHeader(ldd, lsdName) {
 
 // dependency list: ours + stock Under's building/prop entries (22 Nov: PCT_ZONE.w3d etc. were missing, purchase terminals did not work)
 const depM = mergeDep(get('c&c_peniswar.dep').data, readFileSync(T + '/map-system/stock/C&C_Under/c&c_under.dep'));
-const ownModels = DESIGN ? [...towerFiles(DESIGN), ...siloTeams.map(lightFile)] : [];   // models from other stock maps that travel inside ours
+const ownModels = DESIGN ? [...towerFiles(DESIGN), ...siloTeams.map(lightFile), ...tankGates.map(doorFile)] : [];   // models from other stock maps that travel inside ours
 const tintDeps = Buffer.concat([...[...tintedModels.values()].filter(Boolean), ...ownModels.map((f) => ({ alias: f.name.replace(/.w3d$/, '') }))].flatMap(({ alias }) => [
   Buffer.from([1, alias.length + 1]), Buffer.from(alias.toLowerCase() + '\0', 'latin1'),
   Buffer.from([1, 5]), Buffer.from('.w3d\0', 'latin1'),
@@ -832,7 +834,7 @@ const out = [
   { name: MAP_FILE+'.ldd', data: swapLddHeader(addTelepadRecords(addSiloRecords(readFileSync(lddS), readFileSync(lddIn), silos), links), MAP_NAME+'.lsd') },
   { name: MAP_FILE+'.lsd', data: lsdFixed },
   { name: MAP_FILE+'.dep', data: UNDER ? readFileSync(UNDER_DIR + 'C&C_TestSpawn.dep') : DEP },
-  { name: MAP_FILE+'.ddb', data: addTelepadDefs(addSiloDefs(DESIGN?.vaults || ownUsed(DESIGN).length ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), [...(DESIGN.vaults ? spawnerDefs() : []), ...ownUsed(DESIGN)]) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), siloTeams), links) },
+  { name: MAP_FILE+'.ddb', data: addDoorDefs(addTelepadDefs(addSiloDefs(DESIGN?.vaults || ownUsed(DESIGN).length ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), [...(DESIGN.vaults ? spawnerDefs() : []), ...ownUsed(DESIGN)]) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), siloTeams), links), tankGates) },
   { name: INNER_FILE+'.w3d', data: terrainFinal },
   { name: 's_a_human.w3d', data: get('s_a_human.w3d').data },
   ...[...[...tintedModels.values()].filter(Boolean)].map(({ name, data }) => ({ name, data })),

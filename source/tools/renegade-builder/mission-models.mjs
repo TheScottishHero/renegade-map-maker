@@ -188,13 +188,14 @@ export function loadMissionModels(spec = [], gameData) {
         // a ring of walls has a big box with other buildings inside it: the climb object must also stand beside this model's own faces
         && faces.some((t) => [0, 1].every((a) => r.transform[3 + a * 4] > Math.min(t.v[0][a], t.v[1][a], t.v[2][a]) - 1.5 && r.transform[3 + a * 4] < Math.max(t.v[0][a], t.v[1][a], t.v[2][a]) + 1.5)));
       if (!ladders.length && cut?.ladders) ladders.push(...cut.ladders);
-      models.set(key, { stem, meshes, ladders, sink: SINK[original] ?? 0, anchor: [(min[0] + max[0]) / 2, (min[1] + max[1]) / 2, min[2]] });
+      models.set(key, { stem, meshes, ladders, made: !!cut?.made, sink: SINK[original] ?? 0, anchor: [(min[0] + max[0]) / 2, (min[1] + max[1]) / 2, min[2]] });
     }
     return { ...m, ...models.get(key), anchor: m.anchor ?? models.get(key).anchor, key };
   });
   // solid: true (7 Dec): mission houses ship with no collision flags, so players walk through them. Add physical + projectile + camera
   // bits (0xb0, as our terrain uses) to the packed copy, keeping the mesh's other flags.
-  for (const p of placements.filter((q) => q.solid)) {
+  // 29 Dec: a piece we drew says itself what is solid (base-pieces.mjs). Made solid once more, the light of a gate and the water of a pool were walls, and no tank came up through its ring
+  for (const p of placements.filter((q) => q.solid && !q.made)) {
     const file = files.get(p.stem + '.w3d'), data = Buffer.from(file.data);
     for (const mesh of p.meshes.filter((q) => q.name !== 'TRIMLINES')) { const old = setMeshAttributes(data, mesh.ds, mesh.de, 0xb0); setMeshAttributes(data, mesh.ds, mesh.de, old | 0xb0); }
     file.data = data;

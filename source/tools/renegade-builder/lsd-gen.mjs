@@ -43,6 +43,18 @@ export function cloneRaw(raw, tRel, tNew, alloc) {
     let q = k.ds; while (q + 2 <= k.de) { const id = b[q], len = b[q + 1]; if (q + 2 + len > k.de) break; if (len === 4 && own.includes(id)) { const v = b.readUInt32LE(q + 2); if (v >= 100000000 && v < 400000000) b.writeUInt32LE(fresh(v), q + 2); } q += 2 + len; } } })(8, b.length);
   return b;
 }
+// where a value of a record stands: the chunk type and the number of the value in it. -1 when the record has none
+export function valueAt(b, type, id) {
+  let at = -1; (function walk(s, e) { for (const k of kidsOfBuf(b, s, e)) { if (at >= 0) return; if (k.c) walk(k.ds, k.de); else if (k.t === type) for (let q = k.ds; q + 2 <= k.de; q += 2 + b[q + 1]) if (b[q] === id) { at = q + 2; return; } } })(0, b.length); return at;
+}
+// 29 Dec: the game tells the players about a moving part (a door, the machinery of a building) by its instance number (0x660055, value 7). Records copied from the same
+// stock part share it: the host opens one door and the players see another. The first keeps its number, every copy gets one of its own
+export const COPY_IDS = 1700001;
+export function ownNumbers(names) {
+  const used = new Set(), read = (r) => { const at = valueAt(r, 0x660055, 7); return at < 0 ? null : r.readUInt32LE(at); }; for (const e of names) if (e.raw) used.add(read(e.raw));
+  const seen = new Set(); let next = COPY_IDS;
+  return names.map((e) => { const n = e.raw ? read(e.raw) : null; if (n === null || !seen.has(n)) { seen.add(n); return e; } while (used.has(next)) next++; const raw = Buffer.from(e.raw); raw.writeUInt32LE(next, valueAt(raw, 0x660055, 7)); used.add(next); seen.add(next); return { ...e, raw }; });
+}
 export const link = (nodeIndex) => chunk(0x770102, [chunk(0x200, u32(nodeIndex))], true);
 
 // The level's static objects subsystem: objects plus links, and an empty light list.
@@ -66,7 +78,8 @@ export function cullingTree(min, max, userData = 1) {
 
 // A real culling tree over object boxes: median split along the longest axis until a leaf holds 6 objects or fewer. Nodes are written in pre-order;
 // attribute bit 0 = has a front child, bit 1 = has a back child. Returns { chunk, leafOf } where leafOf[i] is the node index for object i.
-export function cullingTreeFromBoxes(boxes, leafSize = 6) {
+// root: a box for the first node, which then also holds what has no known box. userData: the visibility number of every node, 0 = always looked into
+export function cullingTreeFromBoxes(boxes, leafSize = 6, { root = null, userData = 1 } = {}) {
   const nodes = []; const leafOf = new Array(boxes.length).fill(0);
   const build = (ids) => {
     const mn = [1e9, 1e9, 1e9], mx = [-1e9, -1e9, -1e9];
@@ -77,9 +90,9 @@ export function cullingTreeFromBoxes(boxes, leafSize = 6) {
     const sorted = [...ids].sort((p, q) => (boxes[p].min[ax] + boxes[p].max[ax]) - (boxes[q].min[ax] + boxes[q].max[ax]));
     const half = sorted.length >> 1; node.attr = 3; build(sorted.slice(0, half)); build(sorted.slice(half));
   };
-  build(boxes.map((_, i) => i));
+  build(boxes.map((_, i) => i)); if (root && nodes.length) { nodes[0].mn = root.min; nodes[0].mx = root.max; }
   const kids = nodes.map((n) => { const centre = [0, 1, 2].map((a) => (n.mn[a] + n.mx[a]) / 2), extent = [0, 1, 2].map((a) => (n.mx[a] - n.mn[a]) / 2 + 0.01);
-    const vars = Buffer.concat([micro(0, Buffer.concat([f32(...centre), f32(...extent), u32(n.attr)])), micro(1, u32(1))]);
+    const vars = Buffer.concat([micro(0, Buffer.concat([f32(...centre), f32(...extent), u32(n.attr)])), micro(1, u32(userData))]);
     return chunk(0x101, [chunk(0x104, vars), chunk(0x103, Buffer.alloc(0))], true); });
   return { chunk: chunk(0x4500, [chunk(0x104, [chunk(0x1, u32(0x10000)), ...kids], true)], true), leafOf, nodeCount: nodes.length };
 }
@@ -87,7 +100,7 @@ export function cullingTreeFromBoxes(boxes, leafSize = 6) {
 // Take an existing level static file (for example the editor export), keep everything in it except the two static subsystems, and
 // replace those with a generated culling tree and one static object per mesh name. bbox = { min:[x,y,z], max:[x,y,z] } of the level.
 export function patchLevelStatics(lsd, names, bbox) {
-  let treeChunk = null;
+  let treeChunk = null; names = ownNumbers(names);
   if (names.every((e) => typeof e === 'object' && e.box)) { const t = cullingTreeFromBoxes(names.map((e) => e.box)); treeChunk = t.chunk; names = names.map((e, i) => ({ ...e, node: t.leafOf[i] })); }
   const top = []; let p = 0;
   while (p + 8 <= lsd.length) { const t = lsd.readUInt32LE(p), sz = lsd.readUInt32LE(p + 4) & 0x7fffffff; top.push({ t, p, ds: p + 8, de: p + 8 + sz }); p += 8 + sz; }

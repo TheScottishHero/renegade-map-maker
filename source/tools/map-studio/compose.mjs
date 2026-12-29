@@ -15,6 +15,7 @@ import { slide, slideX } from '../renegade-builder/slide.mjs';
 import { HOURS } from '../renegade-builder/tint-names.mjs';
 import { dressFor, teamLook } from '../renegade-builder/finishes.mjs';
 import { addTeleporters, placeTeleporter } from './teleporters.mjs';
+import { addTankGates, clearStrips, placeTankGates } from './tank-gates.mjs';
 import { isHot, addEffects, effectFaults } from '../renegade-builder/effects.mjs';
 import { settle } from '../renegade-builder/settle.mjs';
 import { peaks } from '../renegade-builder/peak-check.mjs';
@@ -395,7 +396,9 @@ export function compose(brief, seed, shape = brief.shape) {
     if (bad) for (const t of tags(whole)) { const next = without(whole, t), n = fairness(next).problems.length; if (n < bad) { whole = next; bad = n; gone.push(t); if (!bad) break; } }
     if (gone.length) west.out.unfairGone = gone; }
   { const left = stillThere(whole, west.out.field?.scenes ?? []); whole = left.design; if (west.out.field) { west.out.field = { ...west.out.field, scenes: left.scenes, askedNot: [...(west.out.field.askedNot ?? []), ...left.lost.filter((n) => [...wishedStructures(brief.wish), ...namedScenes(brief.wish)].includes(n))] }; west.out.scenesLost = left.lost; for (const n of left.lost) delete west.out.field.where?.[n]; } }
-  { whole = noFirs(onItsGround(whole).design, brief.look); const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; } teamLook(whole);   // bushes and ferns behind huts, walls and boulders
+  // gates for tanks before the plants: they cut their own ground, and nothing may grow on it
+  if (brief.tankGates) { const asked = brief.tankGates.from ? brief.tankGates : null; let got = asked ? placeTankGates(whole, asked) : addTankGates(whole); const not = asked && !got.report.made ? got.report.why : null; if (not) got = addTankGates(whole); if (got.report.made) whole = got.design; west.out.tankGates = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'tank gates', kind: not ? 'tank gates from ' + asked.from + ' to ' + asked.to : 'tank gates', asked: true, why: got.report.made ? not + '. The tank gates stand in the usual places instead' : got.report.why }); }
+  { whole = noFirs(onItsGround(whole).design, brief.look); const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; if (west.out.tankGates?.made) clearStrips(whole); } teamLook(whole);   // bushes and ferns behind huts, walls and boulders
   // teleporters last: they take the ground that is still free. A layout without room for them says so, and one with room is chosen before it
   if (brief.teleporters) { let got = brief.teleporters.from ? placeTeleporter(whole, brief.teleporters) : addTeleporters(whole); const not = brief.teleporters.from && !got.report.made ? got.report.why : null; if (not) { got = addTeleporters(whole); got.report.notWhereAsked = not; } whole = got.design; west.out.teleporters = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'teleporters', kind: not ? 'gates from ' + brief.teleporters.from + ' to ' + brief.teleporters.to : 'teleporters', asked: true, why: got.report.made ? not + '. The gates stand in the usual places instead' : got.report.why }); }
   if (HOURS[whole.look?.time] < 1) whole.hour_light = HOURS[whole.look.time];   // loose objects are as dark as the ground they stand on

@@ -1,7 +1,7 @@
 // expand.mjs (25 Dec 2026): a one-line wish becomes a full map brief. Every question card gets an answer: from the words of the wish,
 // else from a model (if one is used), else from the theme. The brief says where each answer came from.
 import { wantsInfantry } from './infantry-map.mjs';
-import { wantsTeleporters, waysIn } from './teleport-words.mjs';
+import { forSoldiers, tankWaysIn, wantsTankGates, wantsTeleporters, waysIn } from './teleport-words.mjs';
 import { ALL, some, NOT, refused } from './structures.mjs';
 export { refused };
 import { GROUNDS } from '../renegade-builder/themes.mjs';
@@ -100,7 +100,7 @@ export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
   const lost = dropped(plain), mid = CARDS.bridges.options[cards.bridges.pick]; if (cards.bridges.from === 'wish' && !['none', 'plain', 'tower', 'high', 'canyon', 'lake'].includes(cards.bridges.pick) && has(plain, 'bridge') && !refused(plain, 'bridge') && !lost.some((l) => /bridge/.test(l.kind))) lost.push({ card: 'bridges', kind: 'bridge', why: 'a map has room for one of these: ' + mid.kinds[0] + ' was taken' });
   for (const l of lost) (cards[l.card].dropped ??= []).push(l.kind);
   const clock = /\b(night|midnight|after dark|moonlit)\b/i.test(wish) ? 'night' : /\b(dusk|sunset|evening|dawn|sunrise)\b/i.test(wish) ? 'dusk' : /\b(day|noon|daylight|midday)\b/i.test(wish) ? 'day' : null;
-  const out = { wish, shape: shapeOf(plain), theme: id, look: T.look, time: clock ?? (['day', 'dusk', 'night'].includes(time) ? time : T.time), cards, places: [], outposts: [], outpostCount: 2, vaults: false, swell: 0, high: 'mounds', fixed: FIXED, ...(wantsInfantry(wish) && { infantry: true }), ...(wantsTeleporters(wish) && { teleporters: waysIn(wish) ?? true }), ...(ways.length > 1 && { between: ways[1] }), ...(T.never && { never: T.never }), ...(groundOf(wish, T) && { ground: groundOf(wish, T) }), ...(lost.length && { dropped: lost }) };   // a theme may have a ground of its own; one named in the wish wins, and ground= is put over it later (realism.mjs)
+  const out = { wish, shape: shapeOf(plain), theme: id, look: T.look, time: clock ?? (['day', 'dusk', 'night'].includes(time) ? time : T.time), cards, places: [], outposts: [], outpostCount: 2, vaults: false, swell: 0, high: 'mounds', fixed: FIXED, ...(wantsInfantry(wish) && { infantry: true }), ...(wantsTeleporters(wish) && { teleporters: waysIn(forSoldiers(wish)) ?? true }), ...(wantsTankGates(wish) && { tankGates: tankWaysIn(wish) ?? true }), ...(ways.length > 1 && { between: ways[1] }), ...(T.never && { never: T.never }), ...(groundOf(wish, T) && { ground: groundOf(wish, T) }), ...(lost.length && { dropped: lost }) };   // a theme may have a ground of its own; one named in the wish wins, and ground= is put over it later (realism.mjs)
   for (const [card, { pick, from }] of Object.entries(cards)) {
     const o = CARDS[card].options[pick], asked = from === 'wish';
     if (o.names) out.places.push({ card, names: o.names, asked });

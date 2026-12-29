@@ -20,7 +20,7 @@ export function padOf(d, m) {
 }
 // the pairs of a design: extra_models with the same `teleporter` name belong together
 export function linksOf(d) {
-  const by = new Map(); for (const m of d?.extra_models ?? []) if (m.teleporter) by.set(m.teleporter, [...(by.get(m.teleporter) ?? []), m]);
+  const by = new Map(); for (const m of d?.extra_models ?? []) if (m.teleporter && m.model === PAD.model) by.set(m.teleporter, [...(by.get(m.teleporter) ?? []), m]);
   return [...by].map(([name, l]) => { if (l.length !== 2) throw new Error('teleporter ' + name + ' has ' + l.length + ' pads: it needs two'); return { name, pads: l.map((m) => padOf(d, m)), ...(l[0].chosen && { chosen: l[0].chosen }) }; });
 }
 

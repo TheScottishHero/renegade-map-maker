@@ -380,6 +380,8 @@ export function layout(d) {
     for (const [bx, by, top] of N.blunt ?? []) h = Math.min(h, top + 1.2 * Math.max(0, Math.hypot(ax - bx, y - by) - 2.5));
     // 27 Dec: a hollow on a mountain top that somebody could climb into and not leave is filled to its rim (compose.mjs finds them)
     for (const [bx, by, r, top] of N.fill ?? []) h = Math.max(h, top - 2.5 * Math.max(0, Math.hypot(ax - bx, y - by) - r));
+    // 29 Dec: a plot that has to be level whatever was raised there: the ground on both sides of a tank gate (N.level [{ min, max, z }], west half). It has the last word
+    for (const p of N.level ?? []) { const q = rectDist(p, ax, y); if (q < 10) h = (p.z ?? 0) + (h - (p.z ?? 0)) * ss(0, 10, q); }
     return +h.toFixed(3);
   }
 

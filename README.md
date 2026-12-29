@@ -15,7 +15,7 @@ Say what map you want, and an AI builds it: ground, tunnels, bases, scenes, then
 | ![A valley with waterfalls](pictures/waterfall-valley.jpg) | ![A tunnel into a hill](pictures/mine-entrance.jpg) | ![A hall under the ground](pictures/underground-hall.jpg) |
 | ![A city](pictures/city.jpg) | ![Shops people can walk into](pictures/city-shops.jpg) | ![A building site](pictures/city-building-site.jpg) |
 | ![A base in the snow](pictures/snow-base.jpg) | ![A shelter in the snow](pictures/snow-shelter.jpg) | ![A tunnel at night](pictures/night-tunnel.jpg) |
-| ![A teleporter: a ring gate](pictures/ring-gate.jpg) | | |
+| ![A teleporter: a ring gate](pictures/ring-gate.jpg) | ![A tank gate: a ring a Mammoth drives through](pictures/tank-gate.jpg) | |
 
 Maps made with this package, photographed by its own picture tool, not in the game.
 
@@ -41,7 +41,7 @@ The chat window of Ollama cannot build maps: it cannot run the tools. Use the wi
 
 **You have a drawing?** `node map.mjs ask "green valley at dusk" picture="plan.jpg" name=myvalley`. Your AI must be able to see pictures.
 
-**Teleporters?** Say "with teleporters from the base to the castle", or for a map you made: `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`. A soldier walks into the blue ring and presses E.
+**Teleporters?** Say "with teleporters from the base to the castle", or for a map you made: `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`. A soldier walks into the blue ring and presses E. Say "with tank gates" (or add `tanks=yes`) for a big ring that a Mammoth drives through.
 
 **A whole city?** `node map.mjs city "grand theft" name=mycity`. **Curious what is in a map you have?** `node map.mjs read Under`, or give it any `.mix`. **Helicopters in any map?** `node map.mjs edit <map or .mix> flying=yes name=<new name>`. **Pictures of a map?** `node map.mjs album <name or .mix>`. **Change it by hand?** `node map.mjs editor <name or .mix>` writes the files for the Renegade Level Editor; every new map has them already, in `level-editor/` beside the `.mix`.
 

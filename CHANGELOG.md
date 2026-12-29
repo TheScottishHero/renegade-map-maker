@@ -1,5 +1,15 @@
 # Changes
 
+## 1.9.0 (29 December 2026)
+
+- **Tank gates.** The blue ring gate, big enough for a Mammoth. The back is the same as the front: drive in from either side, and the tank drives on out of the other gate, still heading the same way. Soldiers can walk in too.
+- **Ask for them** ("a desert with tank gates", "a teleporter for tanks from the base to the south side"), tick "A big gate for tanks" in the window, or add `tanks=yes` to `node map.mjs teleporter <map> from="base" to="south" name=<new name>`.
+- **A tank gate makes its own room.** It needs 26 m of level ground on both sides, and no map has that left over. So it cuts a level plot into the ground, off the harvester roads and out of the bases' walls.
+- **Every finished map with tank gates is tried**: a Mammoth is moved up, across and down both ways, and nothing may be in its way or where it comes out. Nobody has driven through one in a game with players yet.
+- **Put right: the blue of a ring gate was a wall.** What we draw as light or as water to wade in was made solid when the map was packed. Now you walk into it, as it was meant.
+- **Put right: copied parts shared a number.** The game tells the players about a moving part by its number. Silos had the number of the refinery. Every part has its own now, and a new check looks at it. A map with silos should be built again.
+- **Put right: the gate form could wait for ever.** On a map without pictures to click on, "Trying the ground there..." stayed. It gives its answer now.
+
 ## 1.8.0 (29 December 2026)
 
 - **Teleporters: ring gates.** A dark ring with amber lamps and a blue surface. A soldier walks into the blue, presses E and steps out of the other gate. It works both ways.

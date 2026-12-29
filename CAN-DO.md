@@ -18,6 +18,7 @@
 | **Grass, frost, straw or weeds** along the cliffs, by the land | by itself |
 | **Better ground, cliffs, brick and wood** from a texture pack you download yourself. Only the sets that look better than the game's come first | `node map.mjs textures "<the zip>"`, `guides/TEXTURES.md` |
 | **Teleporters that work**: a ring gate. A soldier walks into the blue, presses E and steps out of the other gate. No download for players, soldiers only | say "with teleporters" in the wish |
+| **Tank gates**: the same ring, big enough for a Mammoth, the same at the front and the back. Drive in from either side and the tank drives on out of the other gate. Soldiers can walk in. Not tried in a game yet | say "with tank gates" in the wish, add `tanks=yes` to the command, or tick "A big gate for tanks" in the window |
 | **Choose where a gate leads**, both ways, the same for both teams | "with teleporters from the base to the castle", or `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`, or click two places in the window ("Choose where a gate leads") |
 | **Tiberium silos that work**: name, health bar, credits, can be destroyed and repaired | say "with tiberium silos in the bases" in the wish |
 | Repair pads and guard towers in the game's own Hourglass | `node map.mjs edit hourglass name=<new name>` |

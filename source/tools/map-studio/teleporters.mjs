@@ -23,7 +23,7 @@ const far = (p, path) => Math.min(...path.slice(1).map((q, i) => seg(p, path[i],
 export const inBase = (x, y, g = 0) => Math.abs(x) > 138 - g && Math.abs(y) < 120 + g;
 
 // what is asked of a spot. The answer of why(pad) is '' when a pad can stand there, or what is in its way
-function ground(d) {
+export function ground(d) {
   const N = d.terrain.network;
   const things = [...solids(d).map((q) => [q.min[0], q.max[0], q.min[1], q.max[1]]), ...(d.models ?? []).filter((m) => m.at && m.under === undefined && !PLANT.test(m.model ?? '')).map((m) => [m.at[0], m.at[0], m.at[1], m.at[1]]), ...(d.extra_models ?? []).filter((m) => m.at && m.under === undefined && !m.real).map((m) => [m.at[0] - 5, m.at[0] + 5, m.at[1] - 5, m.at[1] + 5]),
     ...['spawners', 'pickups', 'turrets'].flatMap((k) => (d[k] ?? []).flatMap((s) => { const a = s.at ?? s, g = k === 'turrets' ? 5 : 1; return Array.isArray(a) ? [1, -1].map((q) => [q * a[0] - g, q * a[0] + g, a[1] - g, a[1] + g]) : []; }))];
@@ -47,7 +47,7 @@ function ground(d) {
   const seat = (m) => { const u = under(d, m); return { ...m, z: +(m.z + u.high - PAD.rim).toFixed(3) }; };
   // a pad at x, y and its twin on the other half, turned so that both have free ground in front of them
   const at = (x, y, both = true) => { let bad = ''; for (const yaw of [Math.abs(x) > 60 ? 1 : 3, 0, 2, Math.abs(x) > 60 ? 3 : 1]) { const a = seat(putReal(PAD.model, x, y, yaw, 0)), b = both ? seat(twin(PAD.model, x, y, yaw, 0)) : null, w = why(a) || (b && why(b)) || inYard(b ? [a, b] : [a]); if (!w) return { x, y, a, b }; bad ||= w; } return { bad }; };
-  return { why, at };
+  return { why, at, things, shut, field, wet, roads, more, drive, inYard, far };
 }
 const HUM = 'comm_roommix.wav', no = (design, why) => ({ design, report: { made: 0, why } });
 // puts the pads into the design. Bushes and grass make way: nothing grows on a pad or where somebody arrives
@@ -89,7 +89,7 @@ export const placesOf = (d) => [...Object.keys(PLACES), ...new Set((d.landmarks 
 // both: the other team gets the same, mirrored. keep: the pads the map has already stay
 export function placeTeleporter(design, { from, to, both = true, keep = false } = {}) {
   const d = structuredClone(design), N = d.terrain?.network; if (!N?.outline) return no(design, streets);
-  if (!keep) { d.extra_models = (d.extra_models ?? []).filter((m) => !m.teleporter); d.sounds = (d.sounds ?? []).filter((s) => s.why !== 'the hum of a teleporter'); }
+  if (!keep) { d.extra_models = (d.extra_models ?? []).filter((m) => !(m.teleporter && m.model === PAD.model)); d.sounds = (d.sounds ?? []).filter((s) => s.why !== 'the hum of a teleporter'); }
   const g = ground(d), W = d.extent.x, H = d.extent.y, stand = [], got = [];
   for (const [what, said] of [['from', from], ['to', to]]) {
     const p = placeOf(d, said); if (!p) return no(design, 'there is no place called "' + said + '" on this map. Take two numbers (x,y) or one of: ' + placesOf(d).join(', '));

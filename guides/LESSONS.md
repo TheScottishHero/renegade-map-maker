@@ -294,3 +294,14 @@ How it is done: `EDIT-A-MAP.md`. What went wrong on the way:
 - **How it plays:** walk up the ramp into the blue and press E. A very short tap can leave a player holding on: one step forward and he stands on the ground. Vehicles cannot use it. Soldiers walk through each other on the ground between two linked gates; bullets and tanks hit them as always.
 - **Anybody may use any gate.** That is meant: a gate left alone brings the enemy close to your base. In the usual places never into it; a gate somebody chose may lead there.
 - `teleport-check.mjs` reads the gates from the finished file and tries the ground there. It judges the file. Whether it feels right only a game with players can tell.
+
+### Gates for tanks (`rl-tankgate`)
+
+- **How it moves a tank.** A ladder moves soldiers only. Scenery that moves pushes what it runs into, by exactly the way it went itself. So a tank gate is a door of the game that opens for vehicles, and its opening is three unseen blocks that jump one after the other: up, across, down.
+- **Both sides are alike.** The owner: "back needs to be same as the front". A wall stands in the middle, each side has a door of its own, and a tank keeps its heading. The two gates of a pair stand parallel.
+- **The game sees a tank before it is there.** The door looks at the box round the whole vehicle, gun and all: 11 m ahead of a medium tank, 3 m ahead of a Mammoth. The blocks are as long as the longest box. With short ones a medium tank opens the gate too early, stands against the block and bars the gate. Never shorten them.
+- **It makes its own ground.** No map had a level strip of 53 m left over. `tank-gates.mjs` cuts a plot (`outline.needs`) and lays it level (`network.level`), then drives a Mammoth to both sides before it says yes.
+- **Whoever stands within 12 m in front goes along** when a tank drives in. That is how it is built, not a fault. So a tank comes out 24.6 m from the gate: a Mammoth that waited at the far end must not come down on the wall. The check found this in the first two maps.
+- **The upper half of the ring stops shots only** (the mark `^` behind the name of the picture): a tank goes up through it. The packing step made everything solid again until the check found it. Trust the finished file, not the drawing.
+- **Every copy of a stock door needs its own instance number** (0x660055, value 7), or the players see another door open than the host. `lsd-gen.mjs` gives them out (`ownNumbers`).
+- `tank-gate-check.mjs` reads the doors from the finished file and moves a Mammoth through them. Only a game with players can tell how it feels.
