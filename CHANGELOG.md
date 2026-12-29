@@ -1,5 +1,9 @@
 # Changes
 
+## 1.6.2 (29 December 2026)
+
+- **Level Editor: rooms no longer stand beside their buildings.** The ground of the game's own maps marks where each room goes, and the editor put a second set of rooms there. In a changed Hourglass that was 12 m beside the walls. The editor files no longer have those marks. Press the button again, or run `editor <map>`, to write the files anew. The playable `.mix` was right all along, and maps the map maker creates never had this.
+
 ## 1.6.1 (29 December 2026)
 
 Found by giving Qwen 3.5 and Neutrino-2 the same ten hard requests. The program now does these itself, so they work with any AI:
