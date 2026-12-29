@@ -1,5 +1,9 @@
 # Changes
 
+## 1.11.1 (29 December 2026)
+
+- **Put right: a good map with low tunnels could be turned away.** The check of the hidden parts looked from 4.5 m above the floor, which in a low tunnel is inside the rock over its roof. It looks only from where a camera can be now. The maps themselves were fine and need no new build.
+
 ## 1.11.0 (29 December 2026)
 
 - **Fifteen new shapes, 47 in all:** star, crown, wheel, ladder, clover leaf, lightning bolt, arrow, crescent moon, infinity loop, honeycomb, eye, fishbone, dumbbell, pitchfork and castle ring. Each was laid out as a whole map in at least two lands before it went in.
