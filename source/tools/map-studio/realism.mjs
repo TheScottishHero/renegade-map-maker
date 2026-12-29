@@ -31,7 +31,7 @@ export function lineSystems(d, brief) {
 export function kindsFor(brief, seed) {
   const L = REAL.looks[brief.look] ?? REAL.looks.grass, asked = (card) => { const c = brief.cards?.[card]; return c && c.from !== 'default' && c.pick !== 'any' ? c.pick : null; };
   const turn = (list, k) => list[(seed * (list.length % 7 ? 7 : 5) + k + Math.floor(seed / list.length)) % list.length];
-  const wantedWay = asked('entrance'), entrance = wantedWay && suitsLook(wantedWay, brief.look) ? wantedWay : turn(L.entrances, 0), gate = asked('gate') ?? turn(L.gates, 1), base = asked('base') ?? turn(L.bases, 2), ground = brief.ground ?? turn(L.grounds, 3);
+  const wantedWay = asked('entrance'), entrance = wantedWay && suitsLook(wantedWay, brief.look) ? wantedWay : turn(L.entrances, 0), gate = asked('gate') ?? turn(L.gates.filter((g) => !brief.never?.gate?.includes(g)), 1), base = asked('base') ?? turn(L.bases, 2), ground = brief.ground ?? turn(L.grounds, 3);
   return { entrance, gate, base, ground };
 }
 

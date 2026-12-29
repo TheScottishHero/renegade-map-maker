@@ -2,7 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { toolkit, forgotten, notIn, toolGuide, ROOM } from './ask-agent.mjs';
+import { toolkit, forgotten, notIn, toolGuide, ROOM, oneMap, report, ask } from './ask-agent.mjs';
+import { plainly } from './local-model.mjs';
 import { brief, fromWords, dropped, THEMES } from './expand.mjs';
 const read = (p) => JSON.parse(fs.readFileSync(new URL('../../../' + p, import.meta.url), 'utf8'));
 const kit = (request, make, more = {}) => toolkit({ make, check: async () => ({}), explain: () => ({}), ideas: { ideas: [] }, themes: { 'alpine-pass': 'x' }, shapes: { claw: 'x' }, exists: () => false, ...more }, { request, ...more });
@@ -90,4 +91,29 @@ test('what is missing is written under the words of the model by the program', a
 test('a word inside a longer name that is built is not called missing', () => {
   const said = 'a desert with a fuel station and a billboard', d = { placed: [], structures: {} };
   assert.deepEqual(notIn(said, { ...d, beside_the_roads: ['fuel stop'] }), ['billboard']); assert.ok(notIn('a fuel station and a train station', { ...d, beside_the_roads: ['fuel stop'] }).some((w) => /station/.test(w)));
+});
+test('a theme of another land beside a wish that follows the person is not used: Neutrino-2 sent a volcano to the desert', async () => {
+  const got = [], themes = Object.fromEntries(Object.keys(THEMES).map((k) => [k, 'x'])), make = async (w, o) => { got.push(o.theme); return { ok: true, name: o.name }; };
+  const r = await kit('a volcano land with a foundry', make, { themes }).call('make_map', { wish: 'a volcano land with a foundry', name: 'a', theme: 'desert-canyon' }); assert.match(r.themeNotUsed, /desert-canyon/);
+  await kit('a snowy valley with a lab', make, { themes }).call('make_map', { wish: 'a snowy valley with a lab', name: 'b', theme: 'frozen-fjord' });
+  await kit('two maps: one snow, one desert', make, { themes }).call('make_map', { wish: 'a desert canyon with an old mine', name: 'c', theme: 'desert-canyon' });
+  assert.deepEqual(got, [undefined, 'frozen-fjord', 'desert-canyon']);
+});
+test('one map is one map: a second one is questioned once, and never when more were asked for', async () => {
+  for (const [t, one] of [['something cool in a ruined city', true], ['make me a desert map with a mine', true], ['three different maps', false], ['a snow map and a desert map', false], ['a snowy pass and another in the desert', false], ['two maps with a station', false]]) assert.equal(oneMap(t), one, t);
+  const k = kit('something cool in a ruined city', pass); assert.ok((await k.call('make_map', { wish: 'a ruined city with streets and a bar', name: 'a' })).ok);
+  const no = await k.call('make_map', { wish: 'an industrial zone with a fuel depot', name: 'b' }); assert.equal(no.ok, false); assert.match(no.why, /one map/); assert.ok((await k.call('make_map', { wish: 'an industrial zone with a fuel depot', name: 'b' })).ok);
+});
+test('a model that makes the map and then only says done still gives a true report', async () => {
+  const root = fs.mkdtempSync(new URL('../../../logs/ask-test-', import.meta.url)), say = [{ role: 'assistant', content: '', tool_calls: [{ function: { name: 'make_map', arguments: { wish: 'a snowy pass with a lab', name: 'x' } } }] }, { role: 'assistant', content: 'done' }, { role: 'assistant', content: 'done' }];
+  try { const r = await ask('a snowy pass with a lab', { make: pass, check: async () => ({}), explain: () => ({}), ideas: { ideas: [] }, themes: {}, shapes: {}, exists: () => false }, { root, model: 'test', guide: 'x', chat: async () => say.shift() }); assert.ok(r.ok); assert.match(r.says, /Made: x.*Nobody has played it yet/); } finally { fs.rmSync(root, { recursive: true, force: true }); }
+  assert.match(report([]), /without making a map/); assert.match(report([{ ok: false, name: 'y' }]), /Did not pass: y/);
+});
+test('an AI that reads words only is explained, other errors stay as they are', () => {
+  assert.match(plainly('images are not supported: Neutrino-2 reads text only'), /cannot look at pictures.*qwen3\.5:9b/); assert.equal(plainly('model not found'), 'model not found');
+});
+test('a list is given once, and a model that only reads lists still ends with a map: Qwen 3.5 read one fourteen times', async () => {
+  const k = kit('a volcano land with a foundry', pass); assert.ok((await k.call('list_ideas', { land: 'desert' })).ok !== false); assert.match((await k.call('list_ideas', { land: 'desert' })).why, /make_map.*volcano land with a foundry/); assert.ok((await k.call('list_ideas', { land: 'snow' })).ok !== false);
+  const root = fs.mkdtempSync(new URL('../../../logs/ask-test-', import.meta.url)), made = [], go = (request) => ask(request, { make: async (w, o) => { made.push(w); return { ok: true, name: o.name }; }, check: async () => ({}), explain: () => ({}), ideas: { ideas: [] }, themes: {}, shapes: {}, exists: () => false }, { root, model: 'test', guide: 'x', chat: async () => ({ role: 'assistant', content: '', tool_calls: [{ function: { name: 'list_ideas', arguments: { land: 'desert' } } }] }) });
+  try { assert.ok((await go('a volcano land with a foundry')).ok); assert.deepEqual(made, ['a volcano land with a foundry']); assert.equal((await go('three different maps please, all snow')).ok, false); } finally { fs.rmSync(root, { recursive: true, force: true }); }
 });

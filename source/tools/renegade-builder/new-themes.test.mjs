@@ -33,3 +33,8 @@ test('plain words find the new themes, older wishes stay where they were', () =>
   for (const [w, id] of [['an autumn moor with a farm', 'autumn-moor'], ['heath and hills in November', 'autumn-moor'], ['a volcano by night', 'ash-land'], ['a black land of ash and lava', 'ash-land'],
     ['hourglass desert with an open canyon like volcano', 'desert-canyon'], ['a snowy pass', 'alpine-pass'], ['green farmland', 'green-valley'], ['a ruined city', 'night-city'], ['a waterfall lake in green hills', 'green-valley']]) assert.equal(at(w), id, w);
 });
+test('a volcano has no bank, town hall or city street, unless the person asks for one', () => {
+  const b = brief('a volcano land with a crashed spaceship and sniper cliffs', { answers: { streets: 'one', outposts: 'city', gate: 'street' } });
+  assert.notEqual(b.cards.streets.pick, 'one'); assert.notEqual(b.cards.outposts.pick, 'city'); assert.notEqual(b.cards.gate.pick, 'street'); assert.deepEqual(b.never.scenes, ['town']);
+  assert.equal(brief('a volcano land with city streets', {}).cards.streets.pick, 'one'); assert.equal(brief('a ruined city', {}).never, undefined);
+});

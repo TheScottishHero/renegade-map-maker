@@ -4,7 +4,9 @@
 import { readConfig } from './config.mjs';
 const conf = readConfig().localAi; export const HOST = String(process.env.MAP_AI_HOST_11434 ?? conf.address).replace(/\/+(v1\/?)?$/, '');
 export const WANT = process.env.MAP_LOCAL_MODEL || conf.model;
-const json = async (url, o) => { const r = await fetch(url, o), t = await r.text(); let j; try { j = JSON.parse(t); } catch { throw new Error(url + ' answered ' + r.status); } if (j.error) throw new Error(typeof j.error === 'string' ? j.error : j.error.message ?? JSON.stringify(j.error)); if (!r.ok) throw new Error(url + ' answered ' + r.status); return j; };
+// a model that reads text only (Neutrino-2) says so in its own words: tell the person what to do instead
+export const plainly = (t) => (/image|picture|vision/i.test(t) && /not support|unsupported|text only|cannot|does not/i.test(t) ? 'This AI reads words only and cannot look at pictures. Choose one that can, such as qwen3.5:9b, or describe the map in words.' : t);
+const json = async (url, o) => { const r = await fetch(url, o), t = await r.text(); let j; try { j = JSON.parse(t); } catch { throw new Error(url + ' answered ' + r.status); } if (j.error) throw new Error(plainly(typeof j.error === 'string' ? j.error : j.error.message ?? JSON.stringify(j.error))); if (!r.ok) throw new Error(url + ' answered ' + r.status); return j; };
 // the models that run here: what Ollama only passes on to a cloud is left out
 export async function models(host = HOST) {
   const wait = () => ({ signal: AbortSignal.timeout(5000) });

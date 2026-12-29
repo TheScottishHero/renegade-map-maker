@@ -1,5 +1,15 @@
 # Changes
 
+## 1.4.1 (29 December 2026)
+
+- **Local AIs make fewer mistakes.** Found by giving Qwen 3.5 and Neutrino-2 the same jobs:
+  - An AI that keeps reading lists and never starts still ends with a map: the program builds it from your own words.
+  - Asked for one map, it is stopped once before it makes more.
+  - A look that does not fit your words is not used: a volcano no longer turns into a desert.
+  - The report is written by the program when the AI forgets it.
+- **No bank or city street on a volcano**, unless you ask for one.
+- **Neutrino-2 can be used** on a Mac with Apple silicon. It cannot look at pictures; an AI like that now says so in plain words. How to connect it: README.md.
+
 ## 1.4.0 (29 December 2026)
 
 - **A new window**, in the colours of Renegade: GDI gold, Nod red, and Tiberium green while it works.

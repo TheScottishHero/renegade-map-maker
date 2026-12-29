@@ -35,7 +35,7 @@ With an AI that can run commands:
 The chat window of Ollama cannot build maps: it cannot run the tools. Use the window of the package (START.bat, or `node map.mjs window`), or type:
 
 1. Open a terminal in this folder and type `node map.mjs setup`.
-2. Start your AI program (Ollama, LM Studio, llama.cpp, Basalt). In `config.json`, put its address under `localAi`: Ollama `http://localhost:11434`, LM Studio `http://localhost:1234`, llama.cpp and Basalt `http://localhost:8080`.
+2. Start your AI program (Ollama, LM Studio, llama.cpp, Basalt). In `config.json`, put its address under `localAi`: Ollama `http://localhost:11434`, LM Studio `http://localhost:1234`, llama.cpp and Basalt `http://localhost:8080`. Neutrino-2 (Mac with Apple silicon: `pip install fermion-research`, then `fermion serve neutrino-2`) `http://localhost:8000`, with the model `neutrino-2`: it follows words well, but cannot look at pictures.
 3. Type what you want: `node map.mjs ask "make a snowy valley at night with a lab, a fuel station and a bridge"`
 
 **You have a drawing?** `node map.mjs ask "green valley at dusk" picture="plan.jpg" name=myvalley`. Your AI must be able to see pictures.

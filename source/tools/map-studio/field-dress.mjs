@@ -105,11 +105,13 @@ export function passOver(b, drive, open, things) {
   }
   return true;
 }
-export const dressScenes = (design, seed, look, wish = '') => dressField(design, seed, look, 'scenes', wish);
+// never: kinds of scene that do not stand in this theme unless named. 29 Dec: a volcano shares the pieces of the city and got a bank and a town hall
+export const dressScenes = (design, seed, look, wish = '', never = []) => dressField(design, seed, look, 'scenes', wish, never);
+const suits = (at, look, wish, never) => { const l = fitting(at, look, wish); if (!never.length) return l; const by = new Set(wished(wish, look)); return l.filter((n) => by.has(n) || !never.includes(ALL[n].kind)); };
 // the ground round every way into the earth that must stay empty, and whether any part of a thing (not just its middle) reaches into it
 export const waysDown = (caves) => [...(caves?.halls ?? []).filter((q) => q.open), ...(caves?.mouths ?? [])].map((q) => [q.min[0] - 4, q.max[0] + 4, q.min[1] - 4, q.max[1] + 4]);
 export const reaches = (b, areas) => areas.some((q) => b[0] < q[1] && b[1] > q[0] && b[2] < q[3] && b[3] > q[2]);
-export function dressField(design, seed, look = 'desert', part = 'field', wish = '') {
+export function dressField(design, seed, look = 'desert', part = 'field', wish = '', never = []) {
   const d = structuredClone(design), N = d.terrain.network, r = rng(seed + 411), P = PLANTS[look] ?? PLANTS.desert, out = { rocks: 0, plants: 0, slopes: 0, scenes: [] };
   if (!N.outline) return { design: d, report: out };
   d.models ??= [];
@@ -142,7 +144,7 @@ export function dressField(design, seed, look = 'desert', part = 'field', wish =
   const both = (model, x, y, deg, z, scene) => { const a = at(model, x, y, deg, z), b = eastOf(a, x, y, z); stand.push(boxOf(a)); if (scene) { a.scene = scene; b.scene = scene; } if (a.real) { (d.extra_models ??= []).push(a, b); } else d.models.push(a, b); };
 
   // 1. scenes beside the roads, about 55 m apart
-  const lib = [...new Set(OUTSIDE.flatMap((p) => fitting(p, look, wish)))], own = part === 'scenes' ? namedScenes(wish) : [], known = wished(wish, look).filter((n) => ALL[n].at.some((p) => OUTSIDE.includes(p))), asked = [...known, ...own];
+  const lib = [...new Set(OUTSIDE.flatMap((p) => suits(p, look, wish, never)))], own = part === 'scenes' ? namedScenes(wish) : [], known = wished(wish, look).filter((n) => ALL[n].at.some((p) => OUTSIDE.includes(p))), asked = [...known, ...own];
   const every = Object.fromEntries([...new Set([...(FITS[look] ?? FITS.desert), ...own])].map((n) => [n, { needs: [...(SCENE_NEEDS[n] ?? ['crossing']), ...(own.includes(n) ? ANY_USE : [])], at: ['road'], next: [], items: SCENES[n].items }]).concat([...lib, ...known].map((n) => [n, fromLibrary(n)])));
   const names = Object.keys(every).map((n) => [r(), n]).sort((a, b) => a[0] - b[0]).map((q) => q[1]), done = [], placedAt = [];
   // the far ends of a tall map: a camp in each, or nobody has a reason to go there (26 Dec)

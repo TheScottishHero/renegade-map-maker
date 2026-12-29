@@ -433,7 +433,7 @@ function half(shared, { brief, seed, shape, design, wants, not, join, out, most 
   d = moveGunsInto(d, out);
   // 28 Dec: the kind of mountain is chosen before anything stands on it. Chosen after, a desert hill foot grew steeper under scenes that already stood
   d.terrain.network.mountains = FIT.looks[brief.look].mountains === 'mesa' && SHAPES[shape].crags ? 'crag' : FIT.looks[brief.look].mountains;
-  const scenes = dressScenes(d, mine, brief.look, brief.wish); d = scenes.design;   // before the ground is rolled, so it stays level under them
+  const scenes = dressScenes(d, mine, brief.look, brief.wish, brief.never?.scenes); d = scenes.design;   // before the ground is rolled, so it stays level under them
   if (join) d.terrain.network.join = { ...join.terrain.network, join: undefined };   // the ground by the middle line is the west half's
   // 28 Dec: Qwen4 chose "level ground" for a city, and all its layouts came out as two copies of one half. Streets are laid the same on both sides, so there the
   // ground between them always rolls a little (6 m: 16 % of it differs; 4 m gave 11 %, the limit is 10)

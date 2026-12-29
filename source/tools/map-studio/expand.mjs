@@ -85,7 +85,7 @@ export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
   const words = fromWords(plain), ways = waysNamed(plain), id = theme && THEMES[theme] ? theme : themeOf(wish) ?? 'green-valley', T = THEMES[id], cards = {};
   if (ways.length > 1) words.entrance = ways[0];
   for (const card of ORDER) {
-    const options = Object.fromEntries(Object.entries(CARDS[card].options).filter(([, o]) => !banned(plain, o))), first = Object.keys(options).find((o) => o !== 'none') ?? 'none', asked = card in words;
+    const options = Object.fromEntries(Object.entries(CARDS[card].options).filter(([o, q]) => !banned(plain, q) && (card in words || !T.never?.[card]?.includes(o)))), first = Object.keys(options).find((o) => o !== 'none') ?? 'none', asked = card in words;
     let pick = words[card], from = 'wish';
     if (!pick) { pick = answers[card] && options[answers[card]] ? answers[card] : null; from = by; }
     if (!pick) { pick = T.wants[card]; from = 'theme'; }
@@ -95,7 +95,7 @@ export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
   }
   const lost = dropped(plain); for (const l of lost) (cards[l.card].dropped ??= []).push(l.kind);
   const clock = /\b(night|midnight|after dark|moonlit)\b/i.test(wish) ? 'night' : /\b(dusk|sunset|evening|dawn|sunrise)\b/i.test(wish) ? 'dusk' : /\b(day|noon|daylight|midday)\b/i.test(wish) ? 'day' : null;
-  const out = { wish, shape: shapeOf(plain), theme: id, look: T.look, time: clock ?? (['day', 'dusk', 'night'].includes(time) ? time : T.time), cards, places: [], outposts: [], outpostCount: 2, vaults: false, swell: 0, high: 'mounds', fixed: FIXED, ...(ways.length > 1 && { between: ways[1] }), ...(T.ground && { ground: Object.keys(GROUNDS[T.look] ?? {}).find((g) => has(wish, g) && !refused(wish, g)) ?? T.ground }), ...(lost.length && { dropped: lost }) };   // a theme may have a ground of its own; one named in the wish wins, and ground= is put over it later (realism.mjs)
+  const out = { wish, shape: shapeOf(plain), theme: id, look: T.look, time: clock ?? (['day', 'dusk', 'night'].includes(time) ? time : T.time), cards, places: [], outposts: [], outpostCount: 2, vaults: false, swell: 0, high: 'mounds', fixed: FIXED, ...(ways.length > 1 && { between: ways[1] }), ...(T.never && { never: T.never }), ...(T.ground && { ground: Object.keys(GROUNDS[T.look] ?? {}).find((g) => has(wish, g) && !refused(wish, g)) ?? T.ground }), ...(lost.length && { dropped: lost }) };   // a theme may have a ground of its own; one named in the wish wins, and ground= is put over it later (realism.mjs)
   for (const [card, { pick, from }] of Object.entries(cards)) {
     const o = CARDS[card].options[pick], asked = from === 'wish';
     if (o.names) out.places.push({ card, names: o.names, asked });

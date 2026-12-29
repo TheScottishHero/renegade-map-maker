@@ -350,6 +350,12 @@
     "roads": "sunken",
     "outposts": "mine",
     "bunkers": "keycard"
+   },
+   "never": {
+    "streets": ["one"],
+    "outposts": ["city"],
+    "gate": ["street"],
+    "scenes": ["town"]
    }
   }
  }

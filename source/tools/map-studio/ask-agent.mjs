@@ -65,8 +65,13 @@ function inPassing(t) {
   }
   return null;
 }
+// 29 Dec: asked for a volcano, Neutrino-2 wrote the right wish and theme=desert-canyon beside it, and the desert won. When the person's words and the wish
+// name the same land, a theme of another land beside them is a slip
+export const strayTheme = (request, a) => { const said = themeOf(String(request)), wish = themeOf(String(a.wish ?? '')); return !!(said && said === wish && THEMES[a.theme] && THEMES[a.theme].look !== THEMES[said].look); };
+// 29 Dec: "something cool in a ruined city" became four maps, ten minutes each. One map is meant unless the words say more
+export const oneMap = (request) => { const t = String(request).toLowerCase(); return !/\bmaps\b|\b(?:another|each|both|several|few|different ones|two|three|four|five|six|[2-6])\b/.test(t) && (t.match(/\bmap\b/g) ?? []).length < 2; };
 export function toolkit({ make, check, explain, ideas, themes, shapes, exists, edit, edits = {} }, { most = 4, say = () => {}, request = '' } = {}) {
-  const done = [], again = new Set(), FAILS = 3, plain = (t) => stems(t).join(' '); let finished = null, told = false, reminded = 0, boasted = false;
+  const done = [], again = new Set(), FAILS = 3, plain = (t) => stems(t).join(' '); let finished = null, told = false, enough = false, reminded = 0, boasted = false;
   const tools = [
     T('list_ideas', 'Only when the person named nothing. Without land: the names of the ready ideas of every land. With land: the ideas of that land, each with a wish and shape (and a theme where the wish does not say it) to pass to make_map.', { land: str('The land whose ideas you want to read.', LANDS) }),
     T('list_choices', 'Every look and every ground shape.'),
@@ -101,13 +106,14 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
       if (!told && copied && gone.length && named(request).length > 1) { told = true; return { ok: false, why: 'that is a ready idea word for word, and the person asked for something else: "' + request + '". Missing from your wish: ' + gone.join(', ') + '. Write the wish with their own words and call make_map again' }; }
       const left = forgotten(request, a.wish);
       if (left.length && reminded < 2) { reminded++; return { ok: false, why: 'the person asked for: ' + left.join(', ') + '. Your wish does not say so, and the map would be sent back. Put those words in the wish and call make_map again. If they belong to another of the maps, call make_map again as it is' }; }
+      if (!enough && oneMap(request) && done.some((d) => d.ok)) { enough = true; return { ok: false, why: 'the person asked for one map, and ' + done.find((d) => d.ok).name + ' is ok and done: call finish. Only if the person asked for more maps, call make_map again as it is' }; }
       if (done.filter((d) => d.ok).length >= most) return { ok: false, why: 'that is enough maps for one request: call finish' };
       if (done.filter((d) => !d.ok).length >= FAILS) return { ok: false, why: FAILS + ' maps did not pass, no more are tried: call finish and say so' };
       const same = done.find((d) => d.ok && plain(d.wish) === plain(a.wish));
       if (same && !again.has(plain(a.wish))) { again.add(plain(a.wish)); return { ok: false, why: 'this wish is already made: ' + same.name + ' is ok and done. If every map the person asked for is made, call finish. If not, give the next map its own wish' }; }
-      const o = { ai: 'local', tries: 4, ...(themes[a.theme] && { theme: a.theme }), ...(shapes[a.shape] && { shape: a.shape }), ...(['day', 'dusk', 'night'].includes(a.time) && { time: a.time }), ...(REAL.entrances[a.entrance] && { entrance: a.entrance }), ...(REAL.gates[a.gate] && { gate: a.gate }), ...(REAL.bases[a.base] && { base: a.base }) }; let r;
+      const stray = strayTheme(request, a), o = { ai: 'local', tries: 4, ...(themes[a.theme] && !stray && { theme: a.theme }), ...(shapes[a.shape] && { shape: a.shape }), ...(['day', 'dusk', 'night'].includes(a.time) && { time: a.time }), ...(REAL.entrances[a.entrance] && { entrance: a.entrance }), ...(REAL.gates[a.gate] && { gate: a.gate }), ...(REAL.bases[a.base] && { base: a.base }) }; let r;
       for (const seed of [1, 21]) { const name = fresh(a.name, a.wish); say('making ' + name + ': ' + a.wish); r = await make(a.wish, { ...o, name, seed }); r.name ??= name; if (r.ok || !(r.tried || r.build?.failed?.length)) break; say(name + ' did not pass, trying other layouts'); }
-      const no = ignoredOf(a), out = { ...short(r), ...(no.length && { ignored: no.join(', ') + ': not used by this tool' + (no.some((k) => /^seed/.test(k)) ? '. Other layouts are tried by themselves' : '') }) }; done.push({ wish: a.wish, ...out }); return out;
+      const no = ignoredOf(a), out = { ...short(r), ...(stray && { themeNotUsed: a.theme + ': the wish names another land, and the wish was followed' }), ...(no.length && { ignored: no.join(', ') + ': not used by this tool' + (no.some((k) => /^seed/.test(k)) ? '. Other layouts are tried by themselves' : '') }) }; done.push({ wish: a.wish, ...out }); return out;
     },
     ...(known.length && { edit_map: async (a) => {
       if (done.some((d) => d.ok && d.changed === a.map)) return { ok: false, why: 'that map is made and ok: call finish' };
@@ -118,10 +124,14 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
     explain_failure: async (a) => noSeed(await explain(String(a.name))), check_map: async (a) => { const r = await check(String(a.name)); return { ok: r.ok, passed: r.passed, checks: r.checks, failed: r.failed, why: r.why }; },
     finish: (a) => { if (!boasted && done.length && /\bready (to|for) (be )?play/i.test(a.summary ?? '') && !/\bnot (yet )?ready/i.test(a.summary)) { boasted = true; return { ok: false, why: 'nobody has played these maps, so do not say ready to play. Call finish again: the names, what was left out, and that nobody has played them yet' }; } finished = String(a.summary ?? ''); return { ok: true }; },
   };
-  return { tools, done, first: (tools[0].function ?? tools[0]).name, get finished() { return finished; }, call: async (name, args) => { if (!act[name]) return { ok: false, why: 'there is no tool called ' + name }; try { return await act[name](args ?? {}); } catch (e) { return { ok: false, why: e.message }; } } };
+  // 29 Dec: Qwen 3.5 read the same list of ideas fourteen times and made no map. A list is given once; after that the answer is the next step
+  const seen = new Set(), once = (name, a) => { const key = name + (THEMES[a?.land]?.look ?? a?.land ?? ''); if (!name.startsWith('list_') || !seen.has(key)) { seen.add(key); return null; } return { ok: false, why: 'you have read this list already. Now call make_map, with the wish in the person\'s own words: "' + request + '"' }; };
+  return { tools, done, first: (tools[0].function ?? tools[0]).name, get finished() { return finished; }, call: async (name, args) => { if (!act[name]) return { ok: false, why: 'there is no tool called ' + name }; const read = once(name, args); if (read) return read; try { return await act[name](args ?? {}); } catch (e) { return { ok: false, why: e.message }; } } };
 }
 // 28 Dec: a model wrote "and a fuel stop" under a map without one. What is missing is written under its words by the program
 export const missingIn = (done) => done.filter((d) => d.ok && d.notInThisMap?.length).map((d) => 'Checked by the program: not in ' + d.name + ': ' + d.notInThisMap.join(', ') + '.');
+// a model that made the map and then only said "done" has done the job: the program writes the report from what it measured
+export const report = (done) => { const good = done.filter((d) => d.ok), bad = done.filter((d) => !d.ok); return done.length ? [good.length && 'Made: ' + good.map((d) => d.name + (d.passed ? ' (' + d.passed + ')' : '')).join(', ') + '. Nobody has played ' + (good.length > 1 ? 'them' : 'it') + ' yet.', bad.length && 'Did not pass: ' + bad.map((d) => d.name ?? 'a map').join(', ') + '.'].filter(Boolean).join(' ') : 'the model stopped without making a map'; };
 export async function ask(request, parts, { root, model, steps = 14, chat, guide } = {}) {
   // an original map we have no change for: a small model gave up here or drew a new map, so the program answers
   const ready = Object.keys(parts.edits ?? {}), original = wantsOriginal(request); if (original && !ready.includes(original)) return { ok: false, maps: [], original, says: 'No map was made. You asked for the original ' + original[0].toUpperCase() + original.slice(1) + ' with a change, and there is no ready change for that map yet' + (ready.length ? ' (there is one for: ' + ready.join(', ') + ')' : '') + '. guides/EDIT-A-MAP.md explains how one is written. If you want a new map instead, say "a new map" and what should be on it.' };
@@ -135,6 +145,8 @@ export async function ask(request, parts, { root, model, steps = 14, chat, guide
     idle = 0;
     for (const c of m.tool_calls) { let a = c.function.arguments; if (typeof a === 'string') try { a = JSON.parse(a); } catch { a = {}; } const out = await kit.call(c.function.name, a); log.push({ tool: c.function.name, out }); messages.push({ role: 'tool', tool_name: c.function.name, content: JSON.stringify(out).slice(0, ROOM) }); }
   }
+  // the model never started: the person still gets the map, made from their own words
+  if (!kit.done.length && kit.finished === null && oneMap(request) && kit.first !== 'edit_map') { const out = await kit.call('make_map', { wish: request }); log.push({ by: 'the program, because the model made no map', tool: 'make_map', out }); }
   const dir = path.join(root, 'logs'), file = path.join(dir, 'ask-' + new Date().toISOString().replace(/[:.]/g, '-') + '.json'); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(file, JSON.stringify({ request, model, log }, null, 1));
-  return { ok: kit.done.length > 0 && kit.done.every((d) => d.ok), model: model ?? 'test', maps: kit.done, says: [kit.finished ?? 'the model stopped without finishing', ...missingIn(kit.done)].join(' '), note: 'Measured by the program. No map is finished before a person has played it.', log: path.relative(root, file) };
+  return { ok: kit.done.length > 0 && kit.done.every((d) => d.ok), model: model ?? 'test', maps: kit.done, says: [kit.finished ?? report(kit.done), ...missingIn(kit.done)].join(' '), note: 'Measured by the program. No map is finished before a person has played it.', log: path.relative(root, file) };
 }
