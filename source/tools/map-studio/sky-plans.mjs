@@ -1,6 +1,7 @@
 // sky-plans.mjs (29 Dec 2026): where meteors, gas shells, air strikes and nuclear strikes come down. How they work in the game: ../renegade-builder/sky-strikes.mjs
-import { openness } from '../renegade-builder/outline.mjs'; import { heightAt } from '../renegade-builder/terrain-field.mjs'; import { KINDS, fall, reach } from '../renegade-builder/sky-strikes.mjs'; import { RULE as RAIN } from '../renegade-builder/rocket-rain.mjs';
-import { ground, inBase } from './teleporters.mjs';
+import { openness } from '../renegade-builder/outline.mjs'; import { heightAt } from '../renegade-builder/terrain-field.mjs'; import { KINDS, fall, long, reach } from '../renegade-builder/sky-strikes.mjs'; import { RULE as RAIN } from '../renegade-builder/rocket-rain.mjs';
+import { ground, inBase } from './teleporters.mjs'; import { dice, waves } from './waves.mjs';
+export const WAVE = { meteor: 3, gas: 2, airstrike: 2 };   // nuclear strikes always come one by one
 export { strikesAsked } from './sky-words.mjs';
 export const RULE = { gun: 6, gate: 6, step: 4, hill: 9, under: 14 };   // gun, gate: metres a blast stays away from a gun of a base and from a gate
 const WAYS = Array.from({ length: 12 }, (_, i) => [Math.cos(i * Math.PI / 6), Math.sin(i * Math.PI / 6)]), flip = (p) => [-p[0], p[1]];
@@ -10,9 +11,9 @@ function clear(d, kind, p, z) { const K = KINDS[kind], H = (x, y) => Math.max(he
   if (K.alt) { for (let s = -400; s <= 400; s += 8) { const x = p.at[0] + p.from[0] * s, y = p.at[1] + p.from[1] * s; if (Math.abs(x) < d.extent.x && Math.abs(y) < d.extent.y && H(x, y) > z + K.alt - RULE.under) return false; }
     const T = fall(K); return p.hits.every(([i, j]) => { const h = H(p.at[0] + i, p.at[1] + j); return [0.7, 0.8, 0.9, 0.96].every((q) => H(p.at[0] + i - p.from[0] * K.speed * T * (1 - q), p.at[1] + j - p.from[1] * K.speed * T * (1 - q)) < z + K.alt - (z + K.alt - h) * q * q + 0.5); }); }
   const tan = Math.tan(K.dive * Math.PI / 180); return p.hits.every(([i, j]) => { const x = p.at[0] + i, y = p.at[1] + j, h = heightAt(d, x, y); return [6, 14, 24, 36, 50, 70].every((s) => H(x - p.from[0] * s, y - p.from[1] * s) < h + s * tan - 1.5); }); }
-export function addStrikes(design, asked = {}) {
+export function addStrikes(design, asked = {}, wave) {
   let d = structuredClone(design); const N = d.terrain?.network, made = {}, left = []; if (!N?.outline) return { design, report: { made: 0, why: 'this kind of map (streets) has no open ground for it yet' } };
-  const g = ground(d), W = d.extent.x, Y = d.extent.y, things = [...(d.turrets ?? []).map((t) => [t.at ?? t, RULE.gun]), ...(d.extra_models ?? []).filter((m) => m.teleporter).map((m) => [m.at, m.model === 'rl-tankgate' ? RULE.gate + 10 : RULE.gate])];
+  const g = ground(d), W = d.extent.x, Y = d.extent.y, things = [...(d.turrets ?? []).map((t) => [Array.isArray(t) ? t : t.at, RULE.gun]), ...(d.extra_models ?? []).filter((m) => m.teleporter).map((m) => [m.at, m.model === 'rl-tankgate' ? RULE.gate + 10 : RULE.gate])];
   for (const [kind, want] of Object.entries(asked)) {
     const K = KINDS[kind]; if (!K) continue; const count = want === true ? K.places : want, far = reach(kind) - K.blast[0], free = [], others = [...(d.sky_strikes ?? []).map((p) => ({ at: p.at, hits: p.hits, blast: KINDS[p.kind].blast[0] })), ...(d.rocket_rain ?? []).map((p) => ({ at: p.at, hits: p.hits, blast: RAIN.blast })), ...(d.ion_storm ?? []).map((p) => ({ at: p.at, hits: [[0, 0]], blast: 16 }))];
     const wet = (x, y) => g.wet(x, y) || g.shut.some((q) => x > q[0] && x < q[1] && y > q[2] && y < q[3]) || g.things.some((q) => x > q[0] - 1.5 && x < q[1] + 1.5 && y > q[2] - 1.5 && y < q[3] + 1.5);
@@ -30,8 +31,8 @@ export function addStrikes(design, asked = {}) {
     const pick = [], gap = (p, q) => Math.min(Math.hypot(p.at[0] - q.at[0], p.at[1] - q.at[1]), Math.hypot(p.at[0] + q.at[0], p.at[1] - q.at[1])), hurts = (p, q) => p.hits.some(([i, j]) => [q.at, flip(q.at)].some((o) => Math.hypot(p.at[0] + i - o[0], p.at[1] + j - o[1]) < K.blast[0] + 1));
     if (free.length) pick.push(free.reduce((a, p) => (Math.hypot(p.at[0] + 60, p.at[1]) < Math.hypot(a.at[0] + 60, a.at[1]) ? p : a))); while (free.length && pick.length < count / 2) { let best = null, most = K.space; for (const p of free) { const m = Math.min(...pick.map((q) => gap(p, q))); if (m > most && !pick.some((q) => hurts(p, q) || hurts(q, p))) { most = m; best = p; } } if (!best) break; pick.push(best); }
     const all = pick.flatMap((p) => [p, { ...p, at: flip(p.at), from: flip(p.from), hits: p.hits.map(flip) }]), n = all.length; if (!n) { left.push({ kind, says: K.says, why: 'no open ground far enough from the bases' }); continue; }
-    const step = [5, 7, 3, 1].find((s) => { let a = s, b = n; while (b) [a, b] = [b, a % b]; return a === 1; }); d.sky_strikes = [...(d.sky_strikes ?? []), ...all.map((p, i) => ({ ...p, wait: K.first + K.apart * ((i * step) % n) }))]; made[kind] = { places: n, every: K.apart, reach: +(far + K.blast[0]).toFixed(0) };
+    const roll = dice(kind + d.name + W + Y), size = Math.min(n, kind === 'nuke' ? 1 : wave ?? WAVE[kind] ?? 1), when = waves(n, size, { first: K.first, pause: K.apart, film: long(kind) }, roll); d.sky_strikes = [...(d.sky_strikes ?? []), ...all.map((p, i) => ({ ...p, ...when[i] }))]; made[kind] = { places: n, wave: size, every: K.apart, reach: +(far + K.blast[0]).toFixed(0) };
   }
-  const says = Object.entries(made).map(([k, m]) => KINDS[k].says + ': ' + m.places + ' places outside the bases, ' + KINDS[k].one + ' about every ' + m.every + ' seconds, hurting both teams within ' + KINDS[k].blast[0] + ' m of each hit' + (KINDS[k].cloud ? '; the gas stays for ' + KINDS[k].cloud.for + ' seconds' : '')).join('. ');
+  const says = Object.entries(made).map(([k, m]) => KINDS[k].says + ': ' + m.places + ' places outside the bases, ' + (m.wave > 1 ? 'waves of ' + m.wave + ', ' : '') + KINDS[k].one + ' about every ' + m.every + ' seconds, hurting both teams within ' + KINDS[k].blast[0] + ' m of each hit' + (KINDS[k].cloud ? '; the gas stays for ' + KINDS[k].cloud.for + ' seconds' : '')).join('. ');
   return { design: Object.keys(made).length ? d : design, report: { made: Object.values(made).reduce((s, m) => s + m.places, 0), kinds: made, ...(left.length && { left }), ...(says ? { says: says + '. Base buildings are out of reach. It is all in the map file: nobody downloads anything' } : { why: left.map((l) => l.says + ': ' + l.why).join('; ') || 'nothing was asked for' }) } };
 }

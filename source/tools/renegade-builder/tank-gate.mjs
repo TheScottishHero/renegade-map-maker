@@ -2,7 +2,7 @@
 // A ladder (telepads.mjs) moves soldiers only, and no script that comes with the game is told which tank drove in. What does move a tank is scenery: a moving part with
 // the collision mode PUSH, such as a lift, pushes everything it runs into by exactly the way the part itself went, however far that was. So a tank gate is a DOOR of the game:
 //   its trigger box is the blue surface, and "opens for vehicles" is on. The server sees who drives in, opens the door and tells every player: all see the same
-//   opening is a recording of three blocks nobody sees. Each jumps once, one after the other, and takes the tank along:
+//   opening is a recording of four blocks nobody sees. Each jumps once, one after the other, and takes the tank along (a small hop comes before 1, see "time"):
 //     1  from under the ground into the ring   -> the tank is high above the gate
 //     2  sideways, up there                    -> the tank is above the other gate
 //     3  down                                  -> the tank is a step above the ground in front of the other gate, and drops
@@ -19,7 +19,13 @@
 //              close while the box touches the trigger. So all blocks are as long as the longest box: whoever is seen is also taken (reach). Who stands there too comes along
 //   where they come out   a Mammoth that waits at the far end of the block while somebody walks in before it comes along too. It must not come down on the wall of the other
 //              gate: land = the block (12.8) + a Mammoth (10.5) + 1.3 m
-//   time       five pictures between two jumps: a server that is slow for a moment still makes them one by one. The tank falls half a metre meanwhile (drop)
+//   time       a small hop first, then up, across and down with three pictures between them (keys). Both halves of that were played on 30 Dec, and each one alone fails:
+//              no time between   the game notes where a pushed soldier is at once (Phys3Class::Push), but a vehicle only in the next picture (RigidBodyClass::Push leaves out
+//                         the cull box): the second block did not find the harvester, and it hung in the air above the gate until it blew up
+//              no hop     a soldier who walks in, or stands near when a harvester goes through, is first seen in the air at 39 m; his fall is counted from there
+//                         (humanstate.cpp, Begin_Jump) and kills him. With the hop it is counted from 2.5 m. The hop is higher than its own block (slab), so he does not stay in it
+//              too much time   a vehicle falls all the while, and hard. With 0.43 s and 1.6 m to spare (drop) the last push met the ground and was taken back: the harvester
+//                         came down from 40 m on its nose. So 0.3 s, and 2.6 m to spare
 //   the block in the ring stays until the door closes: the next tank waits outside the trigger box, which is smaller than the block, and cannot hold the door open
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -31,7 +37,7 @@ export { GATE };
 const T = fileURLToPath(new URL('..', import.meta.url));
 // the biggest tank, measured from V_GDI_MAMMTH: 10.5 long, 6.8 wide, 3.1 high
 export const MAMMOTH = { long: 10.5, wide: 6.8, high: 3.1 };
-export const RULE = { land: 24.6, reach: 12.8, see: 0.5, seeHarvester: 1.55, drop: 1.6, over: 7, apart: 10, free: { from: 4, to: 26.3, side: 5.2 }, keys: [3, 8, 13], frames: 16, rate: 30, wait: 1 };
+export const RULE = { land: 24.6, reach: 12.8, see: 0.5, seeHarvester: 1.55, drop: 2.6, over: 7, apart: 10, free: { from: 4, to: 26.3, side: 5.2 }, hop: 2.5, slab: 1.7, keys: [1, 4, 7, 10], frames: 16, rate: 30, wait: 1 };
 export const FIRST_DEF = 82059401;   // 30 Dec: was 82059801, where the rocket bombardment (rocket-rain.mjs) has its numbers. From 82060000 on they belong to the zones of the game
 
 const turn = (yaw, x, y) => { const a = yaw * Math.PI / 2, c = Math.round(Math.cos(a)), s = Math.round(Math.sin(a)); return [c * x - s * y, s * x + c * y]; };
@@ -56,13 +62,26 @@ export function skyOver(d, a, b) {
 // all doors of a design: four for each pair of big gates, one for each side of each gate
 export function tankDoors(d) {
   const by = new Map(); for (const m of d?.extra_models ?? []) if (m.teleporter && m.model === GATE.model) by.set(m.teleporter, [...(by.get(m.teleporter) ?? []), m]);
-  return [...by].flatMap(([name, l], i) => {
+  const done = []; [...by].forEach(([name, l], i) => {
     if (l.length !== 2) throw new Error('tank gate ' + name + ' has ' + l.length + ' gates: it needs two'); const [a, b] = l.map((m) => gateOf(d, m)); if (!parallel(a, b)) throw new Error('tank gate ' + name + ': the two gates have to stand parallel');
     // every way passes at its own height, so that two never meet
     const sky = Math.max(skyOver(d, a.at, b.at) + RULE.over, a.at[2] + 22, b.at[2] + 22);
-    return [[a, b, 1], [a, b, -1], [b, a, 1], [b, a, -1]].map(([from, to, side], k) => doorOf(name, i * 4 + k, 'ABCD'[k] + (i + 1), from, to, side, sky + RULE.apart * k, l[0].chosen, l.every((m) => m.harvester) ? RULE.seeHarvester : RULE.see));
-  });
+    const make = (sky) => [[a, b, 1], [a, b, -1], [b, a, 1], [b, a, -1]].map(([from, to, side], k) => doorOf(name, i * 4 + k, 'ABCD'[k] + (i + 1), from, to, side, sky + RULE.apart * k, l[0].chosen, l.every((m) => m.harvester) ? RULE.seeHarvester : RULE.see));
+    done.push(...clearHeight(make, sky, done));
+  }); return done;
 }
+// The blocks of a closed door are solid too, and wait one jump away from where they work: the block that pushes down waits as high again as the way across. Played on 30 Dec: the one of
+// door A stood in the way of door C, and a harvester on its way home fell from the sky and blew up. So: which way through one door leads through a waiting block of any door
+export function restHits(doors) {
+  const rest = doors.flatMap((q) => q.blocks.map((b, n) => ({ q, n, c: b.box.c.map((v, k) => q.at[k] + v - b.jump[k]), e: b.box.e }))), out = new Set();
+  for (const w of doors) w.blocks.forEach((b, n) => {
+    const c = b.box.c.map((v, k) => w.at[k] + v), steps = Math.ceil(Math.hypot(...b.jump) / 2);
+    for (const r of rest) if (r.q !== w || r.n !== n) for (let i = 0; i <= steps; i++) if (c.every((v, k) => Math.abs(v + b.jump[k] * i / steps - r.c[k]) < b.box.e[k] + r.e[k] - 0.1)) { out.add(w.model + ' meets block ' + (r.n + 1) + ' of ' + r.q.model); break; }
+  });
+  return [...out];
+}
+// the lowest height at which no way of these doors, or of those that are there already, leads through a waiting block
+export function clearHeight(make, sky, others) { for (let up = 0; up <= 120; up += 4) { const l = make(sky + up); if (!restHits([...others, ...l]).length) return l; } return make(sky); }   // the check of the map says it when there is none
 // side: 1 for whoever drives in at the front, -1 at the back
 function doorOf(name, i, short, from, to, side, high, chosen, see = RULE.see) {
   const o = from.at, f = from.front.map((v) => v * side), s = from.side, r2 = (v) => +v.toFixed(3), frame = (y0, y1, x, z0, z1) => { const p = [[y0, -x], [y1, x]].map(([q, w]) => [f[0] * q + s[0] * w, f[1] * q + s[1] * w]); return { c: [(p[0][0] + p[1][0]) / 2, (p[0][1] + p[1][1]) / 2, (z0 + z1) / 2].map(r2), e: [Math.abs(p[0][0] - p[1][0]) / 2, Math.abs(p[0][1] - p[1][1]) / 2, (z1 - z0) / 2].map(r2) }; };
@@ -70,19 +89,19 @@ function doorOf(name, i, short, from, to, side, high, chosen, see = RULE.see) {
   const up = r2(high - o[2]), across = [r2(land[0] - o[0]), r2(land[1] - o[1])], down = r2(high - land[2] - RULE.drop), air = frame(-0.7, RULE.reach, 6.5, -0.7, 4.3), shift = (b, v) => ({ c: b.c.map((q, k) => r2(q + v[k])), e: b.e });
   return { name, i, model: 'TGATE_AG_' + short, chosen, at: o.map(r2), to: land.map(r2), out, high: r2(high), trigger: frame(0.05, see, GATE.half - 0.5, 0.5, 3.6),
     // each block: the box where it ends, and the way it jumps to get there
-    blocks: [{ box: frame(0.05, RULE.reach, GATE.half, 0.45, 5), jump: [0, 0, up] }, { box: shift(air, [0, 0, up]), jump: [...across, 0] }, { box: shift(air, [...across, up]), jump: [0, 0, -down] }] };
+    blocks: [{ box: frame(0.05, RULE.reach, GATE.half, 0.45, RULE.slab), jump: [0, 0, RULE.hop] }, { box: frame(0.05, RULE.reach, GATE.half, RULE.slab + 0.2, 6.5), jump: [0, 0, r2(up - RULE.hop)] }, { box: shift(air, [0, 0, up]), jump: [...across, 0] }, { box: shift(air, [...across, up]), jump: [0, 0, -down] }] };
 }
 
 // ---- the files
 const u32 = (...v) => { const b = Buffer.alloc(4 * v.length); v.forEach((x, i) => b.writeUInt32LE(x >>> 0, i * 4)); return b; }, f32 = (...v) => { const b = Buffer.alloc(4 * v.length); v.forEach((x, i) => b.writeFloatLE(x, i * 4)); return b; }, text = (s) => Buffer.from(s + '\0', 'latin1');
 const chunk = (t, body, c = false) => { const d = Buffer.isBuffer(body) ? body : Buffer.concat(body); return Buffer.concat([u32(t, (d.length | (c ? 0x80000000 : 0)) >>> 0), d]); }, str = (s, n) => { if (s.length >= n) throw new Error('name too long: ' + s); const b = Buffer.alloc(n); b.write(s, 'latin1'); return b; };
-const PIVOTS = ['ROOTTRANSFORM', 'UP', 'ACROSS', 'DOWN'], JUMP = 0x80000000, AXIS = [0, 1, 2];   // x, y and z. The file format also has numbers 7, 8 and 9 for time coded channels, but the game (hcanim.cpp, add_channel) skips those without a word: until 30 Dec no gate moved anything
+const pivots = (n) => ['ROOTTRANSFORM', ...['HOP', 'UP', 'ACROSS', 'DOWN'].slice(4 - n)], JUMP = 0x80000000, AXIS = [0, 1, 2];   // x, y and z. The file format also has numbers 7, 8 and 9 for time coded channels, but the game (hcanim.cpp, add_channel) skips those without a word: until 30 Dec no gate moved anything
 export function doorFile(q) {
-  const m = q.model, hier = chunk(0x100, [chunk(0x101, [u32(0x00040001), str(m, 16), u32(4), f32(0, 0, 0)]), chunk(0x102, PIVOTS.map((n, i) => { const up = Buffer.alloc(4); up.writeInt32LE(i ? 0 : -1); return Buffer.concat([str(n, 16), up, f32(...(i ? q.blocks[i - 1].jump.map((v) => -v) : [0, 0, 0]), 0, 0, 0, 0, 0, 0, 1)]); })), chunk(0x103, PIVOTS.map(() => f32(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)))], true);
+  const m = q.model, PIVOTS = pivots(q.blocks.length), hier = chunk(0x100, [chunk(0x101, [u32(0x00040001), str(m, 16), u32(PIVOTS.length), f32(0, 0, 0)]), chunk(0x102, PIVOTS.map((n, i) => { const up = Buffer.alloc(4); up.writeInt32LE(i ? 0 : -1); return Buffer.concat([str(n, 16), up, f32(...(i ? q.blocks[i - 1].jump.map((v) => -v) : [0, 0, 0]), 0, 0, 0, 0, 0, 0, 1)]); })), chunk(0x103, PIVOTS.map(() => f32(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)))], true);
   const key = (pivot, axis, v, t) => chunk(0x282, [u32(2), Buffer.from([pivot, 0, 1, AXIS[axis]]), u32(0), f32(0), u32((t | JUMP) >>> 0), f32(v)]);   // the model itself holds the place away from the gate: should the recording ever be missing, the ring is open and not blocked
   const anim = chunk(0x280, [chunk(0x281, [u32(0x00000001), str(m, 16), str(m, 16), u32(RULE.frames), Buffer.from([RULE.rate, 0, 0, 0])]), ...q.blocks.flatMap((b, i) => b.jump.flatMap((v, k) => (v ? [key(i + 1, k, v, (q.keys ?? RULE.keys)[i])] : [])))], true);
   const boxes = q.blocks.map((b, i) => chunk(0x740, [u32(0x00010000, 0x11), str(m + '.' + PIVOTS[i + 1], 32), Buffer.from([0x9a, 0xd7, 0xe5, 0]), f32(...b.box.c, ...b.box.e)]));   // 0x11: a turned box, solid to bodies and tanks, not to shots or the camera
-  const hlod = chunk(0x700, [chunk(0x701, [u32(0x00010000, 1), str(m, 16), str(m, 16)]), chunk(0x702, [chunk(0x703, [u32(3), u32(0x7f7fffff)]), ...[1, 2, 3].map((i) => chunk(0x704, [u32(i), str(m + '.' + PIVOTS[i], 32)]))], true)], true);
+  const hlod = chunk(0x700, [chunk(0x701, [u32(0x00010000, 1), str(m, 16), str(m, 16)]), chunk(0x702, [chunk(0x703, [u32(q.blocks.length), u32(0x7f7fffff)]), ...q.blocks.map((_, i) => i + 1).map((i) => chunk(0x704, [u32(i), str(m + '.' + PIVOTS[i], 32)]))], true)], true);
   return { name: m.toLowerCase() + '.w3d', data: Buffer.concat([hier, anim, ...boxes, hlod]) };
 }
 

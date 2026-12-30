@@ -20,7 +20,7 @@ export function readStorm(entries, mine = isStorm) {
   const points = all(ldd, whole(ldd), 0x3c7f88ce).map((k) => new Map(micros(ldd, k))).filter((m) => mine(m.get(3)?.readUInt32LE(0))).map((m) => { const id = m.get(3).readUInt32LE(0), d = defs.get(id), tm = m.get(7) ?? m.get(2), name = d?.scripts[0]?.[1], f = name && entries.find((e) => e.name.toLowerCase() === name.toLowerCase()); return { id, at: [12, 28, 44].map((o) => tm.readFloatLE(o)), ...d, film: f && Buffer.from(f.data).toString('latin1').split(/\r?\n/).filter((l) => l && l[0] !== ';').map((l) => { const [, time, what, rest] = /^(\S+)\s+(\w+),?\s*(.*)$/.exec(l); return { time: +time, what, say: rest.split(',').map((v) => v.trim().replace(/^"|"$/g, '')), long: l.length }; }) }; });
   return { points, names };
 }
-export function judge(points, { known, height, inBase, asked }) {
+export function judge(points, { known, height, inBase, asked, waves }) {
   const bad = [], hits = []; if (points.length !== asked) bad.push(points.length + ' places in the map, ' + asked + ' asked for');
   points.forEach((p, i) => {
     const me = 'place ' + (i + 1) + ' (' + p.at.map((v) => v.toFixed(0)).join(', ') + ')', say = (t) => bad.push(me + ': ' + t);
@@ -34,13 +34,13 @@ export function judge(points, { known, height, inBase, asked }) {
     if (!points.some((q) => Math.hypot(q.at[0] + p.at[0], q.at[1] - p.at[1]) < 0.5)) say('has no twin on the other side');
     for (let t = 0; t < 900; t += p.film.at(-1).time + p.delay) hits.push(t + p.film[b].time);
   });
-  hits.sort((a, b) => a - b); const gap = Math.max(hits[0] ?? 0, ...hits.slice(1).map((h, i) => h - hits[i])), first = hits.slice(0, points.length); if (first.some((h, i) => i && h - first[i - 1] < 5)) bad.push('two places strike at the same moment'); if (gap > 90) bad.push('nothing happens for ' + Math.round(gap) + ' seconds');
+  hits.sort((a, b) => a - b); const gap = Math.max(hits[0] ?? 0, ...hits.slice(1).map((h, i) => h - hits[i])), first = hits.slice(0, points.length); if (first.some((h, i) => i && h - first[i - 1] < (waves ? 0.3 : 5))) bad.push('two places strike at the same moment'); if (gap > 90) bad.push('nothing happens for ' + Math.round(gap) + ' seconds');
   return { bad, strikes: hits.filter((h) => h < 900).length, gap: Math.round(gap) };
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   const [name, mix] = process.argv.slice(2); if (!mix) { console.log('usage: node ion-storm-check.mjs <design> <built mix>'); process.exit(2); }
   const d = loadDesignFile(name), entries = readMix(mix).entries, { points, names } = readStorm(entries), { byName } = definitions(), asked = pointsOf(d).length; if (!asked && !points.length) { console.log('no ion storm in this map'); process.exit(0); }
-  const g = solidOf(objectsOf(entries).list), r = judge(points, { asked, known: (n) => names.has(n) || byName.has(n), height: (x, y) => floorsAt(g, x, y).map(([z]) => z).sort((a, b) => b - a)[0] ?? null, inBase: (x, y) => Math.abs(x) > 138 - RULE.reach && Math.abs(y) < 120 + RULE.reach });
+  const g = solidOf(objectsOf(entries).list), r = judge(points, { asked, waves: pointsOf(d).some((p) => p.round), known: (n) => names.has(n) || byName.has(n), height: (x, y) => floorsAt(g, x, y).map(([z]) => z).sort((a, b) => b - a)[0] ?? null, inBase: (x, y) => Math.abs(x) > 138 - RULE.reach && Math.abs(y) < 120 + RULE.reach });
   for (const b of r.bad) console.log('FAIL ' + b); console.log(points.length + ' places, ' + r.strikes + ' strikes in the first 15 minutes, never more than ' + r.gap + ' s without one' + (r.bad.length ? '; ' + r.bad.length + ' faults' : ''));
   process.exitCode = r.bad.length ? 1 : 0;
 }

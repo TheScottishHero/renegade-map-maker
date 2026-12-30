@@ -100,10 +100,11 @@ const YARD=['tiberium silos in the bases'];
 const CENTRE=['a bridge','a crashed ship','a castle','a temple','a train station','a rocket launch pad','a reactor','a radio dish','a dam','a foundry','a waterfall lake','a canyon','a fortified bridge','a high bridge'];
 const UNDER=['a cave','a mine','a lab'];
 const EFFECTS=['an ion storm','a rocket bombardment','a meteor shower','air strikes','tiberium gas shells','nuclear strikes'];
+const WAVES=['in waves of 3','in waves of 5','in waves of 10'];
 // what each of them does, in the same order
 const EFFECT_SAYS=['Ion cannon beams, each at its own time','Volleys of rockets out of the sky','Burning rocks that crash down one by one','Bombs in a line across the road','Shells that leave a green cloud to run out of','A big blast now and then: get away in time'];
 const MORE=['a waterfall','a fuel station','a wind turbine','tunnels for soldiers','a sniper ridge','lots of cover'];
-const GROUPS=[['In the middle','one of these',CENTRE,1],['Under the hills','one of these',UNDER,1],['Beside the roads','one of these',ROADSIDE,1],['In the bases','if you like',YARD,1],['And also','up to two',MORE,2],['Map effects','up to three. They hurt both teams, but not the base buildings',EFFECTS,3]];
+const GROUPS=[['In the middle','one of these',CENTRE,1],['Under the hills','one of these',UNDER,1],['Beside the roads','one of these',ROADSIDE,1],['In the bases','if you like',YARD,1],['And also','up to two',MORE,2],['Map effects','up to three. They hurt both teams, but not the base buildings',EFFECTS,3],['How many at once','for the map effects: some come down nearly together, then a pause',WAVES,1]];
 // ring gates: who goes through, and where. Empty = the map maker takes the best place
 const GATES=[['Infantry','Run into the blue, no key needed','teleporters'],['Tanks','A big ring a Mammoth drives through','tank gates'],['Harvester','From its base to its Tiberium field and back','harvester gates']];
 const SPOTS=[['','Best place'],['the base','In the base'],['the front gate','Front gate of the base'],['the back gate','Back way of the base'],['the middle','Middle of the map'],['the north side','North side'],['the south side','South side'],['the enemy gate','Gate of the enemy base']];

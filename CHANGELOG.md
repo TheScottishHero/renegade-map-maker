@@ -1,5 +1,18 @@
 # Changes
 
+## 1.14.0 (30 December 2026)
+
+- **Map effects come in waves.** Strikes land at random places all over the map, a few nearly at once and staggered, then a pause. Choose 3, 5 or 10 under "How many at once", or write "in waves of 10".
+- **Much bigger rocket bombardment.** 16 rockets in a salvo instead of 8, four salvos nearly at once: about 64 rockets in a wave. And up to 24 places instead of 12.
+- **Teleporters: just run in.** Every soldier gate takes you as you run into the blue, from the front or from behind, and you always come out running away from the other gate.
+- **Fewer gates, in useful places.** "With teleporters" gives each half one gate from the base to the middle, and where there is room one from the middle to the far side of the map. The same for both teams.
+- **Fixed:** an ion strike could come down on a big object, such as a steel gantry. It now looks for open ground.
+- **Fixed:** ion strikes keep clear of the places where rockets and other strikes land.
+- **Fixed:** some ring gates did nothing when you ran in, or sent you straight back.
+- **Fixed:** a soldier who went through a tank or harvester gate came out high in the air and died.
+- **Fixed:** a harvester on its way home through its gate could be stopped in the sky, fall and blow up.
+- **Fixed:** a guard tower could be placed on top of a base gun, "a tower inside a tower". Plants, strikes and gates now keep clear of the guns too, and every new map is checked for it.
+
 ## 1.13.0 (30 December 2026)
 
 **New**

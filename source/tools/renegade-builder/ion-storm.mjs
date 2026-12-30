@@ -20,13 +20,14 @@ export const fileOf = (i) => 'ionstorm' + two(i) + '.txt';
 export const pointsOf = (d) => d?.ion_storm ?? [];
 const round = (d) => pointsOf(d).length * RULE.apart + RULE.first + RULE.beacon + RULE.gather + RULE.end - 5;   // every point strikes once in this many seconds
 
+export const LONG = RULE.beacon + RULE.gather + RULE.end;
 export function film({ wait }) {
   const t = (s) => (wait + s).toFixed(2), hit = RULE.beacon + RULE.gather;
   return ['; ion storm: one strike. Times are seconds', t(0) + ' Create_Object, 1, "' + NAMES.beacon + '"', t(RULE.beacon) + ' Create_Real_Object, 2, "' + NAMES.gather + '"', t(hit) + ' Destroy_Object, 1', t(hit) + ' Create_Real_Object, 3, "' + NAMES.strike + '"',
     t(hit) + ' Create_Explosion, "' + NAMES.blast + '", 2, "ROOTTRANSFORM"', t(hit + RULE.end) + ' Destroy_Object, 2', t(hit + RULE.end) + ' Destroy_Object, 3', ''].join('\r\n');
 }
 export const stormFiles = (d) => pointsOf(d).map((p, i) => ({ name: fileOf(i), data: Buffer.from(film(p), 'latin1') }));
-export const stormSpawners = (d) => pointsOf(d).map((p, i) => ({ name: 'Ion_Storm_' + two(i), id: FIRST + i, pool: [NOBODY], respawn: Math.max(10, round(d) - p.wait - RULE.beacon - RULE.gather - RULE.end), vary: RULE.vary, scripts: [['Test_Cinematic', fileOf(i)]] }));
+export const stormSpawners = (d) => pointsOf(d).map((p, i) => ({ name: 'Ion_Storm_' + two(i), id: FIRST + i, pool: [NOBODY], respawn: Math.max(10, (p.round ?? round(d)) - p.wait - LONG), vary: p.round ? 4 : RULE.vary, scripts: [['Test_Cinematic', fileOf(i)]] }));
 // the strike that everybody hears, and the blast without a second shot for the player who runs the game
 export function stormDefs(d) {
   if (!pointsOf(d).length) return []; const { b, byId, byName } = definitions(), get = (n) => { const r = byId.get(byName.get(n)); if (!r) throw new Error('ion storm: the game has no ' + n); return r; };

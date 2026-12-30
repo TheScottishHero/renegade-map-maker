@@ -16,7 +16,7 @@ export { PAD };
 const turn = (yaw, x, y) => { const a = yaw * Math.PI / 2, c = Math.round(Math.cos(a) * 1e6) / 1e6, s = Math.round(Math.sin(a) * 1e6) / 1e6; return [c * x - s * y, s * x + c * y]; };
 export function padOf(d, m) {
   const { lo, hi } = realSize(m.model), yaw = m.yaw ?? 0, [mx, my] = turn(yaw, (lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2), at = [m.at[0] - mx, m.at[1] - my, m.z - lo[2]], front = turn(yaw, 0, -1), out = [at[0] + front[0] * PAD.land, at[1] + front[1] * PAD.land];
-  return { at, front, land: [...out, Math.max(heightAt(d, ...out), at[2] - 0.3) + 0.12], climb: [at[0], at[1], at[2] + PAD.top + PAD.climb], enter: { c: [at[0], at[1], at[2] + 1.2], e: [PAD.half, PAD.half, 1.4] }, exit: { c: [at[0], at[1], at[2] + 1.7], e: [1.7, 1.7, 2.4] } };
+  return { at, front, land: [...out, Math.max(heightAt(d, ...out), at[2] - 0.3) + 0.12], back: ((q) => [...q, Math.max(heightAt(d, ...q), at[2] - 0.3) + 0.12])([at[0] - front[0] * (PAD.land + 2 * PAD.blue), at[1] - front[1] * (PAD.land + 2 * PAD.blue)]), climb: [at[0], at[1], at[2] + PAD.top + PAD.climb], enter: { c: [at[0], at[1], at[2] + 1.2], e: [PAD.half, PAD.half, 1.4] }, exit: { c: [at[0], at[1], at[2] + 1.7], e: [1.7, 1.7, 2.4] } };
 }
 // the pairs of a design: extra_models with the same `teleporter` name belong together
 export function linksOf(d) {

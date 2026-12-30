@@ -11,11 +11,11 @@
 import { definitions } from './vaults.mjs';
 import { changed } from './tank-gate.mjs';
 
-export const RULE = { rockets: 8, speed: 62, dive: 48, whistle: 0.6, hit: 4.2, gap: 0.45, end: 3, blast: 8, ring: [9.5, 13.5], reach: 21.5, first: 40, apart: 22, vary: 40, rate: 30 };
+export const RULE = { rockets: 16, speed: 62, dive: 48, whistle: 0.6, hit: 4.2, gap: 0.22, end: 3, blast: 8, ring: [9.5, 16], reach: 24, first: 40, apart: 22, vary: 40, rate: 30 };
 const FIRST = 82059801, BLAST = 82059861, BURST = 82059862, CALL = 82059864, PHYS = 82059866, NONE = 82059867, NOBODY = 81960033, BANG = [163842200, 163842201], WHISTLE = 163841607, FIERY = 'always\\explosions\\fiery_explosions\\ag_fiery_ex10.w3d';
 export const NAMES = { blast: 'Rocket_Rain_Blast', burst: ['Rocket_Rain_Burst_1', 'Rocket_Rain_Burst_2'], call: 'Rocket_Rain_Incoming', rocket: 'AG_ROCKETL' };
 export const two = (i) => String(i + 1).padStart(2, '0'), u32 = (...v) => { const b = Buffer.alloc(4 * v.length); v.forEach((x, i) => b.writeUInt32LE(x >>> 0, i * 4)); return b; }, f32 = (...v) => { const b = Buffer.alloc(4 * v.length); v.forEach((x, i) => b.writeFloatLE(x, i * 4)); return b; }, text = (s) => Buffer.from(s + '\0', 'latin1');
-export const fileOf = (i) => 'rocketrain' + two(i) + '.txt', modelOf = (i) => 'RRAIN' + two(i), hitAt = (k) => RULE.hit + RULE.gap * k, long = () => hitAt(RULE.rockets - 1) + RULE.end;
+export const fileOf = (i) => 'rocketrain' + two(i) + '.txt', modelOf = (i) => 'RRAIN' + two(i), hitAt = (k) => RULE.hit + RULE.gap * k, long = (p) => hitAt((p?.hits?.length ?? RULE.rockets) - 1) + RULE.end;
 // design.rocket_rain: [{ at: [x, y], wait, from: [x, y] the way the rockets fly, hits: [[x, y] from the middle, ...] }]
 export const pointsOf = (d) => d?.rocket_rain ?? [];
 const round = (d) => pointsOf(d).length * RULE.apart + RULE.first;
@@ -23,7 +23,7 @@ const round = (d) => pointsOf(d).length * RULE.apart + RULE.first;
 export function film(p, i) {
   const t = (s) => (p.wait + s).toFixed(2), m = modelOf(i), l = ['; rocket rain: one salvo. Times are seconds', t(0) + ' Create_Object, 1, "' + m + '"', t(0) + ' Play_Animation, 1, "' + m + '.' + m + '", 0', t(RULE.whistle) + ' Create_Real_Object, 2, "' + NAMES.call + '"'];
   p.hits.forEach((_, k) => l.push(t(hitAt(k)) + ' Create_Real_Object, ' + (3 + k) + ', "' + NAMES.burst[k % 2] + '", 1, "HIT' + (k + 1) + '"', t(hitAt(k)) + ' Create_Explosion, "' + NAMES.blast + '", 1, "HIT' + (k + 1) + '"'));
-  for (let s = 1; s <= 2 + p.hits.length; s++) l.push(t(long()) + ' Destroy_Object, ' + s); return l.concat('').join('\r\n');
+  for (let s = 1; s <= 2 + p.hits.length; s++) l.push(t(long(p)) + ' Destroy_Object, ' + s); return l.concat('').join('\r\n');
 }
 // ---- the model
 export const chunk = (t, body, c = false) => { const d = Buffer.isBuffer(body) ? body : Buffer.concat(body); return Buffer.concat([u32(t, (d.length | (c ? 0x80000000 : 0)) >>> 0), d]); }, str = (s, n) => { if (s.length >= n) throw new Error('name too long: ' + s); const b = Buffer.alloc(n); b.write(s, 'latin1'); return b; };
@@ -33,14 +33,14 @@ export const tree = (name, bones) => chunk(0x100, [chunk(0x101, [u32(0x00040001)
 export function noseDown([hx, hy], dive = RULE.dive) { const y = Math.atan2(hy, hx) / 2, p = dive * Math.PI / 360, [cy, sy, cp, sp] = [Math.cos(y), Math.sin(y), Math.cos(p), Math.sin(p)]; return [-sy * sp, cy * sp, sy * cp, cy * cp]; }
 // rise(k): how high the ground lies where rocket k comes down, over the middle of the place
 export function salvoFile(p, i, rise = () => 0) {
-  const m = modelOf(i), q = noseDown(p.from), n = p.hits.length, ground = p.hits.map(([x, y], k) => [x, y, rise(k)]), frames = Math.ceil(long() * RULE.rate) + 1, last = frames - 1;
+  const m = modelOf(i), q = noseDown(p.from), n = p.hits.length, ground = p.hits.map(([x, y], k) => [x, y, rise(k)]), frames = Math.ceil(long(p) * RULE.rate) + 1, last = frames - 1;
   const bones = [...ground.map((g, k) => ['ROCKET' + (k + 1), g, q]), ...ground.map((g, k) => ['HIT' + (k + 1), g, [0, 0, 0, 1]])];
   const slide = (k) => chunk(0x282, [u32(2), Buffer.from([k + 1, 0, 1, 7]), u32(0), f32(-RULE.speed * hitAt(k)), u32(last), f32(RULE.speed * (last / RULE.rate - hitAt(k)))]);   // along its own nose: 0 is the ground
   const anim = chunk(0x280, [chunk(0x281, [u32(0x00000001), str(m, 16), str(m, 16), u32(frames), Buffer.from([RULE.rate, 0, 0, 0])]), ...ground.map((_, k) => slide(k))], true), far = Math.cos(RULE.dive * Math.PI / 180) * 90, high = Math.sin(RULE.dive * Math.PI / 180) * 90;
   return { name: m.toLowerCase() + '.w3d', data: Buffer.concat([tree(m, bones), anim, box(m, [-p.from[0] * far / 2, -p.from[1] * far / 2, high / 2 - 2], [far / 2 + 16, far / 2 + 16, high / 2 + 4]), hlod(m, ground.map((_, k) => k + 1))]) };
 }
 export const rainFiles = (d, zAt) => (pointsOf(d).length ? [{ name: 'rrnone.w3d', data: Buffer.concat([tree('RRNONE', []), box('RRNONE', [0, 0, 1], [1, 1, 1]), hlod('RRNONE', [])]) }, ...pointsOf(d).flatMap((p, i) => { const z = zAt(...p.at); return [{ name: fileOf(i), data: Buffer.from(film(p, i), 'latin1') }, salvoFile(p, i, (k) => zAt(p.at[0] + p.hits[k][0], p.at[1] + p.hits[k][1]) - z)]; })] : []);
-export const rainSpawners = (d) => pointsOf(d).map((p, i) => ({ name: 'Rocket_Rain_' + two(i), id: FIRST + i, pool: [NOBODY], respawn: Math.max(10, round(d) - p.wait - long()), vary: RULE.vary, scripts: [['Test_Cinematic', fileOf(i)]] }));
+export const rainSpawners = (d) => pointsOf(d).map((p, i) => ({ name: 'Rocket_Rain_' + two(i), id: FIRST + i, pool: [NOBODY], respawn: Math.max(10, (p.round ?? round(d)) - p.wait - long(p)), vary: p.round ? 4 : RULE.vary, scripts: [['Test_Cinematic', fileOf(i)]] }));
 export function rainDefs(d) {
   if (!pointsOf(d).length) return []; const { b, byId, byName } = definitions(), get = (n) => { const r = byId.get(typeof n === 'number' ? n : byName.get(n)); if (!r) throw new Error('rocket rain: the game has no ' + n); return r; }, mark = (n) => u32(0x0b510000 + n * 16);
   const looks = (n, id, file) => changed(b, get(327820052), { 0x100100: mark(n), 0x100: { 1: u32(id) }, 0x55ffe08: { 1: text(file) }, 0x1f4ade72: { 2: text('') } }), thing = (n, id, name, look, wav) => changed(b, get('Beacon_Ion_Cannon_Anim_Post'), { 0x100100: mark(n), 0x100: { 1: u32(id), 3: text(name) }, 0x363d5ee9: { 18: u32(look) }, 0x18ea3426: { 1: u32(wav), 2: text('ROOTTRANSFORM') } });

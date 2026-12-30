@@ -61,7 +61,7 @@ export function strikeFile(p, i, rise = () => 0) {
 }
 const small = (name, hang) => ({ name: name.toLowerCase() + '.w3d', data: Buffer.concat([tree(name, []), box(name, [0, 0, 2], [5, 5, 4]), hlod(name, hang)]) });
 export const strikeFiles = (d, zAt) => (pointsOf(d).length ? [small('SKYNONE', []), ...(pointsOf(d).some((p) => p.kind === 'gas') ? [small('SKYGAS', [[0, 'E_DSP_TibGas']])] : []), ...pointsOf(d).flatMap((p, i) => { const z = zAt(...p.at); return [{ name: fileOf(i), data: Buffer.from(film(p, i), 'latin1') }, strikeFile(p, i, (k) => zAt(p.at[0] + p.hits[k][0], p.at[1] + p.hits[k][1]) - z)]; })] : []);
-export const strikeSpawners = (d) => pointsOf(d).map((p, i) => ({ name: 'Sky_Strike_' + two(i), id: FIRST + i, pool: [NOBODY], respawn: Math.max(10, round(d, p.kind) - p.wait - long(p.kind)), vary: KINDS[p.kind].apart, scripts: [['Test_Cinematic', fileOf(i)]] }));
+export const strikeSpawners = (d) => pointsOf(d).map((p, i) => ({ name: 'Sky_Strike_' + two(i), id: FIRST + i, pool: [NOBODY], respawn: Math.max(10, (p.round ?? round(d, p.kind)) - p.wait - long(p.kind)), vary: p.round ? 4 : KINDS[p.kind].apart, scripts: [['Test_Cinematic', fileOf(i)]] }));
 export function strikeDefs(d) {
   const kinds = ORDER.filter((k) => pointsOf(d).some((p) => p.kind === k)); if (!kinds.length) return [];
   const { b, byId, byName } = definitions(), get = (n) => { const r = byId.get(typeof n === 'number' ? n : byName.get(n)); if (!r) throw new Error('sky strikes: the game has no ' + n); return r; }; let n = 0; const mark = () => u32(0x0b520000 + ++n * 16);

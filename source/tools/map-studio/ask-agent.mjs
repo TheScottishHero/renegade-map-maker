@@ -1,6 +1,7 @@
 // ask-agent.mjs (26 Dec 2026): node map.mjs ask "<what you want>"  -> a model on THIS computer does the job from start to finish.
 // It gets six tools and nothing else: it cannot edit a file, overwrite a map, loosen a check or write into the game. The report at the end is made
 // from what the program measured, not from what the model says, so a small model cannot claim a pass that did not happen.
+import { waveIn, waveless } from './waves.mjs';
 import { itemsIn, newName } from './add-words.mjs';
 import { strikesAsked } from './sky-words.mjs'; import { strikesIn, wantsStorm } from './storm-words.mjs';
 import { salvosIn, wantsRain } from './rocket-words.mjs';
@@ -109,13 +110,13 @@ export async function changeMap(request, m, { change, changes = {}, exists, tele
     return { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + '. ' + r.added + (rest.length ? ' Only this was done. Ask again on the new map to ' + changes[rest[0]].short + '.' : '') + ' Nothing else was changed, and ' + title + ' itself is as it was. Nobody has played it yet.' };
   }
   if (strikes && strikesAsked(request) && !changesIn(request, changes).length) {
-    const title = m.title ?? m.id, r = await strikes(m.id, { asked: strikesAsked(request) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.skyStrikes.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No strikes were made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
+    const title = m.title ?? m.id, r = await strikes(m.id, { asked: strikesAsked(waveless(request)), ...(waveIn(request) && { wave: waveIn(request) }) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.skyStrikes.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No strikes were made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
   }
   if (rockets && wantsRain(request) && !changesIn(request, changes).length) {
-    const title = m.title ?? m.id, r = await rockets(m.id, { places: salvosIn(request) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.rocketRain.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No bombardment was made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
+    const title = m.title ?? m.id, r = await rockets(m.id, { places: salvosIn(waveless(request)), ...(waveIn(request) && { wave: waveIn(request) }) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.rocketRain.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No bombardment was made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
   }
   if (storm && wantsStorm(request) && !changesIn(request, changes).length) {
-    const title = m.title ?? m.id, r = await storm(m.id, { strikes: strikesIn(request) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.ionStorm.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No storm was made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
+    const title = m.title ?? m.id, r = await storm(m.id, { strikes: strikesIn(waveless(request)), ...(waveIn(request) && { wave: waveIn(request) }) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.ionStorm.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No storm was made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
   }
   // "put a teleporter from the base to the castle in this map": the program builds the map once more with it
   if (teleport && (wantsTeleporters(request) || wantsTankGates(request) || wantsHarvesterGates(request)) && !changesIn(request, changes).length) {

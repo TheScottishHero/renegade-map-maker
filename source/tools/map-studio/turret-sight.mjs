@@ -2,7 +2,7 @@
 // round it: outside the ridge of the base, in a pocket no road goes near. It saw a third of the ground and no way into the base. Now every gun is asked what it sees, and one that sees too little moves to the best free spot in front of the same base.
 import { heightAt } from '../renegade-builder/terrain-field.mjs';
 import { ground } from './teleporters.mjs';
-import { putReal } from '../renegade-builder/real-pieces.mjs';
+import { isReal, putReal, realBlocks } from '../renegade-builder/real-pieces.mjs';
 import { PLANT } from './repair.mjs';
 import { solids } from '../renegade-builder/move-check.mjs';
 export const RULE = { reach: 60, muzzle: 2, target: 1.6, good: 0.6, least: 0.45, apart: 45, move: 90, flat: 0.35, road: 6.5, front: [-215, -100], side: 105 };
@@ -41,4 +41,12 @@ export function clearSight(design) {
     if (best) { d.turrets[i] = [best.x, best.y]; d.models = (d.models ?? []).filter((m) => !(m.at && m.under === undefined && PLANT.test(m.model ?? '') && Math.hypot(Math.abs(m.at[0]) + best.x, m.at[1] - best.y) < 4)); moved.push({ from: [x0, y0], to: [best.x, best.y], was: +was.toFixed(2), sees: +best.v.toFixed(2), watches: best.w }); } else moved.push({ from: [x0, y0], to: null, was: +was.toFixed(2), spots: list.length });
   }
   return { design: d, report: { moved, sight: sightOf(d) } };
+}
+
+// 30 Dec, the owner: "that map had a tower inside a tower". A list has a function called at, so `t.at ?? t` never gave the place of a gun, and a guard tower was moved onto one. No gun of either half stands in anything
+export function gunsInside(d) {
+  const out = [], G = 3; for (const t of d.turrets ?? []) for (const x of t[2] ? [t[0]] : [t[0], -t[0]]) for (const m of d.extra_models ?? []) {
+    if (!m.at || m.under !== undefined) continue; const near = isReal(m.model) ? realBlocks(m).some((p) => { const X = p.map((q) => q[0]), Y = p.map((q) => q[1]); return Math.min(...X) < x + G && Math.max(...X) > x - G && Math.min(...Y) < t[1] + G && Math.max(...Y) > t[1] - G; }) : /tower|bunk|cabin|hut|lookout/.test(m.model ?? '') && Math.hypot(m.at[0] - x, m.at[1] - t[1]) < 7;
+    if (near) out.push('the gun at ' + Math.round(x) + ', ' + Math.round(t[1]) + ' stands inside a ' + m.model); }
+  return [...new Set(out)];
 }

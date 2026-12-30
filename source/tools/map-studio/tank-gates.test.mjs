@@ -10,7 +10,7 @@ import { loadDesignFile } from '../renegade-builder/check-object-placement.mjs';
 import { clearLanes, yardLanes } from '../renegade-builder/yard-lanes.mjs';
 import { putReal } from '../renegade-builder/real-pieces.mjs';
 import { linksOf } from '../renegade-builder/telepads.mjs';
-import { GATE, MAMMOTH, RULE, addDoorDefs, doorFile, doorObject, gateOf, readDoors, tankDoors } from '../renegade-builder/tank-gate.mjs';
+import { GATE, MAMMOTH, RULE, addDoorDefs, doorFile, doorObject, gateOf, readDoors, restHits, tankDoors } from '../renegade-builder/tank-gate.mjs';
 import { AHEAD, gateFaults } from '../renegade-builder/tank-gate-check.mjs';
 
 const gate = (x, y, yaw, name) => ({ ...putReal(GATE.model, x, y, yaw, 0), teleporter: name });
@@ -42,4 +42,15 @@ test('a gate makes its own level ground, a tank gets to both sides, and no road 
   for (const m of r.design.extra_models.filter((q) => q.model === GATE.model)) { const g = gateOf(r.design, m); assert.ok(g.tilt < 1.3, 'level: ' + g.tilt); assert.ok(Math.abs(heightAt(r.design, ...g.at) - g.at[2]) < 1); }
   assert.deepEqual(yardLanes(r.design).problems, []); assert.ok(!d.extra_models?.some((m) => m.model === GATE.model), 'the first design stays as it was');
   assert.match(placeTankGates(d, { from: 'the moon', to: 'base' }).report.why, /no place called/);
+});
+test('played on 30 Dec: without time between the jumps a harvester hangs in the air, without a small hop first a soldier dies', () => {
+  const l = tankDoors(design()), built = () => l.map((w, i) => ({ model: w.model, at: w.at, number: i, push: true, defPush: true, runs: true, plays: w.model + '.' + w.model, known: true, hasModel: true, vehicles: true, locked: false, trigger: w.trigger, blocks: w.blocks.map((b, k) => ({ solid: true, jumps: true, c: [...b.box.c], e: [...b.box.e], jump: [...b.jump], at: RULE.keys[k] })) }));
+  assert.deepEqual(gateFaults(built(), l), []); const a = built(); a[0].blocks.forEach((b) => (b.at = 1)); assert.match(gateFaults(a, l).join(), /hangs in the air/);
+  const c = built(); c[0].blocks[1].jump[2] += RULE.hop; c[0].blocks[0].jump[2] = 0.1; assert.match(gateFaults(c, l).join(), /small hop/); assert.ok(RULE.hop > RULE.slab - 0.45 + 0.5 && Math.max(...RULE.keys) < RULE.frames - 1);
+  const t = (RULE.keys.at(-1) - RULE.keys[0]) / RULE.rate; assert.ok(RULE.drop > 0.5 * 3 * 9.8 * t * t + 0.8, 'a vehicle that falls meanwhile still ends above the ground');
+});
+test('played on 30 Dec: no way through a gate meets a block that waits in the sky for another door', () => {
+  const near = { ...design(), extra_models: [gate(-162, -60, 1, 'h'), gate(-102, -75, 1, 'h')] }, l = tankDoors(near); assert.deepEqual(restHits(l), []);
+  // as it was: the lowest door at 21.9 m, the others ten metres apart
+  const low = l.map((q, k) => { const by = q.high - (21.9 + 10 * k), b = structuredClone(q.blocks); b[1].jump[2] -= by; b[2].box.c[2] -= by; b[3].box.c[2] -= by; b[3].jump[2] += by; return { ...q, blocks: b }; }); assert.match(restHits(low).join(), /C1 meets block 4 of TGATE_AG_A1/);
 });

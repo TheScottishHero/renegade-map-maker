@@ -12,13 +12,17 @@ test('twenty places, the same on both sides, outside the bases and apart from ea
   assert.equal(storm.report.made, 20, storm.report.why); assert.equal(pointsOf(design).length, 0, 'the design it came from is as it was');
   for (const { at: [x, y] } of points) { assert.ok(!inBase(x, y, PLACE.base)); assert.ok(points.some((q) => q.at[0] === -x && q.at[1] === y)); assert.ok(points.filter((q) => Math.hypot(q.at[0] - x, q.at[1] - y) < PLACE.apart).length === 1); }
 });
+test('no strike where an object stands', () => {   // 30 Dec: one of twenty came down on the steel gantry of a switch yard
+  const [x, y] = points[0].at, d = { ...design, extra_models: [...(design.extra_models ?? []), { from: 'M01', model: 'rl-switchyard', at: [x, y], yaw: 0, z: 0, solid: true, real: true }] };
+  assert.ok(!pointsOf(addStorm(d).design).some((p) => Math.abs(p.at[0]) === Math.abs(x) && p.at[1] === y));
+});
 test('every first strike has a moment of its own', () => assert.equal(new Set(points.map((p) => p.wait)).size, 20));
 test('silent beacon, then the beam gathers, then it strikes: and the blast is the last thing that counts', () => {
   const l = film({ wait: 30 }).split('\r\n').filter((t) => t && t[0] !== ';'), at = (n) => l.findIndex((t) => t.includes(n)), time = (n) => parseFloat(l[at(n)]);
   assert.ok(at(NAMES.beacon) < at(NAMES.gather) && at(NAMES.gather) < at(NAMES.strike) && at(NAMES.strike) < at(NAMES.blast) && at('Destroy_Object, 1') < at(NAMES.blast)); assert.ok(Math.abs(time(NAMES.blast) - time(NAMES.gather) - RULE.gather) < 0.01); assert.ok(!/beep|Play_Audio/i.test(l.join()));
 });
 const read = () => points.map((p, i) => ({ at: [...p.at, 0], delay: stormSpawners(storm.design)[i].respawn, scripts: stormSpawners(storm.design)[i].scripts, film: film(p).split('\r\n').filter((l) => l && l[0] !== ';').map((l) => { const [, time, what, rest] = /^(\S+)\s+(\w+),?\s*(.*)$/.exec(l); return { time: +time, what, say: rest.split(',').map((v) => v.trim().replace(/^"|"$/g, '')), long: l.length }; }) }));
-const how = { asked: 20, known: () => true, height: () => 0, inBase: () => false };
+const how = { asked: 20, waves: true, known: () => true, height: () => 0, inBase: () => false };
 test('the check passes a good storm and finds what is wrong with a bad one', () => {
   const good = judge(read(), how); assert.deepEqual(good.bad, []); assert.ok(good.strikes > 30 && good.gap < 90);
   const fails = (change, over = {}) => { const p = read(); change(p); return judge(p, { ...how, ...over }).bad.join(); };
@@ -28,5 +32,5 @@ test('the check passes a good storm and finds what is wrong with a bad one', () 
 test('each place has its film in the map', () => assert.deepEqual(stormFiles(storm.design).map((f) => f.name), points.map((_, i) => fileOf(i))));
 test('"put an ion storm in this map" makes a new map and tells what it does', async () => {
   let got; const r = await changeMap('Put an ion storm in Snowy', { id: 'snowy', title: 'Snowy' }, { change: () => assert.fail(), changes: {}, exists: () => false, storm: async (id, q) => { got = [id, q]; return { ok: true, map: 'C&C_Snowystorm', ionStorm: storm.report }; } });
-  assert.ok(r.ok); assert.deepEqual(got, ['snowy', { strikes: 20 }]); assert.match(r.says, /20 places outside the bases/);
+  assert.ok(r.ok); assert.deepEqual(got, ['snowy', { strikes: 20 }]); assert.match(r.says, /20 random places outside the bases/);
 });

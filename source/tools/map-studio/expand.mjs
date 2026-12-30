@@ -3,6 +3,7 @@
 import { wantsInfantry } from './infantry-map.mjs';
 import { strikesIn, wantsStorm } from './storm-words.mjs';
 import { salvosIn, wantsRain } from './rocket-words.mjs';
+import { waveIn, waveless } from './waves.mjs';
 import { strikesAsked, withoutStrikes } from './sky-words.mjs';
 import { forSoldiers, harvesterWaysIn, tankWaysIn, wantsHarvesterGates, wantsTankGates, wantsTeleporters, waysIn, withoutGates } from './teleport-words.mjs';
 import { ALL, some, NOT, refused } from './structures.mjs';
@@ -172,9 +173,9 @@ export function askLocal(wish) {
 export function groundOf(wish, T) { return Object.keys(GROUNDS[T.look] ?? {}).find((g) => has(wish, g) && !refused(wish, g)) ?? T.ground; }
 // gates: the words to read the gates from, when somebody else wrote the wish: a small AI shortens a sentence and loses where a gate should lead
 export function expand(wish, { gates, ...o } = {}) {
-  const b = expandWish(wish, o); if (gates === undefined) return b; const { teleporters, tankGates, harvesterGates, ionStorm, rocketRain, skyStrikes, ...rest } = b; return { ...rest, ...gatesIn(gates) };
+  const b = expandWish(wish, o); if (gates === undefined) return b; const { teleporters, tankGates, harvesterGates, ionStorm, rocketRain, skyStrikes, strikeWave, ...rest } = b; return { ...rest, ...gatesIn(gates) };
 }
-const gatesIn = (whole, w = chosen(whole).rest) => ({ ...(wantsTeleporters(w) && { teleporters: waysIn(forSoldiers(w)) ?? true }), ...(wantsTankGates(w) && { tankGates: tankWaysIn(w) ?? true }), ...(wantsHarvesterGates(w) && { harvesterGates: harvesterWaysIn(w) ?? true }), ...(wantsRain(w) && { rocketRain: salvosIn(w) }), ...(wantsStorm(w) && { ionStorm: strikesIn(w) }), ...(strikesAsked(w) && { skyStrikes: strikesAsked(w) }) });
+const gatesIn = (whole, w = chosen(whole).rest) => ({ ...(wantsTeleporters(w) && { teleporters: waysIn(forSoldiers(w)) ?? true }), ...(wantsTankGates(w) && { tankGates: tankWaysIn(w) ?? true }), ...(wantsHarvesterGates(w) && { harvesterGates: harvesterWaysIn(w) ?? true }), ...(wantsRain(w) && { rocketRain: salvosIn(waveless(w)) }), ...(wantsStorm(w) && { ionStorm: strikesIn(waveless(w)) }), ...(waveIn(w) && { strikeWave: waveIn(w) }), ...(strikesAsked(w) && { skyStrikes: strikesAsked(w) }) });
 function expandWish(wish, { ai = 'none', theme, time } = {}) {
   if (!['none', 'antigravity', 'local'].includes(ai)) throw new Error('ai= is local, antigravity or none');
   if (theme && !THEMES[theme]) throw new Error('theme= is one of ' + Object.keys(THEMES).join(', '));

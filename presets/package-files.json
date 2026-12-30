@@ -588,6 +588,7 @@
   "source/tools/renegade-builder/sky-strike-check.mjs",
   "source/tools/renegade-builder/rocket-rain-check.mjs",
   "source/tools/map-studio/rocket-rains.mjs",
+  "source/tools/map-studio/waves.mjs",
   "source/tools/map-studio/pick-list.mjs",
   "source/tools/map-studio/pick-list.test.mjs",
   "source/tools/map-studio/rocket-words.mjs",

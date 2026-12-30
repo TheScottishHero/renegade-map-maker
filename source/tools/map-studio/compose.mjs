@@ -14,7 +14,7 @@ import { placeDefences } from '../renegade-builder/place-defences.mjs';
 import { slide, slideX } from '../renegade-builder/slide.mjs';
 import { HOURS } from '../renegade-builder/tint-names.mjs';
 import { dressFor, teamLook } from '../renegade-builder/finishes.mjs';
-import { addTeleporters, placeTeleporter } from './teleporters.mjs'; import { clearSight, sightOf } from './turret-sight.mjs';
+import { addTeleporters, placeTeleporter, reservePads } from './teleporters.mjs'; import { clearSight, gunsInside, sightOf } from './turret-sight.mjs';
 import { addTankGates, clearStrips, placeTankGates } from './tank-gates.mjs';
 import { judge as driveHarvesters, planned } from '../renegade-builder/harvester-gate-check.mjs';
 import { giveBack, placeHarvesterGates, reserveField } from './harvester-gates.mjs';
@@ -349,6 +349,8 @@ export function compose(brief, seed, shape = brief.shape) {
   let d = setShape(design, shape);
   // 30 Dec: the harvester's road comes first and the map is built round it
   if (brief.harvesterGates) { const kept = reserveField(d, SHAPES[shape].strokes); out.harvesterFirst = kept.length ? kept[(seed % Math.min(3, kept.length))].y : null; if (kept.length) d = setShape(kept[seed % Math.min(3, kept.length)].design, shape, boxesOf(d)); }
+  // 30 Dec: and so does the ground for the second pair of ring gates
+  if (brief.teleporters === true && !brief.harvesterGates && !brief.tankGates && brief.look !== 'city') { const kept = reservePads(d, SHAPES[shape].strokes); if (kept) d = setShape(kept, shape, boxesOf(d)); }
   // every map gets a cavern big enough for furnished rooms (a lab, a command bunker, a barracks), and first: it needs the most room
   const cavern = (q) => fitOut(q, seed).report.rooms.length >= 3;
   // a cave that was asked for comes first: if rooms fit in it, no other cavern is needed
@@ -413,9 +415,9 @@ export function compose(brief, seed, shape = brief.shape) {
   { whole = noFirs(onItsGround(whole).design, brief.look); const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; if (west.out.tankGates?.made || west.out.harvesterGates?.made) clearStrips(whole); } teamLook(whole);   // bushes and ferns behind huts, walls and boulders
   // teleporters last: they take the ground that is still free. A layout without room for them says so, and one with room is chosen before it
   if (brief.teleporters) { let got = brief.teleporters.from ? placeTeleporter(whole, brief.teleporters) : addTeleporters(whole); const not = brief.teleporters.from && !got.report.made ? got.report.why : null; if (not) { got = addTeleporters(whole); got.report.notWhereAsked = not; } whole = got.design; west.out.teleporters = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'teleporters', kind: not ? 'gates from ' + brief.teleporters.from + ' to ' + brief.teleporters.to : 'teleporters', asked: true, why: got.report.made ? not + '. The gates stand in the usual places instead' : got.report.why }); }
-  if (brief.skyStrikes) { const got = addStrikes(whole, brief.skyStrikes); whole = got.design; west.out.skyStrikes = got.report; for (const l of got.report.left ?? (got.report.made ? [] : [{ says: 'strikes from the sky', why: got.report.why }])) west.out.leftOut.push({ card: l.says, kind: l.says, asked: true, why: l.why }); }
-  if (brief.rocketRain) { const got = addRain(whole, brief.rocketRain); whole = got.design; west.out.rocketRain = got.report; if (!got.report.made) west.out.leftOut.push({ card: 'rocket bombardment', kind: 'rocket bombardment', asked: true, why: got.report.why }); }
-  if (brief.ionStorm) { const got = addStorm(whole, brief.ionStorm); whole = got.design; west.out.ionStorm = got.report; if (!got.report.made) west.out.leftOut.push({ card: 'ion storm', kind: 'ion storm', asked: true, why: got.report.why }); }
+  if (brief.skyStrikes) { const got = addStrikes(whole, brief.skyStrikes, brief.strikeWave); whole = got.design; west.out.skyStrikes = got.report; for (const l of got.report.left ?? (got.report.made ? [] : [{ says: 'strikes from the sky', why: got.report.why }])) west.out.leftOut.push({ card: l.says, kind: l.says, asked: true, why: l.why }); }
+  if (brief.rocketRain) { const got = addRain(whole, brief.rocketRain, brief.strikeWave); whole = got.design; west.out.rocketRain = got.report; if (!got.report.made) west.out.leftOut.push({ card: 'rocket bombardment', kind: 'rocket bombardment', asked: true, why: got.report.why }); }
+  if (brief.ionStorm) { const got = addStorm(whole, brief.ionStorm, brief.strikeWave); whole = got.design; west.out.ionStorm = got.report; if (!got.report.made) west.out.leftOut.push({ card: 'ion storm', kind: 'ion storm', asked: true, why: got.report.why }); }
   // 30 Dec, the owner: "this also blocks tunnel entrances so we need space to move around it": last of all, whatever stands in the doorway of a joining tunnel goes
   { const made = clearDoorways(whole); whole = made.design; west.out.doorways = made.gone; }
   if (HOURS[whole.look?.time] < 1) whole.hour_light = HOURS[whole.look.time];   // loose objects are as dark as the ground they stand on
@@ -428,6 +430,7 @@ export function compose(brief, seed, shape = brief.shape) {
   faults.push(...baseSense(whole));
   // driven once more now that everything stands: what came after the gates may be in the way of the harvesters
   if (west.out.harvesterGates?.made) faults.push(...driveHarvesters(whole, planned(whole)).bad.slice(0, 3));
+  faults.push(...gunsInside(whole));
   if (whole.terrain?.network?.outline) for (const t of sightOf(whole)) if (!t.watches.length) faults.push('the gun at ' + t.at + ' sees no way into its base');
   const drive = SHAPES[shape].today ? tankWays(whole) : null; if (drive) faults.push(...drive.problems);
   if ((whole.pickups?.length ?? 0) < 3) faults.push('fewer than three places a side for weapons to pick up');

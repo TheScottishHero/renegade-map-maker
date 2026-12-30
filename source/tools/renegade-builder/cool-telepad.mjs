@@ -3,7 +3,7 @@
 // What it does in the game is in telepads.mjs.
 import { piece as P, X, each } from './cool-draw.mjs';
 
-export const PAD = { model: 'rl-telepad', top: 0.5, rim: 0.12, foot: 0.45, half: 1.1, land: 4.3, climb: 0.5 };   // metres, in the piece's own frame: middle 0,0, front to -y
+export const PAD = { model: 'rl-telepad', top: 0.5, rim: 0.12, foot: 0.45, half: 1.1, land: 4.3, blue: 0.62, climb: 0.5 };   // metres, in the piece's own frame: middle 0,0, front to -y
 const N = 36, HIGH = 2.42, AMBER = [[0.46, 0.58], [0.6, 0.58], [0.6, 0.68], [0.46, 0.68]], WHITE = 'w_bluflare.tga';   // the very middle of the burst is plain white light
 const draw = (t) => {
   const { tube, face, two, obox, b, pool } = t, top = PAD.top, Y = 0.62, half = 0.34, turn = -Math.PI / 2;
