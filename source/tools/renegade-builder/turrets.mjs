@@ -43,17 +43,18 @@ export function teamOf(b, node) {
 }
 
 // list: [{ team: 'GDI' | 'NOD', pos: [x, y, ground z] }]
-export function addTurrets(lddBuf, list, log = () => {}) {
+// first: free numbers for a map that may have towers of ours already
+export function addTurrets(lddBuf, list, log = () => {}, first = {}) {
   let data = lddBuf, objects = 0, scripts = 0;
   const nodes = new Array(list.length);
   for (const [team, kind] of Object.entries(KIND)) {
     const mine = list.map((t, i) => ({ t, i })).filter(({ t }) => t.team === team);
     if (!mine.length) continue;
     const items = mine.map(({ t }) => ({ node: kind.node, pos: [t.pos[0], t.pos[1], t.pos[2] + kind.height], rot: kind.rotation }));
-    const r = pasteDynamic(data, readFileSync(STOCK(kind.map, kind.file)), items, log, { ptrBase: PTR_BASE[team], nodeBase: NODE_BASE[team], ownScripts: true, dropScripts: kind.drop_scripts });
+    const r = pasteDynamic(data, readFileSync(STOCK(kind.map, kind.file)), items, log, { ptrBase: first[team]?.ptr ?? PTR_BASE[team], nodeBase: first[team]?.node ?? NODE_BASE[team], ownScripts: true, dropScripts: kind.drop_scripts });
     if (r.objects !== mine.length) throw new Error(`${team} tower could not be copied`);
     data = r.data; objects += r.objects; scripts += r.scripts;
-    mine.forEach(({ i }, k) => { nodes[i] = NODE_BASE[team] + k; });
+    mine.forEach(({ i }, k) => { nodes[i] = (first[team]?.node ?? NODE_BASE[team]) + k; });
   }
   return { data, objects, scripts, nodes };
 }

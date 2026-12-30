@@ -3,7 +3,7 @@
 //   node map.mjs album <map | file.mix>     -> pictures/1.png ... and pictures/album.json in the folder of the map
 // Each picture is told the moment it is there (a line that starts with PICTURE), so the window can show them one by one.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
-import { sceneOf, shot } from '../renegade-builder/look.mjs';
+import { outside, sceneOf, shot } from '../renegade-builder/look.mjs';
 import { views, clearEye } from './pictures.mjs';
 import { findMap, readBuilt } from './read-map.mjs';
 const ROOT = fileURLToPath(new URL('../../../', import.meta.url)), DESIGNS = path.join(ROOT, 'source/tools/renegade-builder/designs');
@@ -45,7 +45,7 @@ export async function album(target, { most = 12, to, say = () => {} } = {}) {
     const roof = Math.max(...facts.buildings.map((b) => b.at?.[2] ?? 0), 0) + 80; near(mid, 'The middle of the map', 70, levels(...mid).find((l) => l.up && l.z < roof)?.z);
   }
   list = list.slice(0, most); for (const f of fs.readdirSync(dir)) if (/^\d+\.png$/.test(f)) fs.rmSync(path.join(dir, f));
-  const pictures = []; for (const [i, v] of list.entries()) { const f = i + 1 + '.png'; shot(scene, path.join(dir, f), v.eye, v.look, { roof: true, size: v.size ?? [1000, 620], reach: 900 }); const p = { file: f, shows: v.what, ...(v.over && { over: v.over }) };   // over: the middle of the picture on the map, and how many metres its width is
+  const pictures = []; for (const [i, v] of list.entries()) { const f = i + 1 + '.png'; shot(scene, path.join(dir, f), v.eye, v.look, { roof: true, size: v.size ?? [1000, 620], reach: 900 }); const p = { file: f, shows: v.what, ...(v.over && { over: v.over }), cam: { eye: outside(scene.all, v.eye), look: v.look } };   // over: the middle of the picture on the map, and how many metres its width is
     pictures.push(p); fs.writeFileSync(path.join(dir, 'album.json'), JSON.stringify(pictures, null, 1)); say('PICTURE ' + JSON.stringify({ ...p, of: list.length })); }
   return { ok: true, map: path.basename(file), folder: path.relative(ROOT, dir), pictures };
 }

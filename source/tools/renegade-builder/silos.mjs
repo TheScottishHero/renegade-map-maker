@@ -128,8 +128,8 @@ export function addSiloRecords(level, source, silos) {
     const T1 = TEAMS[s.team], r = plain.find((q) => valueOf(source, q, 0x364ca02f, 2)?.readUInt32LE(0) === T1.refinery);
     if (!r || r.t !== 0x40137) throw new Error('silo: no refinery of ' + s.team + ' in the source level');
     if (nodes.has(s.node)) throw new Error('silo: number ' + s.node + ' is taken'); nodes.add(s.node);
-    const me = u32(347000000 + i * 8), at = f32(...s.at), hp = f32(HEALTH);
-    return changed(source, r, { 0x100100: u32(347000004 + i * 8), 0x364ca02f: { 2: u32(T1.def), 3: u32(s.node) }, 0x367a68a4: { 3: me, 4: me }, 0x255f4723: { 1: me }, 0x3689a7ac: { 3: hp, 4: hp, 5: u32(ARMOUR), 8: u32(ARMOUR) }, 0xc56bd31: { 1: at, 3: Buffer.concat([at, f32(50)]) } });
+    const mine = s.numbers ?? 347000000 + i * 8, me = u32(mine), at = f32(...s.at), hp = f32(HEALTH);
+    return changed(source, r, { 0x100100: u32(mine + 4), 0x364ca02f: { 2: u32(T1.def), 3: u32(s.node) }, 0x367a68a4: { 3: me, 4: me }, 0x255f4723: { 1: me }, 0x3689a7ac: { 3: hp, 4: hp, 5: u32(ARMOUR), 8: u32(ARMOUR) }, 0xc56bd31: { 1: at, 3: Buffer.concat([at, f32(50)]) } });
   }));
   const end = chain.at(-1).de, out = Buffer.concat([level.subarray(0, end), add, level.subarray(end)]);
   for (const k of chain) out.writeUInt32LE((level.readUInt32LE(k.p + 4) + add.length) >>> 0, k.p + 4);

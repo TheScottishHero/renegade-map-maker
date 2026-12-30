@@ -18,6 +18,20 @@ The table of what is seen from where (chunk 4700) is taken out, or things vanish
 
 A new change for finished maps goes into `CHANGES` in `edit-map.mjs`, with the words people use for it.
 
+## A silo, a repair pad, towers or a yard for any map
+
+    node map.mjs edit <map, or file.mix> add="silo" where="between power plant and refinery" name=<new name>
+
+- `add=` a Tiberium silo, a repair pad, "2 guard towers" (Nod gets turrets) or a base yard by its name in `guides/STRUCTURES.md` ("fuel depot").
+- `where=` "between X and Y", "beside the barracks", or `x,y` in metres. Without it the program picks the usual place. `try=yes` tells the places and builds nothing.
+- `picture=<file>` in place of `where=`: a picture of the map with a mark on it.
+
+How the place is found (`base-spots.mjs`): the ground is flat, nothing hangs in or stands beside it, it is not on the way of the harvester, not where somebody appears, a tank can still drive past, and a tank reaches the pad. **Both teams get it or nobody does.** The second team's place is the one with the same distances to its own buildings. No room is an answer: Mesa has no flat place for a second pad, so none is built.
+
+How it gets in (`add-base.mjs`): new models lie in a file of their own, `pwbase.w3d`. Every new part has the visibility number 0, which means "always drawn", so the map's own table of what is seen from where stays as it is. The silo and the pad are real buildings with a health bar. Numbers come from ranges that are free in this very map. `addChecks` compares the new file with the old one.
+
+**The marked picture** (`marked-picture.mjs`): it is laid over our own pictures of the map (from above, the bases, the buildings), and what is different is the mark. Our camera is known, so the mark is a point of the ground, right to about a metre. The picture may be cut out, smaller, a .jpg or a screenshot with a window round it. A picture from the game or from elsewhere is turned away with the reason. We tried an AI for those: qwen3.5:9b named the right building in 2 of 10 pictures and gave nearly the same answer to all.
+
 ## Smoother, for any map
 
     node map.mjs edit <map, or file.mix> faster=yes name=<new name>

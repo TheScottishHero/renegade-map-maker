@@ -13,6 +13,7 @@
 | **Open a map in the Level Editor**: the `.lvl` and all it needs | `node map.mjs editor <map.mix or name>`, or the button in the window |
 | **Take a finished map apart** and read what was built, the game's own maps too | `node map.mjs read <map.mix or name>` |
 | See one building inside and out | `node map.mjs building "sushi bar"` |
+| **Put a Tiberium silo, a repair pad, guard towers or a base yard into any finished map**, the same for both teams, where you say, click, or mark it on a picture | "Add to both bases" in the window, "add a silo between the power plant and the refinery", or `node map.mjs edit <map or .mix> add="silo" where="between power plant and refinery" name=<new name>` |
 | Turn any finished map into a flying map: helicopters, roof ramps, an unseen lid | `node map.mjs edit <map or file.mix> flying=yes name=<new name>` |
 | **Runs smoother, looks the same**: the game skips what stands behind walls and hills | by itself in every new map; for a finished one `node map.mjs edit <map or file.mix> faster=yes name=<new name>` |
 | **Infantry only maps**: Power Plant, Refinery, Barracks or Hand of Nod. No vehicles to buy; the harvesters still drive | "infantry only" in the wish, or press it on the main screen |

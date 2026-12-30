@@ -112,9 +112,9 @@ export function widenTerrain(b, pads = []) {
   return { data: Buffer.concat(parts), log };
 }
 // the body of the pad out of Glacier Flying, stood on our ground the way it stands there, flat sides to the buildings
-function padBody(glacier, pad) {
-  for (const k of kids(glacier)) { if (k.t !== 0) continue; const M = readMesh(glacier, k); if (M.name !== pad.body) continue; const own = Buffer.from(glacier.subarray(k.p, k.de)), R = [[1, 0, 0], [0, 1, 0], [0, 0, 1]], c = [0, 1].map((a) => (Math.min(...M.verts.map((v) => v[a])) + Math.max(...M.verts.map((v) => v[a]))) / 2), low = Math.min(...M.verts.map((v) => v[2]));
-    placeMeshMatrix(own, 8, own.length, R, [pad.at[0] - c[0], pad.at[1] - c[1], GROUND - low]); const h = kids(own, 8).find((q) => q.t === 0x1f); own.fill(0, h.ds + 24, h.ds + 40); own.write('MP_HRGLAS', h.ds + 24, 'latin1'); return { data: own, name: 'MP_HRGLAS.' + pad.body, low }; }
+export function padBody(glacier, pad, model = 'MP_HRGLAS') {
+  for (const k of kids(glacier)) { if (k.t !== 0) continue; const M = readMesh(glacier, k); if (M.name !== pad.body) continue; const own = Buffer.from(glacier.subarray(k.p, k.de)), R = pad.R ?? [[1, 0, 0], [0, 1, 0], [0, 0, 1]], c = [0, 1].map((a) => (Math.min(...M.verts.map((v) => v[a])) + Math.max(...M.verts.map((v) => v[a]))) / 2), low = Math.min(...M.verts.map((v) => v[2]));
+    placeMeshMatrix(own, 8, own.length, R, [pad.at[0] - (R[0][0] * c[0] + R[0][1] * c[1]), pad.at[1] - (R[1][0] * c[0] + R[1][1] * c[1]), (pad.z ?? GROUND) - low]); const h = kids(own, 8).find((q) => q.t === 0x1f); own.fill(0, h.ds + 24, h.ds + 40); own.write(model, h.ds + 24, 'latin1'); return { data: own, name: model + '.' + pad.body, low }; }
   throw Error('no repair pad in Glacier Flying');
 }
 // ---- the level files: every stored place in the base goes with what it belongs to
@@ -163,19 +163,19 @@ function addStatics(b, glacier) {
 // What a repair pad needs before it heals (RepairBayGameObj in the game's published source):
 //   1. the controller, of the right team; 2. its definition, which is not in the standard game: <map name>.ddb has to bring it;
 //   3. a zone of the kind Vehicle_Repair on the pad: the controller takes the nearest one, and mends every vehicle in it that has a driver of its team
-function addRepairZone(b, glacier, pad, nr) {
+export function addRepairZone(b, glacier, pad, nr) {
   const LIST = [0x3c51c461, 0x40000, 0x36a82ea6, 0x36a82ea5], G = chain(glacier, LIST).at(-1), box = (d, k) => micros(d, kids(d, kids(d, k.ds, k.de).find((q) => q.t === 0x100101).ds, k.de).find((q) => q.t === 0x3703bcbf)).find((m) => m.id === 1).o;
   const rec = kids(glacier, G.ds, G.de).filter((k) => k.t === 0x40122).find((k) => { const [x, y] = F(glacier, box(glacier, k) + 36, 2); return Math.hypot(x - pad.from[0], y - pad.from[1]) < 2; }); if (!rec) throw Error('no repair zone in Glacier Flying');
-  const { data } = renew(glacier.subarray(rec.p, rec.de), 297000000 + nr * 100000), whole = kids(data)[0], o = box(data, whole), z = data.readFloatLE(o + 44) - 0.1; f32s([...pad.at, GROUND + z]).copy(data, o + 36);
+  const { data } = renew(glacier.subarray(rec.p, rec.de), (pad.numbers ?? 297000000) + nr * 100000), whole = kids(data)[0], o = box(data, whole), z = data.readFloatLE(o + 44) - 0.1; f32s([...pad.at, (pad.z ?? GROUND) + z]).copy(data, o + 36); if (pad.R) { const B = F(data, o, 9); f32s([0, 1, 2].flatMap((i) => [0, 1, 2].map((j) => [0, 1, 2].reduce((q, k) => q + pad.R[i][k] * B[k * 3 + j], 0)))).copy(data, o); }
   (function walk(s, e) { for (const k of kids(data, s, e)) { if (k.c) walk(k.ds, k.de); else if (k.t === 0x364ca02f) data.writeUInt32LE(pad.node + 1, micros(data, k).find((m) => m.id === 3).o); } })(0, data.length);
   const up = chain(b, LIST); return splice(b, up, up.at(-1).de, up.at(-1).de, data);
 }
 // the game does not go by the name of the file: the level file says which layout and which definitions belong to it
 export function nameInside(b, name) { const [k] = chain(b, [0x3c51c460]), m = micros(b, k).find((q) => q.id === 1), v = Buffer.from(name + '.lsd\0', 'latin1'); return splice(b, [k], m.o - 2, m.o + m.n, Buffer.concat([Buffer.from([1, v.length]), v])); }
-function addRepairBay(b, glacier, pad, nr) {
+export function addRepairBay(b, glacier, pad, nr) {
   const LIST = [0x3c51c461, 0x40000, 0x36a82ea6, 0x36a82ea5], SCRIPTS = [0x3c51c461, 0x40000, 0x36a82eab], G = chain(glacier, LIST).at(-1), deep = (d, s, e, t) => { for (const c of kids(d, s, e)) { if (c.t === t) return c; if (c.c) { const r = deep(d, c.ds, c.de, t); if (r) return r; } } return null; }, at = (d, k) => micros(d, deep(d, k.ds, k.de, 0xc56bd31)).find((m) => m.id === 1).o;
   const rec = kids(glacier, G.ds, G.de).filter((k) => k.t === 0x40145).find((k) => { const o = at(glacier, k); return Math.hypot(glacier.readFloatLE(o) - pad.from[0], glacier.readFloatLE(o + 4) - pad.from[1]) < 2; }); if (!rec) throw Error('no such repair bay in Glacier Flying');
-  const { data, fresh } = renew(glacier.subarray(rec.p, rec.de), 296000000 + nr * 100000), root = { ds: 0, de: data.length }; for (const m of micros(data, deep(data, 0, data.length, 0xc56bd31))) { if (m.id === 1 || m.id === 3) f32s([...pad.at, GROUND + 0.1]).copy(data, m.o); }
+  const { data, fresh } = renew(glacier.subarray(rec.p, rec.de), (pad.numbers ? pad.numbers + 5000 : 296000000) + nr * 100000), root = { ds: 0, de: data.length }; for (const m of micros(data, deep(data, 0, data.length, 0xc56bd31))) { if (m.id === 1 || m.id === 3) f32s([...pad.at, (pad.z ?? GROUND) + 0.1]).copy(data, m.o); }
   const def = micros(data, deep(data, 0, data.length, 0x364ca02f)); data.writeUInt32LE(pad.node, def.find((m) => m.id === 3).o);
   const S = chain(glacier, SCRIPTS).at(-1), own = glacier.readUInt32LE(deep(glacier, rec.ds, rec.de, 0x100100).ds), mine = kids(glacier, S.ds, S.de).filter((k) => k.c && kids(glacier, k.ds, k.de).some((l) => micros(glacier, l).some((m) => m.id === 4 && m.n === 4 && glacier.readUInt32LE(m.o) === own))); if (mine.length !== 1) throw Error('the repair bay has ' + mine.length + ' scripts, 1 was expected');
   const scr = Buffer.from(glacier.subarray(mine[0].p, mine[0].de)); for (const l of kids(scr, 8)) for (const m of micros(scr, l)) if (m.n === 4 && [3, 4].includes(m.id)) scr.writeUInt32LE(fresh(scr.readUInt32LE(m.o)), m.o);

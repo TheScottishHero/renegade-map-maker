@@ -1,6 +1,7 @@
 // ask-agent.mjs (26 Dec 2026): node map.mjs ask "<what you want>"  -> a model on THIS computer does the job from start to finish.
 // It gets six tools and nothing else: it cannot edit a file, overwrite a map, loosen a check or write into the game. The report at the end is made
 // from what the program measured, not from what the model says, so a small model cannot claim a pass that did not happen.
+import { itemsIn, newName } from './add-words.mjs';
 import { strikesAsked } from './sky-words.mjs'; import { strikesIn, wantsStorm } from './storm-words.mjs';
 import { salvosIn, wantsRain } from './rocket-words.mjs';
 import { harvesterWaysIn, tankWaysIn, wantsHarvesterGates, wantsTankGates, wantsTeleporters, waysIn } from './teleport-words.mjs';
@@ -88,6 +89,7 @@ export function aboutMap(request, maps = [], open) {
   // "C&C_HourglassPad3 flying", "the flying buildings instead", "make air version": the flying version of the map that is named or open
   const air = /\b(?:fly(?:ing)?|air|helicopter|heli|chopper|vtol) (?:version|variants?|buildings?|ones?|mode|map)\b|\bramps?\b.*\broofs?\b/i.test(t) && !/\bmap (?:with|that|in|of)\b/i.test(t), on = maps.find((m) => m.id === open); if (named && !fresh && (air || /^\W*c&c_\S+\s+(?:fly|flying|helicopters?)\W*$/i.test(t))) return named;
   if (on && !fresh && air) return on;
+  const other = wantsOriginal(t); if (on && other && !full(on).some((q) => q.startsWith(other)) && !/\b(?:this|opened) (?:map|level|one)\b/i.test(t)) return null;   // "add a pad to C&C Field" while another map lies open
   return on && !fresh && (/\b(?:this|that|the|my|opened|same) (?:map|level|one|file|mix)\b|\b(?:in|on|to|of) it\b|\bmake it\b/i.test(t) || /^\W*(?:please |can you |could you |now |just |ok(?:ay)? )*(?:swap|change|replace|add|remove|delete|convert|turn|edit|modify|move|enable|allow|fix)\b/i.test(t)) ? on : null;
 }
 // "swap the buildings in C&C_HourglassPad3" on a computer that has no such map: not the original Hourglass, and not a new map
@@ -97,7 +99,15 @@ export function notHere(request, maps = []) {
 }
 // the changes for any finished map that the words ask for
 export const changesIn = (request, changes = {}) => Object.entries(changes).filter(([, c]) => { const w = c.words.exec(request)?.[0]; return w && !refused(request, w.toLowerCase()); }).map(([k]) => k);
-export async function changeMap(request, m, { change, changes = {}, exists, teleport, storm, rockets, strikes }) {
+// things for both bases of a finished map: a silo, a repair pad, towers. A gate or a storm is another matter
+const baseThings = (request, changes = {}, picture) => (!changes.added || wantsTeleporters(request) || wantsTankGates(request) || wantsHarvesterGates(request) ? { items: [] } : itemsIn(request, { asked: !!picture }));
+export async function changeMap(request, m, { change, changes = {}, exists, teleport, storm, rockets, strikes, picture }) {
+  const things = baseThings(request, changes, picture); if (things.why || things.items.length || picture) {
+    const title = m.title ?? m.id; if (things.why) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. ' + things.why + '.' };
+    const name = newName(title, things.items, exists), r = await change(m.path ?? m.id, { name, kinds: ['added'], items: things.items, picture, words: request }), rest = changesIn(request, changes);
+    if (!r.ok) return { ok: false, maps: [], about: title, says: 'No map was made, and ' + title + ' is as it was. ' + r.why[0].toUpperCase() + r.why.slice(1) + (r.failed ? ': ' + r.failed.join('; ') : '') + '.' };
+    return { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + '. ' + r.added + (rest.length ? ' Only this was done. Ask again on the new map to ' + changes[rest[0]].short + '.' : '') + ' Nothing else was changed, and ' + title + ' itself is as it was. Nobody has played it yet.' };
+  }
   if (strikes && strikesAsked(request) && !changesIn(request, changes).length) {
     const title = m.title ?? m.id, r = await strikes(m.id, { asked: strikesAsked(request) }); return r.ok ? { ok: true, maps: [r], about: title, says: 'Made ' + r.map + ' out of ' + title + ', with ' + r.skyStrikes.says + '. ' + title + ' itself is as it was. Nobody has played it yet.' } : { ok: false, maps: r.map && r.name ? [r] : [], about: title, says: 'No strikes were made, and ' + title + ' is as it was. ' + [].concat(r.why ?? r.failed ?? '').map((x) => (typeof x === 'string' ? x : x.check ?? '')).join('; ') + '.' };
   }
@@ -189,12 +199,16 @@ export const missingIn = (done) => done.filter((d) => d.ok && d.notInThisMap?.le
 // a model that made the map and then only said "done" has done the job: the program writes the report from what it measured
 export const report = (done) => { const good = done.filter((d) => d.ok), bad = done.filter((d) => !d.ok); return done.length ? [good.length && 'Made: ' + good.map((d) => d.name + (d.passed ? ' (' + d.passed + ')' : '')).join(', ') + '. Nobody has played ' + (good.length > 1 ? 'them' : 'it') + ' yet.', bad.length && 'Did not pass: ' + bad.map((d) => d.name ?? 'a map').join(', ') + '.'].filter(Boolean).join(' ') : 'the model stopped without making a map'; };
 export async function ask(request, parts, { root, model, steps = 14, chat, guide } = {}) {
-  const have = parts.maps?.() ?? [], about = parts.change && aboutMap(chosen(request).rest, have, parts.open); if (about) return changeMap(request, about, parts);
+  const have = parts.maps?.() ?? [], about = parts.change && (aboutMap(chosen(request).rest, have, parts.open) ?? (parts.picture && !wantsOriginal(request) ? have.find((m) => m.id === parts.open) : null)); if (about) return changeMap(request, about, parts);
   const gone = parts.change && notHere(chosen(request).rest, have); if (gone) return { ok: false, maps: [], about: gone, says: 'No map was made. I do not have ' + gone + ' here. Drop its .mix file into the window first (or give the file to: node map.mjs edit <file.mix> flying=yes name=<new name>), then ask again.' };
   // the same for a map of the game: "make Field a flying map"
   const g = parts.change && changesIn(request, parts.changes).length ? wantsOriginal(request) ?? new RegExp('\\b(?:make|turn|convert|(?:version|variant|copy) of|helicopters? (?:on|in|to|for))\\s+(?:the\\s+)?(?:map\\s+)?(?:c&c[_ ])?(' + STOCK + ')\\b(?!\\w)', 'i').exec(request)?.[1].toLowerCase() : null; if (g) { return changeMap(request, { id: g, title: 'C&C_' + g[0].toUpperCase() + g.slice(1) }, parts); }
   // an original map we have no change for: a small model gave up here or drew a new map, so the program answers
-  const ready = Object.keys(parts.edits ?? {}), original = wantsOriginal(request); if (original && !ready.includes(original)) return { ok: false, maps: [], original, says: 'No map was made. You asked for the original ' + original[0].toUpperCase() + original.slice(1) + ' with a change, and there is no ready change for that map yet' + (ready.length ? ' (there is one for: ' + ready.join(', ') + ')' : '') + '. guides/EDIT-A-MAP.md explains how one is written. If you want a new map instead, say "a new map" and what should be on it.' };
+  const ready = Object.keys(parts.edits ?? {}), original = wantsOriginal(request), put = parts.change && original ? baseThings(request, parts.changes, parts.picture) : { items: [] };
+  if (original && (put.items.length || put.why || parts.picture) && !(ready.includes(original) && put.items.every((q) => (q.kind === 'pad' || q.kind === 'tower') && !Object.keys(q.wish).length))) return changeMap(request, { id: original, title: 'C&C_' + original[0].toUpperCase() + original.slice(1) }, parts);
+  // no map open, none named: "add a silo to this map" is not a wish for a new one
+  if (parts.change && !original && baseThings(request, parts.changes, parts.picture).items.length && /\b(?:this|that|my|opened) (?:map|level|one)\b|\bedit\b/i.test(request)) return { ok: false, maps: [], says: 'No map was made. Which map should it go into? Open it first (drop its .mix file into the window), or say its name.' };
+  if (original && !ready.includes(original)) return { ok: false, maps: [], original, says: 'No map was made. You asked for the original ' + original[0].toUpperCase() + original.slice(1) + ' with a change, and there is no ready change for that map yet' + (ready.length ? ' (there is one for: ' + ready.join(', ') + ')' : '') + '. guides/EDIT-A-MAP.md explains how one is written. If you want a new map instead, say "a new map" and what should be on it.' };
   // a plain question, or nothing to build from: the program answers. Both AIs built a map for these
   const told = Object.keys(parts.edits ?? {}).length && original ? null : answerTo(request) ?? tooVague(request, saidIn(request).size); if (told) return { ok: false, maps: [], says: told };
   model ??= await localModel().catch(() => null); if (!model && !chat) return { ok: false, why: 'no local model answered at ' + HOST + '. Start Ollama and install one, for example: ollama pull qwen3.5:9b. Another program or address: localAi in config.json' };

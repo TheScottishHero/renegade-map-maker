@@ -45,7 +45,7 @@ The chat window of Ollama cannot build maps: it cannot run the tools. Use the wi
 
 **Action all over the map?** Say "with an ion storm", "a rocket bombardment", "a meteor shower", "air strikes", "tiberium gas shells" or "nuclear strikes". All of it is in the map file. **Low fps, falling snow?** `node map.mjs edit <map or .mix> effects=no name=<new name>`.
 
-**A whole city?** `node map.mjs city "grand theft" name=mycity`. **Curious what is in a map you have?** `node map.mjs read Under`, or give it any `.mix`. **Helicopters in any map?** `node map.mjs edit <map or .mix> flying=yes name=<new name>`. **Pictures of a map?** `node map.mjs album <name or .mix>`. **Change it by hand?** `node map.mjs editor <name or .mix>` writes the files for the Renegade Level Editor; every new map has them already, in `level-editor/` beside the `.mix`.
+**A whole city?** `node map.mjs city "grand theft" name=mycity`. **Curious what is in a map you have?** `node map.mjs read Under`, or give it any `.mix`. **A silo or a repair pad in a map you have?** Open it and press "Add to both bases", or `node map.mjs edit <map or .mix> add="silo" where="between power plant and refinery"`. **Helicopters in any map?** `node map.mjs edit <map or .mix> flying=yes name=<new name>`. **Pictures of a map?** `node map.mjs album <name or .mix>`. **Change it by hand?** `node map.mjs editor <name or .mix>` writes the files for the Renegade Level Editor; every new map has them already, in `level-editor/` beside the `.mix`.
 
 It takes about ten minutes. The map is then in `output/maps/<name>/with-base-spawns/`: copy the `.mix` into the `Data` folder of your game. More: `INSTALL.md`.
 

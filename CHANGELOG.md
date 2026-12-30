@@ -1,5 +1,14 @@
 # Changes
 
+## 1.12.0 (30 December 2026)
+
+- **Add things to a map you already have.** A Tiberium silo, a repair pad, guard towers and turrets, or one of 66 base yards, in any finished `.mix`. Both teams always get the same, each as far from its own buildings. Your old map stays.
+- **Say where.** "Add a Tiberium silo between the GDI Power Plant and Refinery" works as it stands. So does pressing "Add to both bases" and clicking on the map: you see both places before anything is built.
+- **Or draw it.** Take a picture the map maker made of your map, put a circle, a cross or a picture of a silo on it, and drop it in. A piece of the picture or a screenshot works too. No AI is needed. A picture from inside the game is not understood, and the map maker says so.
+- **It looks for a good place first:** flat, free, not on the way of the harvester, not where players appear, and with room for a tank to pass. If one team has no such place, nobody gets it, and you are told why.
+- On the command line: `node map.mjs edit <map or file.mix> add="silo" where="between power plant and refinery"`.
+- **Put right:** "add ... to C&C Field" while another map was open is now about Field.
+
 ## 1.11.2 (30 December 2026)
 
 - **Put right: maps with Tiberium silos, tank gates or harvester gates stopped the game while loading** ("Object ID collision found, unable to continue"). Two objects had one number. New maps are right by themselves.

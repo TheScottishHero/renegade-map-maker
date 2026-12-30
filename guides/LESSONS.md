@@ -342,3 +342,11 @@ The owner: "ensure that the fps on maps is high else it's unplayable", and "no l
 - **A new shape:** draw it in `presets/shapes.json`, `node map.mjs routes <shape>`, then lay out a whole map on it in a wide land (a green valley) as well as a desert. A shape that is 49% open on paper can still be 67% open with its places on it (65% at most). Thin side roads (7 m) and an arena of 20 m, not 28, bring it down.
 - **Name a shape so that no thing has its name.** "Eye" took the eye doctor and "ladder" would take every ladder: it is `eye-shape`, `ladder-shape`. The page and `Shape of the map: eye` still find it.
 - **A check needs a body too.** The camera of a tank is 4.5 m up, a tunnel 3.6 m high: the check looked from inside the rock and saw the whole map "missing". When a check fails at one spot only, look at what is above and below that spot first.
+
+## Adding to a finished map (30 December)
+
+- **A player asked for a silo between two buildings, and we said it cannot be done.** Whatever the map maker can put into a new map, people will want in a map they have.
+- **Do not work out anew what the map already knows.** The first way rebuilt the table of what is seen from where and failed on five maps of the game. New parts with the number 0 are always drawn, and the old table stays.
+- **Ask a small AI for words, never for a place.** It said "Refinery, Power Plant" to nearly every picture. Laying the marked picture over our own is exact and takes seconds.
+- **The name that is said beats the map that is open.** "Add a pad to C&C Field" with Hourglass on the screen went into Hourglass. The test found it.
+- **A file that only reads words must not import the builder.** The builder needs the game's data at once, and setup runs before that is there. `add-words.mjs` reads the preset file itself. The test "setup can start on a computer that has no game data yet" catches it.
