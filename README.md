@@ -41,7 +41,7 @@ The chat window of Ollama cannot build maps: it cannot run the tools. Use the wi
 
 **You have a drawing?** `node map.mjs ask "green valley at dusk" picture="plan.jpg" name=myvalley`. Your AI must be able to see pictures.
 
-**Teleporters?** Say "with teleporters from the base to the castle", or for a map you made: `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`. A soldier walks into the blue ring and presses E. Say "with tank gates" (or add `tanks=yes`) for a big ring that a Mammoth drives through.
+**Teleporters?** Say "with teleporters from the base to the castle", or for a map you made: `node map.mjs teleporter <map> from="base" to="castle" name=<new name>`. A soldier runs into the blue ring and comes out of the other one, no key needed. Say "with tank gates" (or add `tanks=yes`) for a big ring that a Mammoth drives through.
 
 **Action all over the map?** Say "with an ion storm", "a rocket bombardment", "a meteor shower", "air strikes", "tiberium gas shells" or "nuclear strikes". All of it is in the map file. **Low fps, falling snow?** `node map.mjs edit <map or .mix> effects=no name=<new name>`.
 

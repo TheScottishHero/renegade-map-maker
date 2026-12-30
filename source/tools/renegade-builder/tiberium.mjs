@@ -16,8 +16,9 @@ export function fields(d) {
 export const fieldFor = (d, key) => { const f = fields(d); return (isNod(key) && f[1]) || f[0] || null; };
 
 // where the zone box must sit so the quarter the harvester visits is centred on the crystals
-export const zoneCentre = ([x, y, z]) => [x - REACH[0] / 2, y - REACH[1] / 2, z];
-export const harvestArea = ([x, y]) => ({ min: [x, y], max: [x + REACH[0], y + REACH[1]] });
+// band: how wide (in y) the strip is that the harvester visits. Behind a harvester gate it is 6 m: a truck needs 24 m to turn round, and this keeps the whole turn on level ground
+export const zoneCentre = ([x, y, z], band = REACH[1]) => [x - REACH[0] / 2, y - band / 2, z];
+export const harvestArea = ([x, y], band = REACH[1]) => ({ min: [x, y], max: [x + REACH[0], y + band] });
 
 // refineries: [{ key, at: [x, y] }]
 export function fieldProblems(d, refineries) {

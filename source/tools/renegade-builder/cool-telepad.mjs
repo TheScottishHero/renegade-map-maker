@@ -8,6 +8,7 @@ const N = 36, HIGH = 2.42, AMBER = [[0.46, 0.58], [0.6, 0.58], [0.6, 0.68], [0.4
 const draw = (t) => {
   const { tube, face, two, obox, b, pool } = t, top = PAD.top, Y = 0.62, half = 0.34, turn = -Math.PI / 2;
   const at = (r, k, y, n = N) => { const a = 2 * Math.PI * k / n + turn; return [r * Math.cos(a), y, HIGH + r * Math.sin(a)]; };
+  const up = (tex, z) => (z > 2.65 ? tex + '^' : tex);   // 30 Dec: the upper half of the ring stops shots only: a soldier goes up through it (walk-gate.mjs)
   // the platform, deep in the ground, and the ramp up to it
   b(-2.0, 2.0, -1.45, 1.6, -PAD.foot, top, X.conc, X.plate);
   { const y0 = -1.45, y1 = -3.35, z1 = -PAD.foot + 0.15, w = 1.25, d = -PAD.foot;
@@ -17,17 +18,17 @@ const draw = (t) => {
       const g = (y, q) => [s * (w + 0.1) + q * 0.05, y, z1 + (y - y1) / (y0 - y1) * (top - z1) + 0.185]; face(WHITE, [g(y1 + 0.1, -1), g(y1 + 0.1, 1), g(y0 - 0.1, 1), g(y0 - 0.1, -1)], [[0.49, 0.49], [0.51, 0.49], [0.51, 0.51], [0.49, 0.51]]); }
     face(X.dark, [[-w, y1, d], [w, y1, d], [w, y1, z1], [-w, y1, z1]], [[0, 0], [1, 0], [1, 0.1], [0, 0.1]]); }
   // the ring: an outer band, a sunk track with its marks, an inner band; closed inside, outside and at the back
-  const R = [2.2, 2.34, 2.62, 2.85], band = (tex, r0, r1, y, s, m = 1) => each(N, (k) => { const p = [at(r0, k, y), at(r1, k, y), at(r1, k + 1, y), at(r0, k + 1, y)], u = [[0, 0], [0, 0.35 * m], [0.42 * m, 0.35 * m], [0.42 * m, 0]]; face(tex(k), s > 0 ? [...p].reverse() : p, s > 0 ? [...u].reverse() : u); });
-  const rim = (tex, r, y0, y1, out) => each(N, (k) => { const p = [at(r, k, y0), at(r, k + 1, y0), at(r, k + 1, y1), at(r, k, y1)], u = [[0, 0], [0.42, 0], [0.42, 0.5], [0, 0.5]]; face(tex, out ? [...p].reverse() : p, out ? [...u].reverse() : u); });
+  const R = [2.2, 2.34, 2.62, 2.85], band = (tex, r0, r1, y, s, m = 1) => each(N, (k) => { const p = [at(r0, k, y), at(r1, k, y), at(r1, k + 1, y), at(r0, k + 1, y)], u = [[0, 0], [0, 0.35 * m], [0.42 * m, 0.35 * m], [0.42 * m, 0]]; face(up(tex(k), Math.max(...p.map((q) => q[2]))), s > 0 ? [...p].reverse() : p, s > 0 ? [...u].reverse() : u); });
+  const rim = (tex, r, y0, y1, out) => each(N, (k) => { const p = [at(r, k, y0), at(r, k + 1, y0), at(r, k + 1, y1), at(r, k, y1)], u = [[0, 0], [0.42, 0], [0.42, 0.5], [0, 0.5]]; face(up(tex, Math.max(...p.map((q) => q[2]))), out ? [...p].reverse() : p, out ? [...u].reverse() : u); });
   const f = Y - half, back = Y + half, dark = () => X.dark, marks = (k) => (k % 2 ? X.steel : X.dark);
   for (const [y, s] of [[f, -1], [back, 1]]) { band(dark, R[2], R[3], y, s); band(marks, R[1], R[2], y - s * 0.07, s, 1.4); band(dark, R[0], R[1], y, s); const [lo, hi] = s < 0 ? [y, y + 0.07] : [y - 0.07, y]; rim(X.dark, R[2], lo, hi, false); rim(X.dark, R[1], lo, hi, true); }
   rim(X.dark, R[3], f, back, true); rim(X.steel, R[0], f, back, false);
   // small teeth along the track, and the nine clamps with their lamps (two of them are in the platform)
-  each(N, (k) => { if (k % 4 === 0) return; const a = 2 * Math.PI * k / N + turn, r = (R[1] + R[2]) / 2; if (HIGH + r * Math.sin(a) < top + 0.1) return; obox(X.light, [r * Math.cos(a), f + 0.045, HIGH + r * Math.sin(a)], [0.24, 0.06, 0.045], 0, a); });
+  each(N, (k) => { if (k % 4 === 0) return; const a = 2 * Math.PI * k / N + turn, r = (R[1] + R[2]) / 2; if (HIGH + r * Math.sin(a) < top + 0.1) return; obox(up(X.light, HIGH + r * Math.sin(a) + 0.15), [r * Math.cos(a), f + 0.045, HIGH + r * Math.sin(a)], [0.24, 0.06, 0.045], 0, a); });
   each(9, (j) => { const a = Math.PI / 2 + 2 * Math.PI * j / 9, c = Math.cos(a), s = Math.sin(a); if (HIGH + 2.7 * s < top + 0.35) return; const put = (r, q, y) => [r * c - q * s, y, HIGH + r * s + q * c];
-    obox(X.steel, put(2.76, 0, Y), [0.42, half * 2 + 0.24, 0.62], 0, a);
-    for (const [y, w] of [[f - 0.135, -1], [back + 0.135, 1]]) { const v = [put(2.93, -0.25, y), put(2.93, 0.25, y), put(2.58, 0.07, y), put(2.58, -0.07, y)]; face(X.hot, w < 0 ? v : [...v].reverse(), AMBER); }
-    const o = 2.985, l = [put(o, -0.2, f - 0.06), put(o, 0.2, f - 0.06), put(o, 0.2, back + 0.06), put(o, -0.2, back + 0.06)]; face(X.hot, l.reverse(), AMBER); });
+    const z = HIGH + 2.76 * s + 0.3; obox(up(X.steel, z), put(2.76, 0, Y), [0.42, half * 2 + 0.24, 0.62], 0, a);
+    for (const [y, w] of [[f - 0.135, -1], [back + 0.135, 1]]) { const v = [put(2.93, -0.25, y), put(2.93, 0.25, y), put(2.58, 0.07, y), put(2.58, -0.07, y)]; face(up(X.hot, z), w < 0 ? v : [...v].reverse(), AMBER); }
+    const o = 2.985, l = [put(o, -0.2, f - 0.06), put(o, 0.2, f - 0.06), put(o, 0.2, back + 0.06), put(o, -0.2, back + 0.06)]; face(up(X.hot, z), l.reverse(), AMBER); });
   // two feet that hold the ring on the platform
   for (const s of [-1, 1]) obox(X.dark, [s * 1.72, Y, top + 0.32], [0.75, 0.95, 0.8], 0, 0);
   // the blue surface, seen from both sides
@@ -75,5 +76,5 @@ const big = (t) => {
     go((k) => { const p = at2(k), n = at2(k + 1); put([hub, half(p), half(n)]); put([half(p), p, n, half(n)]); }); for (let k = 0; k < 6; k++) put([hub, low(k), low(k + 1)]); };
   sheet(0, (p) => two(X.dark, p, p.map(uv))); sheet(-GATE.blue, (p) => face(X.gate, p, p.map(uv))); sheet(GATE.blue, (p) => { const o = [...p].reverse(); face(X.gate, o, o.map(uv)); });
 };
-export const TELEPADS = { [PAD.model]: P('Ring gate, a teleporter that works', 'one of a pair: a soldier walks up into the blue, presses E and steps out of the other one', draw), [GATE.model]: P('Big ring gate for tanks, a teleporter that works', 'one of a pair: drive in from either side, a Mammoth fits, and drive on out of the other one', big) };
+export const TELEPADS = { [PAD.model]: P('Ring gate, a teleporter that works', 'one of a pair: a soldier walks up into the blue, runs in and steps out of the other one', draw), [GATE.model]: P('Big ring gate for tanks, a teleporter that works', 'one of a pair: drive in from either side, a Mammoth fits, and drive on out of the other one', big) };
 export const TELEPAD_GLOW = { effects: {}, lamps: { [PAD.model]: { x: 0, y: -0.6, z: 2.3, reach: 13, colour: [0.35, 0.65, 1] }, [GATE.model]: { x: 0, y: 0, z: 4, reach: 26, colour: [0.35, 0.65, 1] } } };

@@ -8858,18 +8858,6 @@
   {
    "model": "pine_sno",
    "at": [
-    -283,
-    48
-   ],
-   "deg": 20,
-   "own_spot": true,
-   "z": -0.06,
-   "sink": 0,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
     -180,
     56
    ],
@@ -9348,32 +9336,6 @@
    "own_spot": true
   },
   {
-   "model": "dsp_x6rubble1",
-   "at": [
-    -54.6,
-    -129.3
-   ],
-   "deg": 203,
-   "z": 0.085,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_metdrum03",
-   "at": [
-    -51.9,
-    -130
-   ],
-   "deg": 165,
-   "z": -0.002,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
    "model": "dsp_woodpallet",
    "at": [
     -49.1,
@@ -9394,19 +9356,6 @@
    ],
    "deg": 181,
    "z": 0,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_metdrum03",
-   "at": [
-    -51,
-    -129.7
-   ],
-   "deg": 202,
-   "z": -0.002,
    "sink": 0,
    "under": 0,
    "landmark": true,
@@ -11085,18 +11034,6 @@
   {
    "model": "pine_sno",
    "at": [
-    283,
-    48
-   ],
-   "deg": 160,
-   "own_spot": true,
-   "z": -0.06,
-   "sink": 0,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
     288,
     33
    ],
@@ -11499,32 +11436,6 @@
    "own_spot": true
   },
   {
-   "model": "dsp_x6rubble1",
-   "at": [
-    54.6,
-    -129.3
-   ],
-   "deg": 157,
-   "z": 0.085,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_metdrum03",
-   "at": [
-    51.9,
-    -130
-   ],
-   "deg": 195,
-   "z": -0.002,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
    "model": "dsp_woodpallet",
    "at": [
     49.1,
@@ -11545,19 +11456,6 @@
    ],
    "deg": 179,
    "z": 0,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_metdrum03",
-   "at": [
-    51,
-    -129.7
-   ],
-   "deg": 158,
-   "z": -0.002,
    "sink": 0,
    "under": 0,
    "landmark": true,
@@ -13047,19 +12945,6 @@
    ],
    "deg": 193,
    "z": 0.01,
-   "sink": 0,
-   "field": true,
-   "own_spot": true,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
-    57.5,
-    -77.02
-   ],
-   "deg": 98,
-   "z": -0.04,
    "sink": 0,
    "field": true,
    "own_spot": true,

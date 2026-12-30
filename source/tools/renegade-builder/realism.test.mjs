@@ -64,6 +64,11 @@ test('a lamp post is one lit glass and the rest can go dark', () => {
   for (let p = 0; p + 8 <= buf.length;) { const size = buf.readUInt32LE(p + 4) & 0x7fffffff; if (buf.readUInt32LE(p) === 0) glassMesh(buf, p + 8, p + 8 + size) ? glass++ : other++; p += 8 + size; }
   assert.ok(glass >= 1 && other >= 1, glass + ' glass, ' + other + ' other'); assert.ok(brightest(buf) > 0);
 });
+test('30 Dec: the blue of a ring gate keeps its own light at night, the ring itself goes dark', () => {
+  for (const name of ['rl-telepad', 'rl-tankgate']) { const b = basePiece(name, name), buf = Buffer.from(b.data ?? b); let blue = 0, dark = 0;
+    for (let p = 0; p + 8 <= buf.length;) { const size = buf.readUInt32LE(p + 4) & 0x7fffffff, has = buf.toString('latin1', p, p + 8 + size).toLowerCase(); if (has.includes('bluetibeffect')) { assert.ok(glassMesh(buf, p + 8, p + 8 + size), name + ': the blue would go dark'); blue++; } else if (!glassMesh(buf, p + 8, p + 8 + size)) dark++; p += 8 + size; }
+    assert.ok(blue >= 1 && dark >= 1, name); }
+});
 test('a thing named in the wish comes to the base, once', () => {
   assert.equal(baseItems('depot', 'a desert with an oil well and pumpjacks').filter(([m]) => m === 'rl-pumpjack').length, 1);
   assert.equal(baseItems('airbase', 'snow with a helipad').filter(([m]) => m === 'rl-helipad').length, 1); assert.equal(baseItems('depot', 'snow').length, REAL.bases.depot.items.filter(([m]) => m !== 'rl-hazard').length, 'a hazard board is loose stuff');

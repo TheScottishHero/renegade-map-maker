@@ -31,8 +31,8 @@ export { GATE };
 const T = fileURLToPath(new URL('..', import.meta.url));
 // the biggest tank, measured from V_GDI_MAMMTH: 10.5 long, 6.8 wide, 3.1 high
 export const MAMMOTH = { long: 10.5, wide: 6.8, high: 3.1 };
-export const RULE = { land: 24.6, reach: 12.8, see: 0.5, drop: 1.6, over: 7, apart: 10, free: { from: 4, to: 26.3, side: 5.2 }, keys: [3, 8, 13], frames: 16, rate: 30, wait: 1 };
-const FIRST_DEF = 82059801;
+export const RULE = { land: 24.6, reach: 12.8, see: 0.5, seeHarvester: 1.55, drop: 1.6, over: 7, apart: 10, free: { from: 4, to: 26.3, side: 5.2 }, keys: [3, 8, 13], frames: 16, rate: 30, wait: 1 };
+export const FIRST_DEF = 82059401;   // 30 Dec: was 82059801, where the rocket bombardment (rocket-rain.mjs) has its numbers. From 82060000 on they belong to the zones of the game
 
 const turn = (yaw, x, y) => { const a = yaw * Math.PI / 2, c = Math.round(Math.cos(a)), s = Math.round(Math.sin(a)); return [c * x - s * y, s * x + c * y]; };
 // where a gate stands, which way it looks, where a tank comes out in front of it, and the ground that has to be free for that
@@ -60,15 +60,15 @@ export function tankDoors(d) {
     if (l.length !== 2) throw new Error('tank gate ' + name + ' has ' + l.length + ' gates: it needs two'); const [a, b] = l.map((m) => gateOf(d, m)); if (!parallel(a, b)) throw new Error('tank gate ' + name + ': the two gates have to stand parallel');
     // every way passes at its own height, so that two never meet
     const sky = Math.max(skyOver(d, a.at, b.at) + RULE.over, a.at[2] + 22, b.at[2] + 22);
-    return [[a, b, 1], [a, b, -1], [b, a, 1], [b, a, -1]].map(([from, to, side], k) => doorOf(name, i * 4 + k, 'ABCD'[k] + (i + 1), from, to, side, sky + RULE.apart * k, l[0].chosen));
+    return [[a, b, 1], [a, b, -1], [b, a, 1], [b, a, -1]].map(([from, to, side], k) => doorOf(name, i * 4 + k, 'ABCD'[k] + (i + 1), from, to, side, sky + RULE.apart * k, l[0].chosen, l.every((m) => m.harvester) ? RULE.seeHarvester : RULE.see));
   });
 }
 // side: 1 for whoever drives in at the front, -1 at the back
-function doorOf(name, i, short, from, to, side, high, chosen) {
+function doorOf(name, i, short, from, to, side, high, chosen, see = RULE.see) {
   const o = from.at, f = from.front.map((v) => v * side), s = from.side, r2 = (v) => +v.toFixed(3), frame = (y0, y1, x, z0, z1) => { const p = [[y0, -x], [y1, x]].map(([q, w]) => [f[0] * q + s[0] * w, f[1] * q + s[1] * w]); return { c: [(p[0][0] + p[1][0]) / 2, (p[0][1] + p[1][1]) / 2, (z0 + z1) / 2].map(r2), e: [Math.abs(p[0][0] - p[1][0]) / 2, Math.abs(p[0][1] - p[1][1]) / 2, (z1 - z0) / 2].map(r2) }; };
   const out = [f[0] ? -f[0] : 0, f[1] ? -f[1] : 0], land = to.lands[out[0] * to.front[0] + out[1] * to.front[1] > 0 ? 0 : 1];   // on the side of the other gate that it is heading for
   const up = r2(high - o[2]), across = [r2(land[0] - o[0]), r2(land[1] - o[1])], down = r2(high - land[2] - RULE.drop), air = frame(-0.7, RULE.reach, 6.5, -0.7, 4.3), shift = (b, v) => ({ c: b.c.map((q, k) => r2(q + v[k])), e: b.e });
-  return { name, i, model: 'TGATE_AG_' + short, chosen, at: o.map(r2), to: land.map(r2), out, high: r2(high), trigger: frame(0.05, RULE.see, GATE.half - 0.5, 0.5, 3.6),
+  return { name, i, model: 'TGATE_AG_' + short, chosen, at: o.map(r2), to: land.map(r2), out, high: r2(high), trigger: frame(0.05, see, GATE.half - 0.5, 0.5, 3.6),
     // each block: the box where it ends, and the way it jumps to get there
     blocks: [{ box: frame(0.05, RULE.reach, GATE.half, 0.45, 5), jump: [0, 0, up] }, { box: shift(air, [0, 0, up]), jump: [...across, 0] }, { box: shift(air, [...across, up]), jump: [0, 0, -down] }] };
 }
@@ -76,11 +76,11 @@ function doorOf(name, i, short, from, to, side, high, chosen) {
 // ---- the files
 const u32 = (...v) => { const b = Buffer.alloc(4 * v.length); v.forEach((x, i) => b.writeUInt32LE(x >>> 0, i * 4)); return b; }, f32 = (...v) => { const b = Buffer.alloc(4 * v.length); v.forEach((x, i) => b.writeFloatLE(x, i * 4)); return b; }, text = (s) => Buffer.from(s + '\0', 'latin1');
 const chunk = (t, body, c = false) => { const d = Buffer.isBuffer(body) ? body : Buffer.concat(body); return Buffer.concat([u32(t, (d.length | (c ? 0x80000000 : 0)) >>> 0), d]); }, str = (s, n) => { if (s.length >= n) throw new Error('name too long: ' + s); const b = Buffer.alloc(n); b.write(s, 'latin1'); return b; };
-const PIVOTS = ['ROOTTRANSFORM', 'UP', 'ACROSS', 'DOWN'], JUMP = 0x80000000, AXIS = [7, 8, 9];   // time coded channels for x, y and z
+const PIVOTS = ['ROOTTRANSFORM', 'UP', 'ACROSS', 'DOWN'], JUMP = 0x80000000, AXIS = [0, 1, 2];   // x, y and z. The file format also has numbers 7, 8 and 9 for time coded channels, but the game (hcanim.cpp, add_channel) skips those without a word: until 30 Dec no gate moved anything
 export function doorFile(q) {
-  const m = q.model, hier = chunk(0x100, [chunk(0x101, [u32(0x00040001), str(m, 16), u32(4), f32(0, 0, 0)]), chunk(0x102, PIVOTS.map((n, i) => { const up = Buffer.alloc(4); up.writeInt32LE(i ? 0 : -1); return Buffer.concat([str(n, 16), up, f32(0, 0, 0, 0, 0, 0, 0, 0, 0, 1)]); })), chunk(0x103, PIVOTS.map(() => f32(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)))], true);
-  const key = (pivot, axis, v, t) => chunk(0x282, [u32(2), Buffer.from([pivot, 0, 1, AXIS[axis]]), u32(0), f32(v), u32((t | JUMP) >>> 0), f32(0)]);
-  const anim = chunk(0x280, [chunk(0x281, [u32(0x00000001), str(m, 16), str(m, 16), u32(RULE.frames), Buffer.from([RULE.rate, 0, 0, 0])]), ...q.blocks.flatMap((b, i) => b.jump.flatMap((v, k) => (v ? [key(i + 1, k, -v, RULE.keys[i])] : [])))], true);
+  const m = q.model, hier = chunk(0x100, [chunk(0x101, [u32(0x00040001), str(m, 16), u32(4), f32(0, 0, 0)]), chunk(0x102, PIVOTS.map((n, i) => { const up = Buffer.alloc(4); up.writeInt32LE(i ? 0 : -1); return Buffer.concat([str(n, 16), up, f32(...(i ? q.blocks[i - 1].jump.map((v) => -v) : [0, 0, 0]), 0, 0, 0, 0, 0, 0, 1)]); })), chunk(0x103, PIVOTS.map(() => f32(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)))], true);
+  const key = (pivot, axis, v, t) => chunk(0x282, [u32(2), Buffer.from([pivot, 0, 1, AXIS[axis]]), u32(0), f32(0), u32((t | JUMP) >>> 0), f32(v)]);   // the model itself holds the place away from the gate: should the recording ever be missing, the ring is open and not blocked
+  const anim = chunk(0x280, [chunk(0x281, [u32(0x00000001), str(m, 16), str(m, 16), u32(RULE.frames), Buffer.from([RULE.rate, 0, 0, 0])]), ...q.blocks.flatMap((b, i) => b.jump.flatMap((v, k) => (v ? [key(i + 1, k, v, (q.keys ?? RULE.keys)[i])] : [])))], true);
   const boxes = q.blocks.map((b, i) => chunk(0x740, [u32(0x00010000, 0x11), str(m + '.' + PIVOTS[i + 1], 32), Buffer.from([0x9a, 0xd7, 0xe5, 0]), f32(...b.box.c, ...b.box.e)]));   // 0x11: a turned box, solid to bodies and tanks, not to shots or the camera
   const hlod = chunk(0x700, [chunk(0x701, [u32(0x00010000, 1), str(m, 16), str(m, 16)]), chunk(0x702, [chunk(0x703, [u32(3), u32(0x7f7fffff)]), ...[1, 2, 3].map((i) => chunk(0x704, [u32(i), str(m + '.' + PIVOTS[i], 32)]))], true)], true);
   return { name: m.toLowerCase() + '.w3d', data: Buffer.concat([hier, anim, ...boxes, hlod]) };
@@ -122,10 +122,10 @@ export function addRecords(ddb, records) {
 
 // ---- and read back from a finished map, as the game gets it
 const name = (b) => b.toString('latin1').replace(/\0.*$/s, '');
-export function readDoors(entries) {
+export function readDoors(entries, kind = /^TGATE_AG_/i) {
   const file = (re) => { const e = entries.find((q) => re.test(q.name)); return e ? Buffer.from(e.data) : null; }, lsd = file(/\.lsd$/i), ddb = file(/\.ddb$/i); if (!lsd || !ddb) return [];
   const root = kids(ddb, 0, ddb.length).find((k) => k.t === 0x101), list = kids(ddb, root.ds, root.de).find((k) => k.t === 0x101), defs = new Map(kids(ddb, list.ds, list.de).filter((r) => r.t === 0x20c00).map((r) => [valueOf(ddb, r, 0x100, 1).readUInt32LE(0), r]));
-  return readStatics(lsd).filter((o) => /^TGATE_AG_/i.test(o.name)).map((o) => {
+  return readStatics(lsd).filter((o) => kind.test(o.name)).map((o) => {
     const top = kids(o.raw, 0, o.raw.length)[0], v = (t, id) => valueOf(o.raw, top, t, id), def = defs.get(v(0x660055, 6).readUInt32LE(0)), w = (t, id) => valueOf(ddb, def, t, id), fl = (b, k = 0, n = b.length / 4) => Array.from({ length: n }, (_, i) => b.readFloatLE((k + i) * 4)), model = file(new RegExp('^' + o.name.split('.')[0] + '\\.w3d$', 'i'));
     const out = { model: o.name.split('.')[0], at: [3, 7, 11].map((k) => o.t[k]), number: v(0x660055, 7).readUInt32LE(0), push: v(0x5540111, 0).readUInt32LE(0) === 2, runs: v(0x5540111, 1).readUInt32LE(0) === 1, plays: name(v(0x5540111, 4)), known: !!def, hasModel: !!model }; if (!def || !model) return out;
     const z = fl(w(0x1312d76f, 3)), parts = kids(model, 0, model.length), anim = parts.find((k) => k.t === 0x280), keys = [];

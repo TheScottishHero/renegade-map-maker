@@ -995,7 +995,7 @@ Checked for every scene, also the ones you write.
 
 - `rl-tibsilo` Tiberium silo of GDI: beside the Refinery: it keeps the Tiberium the harvester brings
 - `rl-tibsilonod` Tiberium silo of Nod: beside the Refinery: it keeps the Tiberium the harvester brings
-- `rl-telepad` Ring gate, a teleporter that works: one of a pair: a soldier walks up into the blue, presses E and steps out of the other one
+- `rl-telepad` Ring gate, a teleporter that works: one of a pair: a soldier walks up into the blue, runs in and steps out of the other one
 - `rl-tankgate` Big ring gate for tanks, a teleporter that works: one of a pair: drive in from either side, a Mammoth fits, and drive on out of the other one
 - `rl-villagepub` Village pub, bar, hearth and cellar hatch inside: the middle of a village, by the green or a crossing
 - `rl-pewchapel` Chapel, pews and altar inside, bell over the door: a village, a hill above it or beside a graveyard

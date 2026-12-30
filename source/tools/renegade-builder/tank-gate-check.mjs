@@ -23,6 +23,7 @@ export function gateFaults(doors, wanted, column = null) {
     if (!q.known || !q.hasModel) { say('its door has no ' + (q.known ? 'model' : 'definition')); continue; }
     if (!q.vehicles) say('it does not open for vehicles'); if (q.locked) say('it is locked'); if (!q.push || !q.defPush || !q.runs) say('it does not push'); if (q.plays.toUpperCase() !== w.model + '.' + w.model) say('it plays ' + q.plays); if (!near(q.at, w.at)) say('its door stands somewhere else');
     const b = q.blocks; if (b.length !== 3 || b.some((k) => !k.solid || !k.jumps) || !(b[0].at < b[1].at && b[1].at < b[2].at)) { say('its three blocks do not jump one after the other'); continue; }
+    if (b.some((k) => !k.jump.some(Boolean))) { say('a block of it does not move: the game does not read its recording'); continue; }
     const f = w.out.map((v) => -v), a = f[0] ? 0 : 1, t = q.trigger, face = Math.max(...[-1, 1].map((s) => (t.c[a] + s * t.e[a]) * f[a])), reach = Math.max(...[-1, 1].map((s) => (b[0].c[a] + s * b[0].e[a]) * f[a]));   // metres in front of the blue, on the side of whoever drives in
     if (Math.min(...[-1, 1].map((s) => (t.c[a] + s * t.e[a]) * f[a])) < 0) say('whoever stands on the other side sets it off'); if (reach < face + AHEAD) say('its block reaches ' + reach.toFixed(1) + ' m and a medium tank is seen at ' + (face + AHEAD).toFixed(1) + ' m: it would bar the gate and stay');
     // a big tank with its nose at the wall, and one that is seen as early as possible

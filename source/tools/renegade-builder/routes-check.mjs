@@ -7,7 +7,7 @@ import { heightAt } from './terrain-field.mjs';
 import { loadDesignFile } from './check-object-placement.mjs';
 import { isReal, realSize } from './real-pieces.mjs';
 // open: the aim. 27 Dec, the owner: "the figures just a guide": a little over is a note, only a map over openMost is refused
-export const RULE = { open: 0.6, openMost: 0.65, ways: 2, tunnels: 2 };
+export const RULE = { open: 0.6, openMost: 0.65, field: 0.07, ways: 2, tunnels: 2 };
 const G = 4;
 // the ways into a base. Everything else round it is a rampart of rock nobody gets over
 export const GAPS = { gate: { x: [126, 164], y: [-114, -50] }, 'front tunnel': { x: [82, 160], y: [22, 38], cave: true }, 'back road': { x: [218, 262], y: [92, 124] }, 'rush tunnel': { x: [266, 294], y: [72, 140], cave: true } };
@@ -50,7 +50,8 @@ export function routes(d) {
   }
   out.tunnels = Math.floor(mouths.length / 2);   // mouths come in pairs, one pair for each way through
   out.problems = [];
-  if (out.open > RULE.openMost) out.problems.push(Math.round(out.open * 100) + ' % of the ground between the bases is open, at most ' + RULE.openMost * 100); else if (out.open > RULE.open) (out.notes ??= []).push(Math.round(out.open * 100) + ' % of the ground between the bases is open, the aim is ' + RULE.open * 100);
+  // a harvester gate brings a field and the ground a harvester turns on, which nobody hides in but which has to be level (30 Dec): so much more may be open there
+  const most = RULE.openMost + (d.harvester_gate?.field ? RULE.field : 0); if (out.open > most) out.problems.push(Math.round(out.open * 100) + ' % of the ground between the bases is open, at most ' + Math.round(most * 100)); else if (out.open > RULE.open) (out.notes ??= []).push(Math.round(out.open * 100) + ' % of the ground between the bases is open, the aim is ' + RULE.open * 100);
   for (const t of ['GDI', 'Nod']) if (out.over[t]) out.problems.push('the ' + t + ' base can be walked into over its front, near ' + out.over[t]); else if (out.ways[t].length < RULE.ways) out.problems.push('only ' + out.ways[t].length + ' way into the ' + t + ' base: ' + out.ways[t]);
   if (out.tunnels < RULE.tunnels) out.problems.push('only ' + out.tunnels + ' tunnel');
   return out;

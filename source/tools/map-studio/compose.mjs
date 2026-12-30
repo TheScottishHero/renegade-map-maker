@@ -14,9 +14,11 @@ import { placeDefences } from '../renegade-builder/place-defences.mjs';
 import { slide, slideX } from '../renegade-builder/slide.mjs';
 import { HOURS } from '../renegade-builder/tint-names.mjs';
 import { dressFor, teamLook } from '../renegade-builder/finishes.mjs';
-import { addTeleporters, placeTeleporter } from './teleporters.mjs';
+import { addTeleporters, placeTeleporter } from './teleporters.mjs'; import { clearSight, sightOf } from './turret-sight.mjs';
 import { addTankGates, clearStrips, placeTankGates } from './tank-gates.mjs';
-import { placeHarvesterGates } from './harvester-gates.mjs';
+import { judge as driveHarvesters, planned } from '../renegade-builder/harvester-gate-check.mjs';
+import { giveBack, placeHarvesterGates, reserveField } from './harvester-gates.mjs';
+import { clearDoorways } from './clear-doorways.mjs';
 import { addStorm } from './ion-storms.mjs';
 import { addRain } from './rocket-rains.mjs';
 import { addStrikes } from './sky-plans.mjs';
@@ -345,6 +347,8 @@ export function compose(brief, seed, shape = brief.shape) {
   if (SHAPES[shape].today) brief = { ...brief, places: brief.places.filter((p) => p.asked || !['firing ledge', 'ridge road'].includes(kindOf(p))) };
   // ---- first what both sides share: caverns, tunnels, bridges, streets
   let d = setShape(design, shape);
+  // 30 Dec: the harvester's road comes first and the map is built round it
+  if (brief.harvesterGates) { const kept = reserveField(d, SHAPES[shape].strokes); out.harvesterFirst = kept.length ? kept[(seed % Math.min(3, kept.length))].y : null; if (kept.length) d = setShape(kept[seed % Math.min(3, kept.length)].design, shape, boxesOf(d)); }
   // every map gets a cavern big enough for furnished rooms (a lab, a command bunker, a barracks), and first: it needs the most room
   const cavern = (q) => fitOut(q, seed).report.rooms.length >= 3;
   // a cave that was asked for comes first: if rooms fit in it, no other cavern is needed
@@ -400,8 +404,10 @@ export function compose(brief, seed, shape = brief.shape) {
     if (bad) for (const t of tags(whole)) { const next = without(whole, t), n = fairness(next).problems.length; if (n < bad) { whole = next; bad = n; gone.push(t); if (!bad) break; } }
     if (gone.length) west.out.unfairGone = gone; }
   { const left = stillThere(whole, west.out.field?.scenes ?? []); whole = left.design; if (west.out.field) { west.out.field = { ...west.out.field, scenes: left.scenes, askedNot: [...(west.out.field.askedNot ?? []), ...left.lost.filter((n) => [...wishedStructures(brief.wish), ...namedScenes(brief.wish)].includes(n))] }; west.out.scenesLost = left.lost; for (const n of left.lost) delete west.out.field.where?.[n]; } }
+  // 30 Dec, the owner: "turrets behind a hill so can't fire right": every gun sees a way into its base, or it moves
+  { const got = clearSight(whole); whole = got.design; west.out.guns = got.report; }
   // the harvesters' gates first of all: they need the most ground, and the field of each team moves out to the far gate
-  if (brief.harvesterGates) { const asked = brief.harvesterGates.to || brief.harvesterGates.from ? brief.harvesterGates : null; let got = placeHarvesterGates(whole, asked ?? {}); const not = asked && !got.report.made ? got.report.why : null; if (not) got = placeHarvesterGates(whole); if (got.report.made) whole = got.design; west.out.harvesterGates = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'harvester gates', kind: not ? 'a harvester gate to ' + (asked.to ?? asked.from) : 'harvester gates', asked: true, why: got.report.made ? not + '. The harvester gates stand in the best other places instead' : got.report.why }); }
+  if (brief.harvesterGates) { whole = giveBack(whole); const asked = brief.harvesterGates.to || brief.harvesterGates.from ? brief.harvesterGates : null; let got = placeHarvesterGates(whole, asked ?? {}); const not = asked && !got.report.made ? got.report.why : null; if (not) got = placeHarvesterGates(whole); if (got.report.made) whole = got.design; west.out.harvesterGates = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'harvester gates', kind: not ? 'a harvester gate to ' + (asked.to ?? asked.from) : 'harvester gates', asked: true, why: got.report.made ? not + '. The harvester gates stand in the best other places instead' : got.report.why }); }
   // gates for tanks before the plants: they cut their own ground, and nothing may grow on it
   if (brief.tankGates) { const asked = brief.tankGates.from ? brief.tankGates : null; let got = asked ? placeTankGates(whole, asked) : addTankGates(whole); const not = asked && !got.report.made ? got.report.why : null; if (not) got = addTankGates(whole); if (got.report.made) whole = got.design; west.out.tankGates = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'tank gates', kind: not ? 'tank gates from ' + asked.from + ' to ' + asked.to : 'tank gates', asked: true, why: got.report.made ? not + '. The tank gates stand in the usual places instead' : got.report.why }); }
   { whole = noFirs(onItsGround(whole).design, brief.look); const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; if (west.out.tankGates?.made || west.out.harvesterGates?.made) clearStrips(whole); } teamLook(whole);   // bushes and ferns behind huts, walls and boulders
@@ -410,6 +416,8 @@ export function compose(brief, seed, shape = brief.shape) {
   if (brief.skyStrikes) { const got = addStrikes(whole, brief.skyStrikes); whole = got.design; west.out.skyStrikes = got.report; for (const l of got.report.left ?? (got.report.made ? [] : [{ says: 'strikes from the sky', why: got.report.why }])) west.out.leftOut.push({ card: l.says, kind: l.says, asked: true, why: l.why }); }
   if (brief.rocketRain) { const got = addRain(whole, brief.rocketRain); whole = got.design; west.out.rocketRain = got.report; if (!got.report.made) west.out.leftOut.push({ card: 'rocket bombardment', kind: 'rocket bombardment', asked: true, why: got.report.why }); }
   if (brief.ionStorm) { const got = addStorm(whole, brief.ionStorm); whole = got.design; west.out.ionStorm = got.report; if (!got.report.made) west.out.leftOut.push({ card: 'ion storm', kind: 'ion storm', asked: true, why: got.report.why }); }
+  // 30 Dec, the owner: "this also blocks tunnel entrances so we need space to move around it": last of all, whatever stands in the doorway of a joining tunnel goes
+  { const made = clearDoorways(whole); whole = made.design; west.out.doorways = made.gone; }
   if (HOURS[whole.look?.time] < 1) whole.hour_light = HOURS[whole.look.time];   // loose objects are as dark as the ground they stand on
   // each half was looked at as a whole map of its own; the two together once more, and against each other
   const { faults, move } = faultsOf(whole, true); faults.push(...west.faults, ...east.faults.map((f) => 'east half: ' + f), ...seamFaults(west.design, east.design), ...fairness(whole, move).problems);
@@ -418,6 +426,9 @@ export function compose(brief, seed, shape = brief.shape) {
   const ways = routes(whole); faults.push(...ways.problems);
   faults.push(...yardLanes(whole).problems);
   faults.push(...baseSense(whole));
+  // driven once more now that everything stands: what came after the gates may be in the way of the harvesters
+  if (west.out.harvesterGates?.made) faults.push(...driveHarvesters(whole, planned(whole)).bad.slice(0, 3));
+  if (whole.terrain?.network?.outline) for (const t of sightOf(whole)) if (!t.watches.length) faults.push('the gun at ' + t.at + ' sees no way into its base');
   const drive = SHAPES[shape].today ? tankWays(whole) : null; if (drive) faults.push(...drive.problems);
   if ((whole.pickups?.length ?? 0) < 3) faults.push('fewer than three places a side for weapons to pick up');
   const scored = interest(whole, move.lanes), { placed, leftOut, outposts } = west.out;

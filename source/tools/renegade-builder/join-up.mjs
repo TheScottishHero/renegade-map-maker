@@ -21,6 +21,8 @@ function link(d, reach) {
     // a street, a dam or a waterfall has its own ground pieces: nothing is cut under those
     ...(d.landmarks ?? []).filter((l) => /street|dam|waterfall|bridge|ship|launch|waterfall lake|temple|radio dish|forge|castle|reactor|station/.test(l.kind)).map((l) => ({ min: [l.box[0], l.box[2]], max: [l.box[1], l.box[3]] }))].filter((f) => f.min[0] < 0);
   layout(d);
+  // 30 Dec: the ground kept for the harvesters. A passage may go under it, its slopes and its way up may not come out on it
+  const kept = (d.terrain.clear_sites ?? []).filter((s) => s.harvester).map((s) => box(s.c, s.c, s.r)), sunk = (r) => r.z?.[0] === LOW && r.z?.[1] === LOW;
   // places in side walls where a passage can start: well away from corners, ways in and other passages. The base's own back rooms are left alone
   const starts = halls.flatMap((h, i) => {
     if (h.open || h.max[0] > -5 || h.max[0] < -215 || h.rush || h.link) return [];
@@ -37,7 +39,7 @@ function link(d, reach) {
     return out;
   });
   function free(r, own) {
-    if (r.max[0] > -3 || r.min[0] < -d.extent.x + 16 || pads.some((f) => meet(r, f, 1.5)) || halls.some((o) => o !== own && meet(r, o, 1.5))) return false;
+    if (r.max[0] > -3 || r.min[0] < -d.extent.x + 16 || pads.some((f) => meet(r, f, 1.5)) || (!sunk(r) && kept.some((f) => meet(r, f, 2))) || halls.some((o) => o !== own && meet(r, o, 1.5))) return false;
     // the far side of the mountains is not drawn: no passage under it, or it hangs in the sky
     if (N.outline) for (const x of [r.min[0], r.max[0]]) for (const y of [r.min[1], (r.min[1] + r.max[1]) / 2, r.max[1]]) if (openness(N.outline, x, y) < -(N.outline.run ?? 26) - 14) return false;
     for (let x = r.min[0]; x <= r.max[0]; x += 2) for (let y = r.min[1]; y <= r.max[1]; y += 2) if (heightAt(d, x, y) < caveFloor(r, x, y) + H + 1.05) return false;
@@ -67,7 +69,7 @@ function link(d, reach) {
     for (const r of level) { const k = r.max[0] - r.min[0] > r.max[1] - r.min[1] ? 0 : 1; for (let q = Math.ceil(r.min[k]) + 5; q <= r.max[k] - 5; q += 2) for (const s of [-1, 1]) spots.push([Math.abs(gone + q - r.min[k] - total / 2), r, k, q, s]); gone += r.max[k] - r.min[k]; }
     for (const [off, r, k, q, s] of spots.sort((a, b) => a[0] - b[0])) {
       if (off > Math.max(total * 0.22, LONG - total / 2)) break; const a = 1 - k, edge = s > 0 ? r.max[a] : r.min[a], far = edge + s * 13, min = [], max = []; min[k] = q - W; max[k] = q + W; min[a] = Math.min(edge, far); max[a] = Math.max(edge, far);
-      const u = { min, max, z: s > 0 ? [LOW, 0] : [0, LOW], axis: a ? 'y' : 'x' }, wide = { min: [min[0] - 2, min[1] - 2], max: [max[0] + 2, max[1] + 2] }; if (max[0] > -4 || inYard({ min, max }) || pads.some((f) => meet(wide, f, 3)) || [...halls, ...level.filter((o) => o !== r)].some((o) => meet(u, o, 2))) continue;
+      const u = { min, max, z: s > 0 ? [LOW, 0] : [0, LOW], axis: a ? 'y' : 'x' }, wide = { min: [min[0] - 2, min[1] - 2], max: [max[0] + 2, max[1] + 2] }; if (max[0] > -4 || inYard({ min, max }) || [...pads, ...kept].some((f) => meet(wide, f, 3)) || [...halls, ...level.filter((o) => o !== r)].some((o) => meet(u, o, 2))) continue;
       let ok = true; const land = { min: [...min], max: [...max] }; if (s > 0) land.max[a] += 4; else land.min[a] -= 4;
       for (let x = land.min[0]; ok && x <= land.max[0]; x += 1) for (let y = land.min[1]; y <= land.max[1]; y += 1) { const z = heightAt(d, x, y); if (Math.abs(z) > 0.45 || (onRoad(x, y) && (s > 0 ? (a ? y : x) <= far : (a ? y : x) >= far))) { ok = false; break; } }
       if (ok && !(d.landmarks ?? []).some((l) => meet(wide, { min: [l.box[0], l.box[2]], max: [l.box[1], l.box[3]] }, 0)) && !(d.extra_models ?? []).some((m) => m.at && m.at[0] > min[0] - 8 && m.at[0] < max[0] + 8 && m.at[1] > min[1] - 8 && m.at[1] < max[1] + 8)) return u;

@@ -2,6 +2,7 @@
 //   both ways       every pad sends to its own other pad, and somebody who arrives is let go there (or he hangs on a ladder of air for ever)
 //   no ping-pong    where he is let go lies outside every pad: E counts as long as it is held
 //   free            a floor under the arrival, room for a body and its head, and the glowing floor lies inside the box that listens to E
+//   by running in   the doors that take a soldier along without E (walk-gate.mjs) are there, really move, and have a free way
 //   on foot         both pads can be walked to from the base, so a pad is a short cut and never the only way
 //   not a base      nobody comes out inside a base; both halves have the same number of pads at like distances
 // Usage: node teleport-check.mjs <design> <built mix>      exit 0 good (or no teleporters asked and none there), 1 faults, 2 cannot read
@@ -9,7 +10,7 @@ import { pathToFileURL } from 'node:url';
 import { readMix } from './mix-lib.mjs';
 import { loadDesignFile } from './check-object-placement.mjs';
 import { readMap, walk } from './sound-check.mjs';
-import { KIND, linksOf, readTelepads } from './telepads.mjs';
+import { KIND, linksOf, readTelepads } from './telepads.mjs'; import { readDoors } from './tank-gate.mjs'; import { SOLDIERS, walkDoors, walkFaults } from './walk-gate.mjs';
 
 const inside = (p, z, g = 0) => p.every((v, k) => Math.abs(v - z.c[k]) <= z.e[k] + g), flat = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
 export const inBase = (x, y) => Math.abs(x) > 138 && Math.abs(y) < 120;
@@ -47,7 +48,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const d = loadDesignFile(name), wanted = linksOf(d), { entries } = readMix(mix), get = (x) => entries.find((e) => e.name.toLowerCase().endsWith(x))?.data; if (!get('.ldd') || !get('.ddb')) { console.log('no level data in ' + mix); process.exit(2); }
   const links = readTelepads(Buffer.from(get('.ldd')), Buffer.from(get('.ddb'))); if (!links.length && !wanted.length) { console.log('no teleporters in this map'); process.exit(0); }
   const { tris } = readMap(mix), ext = { x: d.extent.x ?? d.extent[0], y: d.extent.y ?? d.extent[1] }, pad = (d.terrain?.flat ?? []).find((f) => f.key === 'spawn'), reach = walk(tris, pad ? [(pad.min[0] + pad.max[0]) / 2, (pad.min[1] + pad.max[1]) / 2] : [-360, 0], { ext });
-  const bad = teleportFaults(links, wanted, { column: (x, y) => tris.column(x, y, (t) => t.solid).map((h) => h.z), reach });
+  const column = (x, y) => tris.column(x, y, (t) => t.solid).map((h) => h.z), doors = walkDoors(d), bad = [...teleportFaults(links, wanted, { column, reach }), ...walkFaults(readDoors(entries, SOLDIERS), doors, column)];
   for (const l of links) { const on = l.moves.filter((m) => m.kind === KIND.ON); console.log(l.name + ': ' + on.map((m) => m.zone.c.map((v) => v.toFixed(1)).join(', ')).join('  <->  ') + (on.length === 2 ? ', ' + flat(on[0].zone.c, on[1].zone.c).toFixed(0) + ' m' : '')); }
   for (const b of bad) console.log('FAIL ' + b); console.log(links.length + ' pairs of teleporters, ' + bad.length + ' faults'); process.exit(bad.length ? 1 : 0);
 }

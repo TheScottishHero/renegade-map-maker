@@ -38,7 +38,7 @@ function pointerMicros(b, rec) {
 }
 
 // ours: lddBuf (a level .ldd), buildings: [{ type, record:[x,y,z], yawDeg }], tiberium: [x, y, z]
-export function addZones(lddBuf, buildings, tiberium, log = () => {}, tiberium2 = null) {
+export function addZones(lddBuf, buildings, tiberium, log = () => {}, tiberium2 = null, band = null) {
   const under = readFileSync(UNDER_LDD);
   const ul = objectList(under);
   const csv = readFileSync(T + '/game-data/catalog/lvl-building-placements.csv', 'utf8').trim().split('\n').slice(1).map((l) => l.split(',')).filter((r) => r[0] === 'C&C_UNDER' && !/SFX/.test(r[1]));
@@ -74,6 +74,7 @@ export function addZones(lddBuf, buildings, tiberium, log = () => {}, tiberium2 
     }
     rotNew.forEach((v, i) => copy.writeFloatLE(v, rel(zoff) + i * 4));
     target.forEach((v, i) => copy.writeFloatLE(v, rel(zoff) + 36 + i * 4));
+    if (preset === 82060004 && band) copy.writeFloatLE(band + 5, rel(zoff) + 52);   // half its size in y: the game goes to 0 .. this minus 5
     // fresh ids
     const node = nextNode++; copy.writeUInt32LE(node, rel(nodeOff));
     const persistLeaf = l1.find((k) => k.t === 0x100100); copy.writeUInt32LE(nextPersist, rel(persistLeaf.ds)); nextPersist += 8;

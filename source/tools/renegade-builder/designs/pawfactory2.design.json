@@ -9637,19 +9637,6 @@
    "own_spot": true
   },
   {
-   "model": "dsp_rock2",
-   "at": [
-    -52,
-    125
-   ],
-   "deg": 270,
-   "z": -0.001,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
    "model": "dsp_rubble3",
    "at": [
     -55,
@@ -9854,45 +9841,6 @@
    "z": 1.092,
    "sink": 0,
    "under": 1.09,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_f-tank",
-   "at": [
-    -54.6,
-    -129.3
-   ],
-   "deg": 203,
-   "z": 0.009,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_srcrate",
-   "at": [
-    -51.9,
-    -130
-   ],
-   "deg": 165,
-   "z": 0,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_srcrate",
-   "at": [
-    -51,
-    -129.7
-   ],
-   "deg": 202,
-   "z": 0,
-   "sink": 0,
-   "under": 0,
    "landmark": true,
    "own_spot": true
   },
@@ -11869,19 +11817,6 @@
    "own_spot": true
   },
   {
-   "model": "dsp_rock2",
-   "at": [
-    52,
-    125
-   ],
-   "deg": 90,
-   "z": -0.001,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
    "model": "dsp_rubble3",
    "at": [
     55,
@@ -12086,45 +12021,6 @@
    "z": 1.092,
    "sink": 0,
    "under": 1.09,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_f-tank",
-   "at": [
-    54.6,
-    -129.3
-   ],
-   "deg": 157,
-   "z": 0.009,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_srcrate",
-   "at": [
-    51.9,
-    -130
-   ],
-   "deg": 195,
-   "z": 0,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_srcrate",
-   "at": [
-    51,
-    -129.7
-   ],
-   "deg": 158,
-   "z": 0,
-   "sink": 0,
-   "under": 0,
    "landmark": true,
    "own_spot": true
   },
@@ -14079,18 +13975,6 @@
   },
   {
    "from": "C&C_CANYON",
-   "model": "barbwire-run",
-   "at": [
-    -51.7,
-    119.7
-   ],
-   "yaw": 0,
-   "z": 0,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "C&C_CANYON",
    "model": "barbwire-block",
    "at": [
     -45.7,
@@ -14958,18 +14842,6 @@
    "at": [
     52,
     145
-   ],
-   "yaw": 0,
-   "z": 0,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "C&C_CANYON",
-   "model": "barbwire-run",
-   "at": [
-    51.7,
-    119.7
    ],
    "yaw": 0,
    "z": 0,

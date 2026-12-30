@@ -17,6 +17,7 @@ import { readFileSync } from 'node:fs';
 import { buildingFootprints, stockMat } from './building-clearance.mjs';
 import { heightAt, expand } from './terrain-field.mjs';
 import { drivenLines, hasHarvesterGates } from './harvester-gate.mjs';
+import { inTheWay } from '../map-studio/clear-doorways.mjs';
 import { scatterProps } from './prop-scatter.mjs';
 import { tunnelPlan, tunnelNetwork, structurePlan, hillPlan } from './design-gen.mjs';
 // every tunnel piece of the design: plain tunnels and each branch of a network, with its own path spec
@@ -87,6 +88,9 @@ for (const p of fieldProblems(d, B.filter((x) => /Refinery/.test(x.key)).map((b)
 // 5. spawns
 const spots = []; if (d.spawn_nod) spots.push(['Nod spawn', d.spawn_nod]); if (d.spawn_area && d.spawn_area.centre) spots.push(['GDI spawn area centre', d.spawn_area.centre]);
 for (const [n, p] of spots) { const near = B.map((b) => ({ b, g: gap({ min: p, max: p }, b) })).sort((x, y) => x.g - y.g)[0]; if (near) say(near.g < 14 ? 'WARN' : 'OK', `${n} (${p.join(', ')}): nearest building ${near.b.key} ${near.g.toFixed(0)} m (build needs 14 m)`); }
+
+// 30 Dec: nothing solid in the doorway of a tunnel that joins two caves
+{ const l = inTheWay(d); for (const q of l) say('ERROR', `${q.name} stands in the tunnel entrance at (${q.door.map(Math.round).join(', ')})`); if (!l.length) say('OK', 'every joining tunnel has a free entrance'); }
 
 // 6. tunnels (rule card: game-data/catalog/rule-cards.json > tunnel)
 const CARD = JSON.parse(readFileSync(T + '/game-data/catalog/rule-cards.json', 'utf8')).tunnel;

@@ -11783,32 +11783,6 @@
    "own_spot": true
   },
   {
-   "model": "dsp_footlocker",
-   "at": [
-    -145.51,
-    120.05
-   ],
-   "deg": 0,
-   "z": 0.008,
-   "sink": 0,
-   "under": 0,
-   "fit": "armoury",
-   "own_spot": true
-  },
-  {
-   "model": "dsp_footlocker",
-   "at": [
-    -145.51,
-    121.55
-   ],
-   "deg": 0,
-   "z": 0.008,
-   "sink": 0,
-   "under": 0,
-   "fit": "armoury",
-   "own_spot": true
-  },
-  {
    "model": "dsp_lgtoolbox",
    "at": [
     -137.81,
@@ -14505,36 +14479,10 @@
    "own_spot": true
   },
   {
-   "model": "dsp_l4missrack",
-   "at": [
-    144.29,
-    119.76
-   ],
-   "deg": 0,
-   "z": 0,
-   "sink": 0,
-   "under": 0,
-   "fit": "armoury",
-   "own_spot": true
-  },
-  {
    "model": "dsp_lgtoolbox",
    "at": [
     145.33,
     123.04
-   ],
-   "deg": 180,
-   "z": 0.029,
-   "sink": 0,
-   "under": 0,
-   "fit": "armoury",
-   "own_spot": true
-  },
-  {
-   "model": "dsp_lgtoolbox",
-   "at": [
-    145.33,
-    121.54
    ],
    "deg": 180,
    "z": 0.029,
@@ -16014,30 +15962,6 @@
   },
   {
    "from": "M01",
-   "model": "hall-floor",
-   "at": [
-    -132,
-    132
-   ],
-   "yaw": 0,
-   "z": 0.08,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "M01",
-   "model": "girder-frame",
-   "at": [
-    -144,
-    132
-   ],
-   "yaw": 0,
-   "z": 0,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "M01",
    "model": "girder-frame",
    "at": [
     -136,
@@ -16078,18 +16002,6 @@
    "at": [
     -132,
     145.2
-   ],
-   "yaw": 0,
-   "z": 0,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "M01",
-   "model": "side-deck",
-   "at": [
-    -132,
-    118.8
    ],
    "yaw": 0,
    "z": 0,
@@ -16494,24 +16406,6 @@
   },
   {
    "from": "M01",
-   "model": "room-13x9s",
-   "at": [
-    -139.5,
-    123.6
-   ],
-   "yaw": 2,
-   "z": 0,
-   "anchor": [
-    0,
-    0,
-    0
-   ],
-   "solid": true,
-   "under": 0,
-   "fit": "armoury"
-  },
-  {
-   "from": "M01",
    "model": "rl-kitchen",
    "at": [
     -121.6,
@@ -16898,30 +16792,6 @@
   },
   {
    "from": "M01",
-   "model": "hall-floor",
-   "at": [
-    132,
-    132
-   ],
-   "yaw": 0,
-   "z": 0.08,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "M01",
-   "model": "girder-frame",
-   "at": [
-    144,
-    132
-   ],
-   "yaw": 0,
-   "z": 0,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "M01",
    "model": "girder-frame",
    "at": [
     136,
@@ -16962,18 +16832,6 @@
    "at": [
     132,
     145.2
-   ],
-   "yaw": 0,
-   "z": 0,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "M01",
-   "model": "side-deck",
-   "at": [
-    132,
-    118.8
    ],
    "yaw": 0,
    "z": 0,
@@ -17375,24 +17233,6 @@
    "real": true,
    "under": 0,
    "fit": "Tiberium dig"
-  },
-  {
-   "from": "M01",
-   "model": "room-13x9s",
-   "at": [
-    139.5,
-    123.6
-   ],
-   "yaw": 2,
-   "z": 0,
-   "anchor": [
-    0,
-    0,
-    0
-   ],
-   "solid": true,
-   "under": 0,
-   "fit": "armoury"
   },
   {
    "from": "M01",

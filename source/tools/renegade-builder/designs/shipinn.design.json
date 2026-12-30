@@ -11204,32 +11204,6 @@
    "own_spot": true
   },
   {
-   "model": "dsp_f-tank",
-   "at": [
-    -54.6,
-    -129.3
-   ],
-   "deg": 203,
-   "z": 0.009,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_srcrate",
-   "at": [
-    -51.9,
-    -130
-   ],
-   "deg": 165,
-   "z": 0,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
    "model": "dsp_metdrum01",
    "at": [
     -49.1,
@@ -11250,19 +11224,6 @@
    ],
    "deg": 181,
    "z": -0.014,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_srcrate",
-   "at": [
-    -51,
-    -129.7
-   ],
-   "deg": 202,
-   "z": 0,
    "sink": 0,
    "under": 0,
    "landmark": true,
@@ -14164,32 +14125,6 @@
    "own_spot": true
   },
   {
-   "model": "dsp_f-tank",
-   "at": [
-    54.6,
-    -129.3
-   ],
-   "deg": 157,
-   "z": 0.009,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_srcrate",
-   "at": [
-    51.9,
-    -130
-   ],
-   "deg": 195,
-   "z": 0,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
    "model": "dsp_metdrum01",
    "at": [
     49.1,
@@ -14210,19 +14145,6 @@
    ],
    "deg": 179,
    "z": -0.014,
-   "sink": 0,
-   "under": 0,
-   "landmark": true,
-   "own_spot": true
-  },
-  {
-   "model": "dsp_srcrate",
-   "at": [
-    51,
-    -129.7
-   ],
-   "deg": 158,
-   "z": 0,
    "sink": 0,
    "under": 0,
    "landmark": true,

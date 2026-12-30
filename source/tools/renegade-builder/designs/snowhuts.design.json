@@ -9174,18 +9174,6 @@
   {
    "model": "pine_sno",
    "at": [
-    -283,
-    48
-   ],
-   "deg": 20,
-   "own_spot": true,
-   "z": -0.06,
-   "sink": 0,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
     -288,
     33
    ],
@@ -10846,19 +10834,6 @@
    "settled": true
   },
   {
-   "model": "pine_sno",
-   "at": [
-    -80.62,
-    -75.6
-   ],
-   "deg": 280,
-   "z": -0.03,
-   "sink": 0,
-   "field": true,
-   "own_spot": true,
-   "settled": true
-  },
-  {
    "model": "dsp_rock5",
    "at": [
     -76.06,
@@ -10892,19 +10867,6 @@
    ],
    "deg": 117,
    "z": 13.12,
-   "sink": 0,
-   "field": true,
-   "own_spot": true,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
-    -31.57,
-    91.57
-   ],
-   "deg": 178,
-   "z": 0.65,
    "sink": 0,
    "field": true,
    "own_spot": true,
@@ -10968,18 +10930,6 @@
     -50
    ],
    "deg": 244,
-   "own_spot": true,
-   "z": -0.06,
-   "sink": 0,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
-    283,
-    48
-   ],
-   "deg": 160,
    "own_spot": true,
    "z": -0.06,
    "sink": 0,
@@ -13480,20 +13430,6 @@
   },
   {
    "from": "M01",
-   "model": "rl-roomarmy12",
-   "at": [
-    -47.5,
-    -132.37
-   ],
-   "yaw": 0,
-   "z": -0.3,
-   "solid": true,
-   "real": true,
-   "under": 0,
-   "fit": "weapon store"
-  },
-  {
-   "from": "M01",
    "model": "rl-ammotrolley",
    "at": [
     -47.5,
@@ -13501,20 +13437,6 @@
    ],
    "yaw": 0,
    "z": -0.132,
-   "solid": true,
-   "real": true,
-   "under": 0,
-   "fit": "weapon store"
-  },
-  {
-   "from": "M01",
-   "model": "rl-ammorack",
-   "at": [
-    -51.258,
-    -130.418
-   ],
-   "yaw": 0,
-   "z": -0.3,
    "solid": true,
    "real": true,
    "under": 0,
@@ -14327,20 +14249,6 @@
    ],
    "yaw": 2,
    "z": -0.132,
-   "solid": true,
-   "real": true,
-   "under": 0,
-   "fit": "weapon store"
-  },
-  {
-   "from": "M01",
-   "model": "rl-ammorack",
-   "at": [
-    51.258,
-    -130.418
-   ],
-   "yaw": 2,
-   "z": -0.3,
    "solid": true,
    "real": true,
    "under": 0,

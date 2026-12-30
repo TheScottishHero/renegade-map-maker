@@ -25,6 +25,7 @@ const CLONE = '--clone=_MCT$|_LT$|_AG_|^MPDR|^MPGDR|^REF_TIB_DUMP$|^WEP#';
 const env = { ...process.env }; for (const k of ['RENEGADE_KIT', 'MAPBUILDER_PROJECT', 'MAPBUILDER_HOME', 'RENEGADE_DATA']) delete env[k];   // never a live kit
 const rel = (p) => path.relative(ROOT, p).replaceAll('\\', '/');
 const designFile = (n) => path.join(BUILDER, 'designs', n + '.design.json');
+import { clearDoorways } from './clear-doorways.mjs';
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, ''));
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const WORKERS = Math.max(2, Math.min(5, Math.floor(os.cpus().length / 2)));
@@ -218,6 +219,8 @@ export async function build(id, o = {}) {
   const map = /^C&C_[A-Za-z0-9_]+$/i.test(o.map ?? '') ? 'C&C_' + o.map.slice(4) : 'C&C_' + (o.map ?? id).split(/[^a-zA-Z0-9]+/).map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join('').slice(0, 19), work = path.join(LOGS, id); fs.mkdirSync(work, { recursive: true });
   const log = []; const step = async (name, args) => { const r = await run(args, { minutes: 14 }); log.push('=== ' + name + ' (exit ' + r.code + ')\n' + r.text); fs.writeFileSync(path.join(work, 'build.log'), log.join('\n')); return r; };
   // the design's own rules come first: a design that breaks them never becomes a map, whatever a brief score says
+  // a design of before 30 Dec may have wire or crates in a tunnel entrance: they go first. The design as it was stays in the work folder
+  const doors = clearDoorways(readJson(designFile(id))); if (doors.gone.length) { fs.copyFileSync(designFile(id), path.join(work, 'design-before-clear-doorways.json')); fs.writeFileSync(designFile(id), JSON.stringify(doors.design, null, 1)); log.push('=== tunnel entrances\ntaken away: ' + doors.gone.map((g) => g.name + ' at ' + g.at.slice(0, 2).map(Math.round)).join('; ')); }
   const rules = await step('design-check', ['design-check.mjs', designFile(id)]);
   if (rules.code) return { ok: false, name: id, why: 'the design breaks its rules', faults: rules.text.split('\n').filter((l) => /^(ERROR|FAIL)/.test(l)).slice(0, 5), log: rel(path.join(work, 'build.log')) };
   const mix = path.join(dir, map + '.mix'), pack = await step('package', ['peniswar-build.mjs', dir, '--design', designFile(id), '--pkg=all', '--v17-statics', '--map-name', map, CLONE]);

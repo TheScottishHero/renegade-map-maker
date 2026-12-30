@@ -31,7 +31,7 @@ import { patchLevelStatics } from './lsd-gen.mjs';
 import { doorStatics, addVaultSpawners, addSpawnerDefs, spawnerDefs } from './vaults.mjs';
 import { missingFrom, removeBuildings, ownUsed } from './small-base.mjs';
 import { linksOf, addTelepadRecords, addTelepadDefs } from './telepads.mjs';
-import { tankDoors, doorObject, doorFile, addDoorDefs, addRecords } from './tank-gate.mjs';
+import { walkDoors } from './walk-gate.mjs'; import { tankDoors, doorObject, doorFile, addDoorDefs, addRecords } from './tank-gate.mjs';
 import { pointsOf, stormDefs, stormFiles, stormItems, stormSpawners } from './ion-storm.mjs';
 import { awake, pointsOf as skyOf, strikeDefs, strikeFiles, strikeItems, strikeSpawners } from './sky-strikes.mjs';
 import { pointsOf as rainOf, rainDefs, rainFiles, rainItems, rainSpawners } from './rocket-rain.mjs';
@@ -220,7 +220,7 @@ for (const b of B) {
 }
 // box of a placed package model: the union of its mesh boxes pushed through the object transform
 // Tiberium silos are working buildings (silos.mjs): their walls go into the ground model like those of every other building
-const tankGates = DESIGN && !UNDER ? tankDoors(DESIGN) : []; if (tankGates.length) say('tank gates: ' + tankGates.map((q) => q.name + ' ' + q.at.join(', ') + ' -> ' + q.to.join(', ') + ' at height ' + q.high).join('; '));   // tank-gate.mjs
+const tankGates = DESIGN && !UNDER ? [...tankDoors(DESIGN), ...walkDoors(DESIGN)] : []; if (tankGates.length) say('gates: ' + tankGates.map((q) => q.name + ' ' + q.at.join(', ') + ' -> ' + q.to.join(', ') + ' at height ' + q.high).join('; '));   // tank-gate.mjs
 const silos = DESIGN && !UNDER && !hidden.some((b) => /Refinery/.test(b.key)) ? takeSilos(mission, ground, parts, (b) => { const dark = [...outdoorPieces(DESIGN)].find(([n]) => siloTeam(n))?.[1] ?? 1; return dark === 1 ? b : tintW3d(Buffer.from(b), dark); }) : [], siloTeams = [...new Set(silos.map((q) => q.team))];
 if (silos.length) say(`Tiberium silos: ${silos.map((q) => `${q.team} at (${q.at.map((v) => v.toFixed(1)).join(', ')}), ${q.shells} meshes, ${q.tubes ? 'tubes of ' + q.tubes + ' m to the refinery' : 'no tubes: the refinery is not beside it'}`).join('; ')}`);
 const modelCache = new Map();
@@ -503,7 +503,7 @@ say(`team spawners at GDI (${sMoves[0].x}, ${sMoves[0].y}, ${sMoves[0].z})${gIn 
 
 // ---- 3a. functional zones cloned from stock Under (vehicle construction, beacon, Tiberium field), placed relative to our buildings and cave
 if (DESIGN) {
-  const z = addZones(readFileSync(lddS), placed.map((p) => ({ type: p.key, record: p.record, yawDeg: p.yaw * 90 })), FIELDS.length ? zoneCentre(FIELDS[0]) : DESIGN.cave ? [DESIGN.cave.c[0], DESIGN.cave.c[1], DESIGN.cave.top_z + 5] : null, say, FIELDS[1] ? zoneCentre(FIELDS[1]) : null);
+  const z = addZones(readFileSync(lddS), placed.map((p) => ({ type: p.key, record: p.record, yawDeg: p.yaw * 90 })), FIELDS.length ? zoneCentre(FIELDS[0], DESIGN.harvest_band) : DESIGN.cave ? [DESIGN.cave.c[0], DESIGN.cave.c[1], DESIGN.cave.top_z + 5] : null, say, FIELDS[1] ? zoneCentre(FIELDS[1], DESIGN.harvest_band) : null, DESIGN.harvest_band);
   writeFileSync(lddS, z.data);
   // base turrets (3 Dec): self-firing, team by side (turrets.mjs)
   if (DESIGN.turrets?.length) { const t = addTurrets(readFileSync(lddS), turretList(DESIGN).map((x) => ({ team: x.team, pos: [x.at[0], x.at[1], ground2.height(x.at[0], x.at[1], 'top') ?? 0] }))); writeFileSync(lddS, t.data); say(`towers: ${t.objects} placed with ${t.scripts} firing scripts`); }
@@ -771,7 +771,7 @@ if (DESIGN && DESIGN.tiberium && !UNDER && !process.argv.includes('--no-waypaths
   const gated = pathData(DESIGN, (x, y) => ground2.height(x, y, 'top'));
   if (gated) { routes.splice(0, routes.length, ...routes.filter((r) => !/Tiberium field/.test(r.label)), ...gated.roads.map((q) => ({ points: q.points, flags: 0x28, gate: true, label: q.team + ' harvester road ' + q.kind }))); }
   const wp = addWaypaths(lsdFixed, routes); lsdFixed = wp.data;
-  if (gated) { lsdFixed = writePathData(lsdFixed, gated, routes.map((r, i) => (r.gate ? wp.ids[i] : null)).filter((v) => v !== null)); say(`harvester gates: ${gated.boxes.length} boxes and ${gated.roads.length} roads of path data`); routes.splice(0, routes.length, ...routes.filter((r) => !r.gate), ...drivenLines(DESIGN).map((r) => ({ label: r.label, points: r.line.map(([x, y]) => [x, y, (ground2.height(x, y, 'top') ?? 0) + 0.5]) }))); }
+  if (gated) { lsdFixed = writePathData(lsdFixed, gated, routes.map((r, i) => (r.gate ? wp.names[i] : null)).filter((v) => v !== null)); say(`harvester gates: ${gated.boxes.length} boxes and ${gated.roads.length} roads of path data`); routes.splice(0, routes.length, ...routes.filter((r) => !r.gate), ...drivenLines(DESIGN).map((r) => ({ label: r.label, points: r.line.map(([x, y]) => [x, y, (ground2.height(x, y, 'top') ?? 0) + 0.5]) }))); }
   writeFileSync(join(outDir, 'routes.json'), JSON.stringify(routes));   // 3 Dec: read by check-harvester-path.mjs
   for (const r of routes) say(`waypath: ${r.label}, ${r.points.length} points`);
   say(`waypaths: ${wp.paths} paths, ${wp.points} points written`);

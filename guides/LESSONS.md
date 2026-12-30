@@ -291,7 +291,7 @@ How it is done: `EDIT-A-MAP.md`. What went wrong on the way:
   2. E counts as long as it is held. The spot where he is let go must lie outside the gate, or he goes back and forth.
   3. The ladder number must be -1. With any other number only one player at a time gets on.
   4. Nothing asks whether the arrival is free. We do: 5 m of level ground in front of each gate.
-- **How it plays:** walk up the ramp into the blue and press E. A very short tap can leave a player holding on: one step forward and he stands on the ground. Vehicles cannot use it. Soldiers walk through each other on the ground between two linked gates; bullets and tanks hit them as always.
+- **How it plays:** run into the blue: it opens by itself. Pressing E works too. A very short tap can leave a player holding on: one step forward and he stands on the ground. Vehicles cannot use it. Soldiers walk through each other on the ground between two linked gates; bullets and tanks hit them as always.
 - **Anybody may use any gate.** That is meant: a gate left alone brings the enemy close to your base. In the usual places never into it; a gate somebody chose may lead there.
 - `teleport-check.mjs` reads the gates from the finished file and tries the ground there. It judges the file. Whether it feels right only a game with players can tell.
 
@@ -350,3 +350,29 @@ The owner: "ensure that the fps on maps is high else it's unplayable", and "no l
 - **Ask a small AI for words, never for a place.** It said "Refinery, Power Plant" to nearly every picture. Laying the marked picture over our own is exact and takes seconds.
 - **The name that is said beats the map that is open.** "Add a pad to C&C Field" with Hourglass on the screen went into Hourglass. The test found it.
 - **A file that only reads words must not import the builder.** The builder needs the game's data at once, and setup runs before that is there. `add-words.mjs` reads the preset file itself. The test "setup can start on a computer that has no game data yet" catches it.
+
+## Harvesters, gates and tunnel entrances (30 December 2026)
+
+**Plan the harvester's roads and Tiberium field first, then build the map around them.** On 30 December 2026 a player's harvester hit the foot of the ring 4.4 m to the right of the middle at the harvester gate. A harvester is a truck with a turning circle of about 12 m and cannot turn on the spot, and the game counts a road point as reached when the harvester is 5.4 m from it, including sideways distance. One sharp corner 30 m before the gate was too late for the truck to straighten out. The player's idea was the answer: lay the harvester's roads and its Tiberium field before anything else, using a gentle curve of close points that ends straight in front of the gate, and on the way home the harvester first drives to the far end of its field, turns round there, and comes in straight. The relevant files are map-studio/harvester-gates.mjs (reserveField) and renegade-builder/harvester-gate.mjs (wayIn, homeRound). The far gate and the field need 54 m between them, and the ground 26 m to both sides has to be level: that is what a turning truck takes. The harvester only visits a strip 6 m wide (`harvest_band`), or it would need more. Check with harvester-gate-check.mjs, which drives the harvester on paper with turning circles of 8, 12 and 14 m.
+
+**Nothing may stand in a tunnel entrance.** A player found barbed wire placed across a tunnel doorway. The rule clears 6 m in front of the entrance, 1.5 m beside it, and 3 m inside. This rule runs last, after everything has been placed, because later steps would otherwise put objects back into the doorway. The file is map-studio/clear-doorways.mjs, and design-check.mjs reports an error if anything violates the clearance.
+
+**A road has two numbers, and the game looks it up by its ID.** This was the real reason why harvesters got stuck: in the level file a road carries the address it was saved at (micro 1) and its ID (micro 3). The path data named the address. The game says nothing, uses an empty road, and the harvester drives in a straight line from the factory to the field. The old check read the file with the same mistake and passed. `lsd-waypaths.mjs` returns both (`ids` are addresses, `names` are IDs); path data takes `names`. When something drives in a straight line although it has a road, look here first.
+
+**A check that shares a mistake with the program finds nothing.** Compare what we write with the same thing in one of the game's own maps, byte for byte, and watch it once in the game.
+
+**White pictures from the game mean a sleeping screen, not a broken map.** Wake the screen before a test, and try a map that is known to work before you blame the new one.
+
+**An animation may only use channels 0, 1, 2 and 6 for moving and turning.** Channels 7, 8 and 9 are skipped by the game without any warning. The tank and harvester gates before version 1.13 looked fine and moved nobody. Check: `tank-gate-check.mjs` reads the channels in the finished file.
+
+**The area that opens a gate has to be deep enough for a runner.** The game looks at a door only every 0.3 seconds, so a player who runs through a thin area is not seen. Make it as deep as somebody runs in that time.
+
+**A soldier is moved by three jumps in the same picture; a tank needs the jumps one after another.** One jump at a time makes a soldier fall and lose health on the way; all three in one picture do not. A tank that gets all three at once stays where it is.
+
+**Soldiers do not need to press E any more; they run through open gates.** The E key still works, but is no longer required.
+
+**A check on paper that lets a truck turn on the spot says "fine" when the game says "stuck."** Checks have to follow the game's own rules, and a gate is only proven when it has been watched working in the actual game.
+
+**Plan the strip in the base as well.** The harvester comes from the dock and from the factory, and both ways have to end straight in front of the ring. The spot that suits both teams is the wide main way into the base (about 160, -60). `wayIn` drives four widths of curve on paper for every spot and takes the best. A wall that stands there goes, a tower moves beside it.
+
+**Passages under the field are dug later.** One came up in the middle of the ground that was kept for the harvester. Whatever is kept has to be told to every later step: `join-up.mjs` now keeps its slopes and its way up off that ground.

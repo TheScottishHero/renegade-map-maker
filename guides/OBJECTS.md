@@ -10,7 +10,7 @@ Versions have the same size: `rs-` snow lies on it, `rd-` desert sand, `rm-` mos
 |---|---|---|---|---|
 | rl-tibsilo | Tiberium silo of GDI | beside the Refinery: it keeps the Tiberium the harvester brings | tiberium silo | - |
 | rl-tibsilonod | Tiberium silo of Nod | beside the Refinery: it keeps the Tiberium the harvester brings | - | - |
-| rl-telepad | Ring gate, a teleporter that works | one of a pair: a soldier walks up into the blue, presses E and steps out of the other one | - | - |
+| rl-telepad | Ring gate, a teleporter that works | one of a pair: a soldier walks up into the blue, runs in and steps out of the other one | - | - |
 | rl-tankgate | Big ring gate for tanks, a teleporter that works | one of a pair: drive in from either side, a Mammoth fits, and drive on out of the other one | - | - |
 | rl-villagepub | Village pub, bar, hearth and cellar hatch inside | the middle of a village, by the green or a crossing | pub with a cellar | s d m b |
 | rl-pewchapel | Chapel, pews and altar inside, bell over the door | a village, a hill above it or beside a graveyard | chapel with pews | s d m b |

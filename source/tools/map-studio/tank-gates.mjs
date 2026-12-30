@@ -47,6 +47,8 @@ export function judge(d, inside = false) {   // inside: a person asked for it, s
   const hits = (b, m) => g.things.some((q) => q[0] < b[1] + m && q[1] > b[0] - m && q[2] < b[3] + m && q[3] > b[2] - m);
   const pads = (d.terrain.flat ?? []).filter((f) => !/tib|spawn/.test(f.key)).map((f) => [f.min[0] - 4, f.max[0] + 4, f.min[1] - 4, f.max[1] + 4]);
   const hills = N.cliffs ?? [], onHill = (p, l) => l.some((k) => { let on = false; const o = k.outline ?? []; for (let i = 0, j = o.length - 1; i < o.length; j = i++) if ((o[i][1] > p[1]) !== (o[j][1] > p[1]) && p[0] < (o[j][0] - o[i][0]) * (p[1] - o[i][1]) / (o[j][1] - o[i][1]) + o[i][0]) on = !on; return on; });
+  // beside the end of the base's wall the ground can be level already (the main way in, 30 Dec): then nothing of the wall has to be cut
+  const level = (x, y, yaw) => { const h = [-26, -20, -14, -8, 0, 8, 14, 20, 26].flatMap((f) => [-6.5, 0, 6.5].map((s) => heightAt(d, ...point(x, y, yaw, f, s)))); return Math.max(...h) - Math.min(...h) < 0.5; };
   const why = (x, y, yaw) => {
     const at = (f, s = 0) => point(x, y, yaw, f, s), foot = rect(x, y, yaw, lo[1], hi[1], lo[0], hi[0]), out = rect(x, y, yaw, -MOVE.free.to, MOVE.free.to, -5.2, 5.2);
     if (Math.abs(x) + (yaw % 2 ? RULE.long : RULE.wide) > W - RULE.edge || Math.abs(y) + (yaw % 2 ? RULE.wide : RULE.long) > H - RULE.edge) return 'that is the edge of the map';
@@ -55,11 +57,12 @@ export function judge(d, inside = false) {   // inside: a person asked for it, s
     if (!inside && [-22, -11, 0, 11, 22].some((f) => inBase(...at(f), RULE.fromBase - 10))) return 'that is inside a base';
     if ([-22, -11, 0, 11, 22].some((f) => g.wet(...at(f)))) return 'that is water'; if (hits(foot, 1) || hits(out, 0.6)) return 'something stands there';
     if ([-20, -10, 0, 10, 20].some((f) => onHill([-Math.abs(at(f)[0]), at(f)[1]], hills) || (N.east && x > 0 && onHill([-Math.abs(at(f)[0]), at(f)[1]], N.east.cliffs ?? [])))) return 'a hill with tunnels in it is there';
-    if ([-RULE.long, -12, 0, 12, RULE.long].some((f) => [...(N.rampart ?? []), ...(N.east?.rampart ?? [])].some((w) => g.far([-Math.abs(at(f)[0]), at(f)[1]], w.path) < RULE.wide + 14))) return 'the wall of the base is there';
-    const lines = [...g.roads, ...(x > 0 ? g.more : [])], near = (p) => Math.min(...lines.map((l) => Math.min(g.far(p, l), g.far([-p[0], p[1]], l))), 1e9); if ([[0, 0], [0, 7], [0, -7]].some(([f, s]) => near(at(f, s)) < RULE.road) || [-20, -10, 0, 10, 20].some((f) => g.drive.some((l) => g.far(at(f), l) < 10))) return 'a road goes there, and tanks and harvesters need it'; return '';
+    if (!(inside && level(x, y, yaw)) && [-RULE.long, -12, 0, 12, RULE.long].some((f) => [...(N.rampart ?? []), ...(N.east?.rampart ?? [])].some((w) => g.far([-Math.abs(at(f)[0]), at(f)[1]], w.path) < RULE.wide + 14))) return 'the wall of the base is there';
+    const lines = [...g.roads, ...(x > 0 ? g.more : [])], near = (p) => Math.min(...lines.map((l) => Math.min(g.far(p, l), g.far([-p[0], p[1]], l))), 1e9); // in the wide way into the base the ring may stand beside a lane: tanks are driven round it afterwards
+    if ((inside && level(x, y, yaw) ? near(at(0)) < 6.5 : [[0, 0], [0, 7], [0, -7]].some(([f, s]) => near(at(f, s)) < RULE.road)) || [-20, -10, 0, 10, 20].some((f) => g.drive.some((l) => g.far(at(f), l) < 10))) return 'a road goes there, and tanks and harvesters need it'; return '';
   };
   // how much rock has to go for it: 0 on open ground, 1 when all of the strip is cliff
-  const rock = (x, y, yaw) => [-22, -16, -10, -4, 4, 10, 16, 22].reduce((n, f) => n + [-5, 0, 5].filter((s) => openness(N.outline, ...point(x, y, yaw, f, s)) < 4).length, 0) / 24;
+  const rock = (x, y, yaw) => inside && level(x, y, yaw) ? 0 : [-22, -16, -10, -4, 4, 10, 16, 22].reduce((n, f) => n + [-5, 0, 5].filter((s) => openness(N.outline, ...point(x, y, yaw, f, s)) < 4).length, 0) / 24;
   let reach; return { why, rock, go: () => (reach ??= drives(d)), both: (x, y, yaw, two = true) => { const w = why(x, y, yaw) || (two && why(-x, y, yaw)); return w ? { bad: w } : { x, y, yaw, rock: Math.max(rock(x, y, yaw), two ? rock(-x, y, yaw) : 0) }; }, inYard: g.inYard };
 }
 // a spot that looks right once more, on the ground as it will be: with its bay cut. The answer is the design with the ground and the gates, or why it is not good

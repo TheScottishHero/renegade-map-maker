@@ -29,7 +29,8 @@ export function outdoorPieces(design) {
   for (const [n, v] of out) if (v === 1) out.delete(n); return out;
 }
 // 27 Dec: a lamp in the dark is lit. A mesh of a built piece whose only pictures are lamp glass or a red warning light keeps its own light at night
-export const GLASS = /^(pwr_emisv_light\d+|pwr_red|19_lava1|ref_win4|l05_stnglss)\.tga$/i;
+// 30 Dec: so are the blue of a ring gate and the waves over it. On a night map they were cut to a third, and the owner saw a gate without any effect
+export const GLASS = /^(pwr_emisv_light\d+|pwr_red|19_lava1|ref_win4|l05_stnglss|bluetibeffect|e_beam_noise|w_bluflare)\.tga$/i;
 export const isGlass = (pictures) => pictures.length > 0 && pictures.every((t) => GLASS.test(t));
 export const glassMesh = (buf, a, b) => isGlass(buf.toString('latin1', a, b).match(/[\w-]+\.tga/gi) ?? []);
 // the brightest colour the materials of a model give it, 0 to 255: lit colour and own glow

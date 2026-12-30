@@ -57,6 +57,8 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
 19. **A choice said outright** is written `Gate of the bases: pillbox gate.` or `Tunnels: none.` Keep such lines word for word in the wish: the program reads them exactly, nothing else hears them.
 20. **Smooth, and nothing lost.** Every build ends with `faster-map.mjs`: the game is told what cannot be seen from where. You do nothing for it. Never win speed by making textures smaller or by hiding what a player can see.
 21. **Every moving part and every game object has a number of its own.** Two with one number and the game stops while loading ("Object ID collision found"). The build gives the numbers and `own-numbers-check.mjs` reads them from the finished file. An older map that stops: `node map.mjs edit <map or file.mix> repair=yes name=<new name>`.
+22. **The harvester comes first.** On a map with harvester gates the ground for its gates, its field and its turns is kept before anything else is placed (`reserveField` in `harvester-gates.mjs`), and every later step keeps off it. A harvester is a truck: it needs 24 m to turn round, never a sharp corner in front of a gate. Older maps with gates: make them again.
+23. **Nothing in a tunnel entrance.** Wire, crates, trees and tanks stay out of every doorway, with room to walk round (`clear-doorways.mjs`; it runs last, and again at the start of every build). To look at a design: `node source/tools/map-studio/clear-doorways.mjs <name>`.
 
 How to work, step by step, and how to mend a fault: `guides/WORK-LIKE-THIS.md`.
 

@@ -8922,18 +8922,6 @@
   {
    "model": "pine_sno",
    "at": [
-    -283,
-    48
-   ],
-   "deg": 20,
-   "own_spot": true,
-   "z": -0.06,
-   "sink": 0,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
     -288,
     33
    ],
@@ -10927,18 +10915,6 @@
   {
    "model": "pine_sno",
    "at": [
-    283,
-    48
-   ],
-   "deg": 160,
-   "own_spot": true,
-   "z": -0.06,
-   "sink": 0,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
     288,
     33
    ],
@@ -12674,19 +12650,6 @@
    "settled": true
   },
   {
-   "model": "pine_sno",
-   "at": [
-    81.97,
-    19.38
-   ],
-   "deg": 71,
-   "z": 0.56,
-   "sink": 0,
-   "field": true,
-   "own_spot": true,
-   "settled": true
-  },
-  {
    "model": "dsp_small_dead",
    "at": [
     17.26,
@@ -12733,19 +12696,6 @@
    ],
    "deg": 325,
    "z": -0.06,
-   "sink": 0,
-   "field": true,
-   "own_spot": true,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
-    38.86,
-    92.13
-   ],
-   "deg": 315,
-   "z": 0.2,
    "sink": 0,
    "field": true,
    "own_spot": true,
@@ -12837,19 +12787,6 @@
    ],
    "deg": 203,
    "z": 14.32,
-   "sink": 0,
-   "field": true,
-   "own_spot": true,
-   "settled": true
-  },
-  {
-   "model": "pine_sno",
-   "at": [
-    25.78,
-    -77.49
-   ],
-   "deg": 139,
-   "z": 3.5,
    "sink": 0,
    "field": true,
    "own_spot": true,
@@ -13244,18 +13181,6 @@
     -149
    ],
    "yaw": 3,
-   "z": 0,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "C&C_CANYON",
-   "model": "barbwire-run",
-   "at": [
-    -50,
-    -127
-   ],
-   "yaw": 0,
    "z": 0,
    "under": 0,
    "solid": true
@@ -13976,18 +13901,6 @@
     -149
    ],
    "yaw": 1,
-   "z": 0,
-   "under": 0,
-   "solid": true
-  },
-  {
-   "from": "C&C_CANYON",
-   "model": "barbwire-run",
-   "at": [
-    50,
-    -127
-   ],
-   "yaw": 0,
    "z": 0,
    "under": 0,
    "solid": true

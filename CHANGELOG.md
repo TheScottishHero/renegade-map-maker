@@ -1,5 +1,26 @@
 # Changes
 
+## 1.13.0 (30 December 2026)
+
+**New**
+
+- The map maker now plans the harvester road and Tiberium field first, then builds everything else around them.
+- Harvester gates sit in the main way into the base, covered by at least two guns.
+- The harvester path is tested with a real truck's turning circle before the map is made.
+- Every map is checked for clear tunnel entrances.
+- Every turret is checked to have a clear view of a way into the base.
+
+**Fixed**
+
+- Tank gates and harvester gates made with 1.12 or older looked right but never moved anybody. They do now.
+- Soldiers can run straight through the blue gate without a key (E still works too).
+- Harvesters no longer get stuck beside the gate. The map told the game the wrong number for their road, so the game could not find it and they drove straight ahead. Now they follow the road into the gate.
+- Nothing blocks a tunnel doorway anymore: barbed wire, crates, and trees used to get in the way.
+- Turrets no longer end up behind a hill where they can't shoot anything.
+- Ferries, trawlers, lifeboats, buoys and lake cabins only stand at the water's edge.
+- The gates glow again.
+- Made an older map with tank or harvester gates? Make it again with this version: the gates of older maps stay as they were.
+
 ## 1.12.0 (30 December 2026)
 
 - **Add things to a map you already have.** A Tiberium silo, a repair pad, guard towers and turrets, or one of 66 base yards, in any finished `.mix`. Both teams always get the same, each as far from its own buildings. Your old map stays.

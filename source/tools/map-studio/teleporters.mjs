@@ -24,11 +24,11 @@ export const inBase = (x, y, g = 0) => Math.abs(x) > 138 - g && Math.abs(y) < 12
 
 // what is asked of a spot. The answer of why(pad) is '' when a pad can stand there, or what is in its way
 export function ground(d) {
-  const N = d.terrain.network;
+  const N = d.terrain.network, H = d.harvester_gate;   // H: where harvesters turn round nothing else is put (30 Dec: a teleporter for soldiers stood there)
   const things = [...solids(d).map((q) => [q.min[0], q.max[0], q.min[1], q.max[1]]), ...(d.models ?? []).filter((m) => m.at && m.under === undefined && !PLANT.test(m.model ?? '')).map((m) => [m.at[0], m.at[0], m.at[1], m.at[1]]), ...(d.extra_models ?? []).filter((m) => m.at && m.under === undefined && !m.real).map((m) => [m.at[0] - 5, m.at[0] + 5, m.at[1] - 5, m.at[1] + 5]),
     ...['spawners', 'pickups', 'turrets'].flatMap((k) => (d[k] ?? []).flatMap((s) => { const a = s.at ?? s, g = k === 'turrets' ? 5 : 1; return Array.isArray(a) ? [1, -1].map((q) => [q * a[0] - g, q * a[0] + g, a[1] - g, a[1] + g]) : []; }))];
   const roads = [...(N.tracks ?? []), ...(N.clear ?? [])].map((t) => t.path).filter((p) => p?.length > 1), east = N.east, more = [...(east?.tracks ?? []), ...(east?.clear ?? [])].map((t) => t.path).filter((p) => p?.length > 1), drive = roadsOf(d).map((r) => r.line).filter((l) => l?.length > 1);
-  const both = (b) => [b, [-b[1], -b[0], b[2], b[3]]], caves = [...(N.tunnels?.caves?.halls ?? []), ...(N.tunnels?.caves?.mouths ?? []), ...(east?.tunnels?.caves?.halls ?? []), ...(east?.tunnels?.caves?.mouths ?? [])], shut = [...caves.map((q) => [q.min[0] - 4, q.max[0] + 4, q.min[1] - 4, q.max[1] + 4]), ...(d.landmarks ?? []).filter((l) => l.box && !OPEN.test(l.kind ?? '')).map(({ box: b }) => b), ...(N.tunnels?.halls ?? []).concat(N.tunnels?.ramps ?? []).filter((q) => q.min).map((q) => [q.min[0] - 6, q.max[0] + 6, q.min[1] - 6, q.max[1] + 6]), ...(d.terrain.clear_sites ?? []).filter((s) => s.c).map((s) => { const r = s.r ?? 14; return [s.c[0] - r, s.c[0] + r, s.c[1] - r, s.c[1] + r]; })].flatMap(both);
+  const both = (b) => [b, [-b[1], -b[0], b[2], b[3]]], caves = [...(N.tunnels?.caves?.halls ?? []), ...(N.tunnels?.caves?.mouths ?? []), ...(east?.tunnels?.caves?.halls ?? []), ...(east?.tunnels?.caves?.mouths ?? [])].filter((q) => !(q.link && q.sunk)), shut = [...caves.map((q) => [q.min[0] - 4, q.max[0] + 4, q.min[1] - 4, q.max[1] + 4]), ...(d.landmarks ?? []).filter((l) => l.box && !OPEN.test(l.kind ?? '')).map(({ box: b }) => b), ...(N.tunnels?.halls ?? []).concat(N.tunnels?.ramps ?? []).filter((q) => q.min).map((q) => [q.min[0] - 6, q.max[0] + 6, q.min[1] - 6, q.max[1] + 6]), ...(d.terrain.clear_sites ?? []).filter((s) => s.c).map((s) => { const r = s.r ?? 14; return [s.c[0] - r, s.c[0] + r, s.c[1] - r, s.c[1] + r]; }), ...(H?.field && H.gate ? [[H.gate[0] - 28, H.field[0] + 40, H.gate[1] - 30, H.gate[1] + 30]] : [])].flatMap(both);
   const T = d.tiberium, field = (x, y) => T && Math.hypot(Math.abs(x) - Math.abs(T[0]), y - T[1]) < (d.tiberium_radius ?? 22) + 8;
   const wet = (x, y) => { const h = heightAt(d, x, y); return (N.water ?? []).some?.((w) => w.level !== undefined && h < w.level + 0.2) || h < -1.2; };
   const why = (m) => {   // may this pad stand here, with its arrival in front of it
@@ -46,7 +46,8 @@ export function ground(d) {
   };
   const seat = (m) => { const u = under(d, m); return { ...m, z: +(m.z + u.high - PAD.rim).toFixed(3) }; };
   // a pad at x, y and its twin on the other half, turned so that both have free ground in front of them
-  const at = (x, y, both = true) => { let bad = ''; for (const yaw of [Math.abs(x) > 60 ? 1 : 3, 0, 2, Math.abs(x) > 60 ? 3 : 1]) { const a = seat(putReal(PAD.model, x, y, yaw, 0)), b = both ? seat(twin(PAD.model, x, y, yaw, 0)) : null, w = why(a) || (b && why(b)) || inYard(b ? [a, b] : [a]); if (!w) return { x, y, a, b }; bad ||= w; } return { bad }; };
+  // not: the way the other gate looks. Who runs through keeps his heading, and two gates that look the same way would send him straight back (walk-gate.mjs)
+  const at = (x, y, both = true, not = null) => { let bad = ''; for (const yaw of [Math.abs(x) > 60 ? 1 : 3, 0, 2, Math.abs(x) > 60 ? 3 : 1]) { if (yaw === not) continue; const a = seat(putReal(PAD.model, x, y, yaw, 0)), b = both ? seat(twin(PAD.model, x, y, yaw, 0)) : null, w = why(a) || (b && why(b)) || inYard(b ? [a, b] : [a]); if (!w) return { x, y, a, b }; bad ||= w; } return { bad }; };
   return { why, at, things, shut, field, wet, roads, more, drive, inYard, far };
 }
 const HUM = 'comm_roommix.wav', no = (design, why) => ({ design, report: { made: 0, why } });
@@ -68,10 +69,10 @@ export function addTeleporters(design) {
     const near = Math.min(...RULE.gates.map((g) => Math.hypot(x - g[0], y - g[1]))), s = g.at(x, y); if (!s.bad) sites.push({ ...s, near });
   }
   let best = null;
-  for (const h of sites) if (h.near < 75) for (const f of sites) if (Math.abs(f.x) < 130) { const run = Math.hypot(h.x - f.x, h.y - f.y); if (run < RULE.apart) continue; const s = run - h.near * 1.2 - Math.abs(f.x) * 0.5; if (!best || s > best.s) best = { s, h, f, run }; }
+  for (const h of sites) if (h.near < 75) for (const f of sites) if (Math.abs(f.x) < 130) { const run = Math.hypot(h.x - f.x, h.y - f.y); if (run < RULE.apart) continue; const s = run - h.near * 1.2 - Math.abs(f.x) * 0.5 - (h.a.yaw === f.a.yaw ? 60 : 0); if (!best || s > best.s) best = { s, h, f, run }; }
   if (!best) return no(design, sites.length ? 'no two free spots far enough apart' : 'no free level ground for the pads');
   settle(d, [['west', 'a'], ['east', 'b']].flatMap(([name, side]) => [best.h, best.f].map((q) => ({ ...q[side], teleporter: name }))));
-  return { design: d, report: { made: 2, apart: Math.round(best.run), pads: [best.h, best.f].map((q) => [q.x, q.y]), says: 'two pairs of ring gates, one on each half: from outside a way into the base to ' + Math.round(best.run) + ' m away near the middle. A soldier walks into the blue and presses E' } };
+  return { design: d, report: { made: 2, apart: Math.round(best.run), pads: [best.h, best.f].map((q) => [q.x, q.y]), says: 'two pairs of ring gates, one on each half: from outside a way into the base to ' + Math.round(best.run) + ' m away near the middle. A soldier runs into the blue, no key needed' } };
 }
 
 // ---- pads where a person wants them (29 Dec, the owner: "enter it and appear on the map where we specify?")
@@ -101,7 +102,7 @@ export function placeTeleporter(design, { from, to, both = true, keep = false } 
       else if (p.base !== undefined && p.base !== inBase(x, y)) bad = p.base ? 'that is outside the base' : 'that is inside the base';
       else if (Math.abs(x) > W - 14 || Math.abs(y) > H - 10) bad = 'that is the edge of the map';
       else if (spots.some((s) => stand.some((q) => Math.hypot(q[0] - s[0], q[1] - s[1]) < 15))) bad = 'the other pad is too close';
-      else { const s = g.at(x, y, both); if (!s.bad) { best = { ...s, off }; break; } bad = s.bad; } first ||= bad; why.set(bad, (why.get(bad) ?? 0) + 1);
+      else { const s = g.at(x, y, both, got[0]?.a.yaw); if (!s.bad) { best = { ...s, off }; break; } bad = s.bad; } first ||= bad; why.set(bad, (why.get(bad) ?? 0) + 1);
     }
     if (!best) return no(design, 'no gate fits at ' + p.name + ' or within ' + Math.round(p.reach) + ' m of it: ' + [...why].filter(([w]) => w !== ONE).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([w]) => w).join('; or ') + '. Pick another spot');
     stand.push([best.x, best.y], ...(both ? [[-best.x, best.y]] : [])); got.push({ ...best, what, asked: p.name, first });
@@ -109,5 +110,5 @@ export function placeTeleporter(design, { from, to, both = true, keep = false } 
   let k = 1; const used = new Set((d.extra_models ?? []).map((m) => m.teleporter).filter(Boolean)), name = () => { while (used.has('way ' + k)) k++; used.add('way ' + k); return 'way ' + k; };
   settle(d, (both ? ['a', 'b'] : ['a']).flatMap((side) => { const n = name(); return got.map((q) => ({ ...q[side], teleporter: n, chosen: both ? 'both' : 'one' })); }));
   const round = (v) => Math.round(v), run = round(Math.hypot(got[0].x - got[1].x, got[0].y - got[1].y));
-  return { design: d, report: { made: both ? 2 : 1, apart: run, pads: got.map((q) => [round(q.x), round(q.y)]), moved: got.filter((q) => /,/.test(q.asked) && q.off > 1).map((q) => 'the ' + (q.what === 'from' ? 'first' : 'second') + ' gate stands ' + round(q.off) + ' m from ' + q.asked + ': ' + q.first), says: 'a gate from ' + got.map((q) => (/,/.test(q.asked) ? '' : q.asked + ' ') + '(' + round(q.x) + ', ' + round(q.y) + ')').join(' to ') + ', ' + run + ' m' + (both ? ', and the same for the other team' : ', one pair for everybody') + '. A soldier walks into the blue and presses E. It works both ways' } };
+  return { design: d, report: { made: both ? 2 : 1, apart: run, pads: got.map((q) => [round(q.x), round(q.y)]), moved: got.filter((q) => /,/.test(q.asked) && q.off > 1).map((q) => 'the ' + (q.what === 'from' ? 'first' : 'second') + ' gate stands ' + round(q.off) + ' m from ' + q.asked + ': ' + q.first), says: 'a gate from ' + got.map((q) => (/,/.test(q.asked) ? '' : q.asked + ' ') + '(' + round(q.x) + ', ' + round(q.y) + ')').join(' to ') + ', ' + run + ' m' + (both ? ', and the same for the other team' : ', one pair for everybody') + '. A soldier runs into the blue, no key needed. It works both ways' } };
 }
