@@ -49,7 +49,7 @@ export function valueAt(b, type, id) {
 }
 // 29 Dec: the game tells the players about a moving part (a door, the machinery of a building) by its instance number (0x660055, value 7). Records copied from the same
 // stock part share it: the host opens one door and the players see another. The first keeps its number, every copy gets one of its own
-export const COPY_IDS = 1700001;
+export const COPY_IDS = 1980001;
 export function ownNumbers(names) {
   const used = new Set(), read = (r) => { const at = valueAt(r, 0x660055, 7); return at < 0 ? null : r.readUInt32LE(at); }; for (const e of names) if (e.raw) used.add(read(e.raw));
   const seen = new Set(); let next = COPY_IDS;

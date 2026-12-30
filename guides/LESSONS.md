@@ -320,6 +320,15 @@ The owner: "ensure that the fps on maps is high else it's unplayable", and "no l
 - It is counted, not timed. Nobody has measured frames per second in the game yet: never promise a number.
 - The table goes stale when something is added afterwards. Change the design and build again, or use `node map.mjs edit`, which works the table out anew.
 
+## One list for everything that has a number (30 December)
+
+- **What happened.** Warpzone 3 passed every check and stopped the game while loading: "Object ID collision found, unable to continue". Two Tiberium silos had the numbers 1700001 and 1700002, which the base turrets have.
+- **Why no check saw it.** One check compared parts with parts, another compared objects with objects. The game puts both into one list: every game object (`0x364ca02f`, value 3) and every part that moves or can be destroyed (`0x660055`, value 7; not plain parts, class `0x20109`).
+- **The ranges.** Pasted turrets from 1700001, spawn and other objects from 1760001, harvester ways from 1800001, silos from 1890001, gates from 1895001, copies of moving parts from 1980001. A new kind takes a new range and a line in `own-numbers.test.mjs`.
+- **A file that reads well is not a map that loads.** All our maps with gates were judged from the file. Open a map in the game before you call a new kind of object finished.
+- **The file and what is in it have one name.** A `.mix` that was only renamed gives "Failed to load level". `node map.mjs edit` renames the inside too.
+- **How to open a map straight away, for a test:** `game2.exe -launcher -map C&C_Name`, without `.mix`. The monitor must be on and somebody signed in.
+
 ## Effects and weather (29 December)
 
 - **Falling snow killed the frame rate in the game**, and no check of ours had seen it: we count what stands on the ground. Our maps asked for a snow chance of 100 with a thickness of 0. "Off" must mean that nothing is there, not a zero in one of two fields. New maps have no weather script at all.

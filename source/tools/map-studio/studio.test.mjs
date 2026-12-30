@@ -319,7 +319,7 @@ test('no way into the ground is a bare slot: a foot passage gets a house, a tank
   assert.equal(draw([hall([-60, -5], [-43, 5], [0, 0], { open: true, cliff: true })]).length, 0);
 });
 test('the package holds every program file that its files open', async () => {
-  const path = await import('node:path'), root = new URL('../../../', import.meta.url), listed = new Set(read('package-files.json').files), own = fs.readdirSync(new URL('source/tools/map-studio/', root)).filter((f) => f.endsWith('.mjs') && !/test/.test(f) && !f.startsWith('_')).map((f) => 'source/tools/map-studio/' + f), left = [...listed, ...own, 'map.mjs'], seen = new Set(left), gone = [];
+  const path = (await import('node:path')).posix, root = new URL('../../../', import.meta.url), listed = new Set(read('package-files.json').files), own = fs.readdirSync(new URL('source/tools/map-studio/', root)).filter((f) => f.endsWith('.mjs') && !/test/.test(f) && !f.startsWith('_')).map((f) => 'source/tools/map-studio/' + f), left = [...listed, ...own, 'map.mjs'], seen = new Set(left), gone = [];
   while (left.length) { const f = left.pop(); if (!f.endsWith('.mjs')) continue; for (const m of fs.readFileSync(new URL(f, root), 'utf8').matchAll(/(?:from\s*|import\s*\(?\s*|new URL\(\s*)['"](\.\.?\/[^'"]+\.mjs)['"]/g)) { const to = path.normalize(path.join(path.dirname(f), m[1])); if (seen.has(to) || !fs.existsSync(new URL(to, root))) continue; seen.add(to); left.push(to); gone.push(to + ' (opened by ' + f + ')'); } }
   assert.deepEqual(gone, []);
 });

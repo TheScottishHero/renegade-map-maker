@@ -1,6 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
 import { strikesIn, wantsStorm } from './storm-words.mjs'; import { addStorm, RULE as PLACE } from './ion-storms.mjs'; import { film, fileOf, NAMES, pointsOf, RULE, stormFiles, stormSpawners } from '../renegade-builder/ion-storm.mjs'; import { judge } from '../renegade-builder/ion-storm-check.mjs'; import { inBase } from './teleporters.mjs'; import { expand } from './expand.mjs'; import { changeMap } from './ask-agent.mjs';
-const design = JSON.parse(fs.readFileSync(new URL('../renegade-builder/designs/ancientguard.design.json', import.meta.url).pathname.replaceAll('%20', ' '), 'utf8')) ;
+const design = JSON.parse(fs.readFileSync(new URL('../renegade-builder/designs/ancientguard.design.json', import.meta.url), 'utf8')) ;
 test('an ion storm comes when somebody asks for one, and only then', () => {
   for (const w of ['a snow valley with an ion storm', 'ion cannon strikes around the map', 'a desert with a storm of ion cannons', 'ion cannon beams that fire off']) assert.ok(wantsStorm(w), w);
   for (const w of ['a snow valley, no ion storm', 'an ion rifle in the bunker', 'a snow storm', 'a valley']) assert.ok(!wantsStorm(w), w);

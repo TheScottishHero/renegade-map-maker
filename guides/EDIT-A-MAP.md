@@ -79,6 +79,12 @@ Distance to walls as before. No new gap. Ground under everything. Roads clear. N
 - Both pads are listed in `PADS` in `widen-base.mjs`: where it lies, and which pad of Glacier Flying it comes from. The bases are not mirror images: each has its own shift (`south`, `north`).
 - Guard towers: one on each side of the main defence, behind the low walls, not in a lane and not at the back.
 
+## Repair a map that stops while loading
+
+`node map.mjs edit <map or file.mix> repair=yes name=<new name>`
+
+The game says "Object ID collision found, unable to continue", often in a box behind the black screen. Maps with silos, tank gates or harvester gates built before 1.11.2 have this. Only the shared numbers change. Every other change of a finished map repairs them too.
+
 ## Switch off the weather and the effects
 
 `node map.mjs edit <map or file.mix> effects=no name=<new name>`

@@ -177,8 +177,8 @@
    "again"
   ],
   "no two moving parts share a number": [
-   "two doors, or a silo and a refinery, share the number by which the game tells the players about them: the host opens one and the others see another",
-   "build the map again with this version of the program",
+   "two doors, or a silo and a refinery, share the number by which the game tells the players about them: the host opens one and the others see another. Or a part has the number of a game object (turret, silo, zone): the game stops while loading with 'Object ID collision found'",
+   "build the map again with this version of the program, or: node map.mjs edit <map or file.mix> repair=yes name=<new name>",
    "again"
   ],
   "harvesters drive through their gate and back, under the guns of their base": [

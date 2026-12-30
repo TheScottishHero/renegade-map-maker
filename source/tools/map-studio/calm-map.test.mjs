@@ -15,3 +15,7 @@ test('people say it in many ways, and other wishes do not mean it', () => {
 });
 test('the answer says what was switched off', async () => { let got; const r = await changeMap('Turn off the snow in Snowy', { id: 'snowy', title: 'Snowy' }, { changes: CHANGES, exists: () => false, storm: () => assert.fail(), rockets: () => assert.fail(), strikes: () => assert.fail(), change: async (m, q) => { got = [m, q]; return { ok: true, kind: 'calm', map: 'C&C_Snowycalm', switchedOff: ['the weather (snow, rain, ash)'] }; } }); assert.deepEqual(got, ['snowy', { name: 'snowycalm', kinds: ['calm'] }]); assert.match(r.says, /Switched off: the weather/); });
 test('the person is told which effects are in, whatever the AI writes', async () => { const { effectsOf, effectsSaid } = await import('./ask-agent.mjs'); assert.equal(effectsOf({}), undefined); assert.deepEqual(effectsSaid([{ ok: true, name: 'a', mapEffects: effectsOf({ ionStorm: 'an ion storm', skyStrikes: 'air strikes' }) }, { ok: true, name: 'b' }]), ['In a, read by the program: an ion storm; air strikes.']); });
+test('a map that stops while loading is repaired, and a crashed plane is only scenery', () => {
+  for (const w of ['Repair Snowy: it crashes when loading', "Snowy won't load", 'Snowy crashed while loading', 'fix the object id collision in Snowy', 'Snowy stops while loading']) assert.deepEqual(changesIn(w, CHANGES), ['mended'], w);
+  for (const w of ['Put a crashed plane in Snowy', 'a crashed spaceship in a snowy valley', 'Fix the lamps in Snowy']) assert.deepEqual(changesIn(w, CHANGES), [], w);
+});

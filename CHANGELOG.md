@@ -1,5 +1,13 @@
 # Changes
 
+## 1.11.2 (30 December 2026)
+
+- **Put right: maps with Tiberium silos, tank gates or harvester gates stopped the game while loading** ("Object ID collision found, unable to continue"). Two objects had one number. New maps are right by themselves.
+- **For maps you already have:** open the map and press "Repair it", say "this map crashes when loading", or run `node map.mjs edit <map or file.mix> repair=yes name=<new name>`. It takes a second, and only the numbers change.
+- **A sharper check.** It now compares every moving part with every object, as the game does. All maps of the game pass it.
+- "Put it in the game" refuses a map with this fault and tells you what to press.
+- Tried in the real game this time: a repaired map loads, and you can walk in it.
+
 ## 1.11.1 (29 December 2026)
 
 - **Put right: a good map with low tunnels could be turned away.** The check of the hidden parts looked from 4.5 m above the floor, which in a low tunnel is inside the rock over its roof. It looks only from where a camera can be now. The maps themselves were fine and need no new build.

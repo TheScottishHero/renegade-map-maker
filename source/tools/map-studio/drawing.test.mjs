@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -54,7 +55,7 @@ test('a plan written by hand is checked, and names cannot break the little drawi
 test('a jpg goes to the model as a jpg', () => assert.match(toOpenAI([{ role: 'user', content: 'x', images: ['/9j/AAA'] }])[0].content[1].image_url.url, /^data:image\/jpeg/));
 test('the reading exam marks what was seen, missed and made up', async () => {
   const w = cleanPlan(lake), g = { ...w, things: w.things.filter((t) => t.what !== 'barn').concat({ what: 'cave', side: 'west', end: 'north', at: [-9, 9] }) }; assert.deepEqual(markPlan(w, w).missed, []); const m = markPlan(w, g); assert.deepEqual([m.of - m.right, m.missed, m.invented], [1, ['barn east south'], ['cave west']]);
-  const e = await readingExam(new URL('../../../', import.meta.url).pathname.replaceAll('%20', ' '), { chat: async () => ({ content: '{}' }), only: 'sketch' }); assert.equal(e.ok, false); assert.match(e.drawings['sketch.png'].missed[0], /saw nothing/);
+  const e = await readingExam(fileURLToPath(new URL('../../../', import.meta.url)), { chat: async () => ({ content: '{}' }), only: 'sketch' }); assert.equal(e.ok, false); assert.match(e.drawings['sketch.png'].missed[0], /saw nothing/);
 });
 test('the report never says "as drawn" of what nobody drew, and owns up to a lake that is not frozen', async () => {
   const thing = (what, at, label = '') => ({ what, at, label, side: 'middle', end: 'middle' }), { brief: _, ...r } = await planBrief({ things: [thing('lake', [0, 0], 'FROZEN LAKE'), thing('bridge', [0, 70])], roads: [], layout: 'mirror' }, { drawShape: async () => null }).then((q) => ({ brief: null, ...q })), all = JSON.stringify(r);

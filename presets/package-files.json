@@ -581,6 +581,7 @@
   "source/tools/map-studio/ion-storms.test.mjs",
   "source/tools/map-studio/storm-words.mjs",
   "source/tools/renegade-builder/own-numbers-check.mjs",
+  "source/tools/renegade-builder/own-numbers-fix.mjs",
   "source/tools/renegade-builder/own-numbers.test.mjs",
   "source/tools/renegade-builder/tank-gate-check.mjs",
   "source/tools/renegade-builder/tank-gate.mjs",

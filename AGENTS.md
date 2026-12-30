@@ -55,6 +55,7 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
 18. **No falling snow, rain or ash.** It kills the frame rate in the game. A snowy land is white ground, not weather. For a finished map: `node map.mjs edit <map> effects=no name=<new name>`.
 19. **A choice said outright** is written `Gate of the bases: pillbox gate.` or `Tunnels: none.` Keep such lines word for word in the wish: the program reads them exactly, nothing else hears them.
 20. **Smooth, and nothing lost.** Every build ends with `faster-map.mjs`: the game is told what cannot be seen from where. You do nothing for it. Never win speed by making textures smaller or by hiding what a player can see.
+21. **Every moving part and every game object has a number of its own.** Two with one number and the game stops while loading ("Object ID collision found"). The build gives the numbers and `own-numbers-check.mjs` reads them from the finished file. An older map that stops: `node map.mjs edit <map or file.mix> repair=yes name=<new name>`.
 
 How to work, step by step, and how to mend a fault: `guides/WORK-LIKE-THIS.md`.
 
