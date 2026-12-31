@@ -191,6 +191,16 @@
    "the ground was changed after the places were chosen, or a file of the film is missing: make the map once more, or put the strikes into the finished map with the command strike and kind=",
    "again"
   ],
+  "tank drops, gunship, mutants, power cuts, switches and trigger spots work on paper, and all of it is in the map": [
+   "something of a map event stands in the air, in a base or on one side only, a switch or a spot calls nothing, a power cut never ends, or a film is missing; the answer names the event and its number",
+   "the ground or the buildings were changed after the places were chosen: make the map once more, or put the events into the finished map with the command strike and kind=vehicle, gunship, mutants or power",
+   "again"
+  ],
+  "every keycard room has its own locked door, prizes behind it and its card far away": [
+   "a door is missing or belongs to another card, a prize is not behind its door, or a card lies too near its own door, in the air or on one side only; the answer names the colour and the place",
+   "the ground was changed after the rooms were placed: make the map once more with another seed and \"keycard doors\" in the wish",
+   "again"
+  ],
   "the rockets come down where they burst, on open ground outside the bases": [
    "a rocket bursts in the air or under the ground, falls into a base, or a salvo never comes; the answer names the place and the rocket",
    "the ground was changed after the places were chosen, or a file of the salvo is missing: make the map once more, or put the bombardment into the finished map with the command rockets",

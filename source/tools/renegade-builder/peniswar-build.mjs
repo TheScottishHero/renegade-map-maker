@@ -34,6 +34,7 @@ import { linksOf, addTelepadRecords, addTelepadDefs } from './telepads.mjs';
 import { walkDoors } from './walk-gate.mjs'; import { tankDoors, doorObject, doorFile, addDoorDefs, addRecords } from './tank-gate.mjs';
 import { pointsOf, stormDefs, stormFiles, stormItems, stormSpawners } from './ion-storm.mjs';
 import { awake, pointsOf as skyOf, strikeDefs, strikeFiles, strikeItems, strikeSpawners } from './sky-strikes.mjs';
+import { eventDefs, eventFiles, eventItems, eventSpawners, eventsOf, teamZones } from './map-events.mjs';
 import { pointsOf as rainOf, rainDefs, rainFiles, rainItems, rainSpawners } from './rocket-rain.mjs';
 import { takeSilos, addSiloRecords, addSiloDefs, lightObjects, lightFile, siloTeam } from './silos.mjs';
 import { generateDesign } from './design-gen.mjs';
@@ -842,6 +843,8 @@ if (DESIGN && DESIGN.sky_time !== undefined) {
 if (rainOf(DESIGN).length) { const r = addSpawners(readFileSync(lddS), rainItems(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0)); writeFileSync(lddS, r.data); say('rocket rain: ' + r.added + ' places'); }
 // design.sky_strikes (29 Dec): meteors, gas shells, air strikes, nuclear strikes
 if (skyOf(DESIGN).length) { const r = addSpawners(readFileSync(lddS), strikeItems(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0)); writeFileSync(lddS, r.data); say('sky strikes: ' + r.added + ' places'); }
+// design.map_events (31 Dec): tank drops, a gunship, mutants, power cuts, and the switches and spots that call a strike
+if (eventsOf(DESIGN).length) { const r = addSpawners(readFileSync(lddS), eventItems(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0)); writeFileSync(lddS, teamZones(r.data, DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0)); say('map events: ' + r.added); }
 // design.ion_storm (29 Dec): strikes of the ion cannon at places outside the bases
 if (pointsOf(DESIGN).length) { const r = addSpawners(readFileSync(lddS), stormItems(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0)); writeFileSync(lddS, r.data); say('ion storm: ' + r.added + ' places'); }
 
@@ -851,10 +854,11 @@ const out = [
   { name: MAP_FILE+'.ldd', data: swapLddHeader(addTelepadRecords(addSiloRecords(readFileSync(lddS), readFileSync(lddIn), silos), links), MAP_NAME+'.lsd') },
   { name: MAP_FILE+'.lsd', data: lsdFixed },
   { name: MAP_FILE+'.dep', data: UNDER ? readFileSync(UNDER_DIR + 'C&C_TestSpawn.dep') : DEP },
-  { name: MAP_FILE+'.ddb', data: addRecords(addDoorDefs(addTelepadDefs(addSiloDefs(DESIGN?.vaults || pointsOf(DESIGN).length || rainOf(DESIGN).length || skyOf(DESIGN).length || ownUsed(DESIGN).length ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), [...(DESIGN.vaults ? spawnerDefs() : []), ...ownUsed(DESIGN), ...stormSpawners(DESIGN), ...rainSpawners(DESIGN), ...strikeSpawners(DESIGN)]) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), siloTeams), links), tankGates), [...stormDefs(DESIGN), ...rainDefs(DESIGN), ...strikeDefs(DESIGN)].map(awake)) },
+  { name: MAP_FILE+'.ddb', data: addRecords(addDoorDefs(addTelepadDefs(addSiloDefs(DESIGN?.vaults || pointsOf(DESIGN).length || rainOf(DESIGN).length || skyOf(DESIGN).length || eventsOf(DESIGN).length || ownUsed(DESIGN).length ? addSpawnerDefs(rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), [...(DESIGN.vaults ? spawnerDefs() : []), ...ownUsed(DESIGN), ...stormSpawners(DESIGN), ...rainSpawners(DESIGN), ...strikeSpawners(DESIGN), ...eventSpawners(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0)]) : rewriteDdbMapName(get('c&c_peniswar.ddb').data, INNER), siloTeams), links), tankGates), [...stormDefs(DESIGN), ...rainDefs(DESIGN), ...strikeDefs(DESIGN), ...eventDefs(DESIGN)].map(awake)) },
   ...stormFiles(DESIGN),
   ...rainFiles(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0),
   ...strikeFiles(DESIGN, (x, y) => ground2.height(x, y, 'top') ?? 0),
+  ...eventFiles(DESIGN),
   { name: INNER_FILE+'.w3d', data: terrainFinal },
   { name: 's_a_human.w3d', data: get('s_a_human.w3d').data },
   ...[...[...tintedModels.values()].filter(Boolean)].map(({ name, data }) => ({ name, data })),

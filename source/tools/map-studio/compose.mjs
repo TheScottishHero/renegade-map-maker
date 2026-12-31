@@ -1,5 +1,6 @@
 // compose.mjs (25 Dec 2026): turns a brief (expand.mjs) into a map design with the builder's richer tools, which the old brief
 // pipeline never used: landmarks, outposts, key-card bunkers, rolling ground, blended ground and the whole-map stuck check.
+import { cardSpots, releaseVaults, reserveVaults } from '../renegade-builder/vaults.mjs';
 import { wayFaults } from '../renegade-builder/way-check.mjs';
 import fs from 'node:fs';
 import { vary, BASE, problems as layoutProblems } from '../renegade-builder/vary-map.mjs';
@@ -351,6 +352,8 @@ export function compose(brief, seed, shape = brief.shape) {
   if (brief.harvesterGates) { const kept = reserveField(d, SHAPES[shape].strokes); out.harvesterFirst = kept.length ? kept[(seed % Math.min(3, kept.length))].y : null; if (kept.length) d = setShape(kept[seed % Math.min(3, kept.length)].design, shape, boxesOf(d)); }
   // 30 Dec: and so does the ground for the second pair of ring gates
   if (brief.teleporters === true && !brief.harvesterGates && !brief.tankGates && brief.look !== 'city') { const kept = reservePads(d, SHAPES[shape].strokes); if (kept) d = setShape(kept, shape, boxesOf(d)); }
+  // 31 Dec: the ways into the three locked rooms too. They came last, and found no ground on any of today's maps
+  if (brief.vaultsAsked && brief.look !== 'city') { const kept = reserveVaults(d, SHAPES[shape].strokes); if (kept) d = setShape(kept, shape, boxesOf(d)); }
   // every map gets a cavern big enough for furnished rooms (a lab, a command bunker, a barracks), and first: it needs the most room
   const cavern = (q) => fitOut(q, seed).report.rooms.length >= 3;
   // a cave that was asked for comes first: if rooms fit in it, no other cavern is needed
@@ -376,6 +379,7 @@ export function compose(brief, seed, shape = brief.shape) {
     extra = extra.filter((p) => kindOf(p) !== drop.kind); left.push({ card: drop.card, kind: drop.kind, asked: false, why: 'the ground would be too open with it' });
   }
   // cave and tunnel fittings by theme, and the key-card bunkers
+  if (d.vault_sites) d = releaseVaults(d);
   const dressed = dressMap(d, { theme: THEME_DRESS[brief.look] ? brief.look : 'default', seed, places: 0, landmarks: 0, vaults: brief.vaults });
   d = dressed.design; out.vaults = !!d.vaults; if (brief.vaults && !d.vaults) out.leftOut.push({ card: 'bunkers', kind: 'key-card bunkers', why: dressed.report.skipped.join('; ') });
   // 27 Dec: real tunnel fronts, a gate, a base yard and a ground of its own, the same for both teams
@@ -415,6 +419,7 @@ export function compose(brief, seed, shape = brief.shape) {
   { whole = noFirs(onItsGround(whole).design, brief.look); const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; if (west.out.tankGates?.made || west.out.harvesterGates?.made) clearStrips(whole); } teamLook(whole);   // bushes and ferns behind huts, walls and boulders
   // teleporters last: they take the ground that is still free. A layout without room for them says so, and one with room is chosen before it
   if (brief.teleporters) { let got = brief.teleporters.from ? placeTeleporter(whole, brief.teleporters) : addTeleporters(whole); const not = brief.teleporters.from && !got.report.made ? got.report.why : null; if (not) { got = addTeleporters(whole); got.report.notWhereAsked = not; } whole = got.design; west.out.teleporters = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'teleporters', kind: not ? 'gates from ' + brief.teleporters.from + ' to ' + brief.teleporters.to : 'teleporters', asked: true, why: got.report.made ? not + '. The gates stand in the usual places instead' : got.report.why }); }
+  if (whole.vaults) { try { whole.vaults.cards = cardSpots(whole, seed, Object.fromEntries(whole.vaults.list.map((q) => [q.colour, q.at]))); } catch (e) { west.out.leftOut.push({ card: 'bunkers', kind: 'key cards', asked: true, why: e.message }); } }   // the cards last: nothing may stand on their spots
   if (brief.skyStrikes) { const got = addStrikes(whole, brief.skyStrikes, brief.strikeWave); whole = got.design; west.out.skyStrikes = got.report; for (const l of got.report.left ?? (got.report.made ? [] : [{ says: 'strikes from the sky', why: got.report.why }])) west.out.leftOut.push({ card: l.says, kind: l.says, asked: true, why: l.why }); }
   if (brief.rocketRain) { const got = addRain(whole, brief.rocketRain, brief.strikeWave); whole = got.design; west.out.rocketRain = got.report; if (!got.report.made) west.out.leftOut.push({ card: 'rocket bombardment', kind: 'rocket bombardment', asked: true, why: got.report.why }); }
   if (brief.ionStorm) { const got = addStorm(whole, brief.ionStorm, brief.strikeWave); whole = got.design; west.out.ionStorm = got.report; if (!got.report.made) west.out.leftOut.push({ card: 'ion storm', kind: 'ion storm', asked: true, why: got.report.why }); }

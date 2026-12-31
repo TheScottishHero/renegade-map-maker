@@ -42,7 +42,9 @@ Every command prints JSON. Read `ok` first.
 
 **Snow, lag, low fps**: `node map.mjs edit <map or file.mix> effects=no name=<new name>` switches falling snow and map effects off; `faster=yes` makes the game draw less. Do both one after the other if the map is still slow.
 
-**Storms and strikes**: keep the words of the person in the wish (`an ion storm`, `a rocket bombardment`, `a meteor shower`, `air strikes`, `tiberium gas shells`, `nuclear strikes`). They are not places: never turn them into a crashed ship or a crater. `mapEffects` in the answer says what is in.
+**Keycards**: `keycard doors` in the wish gives three locked rooms, green, yellow and red, and their cards far away from them. Never place doors or cards yourself. If the answer lists `key-card bunkers` under what was left out, tell the person that this layout had no room, and make the map again with another shape.
+
+**Storms and strikes**: keep the words of the person in the wish (`an ion storm`, `a rocket bombardment`, `a meteor shower`, `air strikes`, `tiberium gas shells`, `nuclear strikes`, `an artillery barrage`, `napalm strikes`, `tiberium eruptions`, `a volcanic eruption`, `earthquakes`, `a minefield drop`, `supply drops`, `a tank drop`, `a gunship`, `a gunship for each team` (a spot calls it, it shoots only at the other team), `mutant attacks`, `power cuts`). They are not places: never turn them into a crashed ship or a crater. If a player is to start it, keep that too: `started by a switch`, `started by a trigger spot`, `and also by itself`. If the person plays online, tell them that the trigger spot works for everybody and the switch only for the player who hosts. How they are made: `guides/MAP-EFFECTS.md`. `mapEffects` in the answer says what is in.
 
 **Lines like `Kind of base: airbase.` or `Things to see: oil field.`** come from the lists in the window. Copy them word for word into the wish.
 

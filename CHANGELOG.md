@@ -1,5 +1,26 @@
 # Changes
 
+## 1.17.0 (31 December 2026)
+
+What's new:
+
+- **A gunship that fights for you.** Step on the marked spot and a gunship of your own team comes, flies three rounds over the middle line and shoots only at the other team. It hits half as hard as the game's own, and stays out of the Obelisk's reach. Say "a gunship for each team".
+- **Keycard doors.** Three locked rooms under the ground: a green, a yellow and a red door, each opened only by the card of its colour. Weapons and beacons lie inside. The card lies far from its door, and comes back 3 to 5 minutes after it was taken, at one of six spots: always the one furthest from the player nearest to the middle. Say "keycard doors".
+- **Eleven new map effects.** Artillery barrage, napalm strikes, Tiberium eruptions, volcanic eruption, earthquakes, minefield drop, supply drops, tank drop, neutral gunship, mutant attacks and power cuts. Each one was seen in the real game; only a mine going off under somebody's feet is not proven yet. They hurt both teams alike and leave the base buildings alone, and all of it is in the map file: players download nothing.
+- **A player can start a strike.** "An air strike started by a switch": a console on each half, press E. "Started by a trigger spot": walk or drive over it. The strike hits the other half, and it can be used again after 45 seconds. Online, take the trigger spot: the game listens to E on a console only for the player who hosts. Add "and also by itself" for both.
+- **In the window:** all of them are under "Effects", with "Who sets it off".
+- **Put them into a map you already made:** `node map.mjs strike <map> kind=napalm,mutants name=<new name>`.
+- New guide for people and local AIs: `guides/MAP-EFFECTS.md`.
+
+What's fixed:
+
+- Lockers in the underground rooms stood with their unfinished back to the room. They face you now.
+- **New checks:** every keycard room is tested in the finished map (right door, prizes behind it, card far away and fair to both teams), and so is every console (it must stand on the ground).
+- **Rockets, meteors, gas shells and air strikes now really fall.** Since they came in, the blast was there but what falls hung still or was not seen: the game ignored the way we wrote the movement. **Make such maps again to get the fix.**
+- The green cloud of the gas shells can be seen now.
+- "A rocket bombardment" could put a rocket launch pad on the map. It does not any more.
+- "Artillery barrage" gives shells now, not rockets.
+
 ## 1.16.0 (31 December 2026)
 
 - **Let two base buildings change places.** "Swap the refinery and the power plant", for one base or both. Doors, terminals, spawn points, ground and shadow go along, and the harvester gets a new road there and back. Played in the game on Hourglass, both sides.

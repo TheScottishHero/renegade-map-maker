@@ -1,11 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { VAULTS, ITEMS, LOOT, RESPAWN, addVaults, doorStatics, spawnerDefs, addSpawnerDefs, vaultSpawners, openSpot, worldOf, footprintOf } from './vaults.mjs';
+import { CARD, VAULTS, ITEMS, LOOT, RESPAWN, addVaults, doorStatics, spawnerDefs, addSpawnerDefs, vaultSpawners, openSpot, worldOf, footprintOf } from './vaults.mjs';
 import { FLOOR, DOOR_Y, ROOM } from './vault-pieces.mjs';
 import { basePiece } from './base-pieces.mjs';
 import { triangles } from './ground-cut.mjs';
 import { heightAt } from './terrain-field.mjs';
+import { judge } from './vault-check.mjs';
 
 const base = JSON.parse(fs.readFileSync(new URL('designs/mb-round-snow-single-1-1.design.json', import.meta.url), 'utf8').replace(/^﻿/, ''));
 const d = addVaults(base, 3);
@@ -58,7 +59,7 @@ test('each door is the game door locked to its own card, with its own object num
   assert.equal(new Set(ids).size, 3);
 });
 
-test('our spawner definitions: five minutes, the right thing in each', () => {
+test('our spawner definitions: things after five minutes, cards after three to five, the right thing in each', () => {
   const defs = spawnerDefs();
   assert.deepEqual(defs.map((q) => q.key), ['card-green', 'card-yellow', 'card-red', 'volt', 'ramjet', 'railgun', 'ion-rifle', 'nuke-beacon', 'ion-beacon', 'crate']);
   const empty = (t, body) => { const h = Buffer.alloc(8); h.writeUInt32LE(t, 0); h.writeUInt32LE((body.length | 0x80000000) >>> 0, 4); return Buffer.concat([h, body]); };
@@ -70,8 +71,8 @@ test('our spawner definitions: five minutes, the right thing in each', () => {
     const pool = [], other = {};
     for (let q = vars.ds; q < vars.de; q += 2 + out[q + 1]) { if (out[q] === 1) pool.push(out.readUInt32LE(q + 2)); else other[out[q]] = out.subarray(q + 2, q + 2 + out[q + 1]); }
     assert.deepEqual(pool, defs[i].pool);
-    assert.equal(other[5].readFloatLE(0), RESPAWN);
-    assert.equal(other[8].readFloatLE(0), 0);
+    const card = defs[i].key.startsWith('card-'); assert.equal(other[5].readFloatLE(0), card ? CARD.respawn : RESPAWN);
+    assert.equal(other[8].readFloatLE(0), card ? CARD.vary : 0);
   });
   assert.equal(ITEMS['card-green'], 81950037);
 });
@@ -89,6 +90,8 @@ test('every bunker holds the weapons, both beacons and three crates; each card h
     assert.equal(spots.filter(([x]) => x < 0).length, 3, 'as many on each team side');
     for (const p of spots) { assert.ok(Math.abs(p[0]) <= 190, 'not in a base'); assert.ok(openSpot(d, p), colour + ' card spot ' + p); }
   }
+  for (const q of d.vaults.list) for (const p of d.vaults.cards[q.colour]) assert.ok(Math.hypot(p[0] - q.at[0], p[1] - q.at[1]) >= 60, q.colour + ' card lies beside its own door');
+  assert.ok(CARD.respawn - CARD.vary / 2 >= 180 && CARD.respawn + CARD.vary / 2 <= 300);
   assert.notDeepEqual(addVaults(base, 4).vaults.cards, d.vaults.cards);
 });
 
@@ -98,4 +101,12 @@ test('things in the rooms are inside the walls', () => {
     for (const [key, lx, ly] of LOOT) assert.ok(Math.hypot(x - lx, y - ly) > 1.2, colour + ' ' + model + ' on top of ' + key);
   }
   assert.deepEqual(worldOf({ at: [0, 10], yaw: 2 }, 1, 2), [-1, 8]);
+});
+
+test('the finished map check knows a wrong door, a card near its own door and a prize outside', () => {
+  const v = d.vaults, doors = () => v.list.map((q) => ({ name: VAULTS[q.colour].door, at: [...worldOf(q, 0, DOOR_Y), q.ground + FLOOR] })), all = () => vaultSpawners(v, () => 0).map((s) => ({ id: s.preset, at: s.pos, first: s.first ?? 0, points: s.points.map((p) => [...p]) })), says = (a, b) => judge(v, a, b, { height: () => 0 }).bad.join(' | ');
+  assert.equal(says(doors(), all()), '');
+  const swapped = doors(); [swapped[0].name, swapped[1].name] = [swapped[1].name, swapped[0].name]; assert.match(says(swapped, all()), /which another card opens/); assert.match(says(doors().slice(1), all()), /0 doors in its doorway/);
+  const id = (k) => spawnerDefs().find((q) => q.key === k).id, near = all(), g = v.list.find((q) => q.colour === 'green'); near.find((s) => s.id === id('card-green')).points[0] = [g.at[0] + 9, g.at[1], 0.3]; assert.match(says(doors(), near), /m from the door it opens/);
+  const out = all(); out.find((s) => s.id === id('railgun')).points = [[g.at[0], g.at[1] - 5, 0.3]]; assert.match(says(doors(), out), /"railgun" lie behind the door/); const air = all(); air.find((s) => s.id === id('card-red')).points[0][2] = 6; assert.match(says(doors(), air), /off the ground/);
 });

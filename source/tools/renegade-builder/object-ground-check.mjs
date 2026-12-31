@@ -18,6 +18,7 @@ import { listStaticObjects } from './list-static-objects.mjs';
 import { drawnMeshes } from './drawn-meshes.mjs';
 import { loadGround } from './ground-height.mjs';
 import { loadDesignFile } from './check-object-placement.mjs';
+import { worldOf } from './vaults.mjs'; import { DOOR_Y } from './vault-pieces.mjs';
 import { underEntry, allUnder, missionPiece } from './under-props.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -78,7 +79,7 @@ export const BUILDING_PART = /^(M[NG](PWR|REF|HND|ATR|OBL|BAR|WEP|AGD|SIL)(_|$)|
 
 export const NATURAL = /^(DSP_ROCK|PINE|FERN|DSP_TROPIC|DSP_(LARGE|SMALL|DEAD)_(BUSH|DEAD)|DSP_[A-Z]*_?TIB$|DSP_[LM]TIB)/i;   // rocks, plants and crystals may be bedded into a slope
 
-export function checkOpenGround(objs, { pads, ground, boxFor, tol, uneven, designModels = [], pieces = {} }) {
+export function checkOpenGround(objs, { pads, ground, boxFor, tol, uneven, designModels = [], pieces = {}, doors = [] }) {
   const flags = [], skipped = { pine: 0, indoor: 0, buildingPart: 0, noBounds: 0 };
   // A prop the design itself places is open ground even when it stands inside a pad (e.g. the airstrip apron).
   const designed = (o) => designModels.some((m) => m.model?.toUpperCase() === o.model.toUpperCase() && Math.hypot(m.at[0] - o.at[0], m.at[1] - o.at[1]) < 1);
@@ -87,6 +88,7 @@ export function checkOpenGround(objs, { pads, ground, boxFor, tol, uneven, desig
     if (/^PINE/i.test(o.model)) { skipped.pine++; continue; }
     if (BUILDING_PART.test(o.model)) { skipped.buildingPart++; continue; }
     if (inPad(pads, o.at[0], o.at[1]) && !designed(o)) { skipped.indoor++; continue; }
+    if (/^DR_[123]$/i.test(o.model) && doors.some((d) => Math.hypot(d[0] - o.at[0], d[1] - o.at[1]) < 1)) { skipped.lockedDoor = (skipped.lockedDoor ?? 0) + 1; continue; }   // the door of a keycard room stands under ground: vault-check.mjs tests it
     if (missionPiece(pieces, o.model)) { skipped.missionPiece = (skipped.missionPiece ?? 0) + 1; continue; }
     const box = boxFor(o.model);
     if (!box) { skipped.noBounds++; continue; }
@@ -122,7 +124,7 @@ if (process.argv[1] && /object-ground-check\.mjs$/.test(process.argv[1])) {
     }
     return cache.get(key);
   };
-  const res = checkOpenGround(objs, { pads: parsePads(d), ground, boxFor, tol, uneven, designModels: allUnder(d), pieces: d });
+  const res = checkOpenGround(objs, { pads: parsePads(d), ground, boxFor, tol, uneven, designModels: allUnder(d), pieces: d, doors: (d.vaults?.list ?? []).map((q) => worldOf(q, 0, DOOR_Y)) });
   console.log(`OPEN-GROUND OBJECTS CHECKED: ${res.checked} of ${objs.length} (skipped: pines ${res.skipped.pine}, inside pads ${res.skipped.indoor}, building parts ${res.skipped.buildingPart}, no model bounds ${res.skipped.noBounds})`);
   console.log(res.flags.length ? `OPEN-GROUND FLAGS: ${res.flags.length}` : 'OPEN-GROUND FLAGS: none');
   for (const f of res.flags) console.log('  ' + JSON.stringify(f));

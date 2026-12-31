@@ -112,7 +112,13 @@
     "bunker",
     "vault",
     "keycard",
+    "keycards",
     "key card",
+    "key cards",
+    "locked door",
+    "locked doors",
+    "locked room",
+    "locked rooms",
     "pillbox"
    ],
    "options": {
@@ -122,6 +128,10 @@
      "words": [
       "key",
       "card",
+      "cards",
+      "keycard",
+      "keycards",
+      "locked",
       "vault"
      ]
     },

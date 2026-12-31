@@ -16,10 +16,10 @@ export const ENTRANCE = [-9, -6];   // where the piece's origin stands in the ou
 // what stands in each kind of room: [model, across (-8..8), in from the door (0..14), turn, height above the floor]
 const desk = (u, v, turn, seat) => [['dsp_officedesk', u, v, turn], ['dsp_commonitor', u, v, turn, 1.17], ['dsp_deskchair', u + seat[0], v + seat[1], seat[2]]];
 export const ROOMS = {
-  control: { letter: 'c', kit: [...[-5, 0, 5].flatMap((u) => desk(u, 12.8, 90, [0, -1.7, 90])), ['dsp_lockers', -7.55, 5, 90], ['dsp_lockers', 7.55, 5, 90]] },
-  barracks: { letter: 'b', kit: [...[4, 9].flatMap((v) => [['dsp_bunkbeds', -7.2, v, 0], ['dsp_bunkbeds', 7.2, v, 0]]), ['dsp_lockers', -4, 13.55, 0], ['dsp_lockers', 4, 13.55, 0], ['dsp_table', 0, 8, 0], ['dsp_chair', 0, 6.6, 90], ['dsp_chair', 0, 9.4, 270]] },
+  control: { letter: 'c', kit: [...[-5, 0, 5].flatMap((u) => desk(u, 12.8, 90, [0, -1.7, 90])), ['dsp_lockers', -7.55, 5, 270], ['dsp_lockers', 7.55, 5, 90]] },
+  barracks: { letter: 'b', kit: [...[4, 9].flatMap((v) => [['dsp_bunkbeds', -7.2, v, 0], ['dsp_bunkbeds', 7.2, v, 0]]), ['dsp_lockers', -4, 13.55, 180], ['dsp_lockers', 4, 13.55, 180], ['dsp_table', 0, 8, 0], ['dsp_chair', 0, 6.6, 90], ['dsp_chair', 0, 9.4, 270]] },
   lab: { letter: 'l', kit: [['dsp_tibvattall', -5, 12, 0], ['dsp_tibvattall', 0, 12, 0], ['dsp_tibvattall', 5, 12, 0], ['dsp_tibmachine', 6, 6, 0], ['dsp_tibvat', -6.5, 7.5, 0], ['dsp_tibgrande', -1, 7, 0], ['dsp_tibgrande', 1.5, 7, 0], ...desk(-6.8, 3, 0, [1.7, 0, 180])] },
-  armoury: { letter: 'a', kit: [...[4, 5.5, 7, 10, 11.5].flatMap((v) => [['dsp_srcrate', -6.8, v, 0], ['dsp_srcrate', 6.8, v, 0]]), ['dsp_lockers', -4, 13.55, 0], ['dsp_lockers', 0, 13.55, 0], ['dsp_lockers', 4, 13.55, 0], ['dsp_woodpallet', 0, 8, 0]] },
+  armoury: { letter: 'a', kit: [...[4, 5.5, 7, 10, 11.5].flatMap((v) => [['dsp_srcrate', -6.8, v, 0], ['dsp_srcrate', 6.8, v, 0]]), ['dsp_lockers', -4, 13.55, 180], ['dsp_lockers', 0, 13.55, 180], ['dsp_lockers', 4, 13.55, 180], ['dsp_woodpallet', 0, 8, 0]] },
   store: { letter: 's', kit: [['dsp_container', -5.5, 8, 0], ['dsp_metdrum01', 6.8, 4, 0], ['dsp_metdrum01', 6.8, 5.2, 0], ['dsp_metdrum01', 6.8, 6.4, 0], ['dsp_srcrate', 5, 12.5, 0], ['dsp_srcrate', 6.4, 12.5, 0], ['dsp_woodpallet', 2, 11, 0]] },
 };
 const byLetter = Object.fromEntries(Object.entries(ROOMS).map(([name, r]) => [r.letter, name]));

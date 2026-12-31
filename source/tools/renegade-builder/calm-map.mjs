@@ -2,7 +2,7 @@
 // Falling snow, rain and ash are thousands of little pictures the game draws anew in every frame. Every number is overwritten where it stands, so nothing in the file moves and nothing else changes.
 //   weather: the values the level keeps (WeatherMgrClass, numbers 28 to 45: rain, snow, ash), the script dp88_randomWeather (never changes anything, no snow, rain, ash or lightning), the fog of JFW_Fog_Create
 //   effects: ion storm, rockets, meteors, gas, air strikes, nuclear strikes: their spawners are switched off where they stand, and nothing in the map switches them on
-import { isStorm } from './ion-storm.mjs'; import { isRain } from './rocket-rain.mjs'; import { isStrike } from './sky-strikes.mjs';
+import { isStorm } from './ion-storm.mjs'; import { isRain } from './rocket-rain.mjs'; import { isStrike } from './sky-strikes.mjs'; import { isEvent } from './map-events.mjs';
 const SAVED = 0x11020245, zero = (t) => t.replace(/\d/g, '0');
 const chunks = (b, s, e) => { const o = []; for (let p = s; p + 8 <= e;) { const raw = b.readUInt32LE(p + 4), de = p + 8 + (raw & 0x7fffffff); if (de > e) break; o.push({ t: b.readUInt32LE(p), s: p + 8, e: de, more: raw >>> 31 }); p = de; } return o; };
 const micros = (b, k) => { const o = []; for (let q = k.s; q + 2 <= k.e; q += 2 + b[q + 1]) o.push([b[q], q + 2, b[q + 1]]); return o; }, find = (b, k, t) => (k.more ? chunks(b, k.s, k.e).flatMap((q) => (q.t === t ? [q] : find(b, q, t))) : []);
@@ -17,7 +17,7 @@ export function weatherIn(entries) {
   } return out;
 }
 // our effect spawners that stand in the level: [{ id, kind, at, on }]. A placed spawner keeps its own switch (number 6), and that one counts, not the one of its definition (spawn.cpp)
-const KIND = [['ion storm', isStorm], ['rocket bombardment', isRain], ['strikes from the sky', isStrike]];
+const KIND = [['ion storm', isStorm], ['rocket bombardment', isRain], ['strikes from the sky', isStrike], ['map events', isEvent]];
 export function effectsIn(entries) {
   const e = entries.find((q) => /\.ldd$/i.test(q.name)); if (!e) return []; const b = Buffer.from(e.data);
   return find(b, { more: 1, s: 0, e: b.length }, 0x3c7f88ce).flatMap((k) => { const m = micros(b, k), id = m.find(([i]) => i === 3), sw = m.find(([i]) => i === 6); if (!id) return []; const n = b.readUInt32LE(id[1]), kind = KIND.find(([, is]) => is(n))?.[0]; return kind ? [{ id: n, kind, at: sw?.[1], on: sw ? !!b[sw[1]] : true }] : []; });

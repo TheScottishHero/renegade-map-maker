@@ -35,7 +35,7 @@ export function noseDown([hx, hy], dive = RULE.dive) { const y = Math.atan2(hy, 
 export function salvoFile(p, i, rise = () => 0) {
   const m = modelOf(i), q = noseDown(p.from), n = p.hits.length, ground = p.hits.map(([x, y], k) => [x, y, rise(k)]), frames = Math.ceil(long(p) * RULE.rate) + 1, last = frames - 1;
   const bones = [...ground.map((g, k) => ['ROCKET' + (k + 1), g, q]), ...ground.map((g, k) => ['HIT' + (k + 1), g, [0, 0, 0, 1]])];
-  const slide = (k) => chunk(0x282, [u32(2), Buffer.from([k + 1, 0, 1, 7]), u32(0), f32(-RULE.speed * hitAt(k)), u32(last), f32(RULE.speed * (last / RULE.rate - hitAt(k)))]);   // along its own nose: 0 is the ground
+  const slide = (k) => chunk(0x282, [u32(2), Buffer.from([k + 1, 0, 1, 0]), u32(0), f32(-RULE.speed * hitAt(k)), u32(last), f32(RULE.speed * (last / RULE.rate - hitAt(k)))]);   // along its own nose: 0 is the ground. In the 4 bytes the numbers are 0, 1 and 2 for x, y and z. 7, 8 and 9 are in the file format too, but the game skips those without a word: until 31 Dec nothing of this fell or flew, only the bursts were seen
   const anim = chunk(0x280, [chunk(0x281, [u32(0x00000001), str(m, 16), str(m, 16), u32(frames), Buffer.from([RULE.rate, 0, 0, 0])]), ...ground.map((_, k) => slide(k))], true), far = Math.cos(RULE.dive * Math.PI / 180) * 90, high = Math.sin(RULE.dive * Math.PI / 180) * 90;
   return { name: m.toLowerCase() + '.w3d', data: Buffer.concat([tree(m, bones), anim, box(m, [-p.from[0] * far / 2, -p.from[1] * far / 2, high / 2 - 2], [far / 2 + 16, far / 2 + 16, high / 2 + 4]), hlod(m, ground.map((_, k) => k + 1))]) };
 }

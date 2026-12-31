@@ -25,6 +25,7 @@ export function addSpawners(ldd, items) {
       else if (m.id === 2 || m.id === 9) body.push(Buffer.from([m.id, 48]), turned(it.pos, it.deg ?? 0));
       else if (m.id === 3) body.push(Buffer.from([3, 4]), (() => { const x = Buffer.alloc(4); x.writeUInt32LE(it.preset); return x; })());
       else if (m.id === 7) { if (pointsDone) continue; pointsDone = true; for (const p of it.points && it.points.length ? it.points : [it.pos]) body.push(Buffer.from([7, 48]), turned(p, it.deg ?? 0)); }
+      else if (m.id === 5 && it.first) { const x = Buffer.alloc(4); x.writeFloatLE(it.first); body.push(Buffer.from([5, 4]), x); }   // seconds until it gives something for the first time
       else body.push(Buffer.from([m.id, m.data.length]), m.data);
     }
     const rec = Buffer.concat(body), preBuf = Buffer.concat(pre.map((k) => ldd.subarray(k.p, k.de)));

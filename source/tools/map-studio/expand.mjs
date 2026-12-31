@@ -2,7 +2,7 @@
 // else from a model (if one is used), else from the theme. The brief says where each answer came from.
 import { wantsInfantry } from './infantry-map.mjs';
 import { strikesIn, wantsStorm } from './storm-words.mjs';
-import { salvosIn, wantsRain } from './rocket-words.mjs';
+import { salvosIn, wantsRain, withoutRain } from './rocket-words.mjs';
 import { waveIn, waveless } from './waves.mjs';
 import { strikesAsked, withoutStrikes } from './sky-words.mjs';
 import { forSoldiers, harvesterWaysIn, tankWaysIn, wantsHarvesterGates, wantsTankGates, wantsTeleporters, waysIn, withoutGates } from './teleport-words.mjs';
@@ -33,7 +33,7 @@ const LINED = Object.values(CARDS.entrance.options).flatMap((o) => o.words ?? []
 const OWNLAND = new Set(Object.entries(THEMES).flatMap(([id, T]) => [id.replaceAll('-', ' '), ...T.words]));
 const NAMED = new RegExp('\\b(?:' + Object.keys(ALL).filter((n) => /[ -]/.test(n) && !OWNLAND.has(n.toLowerCase())).sort((a, b) => b.length - a.length).map(some).join('|') + ')\\b', 'gi');
 export function themeOf(wish) {
-  wish = withoutStrikes(chosen(wish).rest);
+  wish = withoutRain(withoutStrikes(chosen(wish).rest));
   wish = wish.replace(/\b(?:tiberium )?silos?\b(?: in the bases?)?/gi, ' , ');   // 29 Dec: a volcano with Tiberium silos became a Tiberium waste
   const bare = LINED.reduce((s, w) => s.replace(new RegExp('\\b' + some(w) + '\\b', 'gi'), ' , '), wish).replace(NAMED, ' , ');
   if (bare !== wish) { const land = Object.keys(THEMES).some((id) => THEMES[id].words.some((w) => !ANYWHERE.has(w) && has(bare, w) && !refused(bare, w))); if (land) return themeOf(bare); }
@@ -104,7 +104,7 @@ export function waysNamed(wish) {
 export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
   const { picks: { shape: outline, ...picks }, said, rest } = chosen(wish); wish = rest;
   // the name of a small scene is no wish for a big place: "tunnel borer" asks for the machine, not for more tunnels
-  const plain = Object.keys(ALL).filter((n) => ALL[n].whole_name).reduce((s, n) => s.replace(new RegExp('\\b' + n.replace(/\s+/g, '\\s+') + 's?\\b', 'gi'), ' '), withoutStrikes(without(withoutGates(wish))));
+  const plain = Object.keys(ALL).filter((n) => ALL[n].whole_name).reduce((s, n) => s.replace(new RegExp('\\b' + n.replace(/\s+/g, '\\s+') + 's?\\b', 'gi'), ' '), withoutRain(withoutStrikes(without(withoutGates(wish)))));
   const words = { ...fromWords(plain), ...picks }, ways = waysNamed(plain), id = theme && THEMES[theme] ? theme : themeOf(wish) ?? 'green-valley', T = THEMES[id], cards = {};
   if (ways.length > 1) words.entrance = ways[0];
   for (const card of ORDER) {
@@ -126,7 +126,7 @@ export function brief(wish, { theme, time, answers = {}, by = 'theme' } = {}) {
     if (o.names) out.places.push({ card, names: o.names, asked });
     for (const kind of o.kinds ?? []) if (!refused(plain, kind) && !out.places.some((p) => p.kind === kind)) out.places.push({ card, kind, asked });
     if (o.places) out.outposts = o.places;
-    if (o.vaults) out.vaults = true;
+    if (o.vaults) { out.vaults = true; if (asked) out.vaultsAsked = true; }   // asked for: their ground is kept free first. A surprise only comes when there is room left
     if (o.swell !== undefined) out.swell = o.swell;
     if (o.high) out.high = o.high;
   }

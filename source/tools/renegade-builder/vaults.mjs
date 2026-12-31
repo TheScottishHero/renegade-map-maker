@@ -9,9 +9,13 @@ import { heightAt } from './terrain-field.mjs';
 import { readStatics } from './lsd-statics-survey.mjs';
 import { addSpawners } from './ldd-add-spawners.mjs';
 import { fields } from './tiberium.mjs';
-import { FLOOR, DOOR_Y, ROOM } from './vault-pieces.mjs';
+import { FLOOR, DOOR_Y, ROOM } from './vault-pieces.mjs'; import { openness } from './outline.mjs';
 
 export const RESPAWN = 300;   // seconds
+// 31 Dec, the owner: "the keycard should spawn every 3-5 mins on the map and people can fight for it": 4 minutes, up to one more or less, each time at another of its spots
+export const CARD = { respawn: 240, vary: 120, first: [45, 60, 75] };
+// Which of its spots a card takes: the game looks for the player nearest to the spawner and takes the spot furthest from that player (spawn.cpp, Determine_Spawn_TM).
+// So the spawner itself stands on the middle line, which treats both teams alike, and the first card waits until players have left their bases: with nobody on the map it would always lie on the same side
 const GAME = fileURLToPath(new URL('../game-data', import.meta.url));
 const SPAN = { half: 7, from: -1, to: 27 };       // ground a bunker takes, piece coordinates
 
@@ -40,7 +44,7 @@ export const VAULTS = {
     inside: [['dsp_metdrum01', 5.3, 15.6, 0], ['dsp_metdrum01', 5.3, 16.9, 0], ['dsp_metdrum01', 5.3, 18.2, 0], ['dsp_srcrate', -5.2, 15.8, 0], ['dsp_srcrate', -5.2, 17.4, 0], ['dsp_woodpallet', -4.6, 25.2, 0], ['dsp_woodpallet', 4.6, 25.2, 0], ['dsp_srcrate', -0.8, 25.6, 0], ['dsp_srcrate', 0.8, 25.6, 0]],
     outside: [['dsp_srcrate', 4, 2], ['dsp_woodpallet', 4, 4.5]] },
   red: { title: 'Command post', card: 3, door: 'DR_3', at: [0, 14], yaw: 0,
-    inside: [['dsp_lockers', -3, 25.9, 0], ['dsp_lockers', 0, 25.9, 0], ['dsp_lockers', 3, 25.9, 0], ...desk(-5, 17.5, 0, 1.4), ...desk(5, 17.5, 180, -1.4), ['dsp_bunkbeds', -5.2, 22.5, 0], ['dsp_bunkbeds', 5.2, 22.5, 0]],
+    inside: [['dsp_lockers', -3.1, 25.95, 180], ['dsp_lockers', 0, 25.95, 180], ['dsp_lockers', 3.1, 25.95, 180], ...desk(-5, 17.5, 0, 1.4), ...desk(5, 17.5, 180, -1.4), ['dsp_bunkbeds', -5.2, 22.5, 0], ['dsp_bunkbeds', 5.2, 22.5, 0]],
     outside: [['dsp_metdrum01', 4, 2], ['dsp_srcrate', 4, 4]] },
 };
 
@@ -50,6 +54,8 @@ export const footprintOf = (v) => {
   const a = worldOf(v, -SPAN.half, SPAN.from), b = worldOf(v, SPAN.half, SPAN.to);
   return { min: [Math.min(a[0], b[0]), Math.min(a[1], b[1])], max: [Math.max(a[0], b[0]), Math.max(a[1], b[1])] };
 };
+// only the ramp cuts the ground (vault-pieces.mjs). The room lies under it, so rock or a hill may stand over the room: open ground is asked for the way in alone
+export const entranceOf = (v) => { const a = worldOf(v, -4, -3), b = worldOf(v, 4, 13); return { min: [Math.min(a[0], b[0]), Math.min(a[1], b[1])], max: [Math.max(a[0], b[0]), Math.max(a[1], b[1])] }; };
 const inRect = (r, [x, y], m = 0) => x > r.min[0] - m && x < r.max[0] + m && y > r.min[1] - m && y < r.max[1] + m;
 
 const seeded = (seed) => { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
@@ -59,7 +65,7 @@ export function openSpot(d, [x, y]) {
   if (Math.abs(x) < 16 || Math.abs(x) > 190 || Math.abs(y) > 150) return false;
   const p = [x, y], mirrored = [-Math.abs(x), y];
   const hs = [-3, 0, 3].flatMap((i) => [-3, 0, 3].map((j) => heightAt(d, x + i, y + j)));
-  if (Math.max(...hs) - Math.min(...hs) > 0.3 || Math.abs(heightAt(d, x, y)) > 0.3) return false;
+  const o = d.terrain?.network?.outline; if (Math.max(...hs) - Math.min(...hs) > 0.8 || Math.min(...hs) < -0.3 || (o ? openness(o, x, y) < 4 : Math.abs(heightAt(d, x, y)) > 0.3)) return false;
   const t = d.terrain?.network?.tunnels ?? {}, boxes = [...(t.halls ?? []), ...(t.ramps ?? []), ...(t.caves?.halls ?? []), ...(t.caves?.mouths ?? [])];
   if (boxes.some((b) => inRect(b, mirrored, 4))) return false;
   if ((d.terrain?.flat ?? []).some((f) => inRect(f, p, 3) || inRect(f, mirrored, 3))) return false;
@@ -69,14 +75,16 @@ export function openSpot(d, [x, y]) {
 }
 
 // three mirrored pairs of spots for each colour, well apart, different every seed
-export function cardSpots(d, seed) {
+// 31 Dec, the owner: "to allow someone to find it and try get back to the other side of the map": a card never lies near its own door. FAR metres if the map has the room, else as far as it goes
+export const FAR = 120;
+export function cardSpots(d, seed, doors = {}) {
   const rand = seeded(seed), grid = [];
   for (let x = -188; x <= -18; x += 6) for (let y = -150; y <= 150; y += 6) if (openSpot(d, [x, y]) && openSpot(d, [-x, y])) grid.push([x, y]);
   const used = [], out = {};
   for (const colour of Object.keys(VAULTS)) {
-    const mine = [];
-    for (let tries = 0; mine.length < 3 && tries < 4000 && grid.length; tries++) {
-      const p = grid[Math.floor(rand() * grid.length)];
+    const mine = [], door = doors[colour], away = (p) => (door ? Math.hypot(p[0] - door[0], p[1] - door[1]) : Infinity), far = grid.map(away).sort((a, b) => b - a), least = Math.min(FAR, far[Math.min(far.length - 1, Math.floor(far.length * 0.35))] ?? 0), ground = grid.filter((p) => away(p) >= least);
+    for (let tries = 0; mine.length < 3 && tries < 4000 && ground.length; tries++) {
+      const p = ground[Math.floor(rand() * ground.length)];
       const apart = tries < 2000 ? 55 : 25;
       if (mine.every((q) => Math.hypot(p[0] - q[0], p[1] - q[1]) >= apart) && used.every((q) => Math.hypot(p[0] - q[0], p[1] - q[1]) >= 14)) { mine.push(p); used.push(p); }
     }
@@ -86,28 +94,60 @@ export function cardSpots(d, seed) {
   return out;
 }
 
-// level, empty ground for a bunker: tries its usual place first, then others up and down the middle line
+// empty ground for a bunker: its usual place first, then up and down the middle line, the ramp either way round.
+// 31 Dec: the ground had to be flat at height 0 already, and only 5 of 203 maps had that: whoever asked for keycard doors got none. The pad (terrain.flat) levels the ground by itself,
+// so what counts is room: no rock wall, road, water or building at the way in, no tunnel where the room goes
 export const SPOTS = { green: [92, 70, 58, 112], yellow: [-80, -100, -60, -112], red: [14, -20, 26, -34, 38] };
+const ROOMY = { wall: 1.5, road: 1, things: 4, high: 9 };   // metres round the way in to the rock, beside a road, to a thing; high: how tall the hill may be that the pad cuts away
+const overlap = (q, r, m = 0) => q.min[0] < r.max[0] + m && q.max[0] > r.min[0] - m && q.min[1] < r.max[1] + m && q.max[1] > r.min[1] - m;
+const both = (b) => [b, { min: [-b.max[0], b.min[1]], max: [-b.min[0], b.max[1]] }];
+const toLine = (p, line) => Math.min(...line.map((a, i) => { const b = line[i + 1] ?? a, v = [b[0] - a[0], b[1] - a[1]], l = v[0] ** 2 + v[1] ** 2, t = l ? Math.max(0, Math.min(1, ((p[0] - a[0]) * v[0] + (p[1] - a[1]) * v[1]) / l)) : 0; return Math.hypot(p[0] - a[0] - t * v[0], p[1] - a[1] - t * v[1]); }));
 export function placeFor(d, colour, taken) {
-  for (const y of SPOTS[colour]) {
-    const v = { ...VAULTS[colour], at: [0, y] }, r = footprintOf(v);
-    const level = Array.from({ length: 8 }, (_, i) => r.min[0] + i * 2).every((x) => Array.from({ length: 15 }, (_, j) => r.min[1] + j * 2).every((yy) => Math.abs(heightAt(d, x, yy)) <= 0.3));
-    const overlaps = (q) => q.min[0] < r.max[0] && q.max[0] > r.min[0] && q.min[1] < r.max[1] && q.max[1] > r.min[1];
-    const t = d.terrain?.network?.tunnels ?? {}, boxes = [...(t.halls ?? []), ...(t.ramps ?? []), ...(t.caves?.halls ?? []), ...(t.caves?.mouths ?? [])];
-    const mirrored = boxes.flatMap((b) => [b, { min: [-b.max[0], b.min[1]], max: [-b.min[0], b.max[1]] }]);
-    if (level && !taken.some(overlaps) && !mirrored.some(overlaps) && !(d.terrain?.flat ?? []).some(overlaps) && !(d.extra_models ?? []).some((m) => inRect(r, m.at, 4))) return { v, r };
+  const N = d.terrain?.network ?? {}, T = [N.tunnels, N.east?.tunnels].filter(Boolean), Y = d.extent?.y ?? 150;
+  const shut = [...T.flatMap((t) => [...(t.halls ?? []), ...(t.ramps ?? []), ...(t.caves?.halls ?? []), ...(t.caves?.mouths ?? [])]), ...(d.landmarks ?? []).filter((l) => l.box).map(({ box: b }) => ({ min: [b[0], b[2]], max: [b[1], b[3]] })), ...(d.terrain?.flat ?? []), ...(d.terrain?.clear_sites ?? []).filter((s) => s.c).map((s) => ({ min: s.c.map((v) => v - (s.r ?? 14)), max: s.c.map((v) => v + (s.r ?? 14)) }))].filter((b) => b.min && b.max).flatMap(both);
+  const roads = [N, N.east ?? {}].flatMap((n) => [...(n.tracks ?? []).map((t) => [t.path, (t.w ?? 8) / 2]), ...(n.clear ?? []).filter((t) => t.w).map((t) => [t.path, t.w / 2])]).filter(([p]) => p?.length > 1);
+  const mounds = (N.lookouts ?? []).map((l) => ({ min: l.c.map((v) => v - l.r - 5), max: l.c.map((v) => v + l.r + 5) })).flatMap(both), all = []; for (let y = 0; y <= Y - 24; y += 4) all.push(y, -y);
+  const home = SPOTS[colour][0], rest = all.sort((a, b) => Math.abs(a - home) - Math.abs(b - home));
+  const kept = (d.vault_sites ?? []).find((q) => q.colour === colour), tries = [...(kept ? [[kept.y, kept.yaw]] : []), ...[...SPOTS[colour], ...rest].flatMap((y) => [VAULTS[colour].yaw, 2 - VAULTS[colour].yaw].map((yaw) => [y, yaw]))];
+  for (const [y, yaw] of tries) {
+    const v = { ...VAULTS[colour], at: [0, y], yaw }, r = footprintOf(v), way = entranceOf(v), over = (box) => Array.from({ length: Math.round((box.max[0] - box.min[0]) / 2) + 1 }, (_, i) => box.min[0] + i * 2).flatMap((x) => Array.from({ length: Math.round((box.max[1] - box.min[1]) / 2) + 1 }, (_, j) => [x, box.min[1] + j * 2]));
+    if (Math.max(Math.abs(r.min[1]), Math.abs(r.max[1])) > Y - 12 || taken.some((q) => overlap(q, r, 6)) || shut.some((q) => overlap(q, r, 1)) || mounds.some((q) => overlap(q, way))) continue;
+    if ((d.extra_models ?? []).some((m) => m.at && [1, -1].some((s) => inRect(way, [s * m.at[0], m.at[1]], ROOMY.things)))) continue;
+    const grid = over(way);
+    if (grid.some((p) => heightAt(d, ...p) > (N.outline ? ROOMY.high : 0.3)) || over(r).some((p) => heightAt(d, ...p) < -0.3)) continue;
+    if (N.outline && grid.some(([x, yy]) => openness(N.outline, x, yy) < ROOMY.wall)) continue;
+    if (roads.some(([path, half]) => grid.some(([x, yy]) => Math.min(toLine([x, yy], path), toLine([-x, yy], path)) < half + ROOMY.road))) continue;
+    return { v, r, way };
   }
-  throw new Error('no level, empty ground on the middle line for the ' + colour + ' bunker');
+  throw new Error('no empty ground on the middle line for the ' + colour + ' bunker');
 }
+
+// before anything else stands on a new map: three ways in beside the roads on the middle line, with their ground opened (compose.mjs). strokes: the open ways of the map's shape
+export function reserveVaults(design, strokes) {
+  const d = structuredClone(design), N = d.terrain.network, Y = d.extent.y, lines = strokes.filter((s) => s.path.length > 1), T = N.tunnels ?? {};
+  const shut = [...(T.halls ?? []), ...(T.ramps ?? []), ...(T.caves?.halls ?? []), ...(T.caves?.mouths ?? []), ...(d.terrain.flat ?? []), ...(d.terrain.clear_sites ?? []).filter((s) => s.c).map((s) => ({ min: s.c.map((v) => v - (s.r ?? 14)), max: s.c.map((v) => v + (s.r ?? 14)) }))].filter((b) => b.min && b.max).flatMap(both), spots = [];
+  for (let y = -Y + 32; y <= Y - 32; y += 3) for (const yaw of [0, 2]) {
+    const v = { at: [0, y], yaw }, r = footprintOf(v), way = entranceOf(v), foot = [0, y]; if (Math.max(Math.abs(r.min[1]), Math.abs(r.max[1])) > Y - 14 || shut.some((q) => overlap(q, r, 2))) continue;
+    const box = [-4, 0, 4].flatMap((x) => [way.min[1], (way.min[1] + way.max[1]) / 2, way.max[1]].map((q) => [x, q])), gap = Math.min(...lines.flatMap((l) => box.flatMap((p) => [toLine(p, l.path), toLine([-p[0], p[1]], l.path)]))); if (gap < 5.5) continue;
+    let near = null; for (const l of lines) for (let i = 1; i < l.path.length; i++) for (let t = 0; t <= 1; t += 0.05) { const q = [0, 1].map((k) => l.path[i - 1][k] + (l.path[i][k] - l.path[i - 1][k]) * t), g = Math.hypot(q[0], q[1] - y); if (!near || g < near.g) near = { g, q }; }
+    if (near.g < 45) spots.push({ y, yaw, r, way, near, price: near.g });
+  }
+  let best = null; for (const a of spots) for (const b of spots) if (b.r.min[1] > a.r.max[1] + 4) for (const c of spots) if (c.r.min[1] > b.r.max[1] + 4) { const price = a.price + b.price + c.price - 0.25 * (c.y - a.y); if (!best || price < best.price) best = { price, list: [a, b, c] }; }
+  if (!best) return null;
+  d.vault_sites = best.list.map((q, i) => ({ colour: ['yellow', 'red', 'green'][i], y: q.y, yaw: q.yaw }));
+  for (const q of best.list) { const m = (q.way.min[1] + q.way.max[1]) / 2; (d.terrain.clear_sites ??= []).push({ c: [0, m], r: 10, vault: true }); (N.bays ??= []).push({ path: [[0, m], [0, q.y], q.near.q.map((v) => +v.toFixed(1))], r: 9 }); }
+  return d;
+}
+export const releaseVaults = (d) => ({ ...d, terrain: { ...d.terrain, clear_sites: (d.terrain.clear_sites ?? []).filter((s) => !s.vault) } });
 
 export function addVaults(design, seed = 1) {
   const d = structuredClone(design);
   if (d.vaults) throw new Error('this design already has the bunkers');
-  const spots = {}, spans = [];
-  for (const colour of Object.keys(VAULTS)) { spots[colour] = placeFor(d, colour, spans); spans.push(spots[colour].r); }
+  const spots = {}, spans = [], ways = [];
+  for (const colour of Object.keys(VAULTS)) { spots[colour] = placeFor(d, colour, spans); spans.push(spots[colour].r); ways.push(spots[colour].way); }
   // loose things standing where a bunker goes are removed
-  d.models = (d.models ?? []).filter((m) => !spans.some((r) => inRect(r, m.at, 1)));
-  d.terrain.flat = [...(d.terrain.flat ?? []), ...Object.keys(VAULTS).map((k, i) => ({ key: 'vault-' + k, ...spans[i] }))];
+  d.models = (d.models ?? []).filter((m) => !ways.some((r) => inRect(r, m.at, 1)));
+  d.terrain.flat = [...(d.terrain.flat ?? []), ...Object.keys(VAULTS).map((k, i) => ({ key: 'vault-' + k, ...ways[i] }))];
   const list = [];
   for (const colour of Object.keys(VAULTS)) {
     const v = spots[colour].v, ground = +heightAt(d, v.at[0], v.at[1]).toFixed(2);
@@ -118,7 +158,7 @@ export function addVaults(design, seed = 1) {
     for (const [model, x, y] of v.outside) for (const sx of [1, -1]) { const at = worldOf(v, x * sx, y); d.models.push({ model, at, deg: 0, z: +heightAt(d, ...at).toFixed(2) }); }
     list.push({ colour, title: v.title, at: v.at, yaw: v.yaw, ground });
   }
-  d.vaults = { list, respawn: RESPAWN, seed, cards: cardSpots(d, seed) };
+  d.vaults = { list, respawn: RESPAWN, seed, cards: cardSpots(d, seed, Object.fromEntries(list.map((q) => [q.colour, q.at]))) };
   return d;
 }
 
@@ -172,7 +212,7 @@ export function spawnerDefs() {
   const { byName } = definitions();
   const idOf = (p) => { if (typeof p === 'number') return p; const id = byName.get(p); if (!id) throw new Error('no game preset ' + p); return id; };
   const keys = [...Object.keys(VAULTS).map((c) => 'card-' + c), 'volt', 'ramjet', 'railgun', 'ion-rifle', 'nuke-beacon', 'ion-beacon', 'crate'];
-  return keys.map((key, i) => ({ key, id: FIRST + i, name: 'PW_Vault_' + key.replace(/-/g, '_'), pool: key === 'crate' ? CRATE_POOL.map(idOf) : [ITEMS[key]] }));
+  return keys.map((key, i) => ({ key, id: FIRST + i, name: 'PW_Vault_' + key.replace(/-/g, '_'), pool: key === 'crate' ? CRATE_POOL.map(idOf) : [ITEMS[key]], ...(key.startsWith('card-') && CARD) }));
 }
 
 export function addSpawnerDefs(mapDdb, defs = spawnerDefs(), respawn = RESPAWN) {
@@ -208,12 +248,12 @@ export function addSpawnerDefs(mapDdb, defs = spawnerDefs(), respawn = RESPAWN) 
 // the spawners themselves. zAt(x, y) = ground height of the built map
 export function vaultSpawners(vaults, zAt) {
   const defs = new Map(spawnerDefs().map((q) => [q.key, q.id])), items = [];
-  const put = (key, pos, points = [pos]) => items.push({ preset: defs.get(key), node: 1850001 + items.length, pos, points });
+  const put = (key, pos, points = [pos], first) => items.push({ preset: defs.get(key), node: 1850001 + items.length, pos, points, ...(first && { first }) });
   for (const q of vaults.list) {
     const v = { at: q.at, yaw: q.yaw };
     for (const [key, x, y] of LOOT) put(key, [...worldOf(v, x, y), q.ground + FLOOR + 0.3]);
     const spots = vaults.cards[q.colour].map(([x, y]) => [x, y, zAt(x, y) + 0.3]);
-    put('card-' + q.colour, spots[0], spots);
+    put('card-' + q.colour, [0, 0, zAt(0, 0) + 0.3], spots, CARD.first[Object.keys(VAULTS).indexOf(q.colour)]);
   }
   return items;
 }
