@@ -1,6 +1,11 @@
 {
  "_about": "What each check means, the usual cause and what to do. do: again = make the map again with another seed and name; person = the program needs a repair, show the person. Used by: node map.mjs explain <name>, and by the local AI.",
  "checks": {
+  "nothing a player found before: ground blended, Tiberium hurts, no flicker or stray smoke, cannons high and apart, consoles and pickups in houses": [
+   "one of the faults found while playing is back; the answer names it and the place",
+   "two fades in one mesh (ground-layers.mjs), green ground that is not Tiberium (network-map.mjs), two pictures in one plane (flush-faces.mjs), a smoking thing under the ground (effects.mjs, FUMES), a cannon without its hill (gun-hills.mjs), or a console or pickup without a house (house-goods.mjs)",
+   "again"
+  ],
   "design rules": [
    "the layout breaks a basic map rule",
    "two big places too close, or a base thing missing",

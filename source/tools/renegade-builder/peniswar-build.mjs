@@ -493,7 +493,7 @@ if (DESIGN && DESIGN.spawners && DESIGN.spawners.length) {
   const mir = DESIGN.terrain && DESIGN.terrain.mirror, list = [];
   for (const s of DESIGN.spawners) for (const sg of mir && s.mirror !== false ? [1, -1] : [1]) list.push({ ...s, at: [s.at[0] * sg, s.at[1]], points: (s.points || []).map((p) => [p[0] * sg, p[1]]) });
   const zAt = (p, lift = 0) => (ground2.height(p[0], p[1], 'top') ?? 0) + 0.3 + lift;   // 2 Dec: s.lift (emplacements sat sunk in the ground, the owner photo)
-  const items = list.map((s, i) => { const id = defs.get(s.preset); if (!id) throw new Error('unknown spawner preset ' + s.preset + ' (see game-data/catalog/spawner-defs.csv)'); return { preset: id, deg: s.deg, node: 1800001 + i, pos: [s.at[0], s.at[1], zAt(s.at, s.lift)], points: [s.at, ...s.points].map((p) => [p[0], p[1], zAt(p, s.lift)]) }; });
+  const items = list.map((s, i) => { const id = defs.get(s.preset); if (!id) throw new Error('unknown spawner preset ' + s.preset + ' (see game-data/catalog/spawner-defs.csv)'); return { preset: id, deg: s.deg, node: 1800001 + i, pos: [s.at[0], s.at[1], s.z ?? zAt(s.at, s.lift)], points: [s.at, ...s.points].map((p) => [p[0], p[1], s.z ?? zAt(p, s.lift)]) }; });
   const r = addSpawners(readFileSync(lddS), items); writeFileSync(lddS, r.data);
   const cnt = {}; for (const s of list) cnt[s.preset] = (cnt[s.preset] || 0) + 1;
   say(`spawners added: ${Object.entries(cnt).map(([k, v]) => v + 'x ' + k).join(', ')} (${items.reduce((a, it) => a + it.points.length, 0)} spawn points)`);

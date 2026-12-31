@@ -1,7 +1,7 @@
 // turret-sight.mjs (30 Dec 2026, the owner: "Turrets behind a hill so can't fire right"). The front gun of a base stood on one spot on every map, whatever hills came
 // round it: outside the ridge of the base, in a pocket no road goes near. It saw a third of the ground and no way into the base. Now every gun is asked what it sees, and one that sees too little moves to the best free spot in front of the same base.
 import { heightAt } from '../renegade-builder/terrain-field.mjs';
-import { ground } from './teleporters.mjs';
+import { ground } from './teleporters.mjs'; import { DEFENCE_RANGE, emplacementsOf } from '../renegade-builder/check-object-placement.mjs';
 import { isReal, putReal, realBlocks } from '../renegade-builder/real-pieces.mjs';
 import { PLANT } from './repair.mjs';
 import { solids } from '../renegade-builder/move-check.mjs';
@@ -32,7 +32,7 @@ export function clearSight(design) {
   for (const [i, t] of d.turrets.entries()) { if (t[2]) continue; const [x0, y0] = t, was = both(d, t, walls), mine = watches(d, t, walls); if (mine.length && was >= RULE.least) continue;
     const rest = d.turrets.filter((_, j) => j !== i), g = ground({ ...d, turrets: rest }), taken = new Set(rest.flatMap((q) => watches(d, q, walls))); let best = null; const list = [];
     for (let x = RULE.front[0]; x <= RULE.front[1]; x += 4) for (let y = -RULE.side; y <= RULE.side; y += 4) {
-      if (Math.hypot(x - x0, y - y0) > RULE.move || pads.some((b) => x > b[0] && x < b[1] && y > b[2] && y < b[3]) || (d.terrain.network.tunnels?.caves?.mouths ?? []).some((m) => Math.hypot((m.min[0] + m.max[0]) / 2 + 9 - x, (m.min[1] + m.max[1]) / 2 - y) < 12) || rest.some((q) => Math.hypot(q[0] - x, q[1] - y) < RULE.apart)) continue;
+      if (Math.hypot(x - x0, y - y0) > RULE.move || emplacementsOf(d).some((e) => Math.hypot(e.at[0] - x, e.at[1] - y) < DEFENCE_RANGE.small + 1 || Math.hypot(e.at[0] + x, e.at[1] - y) < DEFENCE_RANGE.small + 1) || pads.some((b) => x > b[0] && x < b[1] && y > b[2] && y < b[3]) || (d.terrain.network.tunnels?.caves?.mouths ?? []).some((m) => Math.hypot((m.min[0] + m.max[0]) / 2 + 9 - x, (m.min[1] + m.max[1]) / 2 - y) < 12) || rest.some((q) => Math.hypot(q[0] - x, q[1] - y) < RULE.apart)) continue;
       if ([-1, 1].some((s) => { const c = heightAt(d, s * x, y); if (c < -0.5) return true; for (let k = 0; k < 8; k++) if (Math.abs(heightAt(d, s * x + 2.5 * Math.cos(k * Math.PI / 4), y + 2.5 * Math.sin(k * Math.PI / 4)) - c) > RULE.flat) return true;
         const p = [s * x, y]; return g.field(...p) || g.wet(...p) || g.things.some((b) => b[0] < p[0] + 3.4 && b[1] > p[0] - 3.4 && b[2] < p[1] + 3.4 && b[3] > p[1] - 3.4) || g.shut.some((b) => b[0] < p[0] + 2 && b[1] > p[0] - 2 && b[2] < p[1] + 2 && b[3] > p[1] - 2)
           || Math.min(...[...g.roads, ...(s > 0 ? g.more : [])].map((r) => Math.min(g.far(p, r), g.far([-p[0], p[1]], r))), ...g.drive.map((r) => g.far(p, r))) < RULE.road; })) continue;

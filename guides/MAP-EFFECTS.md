@@ -19,7 +19,7 @@ For people and for the AI on your own computer. Everything here was tried in the
 | a gunship for each team | a marked spot on each half. Whoever walks or drives over it calls a gunship of the own team; it shoots only at the other team, for 54 seconds. Each spot works again after 3 minutes, for each team by itself. Its gun does half the damage of the game's own, and its circle stays out of the Obelisk's reach (150 m), which would shoot it down at once |
 | mutant attacks | eight mutants by the rocks attack everybody |
 | power cuts | the Obelisk and the Advanced Guard Tower are dark for 30 seconds, both at once, every 210 seconds |
-| started by a switch | a console on each half: press E, the other half is hit. **Online only the player who hosts can use it** |
+| started by a switch | a console in a house on each half: press E, the other half is hit. **Online only the player who hosts can use it** |
 | started by a trigger spot | the same, by walking or driving over it. Supplies always come by themselves: nobody sends a gift to the enemy |
 | and also by itself | the strikes come by themselves too. Without it, a switch or a spot is for every strike you name |
 
@@ -57,5 +57,6 @@ A spawner of the map makes an invisible object with the script `Test_Cinematic` 
 ## Three things the game taught us (31 December 2026)
 
 - **A spawner with several places does not choose at random.** It looks for the player nearest to itself and takes the place furthest from that player. So a spawner that has to be fair stands on the middle line, and gives its first thing only after some time: with nobody on the map it would always take the same place.
-- **The console has its feet at height 0.** Put it on the ground, not above it; on a slope as deep as its lowest corner. `map-event-check.mjs` measures it.
+- **A console stands in a house, never on open ground.** `indoors.mjs` finds the free places in a house, `house-goods.mjs` puts a house on each half when the map has none.
+- **The console has its feet at height 0.** Put it on the floor, not above it. `map-event-check.mjs` measures it.
 - **Give a changed gun its own number.** To make one aircraft hit less, copy the bullet and the gun, and hand the copy to that aircraft only. Changing the game's own would change it for every player's Apache.

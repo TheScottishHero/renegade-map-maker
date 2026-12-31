@@ -32,7 +32,9 @@ export function colours(own) { const seen = new Map(), dirs = ['always', 'Always
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [, mix] = process.argv.slice(2), { readMix } = await import('./mix-lib.mjs'), { packageGroundMaterials } = await import('./package-ground-materials.mjs'), files = readMix(mix).entries, own = (n) => files.find((f) => f.name?.toLowerCase() === n)?.data;
   // everything as it lies in the file: pictures, fading and light of every layer
-  const ground = packageGroundMaterials(mix, /^PW_(?!TUFT|TIB|W[FSPR]\d|C[DGLP]\d)/i).map((m) => ({ name: m.name, v: m.verts, t: m.tris, light: m.light, layers: m.passes })), found = lines(ground, colours(own)); if (ground.length < 20) throw new Error('only ' + ground.length + ' pieces of ground found in ' + mix);
+  const ground = packageGroundMaterials(mix, /^PW_(?!TUFT|TIB|W[FSPR]\d|C[DGLP]\d)/i).map((m) => ({ name: m.name, fades: m.fades, v: m.verts, t: m.tris, light: m.light, layers: m.passes })), found = lines(ground, colours(own)); if (ground.length < 20) throw new Error('only ' + ground.length + ' pieces of ground found in ' + mix);
+  // 31 Dec: two fades in one mesh look right in the file and wrong in the game (ground-layers.mjs)
+  const mixed = ground.filter((m) => m.fades > 1); if (mixed.length) console.log(`LINE fades: ${mixed.length} pieces of ground have more than one fade in one mesh, first ${mixed[0].name}: the game draws them all with the last one, in hard squares`);
   for (const l of found.slice(0, process.argv.includes('--all') ? 1e9 : 12)) console.log(`LINE ${l.kind} ${l.long} m long, ${l.jump} of 255 apart, at ${l.at.join(', ')} (${l.of.join(' / ')})`);
-  console.log(found.length ? found.length + ' lines in the ground' : 'LINES none: every edge of the ground looks the same on both sides'); process.exitCode = found.length ? 1 : 0;
+  console.log(found.length ? found.length + ' lines in the ground' : 'LINES none: every edge of the ground looks the same on both sides'); process.exitCode = found.length || mixed.length ? 1 : 0;
 }

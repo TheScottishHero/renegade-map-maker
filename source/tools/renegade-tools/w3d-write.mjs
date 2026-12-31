@@ -158,7 +158,7 @@ export function meshChunk(m, tpl) {
   header.writeUInt32LE(nv, 44);      // NumVertices
   header.writeUInt32LE(1, 48);       // NumMaterials
   header.writeUInt32LE(0, 52);       // NumDamageStages
-  header.writeInt32LE(0, 56);        // SortLevel
+  header.writeInt32LE(m.sort ?? 0, 56);        // SortLevel: a layer that lies on another mesh (ground-layers.mjs)
   header.writeUInt32LE(0, 60);       // PrelitVersion
   header.writeUInt32LE(0, 64);       // FutureCounts[0]
   header.writeUInt32LE(tpl.flatMaterials ? 0x3 : 0x7, 68);     // VertexChannels (stock terrain: location | normal; uvs live in the texture stage)
@@ -190,17 +190,17 @@ export function meshChunk(m, tpl) {
     const shaders = Buffer.concat([sh([3, 1, 0, 0, 2, 1, 0, 1, 1, 0, 0, 2, m.cut ? 1 : 0]),   // cut: the empty part of the picture is a hole (leaves, grass), as on the game's own fern
       sh([3, 0, 0, 5, 2, 1, 0, 2, 1, 0, 0, 2]), ...(glows ? [sh([3, 0, 0, 1, 2, 1, 0, 1, 1, 0, 0, 2])] : [])]);
     const texs = container(T.TEXTURES, P.map((p) => container(T.TEXTURE, [nameChunk(T.TEXTURE_NAME, p.texture), leaf(T.TEXTURE_INFO, texInfo)])));
-    const dcg = (p, k) => Buffer.concat(verts.map((_, v) => Buffer.from([...[0, 1, 2].map((ch) => Math.max(0, Math.min(255, Math.round((m.light ? m.light[v][ch] : 1) * (p.add && p.alpha ? p.alpha[v] : 1) * 255)))), k === 0 ? 255 : Math.max(0, Math.min(255, Math.round((p.alpha ? p.alpha[v] : 1) * 255)))])));
+    const dcg = (p, k) => Buffer.concat(verts.map((_, v) => Buffer.from([...[0, 1, 2].map((ch) => Math.max(0, Math.min(255, Math.round((m.light ? m.light[v][ch] : 1) * (p.add && p.alpha ? p.alpha[v] : 1) * 255)))), k === 0 && !m.over ? 255 : Math.max(0, Math.min(255, Math.round((p.alpha ? p.alpha[v] : 1) * 255)))])));
     const VM = tpl.blendVmats || [tpl.vmat, tpl.vmat];
     const all = VM.map((info) => ({ info }));
     const vmatOf = P.map((p, k) => {
-      if (!p.scroll) return k === 0 ? 0 : 1;
+      if (!p.scroll) return k === 0 && !m.over ? 0 : 1;
       const info = Buffer.from(VM[k === 0 ? 0 : 1]);
       info.writeUInt32LE((info.readUInt32LE(0) | 0x00040000) >>> 0, 0);   // stage 0 mapping: linear offset
       return all.push({ info, args: 'VPerSec=' + p.scroll + String.fromCharCode(13, 10, 0) }) - 1;
     });
     const vm2 = container(T.VMAT_LIST, all.map((v, i) => container(T.VMAT, [nameChunk(T.VMAT_NAME, 'terrain_vm' + i), leaf(T.VMAT_INFO, v.info), ...(v.args ? [leaf(0x2e, Buffer.from(v.args, 'latin1'))] : [])])));
-    const passes = P.map((p, k) => container(T.MAT_PASS, [leaf(T.VMAT_IDS, u32(vmatOf[k])), leaf(T.SHADER_IDS, u32(p.add ? 2 : k === 0 ? 0 : 1)),
+    const passes = P.map((p, k) => container(T.MAT_PASS, [leaf(T.VMAT_IDS, u32(vmatOf[k])), leaf(T.SHADER_IDS, u32(p.add ? 2 : k === 0 && !m.over ? 0 : 1)),
       container(T.TEX_STAGE, [leaf(T.TEX_IDS, u32(k)), leaf(T.STAGE_TEXCOORDS, Buffer.concat((p.uvs || uvs).map((t) => f32(t[0], t[1]))))]), leaf(0x3b, dcg(p, k))]));
     matParts = [leaf(T.MAT_INFO, u32(P.length, all.length, shaders.length / tpl.shader.length, P.length)), vm2, leaf(T.SHADERS, shaders), texs, ...passes];
   }

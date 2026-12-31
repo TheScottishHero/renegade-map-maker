@@ -20,7 +20,7 @@ const stem = mixFile && path.basename(mixFile, path.extname(mixFile)).toLowerCas
 const terrain = networkMeshes(d).map((m) => ({
   v: m.verts, t: m.tris, names: [], layers: m.passes, light: m.light,
 }));
-const bakedObjects = mixFile ? meshes((archive.get(stem + '.w3d') ?? archive.get(stem.slice(0, 15) + '.w3d'))).filter((m) => !m.name?.startsWith('PW_')) : [];
+const bakedObjects = mixFile ? meshes((archive.get(stem + '.w3d') ?? archive.get(stem.slice(0, 15) + '.w3d'))).filter((m) => !/^(PW_|O\d_)/.test(m.name ?? '')) : [];
 const statics = mixFile ? listStaticObjects(archive.get(stem + '.lsd')) : [];
 const geometry = new Map();
 function staticMesh({ model, at, rot }) {

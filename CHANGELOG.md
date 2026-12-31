@@ -1,5 +1,27 @@
 # Changes
 
+## 1.18.0 (31 December 2026)
+
+Everything here comes from playing a map and writing down what was wrong with it.
+
+**Not yet tried in the game.** The fixes were checked in the finished map files and in pictures; the test in the game itself follows.
+
+What's new:
+
+- **Power-ups in the houses.** Health, armour, a weapon and a repair gun lie inside the houses people can walk into, the same ones for both teams.
+- **Cannons on hills.** Each cannon and rocket post has a hill of its own beside a road, looks down on the way to the middle, and has one way up on foot. They no longer stand in a heap.
+- **Consoles stand in houses.** The console that calls an air strike is inside a building now. If a map has no house near the middle, both halves get one.
+
+What's fixed:
+
+- **Ground that was not blended.** Grass could stop in hard squares against rock. The game can draw one fade for each piece of ground and we gave it up to three. Each fade is a piece of its own now. **Make a map again to get the fix.**
+- **Green Tiberium ground hurts.** The small patches round a Tiberium tree only looked dangerous.
+- **Walls that flicker.** Two pictures in the same place fought each other, for example a door frame and its wall. Put right in all 3,071 built pieces.
+- **Smoke from nowhere.** A machine in a room under the ground sent its gas up through the grass.
+- **No lone statues** and other single odd things, unless you ask for them.
+- **Keycard rooms.** The rock could stand in the way in, and then no layout passed. The way in is cut wider, and the ground is measured before a place is taken.
+- **New check** for all of these in every finished map.
+
 ## 1.17.0 (31 December 2026)
 
 What's new:

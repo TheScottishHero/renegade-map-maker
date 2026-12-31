@@ -1,6 +1,7 @@
 // base-pieces.mjs (7 Dec 2026, the owner: "base objects like these around, high walls etc that we can make and create"). Our own concrete
 // pieces, written with the same mesh writer as the terrain. Wall faces use gd_top2 (rivets, hazard stripe at the foot, lip on top);
 // tops, ends and barriers use the plain grey gd_metl. A piece sits centred on 0,0 with its foot at height 0, long side along x.
+import { lift } from './flush-faces.mjs';
 import { fileURLToPath } from 'node:url';
 import { meshChunk, loadTemplates } from '../renegade-tools/w3d-write.mjs';
 
@@ -111,7 +112,7 @@ export function basePiece(name, stem) {
   const piece = pieceFor(name);
   if (!piece) throw new Error('no base piece called ' + name);
   const s = shapes();
-  piece.make(s);
+  piece.make(s); lift(s.meshes instanceof Map ? [...s.meshes] : s.meshes);
   const tpl = { ...loadTemplates(TEMPLATE), flatMaterials: true, meshAttributes: 0xb0 };
   // 28 Dec: a picture with a star behind its name is glass: drawn as light over what stands behind it, last of all
   // with a wave after the star it is water to wade in: seen, and nobody runs into it

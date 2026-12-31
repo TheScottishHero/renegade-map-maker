@@ -26,7 +26,7 @@ export function placeStudy(mix) {
   for (const { name, own, l } of sets.values()) {
     if (!own && /tib/i.test(name) && !/\^|dump/i.test(name)) { tib.push(boxOf(l)); continue; }
     if (HOUSE.test(name)) { const b = boxOf(l); if (b.hi[0] - b.lo[0] < 90) halls.push(b); continue; }
-    if (own ? /^(e_|pw_)/i.test(name) : /^PW_(?!CL|SL)/i.test(name) || LAND.test(name)) continue;
+    if (own ? /^(e_|pw_|o\d_)/i.test(name) : /^PW_(?!CL|SL)/i.test(name) || LAND.test(name)) continue;
     let comps = [l]; if (!own) { const id = new Map(), at = [], pairs = []; l.forEach((t, i) => t.v.forEach((p) => { const k = p.map((v) => Math.round(v * 50)).join(); if (id.has(k)) pairs.push([id.get(k), i]); else id.set(k, i); })); comps = joined(l.length, pairs).map((c) => c.map((i) => l[i])); }
     for (const c of comps) { const b = boxOf(c), long = Math.max(b.hi[0] - b.lo[0], b.hi[1] - b.lo[1]); if (long > BIG) continue; parts.push({ ...b, name, kind: kindOf(name), solid: c.some((t) => t.solid), tris: c }); }
   }

@@ -60,6 +60,7 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
 21. **Every moving part and every game object has a number of its own.** Two with one number and the game stops while loading ("Object ID collision found"). The build gives the numbers and `own-numbers-check.mjs` reads them from the finished file. An older map that stops: `node map.mjs edit <map or file.mix> repair=yes name=<new name>`.
 22. **The harvester comes first.** On a map with harvester gates the ground for its gates, its field and its turns is kept before anything else is placed (`reserveField` in `harvester-gates.mjs`), and every later step keeps off it. A harvester is a truck: it needs 24 m to turn round, never a sharp corner in front of a gate. Older maps with gates: make them again.
 23. **Nothing in a tunnel entrance.** Wire, crates, trees and tanks stay out of every doorway, with room to walk round (`clear-doorways.mjs`; it runs last, and again at the start of every build). To look at a design: `node source/tools/map-studio/clear-doorways.mjs <name>`.
+24. **Where things belong.** Consoles and power-ups go inside houses, never on open ground. Each cannon has a hill of its own, away from the others. Nothing that smokes goes under the ground. One odd statue alone is not a scene. The program does this by itself; when you move or add something, keep to it.
 
 How to work, step by step, and how to mend a fault: `guides/WORK-LIKE-THIS.md`.
 

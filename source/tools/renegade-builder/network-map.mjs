@@ -961,6 +961,8 @@ function allMeshes(d, half = 0) {
     const put3 = (tri) => tris.push(tri.map((p) => { const id = p.map((v) => v.toFixed(3)).join(); if (!at.has(id)) { at.set(id, verts.length); verts.push([p[0], p[1], +(p[2] + 0.07).toFixed(3)]); green.push(soft(p[0], p[1])); } return at.get(id); }));
     const split = (tri, n) => { if (!n) return put3(tri); const m = (a, b) => a.map((v, i) => (v + b[i]) / 2), [a, b, c] = tri, ab = m(a, b), bc = m(b, c), ca = m(c, a); for (const q of [[a, ab, ca], [ab, b, bc], [ca, bc, c], [ab, bc, ca]]) split(q, n - 1); };
     for (const m of groups.values()) if (/^F[GR]/.test(m.group)) for (const t of m.tris) { const q = t.map((i) => m.verts[i]); if (q.some((p) => Math.hypot(p[0] - cx, p[1] - cy) < out)) split(q, 1); }
+    // 31 Dec (the owner: "Tiberium field I take no damage"): the glow is only light and nobody touches it. What hurts is the ground somebody stands on, so where it is green the ground itself is Tiberium
+    for (const m of groups.values()) if (/^F[GR]/.test(m.group)) m.tris.forEach((t, i) => { const q = t.map((v) => m.verts[v]); if (soft((q[0][0] + q[1][0] + q[2][0]) / 3, (q[0][1] + q[1][1] + q[2][1]) / 3) > 0.3) m.surf[i] = 16; });
     const uv = verts.map(flat(8)); return { name: `PW_TIBGLOW${k + 1}`, verts, tris, uvs: uv, passes: [{ texture: colour === 'blue' ? BLUE_GROUND : TIB, uvs: uv, alpha: green, add: true }], light: verts.map(() => [1, 1, 1]), surfaces: tris.map(() => 16), solid: false };
   };
   const patches = [...fields(d).map(([x, y]) => [x, y, d.tiberium_radius || 22, true])].map(([cx, cy, R, field], k) => {

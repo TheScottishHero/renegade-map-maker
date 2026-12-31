@@ -396,3 +396,15 @@ The owner: "ensure that the fps on maps is high else it's unplayable", and "no l
 **A building that was in the file, and not in the game.** The first Refinery we moved passed every check and looked right in our own pictures. In the game only its ramp and floor were there: it still hung in the box of its old place, and the game looks into those boxes first. Now every change of a finished map ends with `fitBoxes`, and `strays` finds what hangs wrong. Our pictures read the file, not the game: what moves must be seen in the game once before it is published.
 
 **The harvester that went out and never came home.** After the swap it drove to the field on its new road. On its way back it left the road, cut across the base and stopped for good behind a guard tower. We had moved the points of the road and not its doors in the drive net, so the road no longer led to the dock. `wayHome` in `drive-net.mjs` checks this. The first repair crashed the game while it loaded: doors are found by counting from 64000 in the order of the file, so after taking one out all are numbered again (`doorsInOrder`). One look at a harvester that drives off proves nothing: watch it until it has unloaded and has driven out again. Ours delivered once and then stood in its dock for good: the rooms of the Power Plant were still in the net under the new dock, and none of them has a way out for a vehicle.
+
+## What a player found on Keyvalley (31 December 2026)
+
+Every one of these passed all the checks we had. Look for them yourself on every new map; `player-finds-check.mjs` looks too.
+
+- **Hard squares in the ground, though the file was right.** The game keeps one set of fades for each mesh. With three or four layers it uses the last fade for all of them. So a mesh has a bottom picture and ONE fade; every further fade is a mesh of its own on the same triangles (`ground-layers.mjs`). Our own pictures of a map did not show it: they drew what the file says, not what the game does.
+- **Green ground that did not hurt.** The glow is only light and nobody stands on it. The ground under it must be of the kind Tiberium (16).
+- **A wall that flickers.** Two pictures lay in the same plane, a door frame and its wall. The smaller one now comes forward by a finger's width by itself (`flush-faces.mjs`). When you draw a new piece, let a frame stand out from the wall.
+- **Smoke from nowhere.** A machine in a room under the grass gave off gas, which came up through the earth. Nothing that smokes or steams goes under the ground (`FUMES` in `effects.mjs`).
+- **A statue alone in a field.** One odd thing is no scene. It comes only when the wish names it (`only_asked` in `presets/structures.json`).
+- **Cannons in a heap.** When a place is not free, do not take the nearest one: three of them end up side by side. Each cannon has its own hill beside a road, 45 m from the next (`gun-hills.mjs`).
+- **Consoles and pickups belong in houses.** A console on the grass looks lost, and an empty house is a let-down (`house-goods.mjs`).

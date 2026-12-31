@@ -113,15 +113,20 @@ export const ON_PIECES = {
 };
 export const ON_WRECKS = [['e_19_fire2', 0.7, 0, 1.3], ['e_19_smoke1', -0.5, 0.3, 1.5]];   // a burnt-out tank or truck
 const MOST = 14;   // on each side of the map: every one costs the player's computer a little
+export const FUMES = { dsp_tibmachine: 'dsp_tibtank', dsp_tib_basin: 'dsp_tibvat', dsp_torture: 'dsp_tibvat', dsp_torture1: 'dsp_tibvat', dsp_co2tank: 'dsp_oxygentank', 'dsp_f-tank': 'dsp_oxygentank', 'dsp_l-tank': 'dsp_oxygentank' };   // stock things that smoke, steam or give off gas, and what stands in for them under a roof of earth
 export const isEffect = (model) => /^e_/i.test(model ?? '');
-const spin = (yaw, x, y) => { const c = Math.cos(yaw), s = Math.sin(yaw); return [x * c - y * s, x * s + y * c]; };
+export const spin = (yaw, x, y) => { const c = Math.cos(yaw), s = Math.sin(yaw); return [x * c - y * s, x * s + y * c]; };
 // where a piece's own 0,0,0 stands: it is placed by the middle of its outline and by its foot, but flames, steam and lamps are measured from its own zero
 // (27 Dec, the owner: "campfires need to be on the logs": the fire stood half a metre beside them)
-const zero = (m) => { if (!isReal(m.model)) return { at: m.at, z: m.z }; const { lo, hi } = realSize(m.model), [dx, dy] = spin((m.yaw ?? 0) * Math.PI / 2, (lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2); return { at: [m.at[0] - dx, m.at[1] - dy], z: m.z - lo[2] }; };
-export function addEffects(design) {
+export const zero = (m) => { if (!isReal(m.model)) return { at: m.at, z: m.z }; const { lo, hi } = realSize(m.model), [dx, dy] = spin((m.yaw ?? 0) * Math.PI / 2, (lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2); return { at: [m.at[0] - dx, m.at[1] - dy], z: m.z - lo[2] }; };
+// high(d, x, y): the ground (compose.mjs hands it over: terrain-field.mjs loads the land pictures, and those load this file)
+export function addEffects(design, high = null) {
   const d = structuredClone(design), new_ = [], count = [0, 0]; 
   // the layout every map starts from still had smoke of a wreck that was taken away: only a landmark's own effects stay
   d.models = (d.models ?? []).filter((m) => !m.effect && (!isEffect(m.model) || m.landmark));
+  // 31 Dec, the owner: "random smoke". The machine in the laboratory under the grass gives off gas, which rose through the roof and stood in the open like smoke
+  // from nowhere. Under the ground the same place gets a thing without gas
+  if (high) for (const m of d.models) if (FUMES[m.model?.toLowerCase()] && m.at && Number.isFinite(m.z) && m.z < high(d, ...m.at) - 1.5) m.model = FUMES[m.model.toLowerCase()];
   const put = (list, at, yaw, z) => { const side = at[0] <= 0 ? 0 : 1; for (const [model, x, y, up] of list) { if (count[side] >= MOST) return; count[side]++; const [dx, dy] = spin(yaw, x, y), h = +(z + up).toFixed(3); new_.push({ model, at: [+(at[0] + dx).toFixed(2), +(at[1] + dy).toFixed(2)], deg: 0, z: h, sink: 0, under: h, own_spot: true, effect: true }); } };
   count[0] = d.models.filter((m) => isEffect(m.model) && m.at?.[0] <= 0).length; count[1] = d.models.filter((m) => isEffect(m.model) && m.at?.[0] > 0).length;
   for (const m of d.models) if (/^vdx_/i.test(m.model) && Number.isFinite(m.z) && !d.models.some((q) => isEffect(q.model) && Math.hypot(q.at[0] - m.at[0], q.at[1] - m.at[1]) < 5)) put(ON_WRECKS, m.at, (m.deg ?? 0) * Math.PI / 180, m.z);

@@ -29,7 +29,9 @@ import { peaks } from '../renegade-builder/peak-check.mjs';
 import { mirrorNew } from '../renegade-builder/dress-map.mjs';
 import { blendGround } from '../renegade-builder/themes.mjs';
 import { heightAt } from '../renegade-builder/terrain-field.mjs';
-import { checkPlacement, emplacementsOf, inDefenceRange } from '../renegade-builder/check-object-placement.mjs';
+import { addPowerups, ensureHouses } from './house-goods.mjs';
+import { evenGuns, gunFaults, gunHills } from './gun-hills.mjs';
+import { checkPlacement } from '../renegade-builder/check-object-placement.mjs';
 import { moveCheck, freeGaps, solids } from '../renegade-builder/move-check.mjs';
 import { interest } from './measure.mjs';
 import { routes } from '../renegade-builder/routes-check.mjs';
@@ -137,7 +139,7 @@ export function layRoads(design) {
   const onRoad = (x, y, w) => N.clear.some((c) => nearest(c.path, -Math.abs(x), y) < w);
   N.rocks = (N.rocks ?? []).filter((k) => !onRoad(k.c[0], k.c[1], 12) && openAt(d, ...k.c) > 4);
   const ofPlace = ([x, y]) => boxesOf(d).some((b) => x > b[0] && x < b[1] && y > b[2] && y < b[3]);   // the hill a place stands on is part of it
-  N.lookouts = (N.lookouts ?? []).filter((k) => ofPlace(k.c) || (openAt(d, ...k.c) > 4 && !onRoad(k.c[0], k.c[1], 15)));
+  N.lookouts = (N.lookouts ?? []).filter((k) => k.gun || ofPlace(k.c) || (openAt(d, ...k.c) > 4 && !onRoad(k.c[0], k.c[1], 15)));
   for (const list of ['models', 'props']) d[list] = (d[list] ?? []).filter((m) => !m.at || m.landmark || m.pocket || m.under !== undefined || openAt(d, ...m.at) > (/pine|bush/i.test(m.model ?? '') ? -8 : 3) && !onRoad(m.at[0], m.at[1], 5.5));
   // pickups: out of the mountains and onto the roads, so there is a reason to use each one
   const spots = S.strokes.flatMap((s) => s.path.slice(1)).map(([x, y]) => [Math.min(x, -6), y]).filter((p) => !inBox(p) && !(d.turrets ?? []).some((t) => Math.hypot(-Math.abs(t[0]) - p[0], t[1] - p[1]) < 20));
@@ -159,31 +161,6 @@ const CORNERS = ['north', 'north middle', 'south', 'south middle'];
 const key = (m) => (m.model ?? m.group) + '@' + Math.abs(m.at[0]).toFixed(1) + ',' + m.at[1];
 export const shuffle = (list, seed) => { let s = (seed * 2654435761) >>> 0 || 1; const r = () => ((s = (Math.imul(s, 1664525) + 1013904223) >>> 0) / 4294967296); return list.map((v) => [r(), v]).sort((a, b) => a[0] - b[0]).map((v) => v[1]); };
 
-// neutral guns: one inside a base defence's range is shot at as the map loads, which crashed Faultline on 12 and 13 December
-export function moveGuns(design) {
-  const d = structuredClone(design), moved = [];
-  const things = () => solids(d);
-  const level = (x, y) => { const h = [-2, 0, 2].flatMap((a) => [-2, 0, 2].map((b) => heightAt(d, x + a, y + b))); return Math.max(...h) - Math.min(...h) < 0.4; };
-  const caves = [...(d.terrain.network.tunnels.caves?.halls ?? []), ...(d.terrain.network.tunnels.caves?.mouths ?? [])];
-  for (const { s } of emplacementsOf(d).filter((e) => !e.twin)) {
-    const bad = ([x, y]) => inDefenceRange(d, [x, y]).length || inDefenceRange(d, [-x, y]).length;
-    if (!bad(s.at) && !(d.terrain.network.outline && openAt(d, ...s.at) < 8)) continue;
-    const solid = things();
-    let best = null;
-    for (let x = -d.extent.x + 60; x <= -8; x += 4) for (let y = -d.extent.y + 50; y <= d.extent.y - 50; y += 4) {
-      const far = Math.hypot(x - s.at[0], y - s.at[1]);
-      if ((best && far >= best.far) || bad([x, y]) || (d.terrain.network.outline && openAt(d, x, y) < 8) || !level(x, y)) continue;
-      if (caves.some((r) => x > r.min[0] - 4 && x < r.max[0] + 4 && y > r.min[1] - 4 && y < r.max[1] + 4)) continue;
-      if ((d.landmarks ?? []).some(({ box: b }) => x > b[0] && x < b[1] && y > b[2] && y < b[3])) continue;
-      if (d.spawners.some((o) => o !== s && Math.hypot(o.at[0] - x, o.at[1] - y) < 8) || solid.some((o) => x > o.min[0] - 3 && x < o.max[0] + 3 && y > o.min[1] - 3 && y < o.max[1] + 3)) continue;
-      best = { far, at: [x, y] };
-    }
-    moved.push(s.preset + ' ' + s.at + ' -> ' + (best ? best.at : 'removed'));
-    if (best) s.at = best.at; else d.spawners = d.spawners.filter((o) => o !== s);
-  }
-  return { design: d, moved };
-}
-
 // real ups and downs between the bases. Everything loose is set back on the new ground
 export function rollGround(design, height, seed, before = design, look = 'snow') {
   const d = structuredClone(design), N = d.terrain.network, r = (x, y, g) => ({ min: [-Math.abs(x) - g, y - g], max: [-Math.abs(x) + g, y + g] });
@@ -192,6 +169,7 @@ export function rollGround(design, height, seed, before = design, look = 'snow')
     ...(d.terrain.clear_sites ?? []).filter((s) => s.c).map((s) => r(s.c[0], s.c[1], (s.r ?? 14) + 2)),
     ...(d.models ?? []).filter((m) => m.scene).map((m) => r(m.at[0], m.at[1], 4.5)),
     ...(d.turrets ?? []).map((t) => r(t[0], t[1], 7)),
+    ...(d.gun_hills ?? []).flatMap((q) => [r(...q.at, 9), r(...q.way, 4), r((q.at[0] + q.way[0]) / 2, (q.at[1] + q.way[1]) / 2, 4)]),
     ...(d.spawners ?? []).filter((s) => s.at).map((s) => r(s.at[0], s.at[1], 5)),
     ...(d.extra_models ?? []).filter((m) => m.at).map((m) => r(m.at[0], m.at[1], 12)),
     ...(d.npc_spawners ?? []).filter((m) => m.at).map((m) => r(m.at[0], m.at[1], 5)),
@@ -416,6 +394,7 @@ export function compose(brief, seed, shape = brief.shape) {
   if (brief.harvesterGates) { whole = giveBack(whole); const asked = brief.harvesterGates.to || brief.harvesterGates.from ? brief.harvesterGates : null; let got = placeHarvesterGates(whole, asked ?? {}); const not = asked && !got.report.made ? got.report.why : null; if (not) got = placeHarvesterGates(whole); if (got.report.made) whole = got.design; west.out.harvesterGates = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'harvester gates', kind: not ? 'a harvester gate to ' + (asked.to ?? asked.from) : 'harvester gates', asked: true, why: got.report.made ? not + '. The harvester gates stand in the best other places instead' : got.report.why }); }
   // gates for tanks before the plants: they cut their own ground, and nothing may grow on it
   if (brief.tankGates) { const asked = brief.tankGates.from ? brief.tankGates : null; let got = asked ? placeTankGates(whole, asked) : addTankGates(whole); const not = asked && !got.report.made ? got.report.why : null; if (not) got = addTankGates(whole); if (got.report.made) whole = got.design; west.out.tankGates = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'tank gates', kind: not ? 'tank gates from ' + asked.from + ' to ' + asked.to : 'tank gates', asked: true, why: got.report.made ? not + '. The tank gates stand in the usual places instead' : got.report.why }); }
+  { const got = ensureHouses(whole, brief.look); whole = got.design; west.out.houses = got.report; }   // a house on each half that people can walk into
   { whole = noFirs(onItsGround(whole).design, brief.look); const grown = growRound(whole, brief.look); whole = grown.design; west.out.planted = grown.report; if (west.out.tankGates?.made || west.out.harvesterGates?.made) clearStrips(whole); } teamLook(whole);   // bushes and ferns behind huts, walls and boulders
   // teleporters last: they take the ground that is still free. A layout without room for them says so, and one with room is chosen before it
   if (brief.teleporters) { let got = brief.teleporters.from ? placeTeleporter(whole, brief.teleporters) : addTeleporters(whole); const not = brief.teleporters.from && !got.report.made ? got.report.why : null; if (not) { got = addTeleporters(whole); got.report.notWhereAsked = not; } whole = got.design; west.out.teleporters = got.report; if (not || !got.report.made) west.out.leftOut.push({ card: 'teleporters', kind: not ? 'gates from ' + brief.teleporters.from + ' to ' + brief.teleporters.to : 'teleporters', asked: true, why: got.report.made ? not + '. The gates stand in the usual places instead' : got.report.why }); }
@@ -425,6 +404,7 @@ export function compose(brief, seed, shape = brief.shape) {
   if (brief.ionStorm) { const got = addStorm(whole, brief.ionStorm, brief.strikeWave); whole = got.design; west.out.ionStorm = got.report; if (!got.report.made) west.out.leftOut.push({ card: 'ion storm', kind: 'ion storm', asked: true, why: got.report.why }); }
   // 30 Dec, the owner: "this also blocks tunnel entrances so we need space to move around it": last of all, whatever stands in the doorway of a joining tunnel goes
   { const made = clearDoorways(whole); whole = made.design; west.out.doorways = made.gone; }
+  { const got = addPowerups(whole); whole = got.design; west.out.powerups = got.report; }   // things to pick up in the houses, the same for both teams
   if (HOURS[whole.look?.time] < 1) whole.hour_light = HOURS[whole.look.time];   // loose objects are as dark as the ground they stand on
   // each half was looked at as a whole map of its own; the two together once more, and against each other
   const { faults, move } = faultsOf(whole, true); faults.push(...west.faults, ...east.faults.map((f) => 'east half: ' + f), ...seamFaults(west.design, east.design), ...fairness(whole, move).problems);
@@ -435,7 +415,7 @@ export function compose(brief, seed, shape = brief.shape) {
   faults.push(...baseSense(whole));
   // driven once more now that everything stands: what came after the gates may be in the way of the harvesters
   if (west.out.harvesterGates?.made) faults.push(...driveHarvesters(whole, planned(whole)).bad.slice(0, 3));
-  faults.push(...gunsInside(whole));
+  faults.push(...gunsInside(whole), ...gunFaults(whole));
   if (whole.terrain?.network?.outline) for (const t of sightOf(whole)) if (!t.watches.length) faults.push('the gun at ' + t.at + ' sees no way into its base');
   const drive = SHAPES[shape].today ? tankWays(whole) : null; if (drive) faults.push(...drive.problems);
   if ((whole.pickups?.length ?? 0) < 3) faults.push('fewer than three places a side for weapons to pick up');
@@ -463,10 +443,10 @@ function half(shared, { brief, seed, shape, design, wants, not, join, out, most 
   const posts = brief.outposts.filter((id) => !not.includes(id));
   for (const id of shuffle(posts, mine)) { if (out.outposts.length >= (SHAPES[shape].today ? 1 : brief.outpostCount ?? 2)) break; const log = { outposts: [], leftOut: [] }, next = addOutposts(d, [id], 1, mine, log, clear); if (log.outposts.length) { d = next; out.outposts.push(id); } else if (!join) out.leftOut.push(...log.leftOut); }
   d = setShape(d, shape, boxesOf(d));
+  { const guns = gunHills(d); if (guns.design.gun_hills?.length) { d = setShape(guns.design, shape, boxesOf(d)); } else d = guns.design; out.moved = guns.moved; }   // each gun on a hill of its own (31 Dec): before the roads, for its bay belongs to the outline
   d = layRoads(d);
   lineSystems(d, brief);   // a system that only this half has gets the walls the wish asked for as well
   const fitted = fitOut(d, seed, brief.look, brief.wish); d = fitted.design; out.fitted = fitted.report;
-  d = moveGunsInto(d, out);
   // 28 Dec: the kind of mountain is chosen before anything stands on it. Chosen after, a desert hill foot grew steeper under scenes that already stood
   d.terrain.network.mountains = FIT.looks[brief.look].mountains === 'mesa' && SHAPES[shape].crags ? 'crag' : FIT.looks[brief.look].mountains;
   const scenes = dressScenes(d, mine, brief.look, brief.wish, brief.never?.scenes); d = scenes.design;   // before the ground is rolled, so it stays level under them
@@ -486,7 +466,7 @@ function half(shared, { brief, seed, shape, design, wants, not, join, out, most 
   for (const m of d.models ?? []) m.own_spot = true;
   placeDefences(d);
   d = fillHollows(d);   // last, when the ground and everything on it is final: stepped mountain tops can hold a crack nobody gets out of
-  const sat = settle(d); d = sat.design; { const e = addEffects(d); d = e.design; out.effects = e.added; } out.versions = dressFor(d, brief.look, isHot); d.sounds = soundsFor({ ...d, theme: brief.look }); out.sounds = d.sounds.length; out.suited = suited.swapped; out.settled = sat.report;
+  const sat = settle(d); d = sat.design; { const e = addEffects(d, heightAt); d = e.design; out.effects = e.added; } out.versions = dressFor(d, brief.look, isHot); d.sounds = soundsFor({ ...d, theme: brief.look }); out.sounds = d.sounds.length; out.suited = suited.swapped; out.settled = sat.report;
   const faults = faultsOf(d).faults; faults.push(...effectFaults(d), ...soundFaults(d), ...wayFaults(d), ...senseFaults(d, brief.look, brief.wish)); if (sat.tips.length) faults.push(sat.tips.length + ' pointed tips in the ground, first at ' + sat.tips[0].slice(0, 2).join(','));
   return { design: d, faults, out, kinds: out.placed.slice(before).map((p) => p.kind) };
 }
@@ -498,6 +478,7 @@ export function joinHalves(a, b) {
   const s = (q) => q.c?.[0] ?? -1; d.terrain.clear_sites = [...(d.terrain.clear_sites ?? []).filter((q) => s(q) <= 0), ...(e.terrain.clear_sites ?? []).filter((q) => s(q) > 0)];
   const guns = (q, side) => (q.spawners ?? []).filter((g) => g.at[0] && g.mirror !== false).map((g) => ({ ...g, at: [side * Math.abs(g.at[0]), g.at[1]], mirror: false, ...(g.points && { points: g.points.map((p) => [side * Math.abs(p[0]), p[1]]) }) }));
   d.spawners = [...(d.spawners ?? []).filter((g) => !g.at[0] || g.mirror === false), ...guns(d, -1), ...guns(e, 1)];
+  evenGuns(d);
   const n = Math.min(d.pickups?.length ?? 0, e.pickups?.length ?? 0); d.pickups = (d.pickups ?? []).slice(0, n); d.pickups_east = (e.pickups ?? []).slice(0, n).map((p) => [-p[0], p[1]]);
   const key = (l) => l.title + l.box; const had = new Set((a.landmarks ?? []).map(key));
   d.landmarks = [...(d.landmarks ?? []), ...(e.landmarks ?? []).filter((l) => !had.has(key(l))).map((l) => ({ ...l, half: 'east', box: [-l.box[1], -l.box[0], l.box[2], l.box[3]] }))];
@@ -524,6 +505,5 @@ export function fairness(d, move = moveCheck(d)) {
   const [w, e] = move.high; says.high = [w, e]; if (Math.abs(w - e) > 12) problems.push('not fair: ' + w + ' % of the west is high ground and ' + e + ' % of the east');
   return { problems, says };
 }
-const moveGunsInto = (d, out) => { const r = moveGuns(d); out.moved = r.moved; return r.design; };
 
 export { SITES };

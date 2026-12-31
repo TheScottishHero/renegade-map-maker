@@ -1,5 +1,6 @@
 import { readMix } from './mix-lib.mjs';
 import { listMeshes } from './w3d-move.mjs';
+import { baseOf, fadesOf, joinLayers, OVER } from '../renegade-tools/ground-layers.mjs';
 
 function chunks(buffer) {
   const result = [];
@@ -20,9 +21,10 @@ export function packageGroundMaterials(file, which = /^PW_T(?:\d|UN\d+_LID)/i) {
   const entry = readMix(file).entries.find(item => /^c&c_.*\.w3d$/i.test(item.name));
   if (!entry) throw Error('Package terrain W3D is missing');
   const buffer = Buffer.from(entry.data);
-  const meshes = listMeshes(buffer).filter(mesh => which.test(mesh.name));
+  const meshes = listMeshes(buffer).filter(mesh => which.test(OVER.test(mesh.name) ? baseOf(mesh.name) : mesh.name));
   if (!meshes.length) throw Error('Package contains no generated ground meshes');
-  return meshes.map(({ name, ds, de }) => {
+  // fades: how many of its layers have a fade of their own, before the loose layers are laid back on it. The game can draw one
+  return joinLayers(meshes.map(({ name, ds, de }) => {
     const mesh = chunks(buffer.subarray(ds, de));
     const vertices = get(mesh, 2);
     const triangles = get(mesh, 0x20);
@@ -47,11 +49,11 @@ export function packageGroundMaterials(file, which = /^PW_T(?:\d|UN\d+_LID)/i) {
       if (!texture || (i > 0 && colours?.length !== verts.length * 4)) {
         throw Error(`Unsupported material pass ${i} in ${name}`);
       }
-      const alpha = i === 0 ? undefined : Array.from({ length: verts.length }, (_, v) => colours[4 * v + 3] / 255);
+      const alpha = i === 0 && !OVER.test(name) ? undefined : Array.from({ length: verts.length }, (_, v) => colours[4 * v + 3] / 255);
       return { texture, alpha };
     });
     if (!passes.length) throw Error(`Missing material passes in ${name}`);
     const lit = materials.filter(({ type }) => type === 0x38).map(({ data }) => get(chunks(data), 0x3b))[0], light = lit?.length === verts.length * 4 ? verts.map((_, v) => [0, 1, 2].map((k) => lit[4 * v + k] / 255)) : null;
-    return { name, verts, tris, passes, light };
-  });
+    return { name, verts, tris, passes, light, fades: fadesOf({ passes }) };
+  }));
 }

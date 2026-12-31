@@ -180,6 +180,7 @@ const STEPS = (id, mix, dir) => {
     ['base is complete', ['check-base.mjs', dir]],
     ['harvesters reach their Tiberium', ['check-harvester-path.mjs', dir], { ok: (t) => /BLOCKED ROUTES 0/.test(t) }],
     ['no two moving parts share a number', ['own-numbers-check.mjs', spawns]],
+    ['nothing a player found before: ground blended, Tiberium hurts, no flicker or stray smoke, cannons high and apart, consoles and pickups in houses', ['player-finds-check.mjs', id, spawns]],
     ...(/"rl-tankgate"/.test(fs.readFileSync(designFile(id), 'utf8')) ? [['tank gates carry a Mammoth both ways and set it down on free ground', ['tank-gate-check.mjs', id, mix]]] : []),
     ...(/"harvester_gate"/.test(fs.readFileSync(designFile(id), 'utf8')) ? [['harvesters drive through their gate and back, under the guns of their base', ['harvester-gate-check.mjs', id, mix]]] : []),
     ...(/"rocket_rain"/.test(fs.readFileSync(designFile(id), 'utf8')) ? [['the rockets come down where they burst, on open ground outside the bases', ['rocket-rain-check.mjs', id, spawns]]] : []),

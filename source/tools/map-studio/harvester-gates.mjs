@@ -5,7 +5,7 @@
 // Both teams get the same, mirrored. The gates stand along x, because the harvester comes out the way it went in.
 import { openness } from '../renegade-builder/outline.mjs';
 import { slideOf } from '../renegade-builder/slide.mjs';
-import { inDefenceRange } from '../renegade-builder/check-object-placement.mjs';
+import { evenGuns } from './gun-hills.mjs';
 import { heightAt } from '../renegade-builder/terrain-field.mjs';
 import { SOUNDS } from '../renegade-builder/sounds.mjs';
 import { clearLanes } from '../renegade-builder/yard-lanes.mjs';
@@ -47,8 +47,8 @@ export function giveBack(design) {
   const flat = (x, y) => { const h = [-4, 0, 4].flatMap((a) => [-4, 0, 4].map((b) => heightAt(d, x + a, y + b))); return Math.max(...h) - Math.min(...h) < 0.4; }, roads = [...g.roads, ...g.more], spots = [];
   for (const m of away.filter((m) => m.at[0] < 0)) { let to = null; for (let x = B[0]; x <= B[1]; x += 2) for (let y = B[2] - 34; y <= B[2] - 7; y += 2) { const far = Math.hypot(x - m.at[0], y - m.at[1]); if ((to && far >= to.far) || !free([x, y], 7) || !flat(x, y) || !flat(-x, y) || roads.some((l) => Math.min(g.far([x, y], l), g.far([-x, y], l)) < 9)) continue; to = { far, x, y }; }
     if (to) { const dx = to.x - m.at[0], dy = to.y - m.at[1]; for (const q of away.filter((q) => q.model.replace(/^(gdi|nod)-/, '') === m.model.replace(/^(gdi|nod)-/, '') && Math.abs(Math.abs(q.at[0]) - Math.abs(m.at[0])) < 1)) { const at = [q.at[0] + dx * (q.at[0] < 0 ? 1 : -1), q.at[1] + dy, ...q.at.slice(2)]; d.extra_models.push({ ...q, at, ...(q.z != null && { z: +(q.z + heightAt(d, at[0], at[1]) - heightAt(d, q.at[0], q.at[1])).toFixed(3) }) }); taken.push([at[0] - 5, at[0] + 5, at[1] - 5, at[1] + 5]); } spots.push(m.model + ' ' + [to.x, to.y]); } }
-  for (const k of ['spawners', 'pickups', 'pickups_east']) if (d[k]) d[k] = d[k].map((s) => { const own = !Array.isArray(s), p = own ? s.at : s; if (!on(p)) return s; const gun = /Emplacement/.test(s.preset ?? ''), q = move([-Math.abs(p[0]), p[1]], 3, gun ? (c) => !inDefenceRange(d, c).length && !inDefenceRange(d, [-c[0], c[1]]).length : () => true); if (!q) return null; q[0] *= Math.sign(-p[0]) || 1; return own ? { ...s, at: [...q, ...p.slice(2)] } : q; }).filter(Boolean);
-  return d;
+  for (const k of ['spawners', 'pickups', 'pickups_east']) if (d[k]) d[k] = d[k].map((s) => { const own = !Array.isArray(s), p = own ? s.at : s; if (!on(p)) return s; if (/Emplacement/.test(s.preset ?? '')) return null; const q = move([-Math.abs(p[0]), p[1]], 3); if (!q) return null; q[0] *= Math.sign(-p[0]) || 1; return own ? { ...s, at: [...q, ...p.slice(2)] } : q; }).filter(Boolean);
+  return evenGuns(d);   // a gun stands on its own hill (gun-hills.mjs): where the harvesters go there is none
 }
 // what is made level: as wide as a harvester needs to turn round
 const turnOf = (x, y) => [x + RULE.plot[0], x + RULE.plot[1] + 4, y - 26, y + 26];

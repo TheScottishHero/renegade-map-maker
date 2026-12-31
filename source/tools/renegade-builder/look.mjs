@@ -3,7 +3,7 @@
 //   node look.mjs <design> <built mix> <out.png> eyex,eyey,eyez lookx,looky,lookz [--no-roof]
 import fs from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { readMix } from './mix-lib.mjs';
+import { readMix } from './mix-lib.mjs'; import { OVER } from '../renegade-tools/ground-layers.mjs';   // the loose fades are in the design's ground already; drawn once more they were hard rock
 import { listStaticObjects } from './list-static-objects.mjs';
 import { drawnMeshes } from './drawn-meshes.mjs';
 import { assetBuffer } from './object-ground-check.mjs';
@@ -18,7 +18,7 @@ import { outdoorPieces, hueOf, isGlass } from './tint-names.mjs';
 export function sceneOf(design, mixFile, ground = null) {
   const d = ground ? {} : loadDesignFile(design), mix = readMix(mixFile), get = (re) => Buffer.from(mix.entries.find((e) => re.test(e.name)).data);
   const all = ground ? ground.map((m) => ({ ...m })) : networkMeshes(d).map((m) => ({ name: m.name, v: m.verts, t: m.tris, names: [], layers: m.passes, light: m.light, ground: true }));
-  if (!ground) for (const m of meshes(get(/^c&c_.*\.w3d$/i))) if (!/^PW_(?!TUFT)/i.test(m.name) && !/#|VIS/i.test(m.name)) all.push(/^PW_TUFT/.test(m.name) && m.dcg ? { ...m, layers: [{ texture: m.names[0], uvs: m.uv }], light: m.v.map((_, i) => [m.dcg[i], m.dcg[i], m.dcg[i]]) } : m);   // grass stands in the light of its own ground
+  if (!ground) for (const m of meshes(get(/^c&c_.*\.w3d$/i))) if (!/^PW_(?!TUFT)/i.test(m.name) && !OVER.test(m.name) && !/#|VIS/i.test(m.name)) all.push(/^PW_TUFT/.test(m.name) && m.dcg ? { ...m, layers: [{ texture: m.names[0], uvs: m.uv }], light: m.v.map((_, i) => [m.dcg[i], m.dcg[i], m.dcg[i]]) } : m);   // grass stands in the light of its own ground
   const cache = new Map(), outside = outdoorPieces(d);
   const particles = [], once = new Set();   // a model of several meshes has a record for each: draw it once
   for (const o of listStaticObjects(get(/\.lsd$/i))) {

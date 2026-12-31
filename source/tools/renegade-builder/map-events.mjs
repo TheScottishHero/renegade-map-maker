@@ -63,7 +63,7 @@ export const eventSpawners = (d, zAt) => eventsOf(d).map((p, i) => {
 });
 // the console stands on its own underside, and on a slope as deep as its lowest corner: no light under it
 export const underConsole = (x, y, zAt) => Math.min(...[[0, 0], [0.6, 0.6], [0.6, -0.6], [-0.6, 0.6], [-0.6, -0.6]].map(([i, j]) => zAt(x + i, y + j)).filter(Number.isFinite)) - 0.02;
-export const eventItems = (d, zAt) => eventsOf(d).map((p, i) => { const [x, y] = p.at ?? [0, 0], up = { mutants: 1, vehicle: -DEEP, gunship: -DEEP, power: -DEEP }[p.kind] ?? 0.05, at = [x, y, p.kind === 'switch' ? underConsole(x, y, zAt) : zAt(x, y) + up]; return { preset: FIRST + i, node: NODE + i, pos: at, points: [at], ...(p.deg !== undefined && { deg: p.deg }) }; });
+export const eventItems = (d, zAt) => eventsOf(d).map((p, i) => { const [x, y] = p.at ?? [0, 0], up = { mutants: 1, vehicle: -DEEP, gunship: -DEEP, power: -DEEP }[p.kind] ?? 0.05, at = [x, y, p.z !== undefined ? p.z - 0.01 : p.kind === 'switch' ? underConsole(x, y, zAt) : zAt(x, y) + up]; return { preset: FIRST + i, node: NODE + i, pos: at, points: [at], ...(p.deg !== undefined && { deg: p.deg }) }; });
 export function eventDefs(d) {
   const kinds = new Set(eventsOf(d).map((p) => p.kind)), { b, byId, byName } = definitions(), get = (n) => { const r = byId.get(typeof n === 'number' ? n : byName.get(n)); if (!r) throw new Error('map events: the game has no ' + n); return r; }, out = []; let n = 0; const mark = () => u32(0x0b530000 + ++n * 16);
   // the owner, 31 Dec: "can the gunship do 1/2 less damage": its own gun with its own bullets, everything else as the game has it

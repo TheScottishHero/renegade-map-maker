@@ -1,7 +1,7 @@
 // event-plans.mjs (31 Dec 2026): where the tank drop, the gunship, the mutants, the power cut, and the switches and spots that call a strike go. How they work in the game: ../renegade-builder/map-events.mjs
 // Both teams the same: what stands on the middle line serves both, everything else has its twin on the other half
 import { openness } from '../renegade-builder/outline.mjs'; import { heightAt } from '../renegade-builder/terrain-field.mjs'; import { KINDS } from '../renegade-builder/sky-strikes.mjs'; import { RULE as E } from '../renegade-builder/map-events.mjs'; import { missingFrom } from '../renegade-builder/small-base.mjs';
-import { ground, inBase } from './teleporters.mjs';
+import { ground, inBase } from './teleporters.mjs'; import { ensureHouses, switchRooms } from './house-goods.mjs';
 export const EVENTS = ['vehicle', 'gunship', 'teamship', 'mutants', 'power'], BY = ['switch', 'trigger'];
 export const RULE = { flat: 1.3, thing: 7, wild: 45, shut: 14, rocks: [3.5, 8], under: 14 };   // wild: metres between a mutant and a base. rocks: how far from the rock wall they wait. under: metres of air under the gunship
 // the numbers the buildings have in every map we make (they come out of the level that is the mould)
@@ -9,7 +9,7 @@ export const POWER = [{ plant: 150007, off: 150017, needs: 'GDI_Advanced_Guard_T
 const SAYS = { vehicle: 'a tank drop', gunship: 'a gunship of nobody\'s', teamship: 'a gunship for the team that calls it', mutants: 'mutants', power: 'power cuts', switch: 'a switch', trigger: 'a trigger spot' };
 export const byOf = (asked) => BY.filter((k) => asked?.[k]);
 export function addEvents(design, asked = {}) {
-  const d = structuredClone(design), N = d.terrain?.network, says = [], left = [], events = [...(d.map_events ?? [])]; if (!N?.outline) return { design, says, left: Object.keys(asked).filter((k) => SAYS[k]).map((k) => ({ kind: k, says: SAYS[k], why: 'this kind of map (streets) has no open ground for it yet' })) };
+  const housed = asked.switch && design.terrain?.network?.outline ? ensureHouses(design, 'any') : null, d = structuredClone(housed?.design ?? design), N = d.terrain?.network, says = [], left = [], events = [...(d.map_events ?? [])]; if (!N?.outline) return { design, says, left: Object.keys(asked).filter((k) => SAYS[k]).map((k) => ({ kind: k, says: SAYS[k], why: 'this kind of map (streets) has no open ground for it yet' })) };
   const g = ground(d), W = d.extent.x, Y = d.extent.y, h = (x, y) => heightAt(d, x, y), stands = [...(d.turrets ?? []).map((t) => (Array.isArray(t) ? t : t.at)), ...(d.extra_models ?? []).map((m) => m.at)];
   const shut = (x, y) => g.wet(x, y) || g.shut.some((q) => x > q[0] && x < q[1] && y > q[2] && y < q[3]) || g.things.some((q) => x > q[0] - 2.5 && x < q[1] + 2.5 && y > q[2] - 2.5 && y < q[3] + 2.5);
   const flat = (x, y, r = 4) => { const z = h(x, y); return [[r, 0], [-r, 0], [0, r], [0, -r]].every(([i, j]) => Math.abs(h(x + i, y + j) - z) < RULE.flat); };
@@ -31,7 +31,11 @@ export function addEvents(design, asked = {}) {
   // a switch or spot on the west calls what comes down on the east, and the other way round. Never one inside the blast of a strike
   const S = d.sky_strikes ?? [], calls = S.map((p, i) => [p, i]).filter(([p, i]) => p.called && p.at[0] < 0 && !(design.map_events ?? []).some((e) => e.calls === i));
   for (const by of byOf(asked)) for (const [p, i] of calls) { if (events.length > 26) { left.push({ kind: by, says: SAYS[by], why: 'there are too many things on the map already' }); continue; } const twin = S.findIndex((q) => q.called && q.kind === p.kind && q.at[0] === -p.at[0] && q.at[1] === p.at[1]), out = (x, y) => S.every((q) => q.hits.every(([a, b]) => [1, -1].every((s) => Math.hypot(q.at[0] + a - s * x, q.at[1] + b - y) > (KINDS[q.kind].blast[0] || 3) + 5)));
+    const again = Math.max(E.by.again, Math.round(KINDS[p.kind].apart / 2));
+    // 31 Dec, the owner: "they should be in buildings not on map": a console stands in a house. Only the spots one walks over lie outdoors
+    if (by === 'switch') { const used = events.filter((e) => e.z !== undefined).map((e) => e.at), spots = switchRooms(d).map((l) => l.flatMap((r) => r.spots.map((s) => ({ ...s, house: r.model }))).find((s) => out(...s.at) && used.every((u) => Math.hypot(u[0] - s.at[0], u[1] - s.at[1]) > 2))); if (twin < 0 || spots.some((s) => !s)) { left.push({ kind: by, says: SAYS[by], why: 'there is no house for its console on both halves' }); continue; }
+      events.push(...spots.map((s, k) => ({ kind: by, at: s.at, z: s.z, deg: s.deg, house: s.house, calls: k ? i : twin, again }))); says.push('a console in a house on each half: press E, and the other half gets ' + KINDS[p.kind].one + '; it works again after ' + again + ' seconds'); continue; }
     const at = best(west(12, 90), (x, y) => free(x, y, 4, 2) && openness(N.outline, x, y) <= 14 && out(x, y), (x, y) => Math.abs(Math.abs(x) - 30) + Math.abs(y) * 0.4 + openness(N.outline, x, y)); if (!at || twin < 0) { left.push({ kind: by, says: SAYS[by], why: 'no free ground near the middle, away from the blasts' }); continue; }
-    const again = Math.max(E.by.again, Math.round(KINDS[p.kind].apart / 2)); events.push({ kind: by, at, deg: 270, calls: twin, again }, { kind: by, at: [-at[0], at[1]], deg: 90, calls: i, again }); says.push((by === 'switch' ? 'a console on each half near the middle: press E' : 'a marked spot on each half near the middle: walk or drive over it') + ', and the other half gets ' + KINDS[p.kind].one + '; it works again after ' + again + ' seconds'); }
+    events.push({ kind: by, at, deg: 270, calls: twin, again }, { kind: by, at: [-at[0], at[1]], deg: 90, calls: i, again }); says.push('a marked spot on each half near the middle: walk or drive over it' + ', and the other half gets ' + KINDS[p.kind].one + '; it works again after ' + again + ' seconds'); }
   if (events.length) d.map_events = events; return { design: says.length ? d : design, says, left };
 }
