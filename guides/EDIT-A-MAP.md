@@ -20,7 +20,41 @@ This makes the game's own Hourglass with both bases wider, a working repair pad 
 
 **The wall** (`push-wall.mjs`): the buildings stay. The ground between them and the wall gets wider, and the wall and the rock behind it move out as they are, with everything that stands on them. With `like=` it goes out metre by metre until it is as wide as the other base; where it is wider already it stays. With `by=` it goes out that far on each side. Measured afterwards: no hole, ground at its old height, no building moved, ground under every harvester way, as wide as planned. Works on Hourglass, Walls, Field, Canyon, Complex, City and Glacier_Flying with `by=5`, on Mesa for Nod and on Volcano for GDI. `like=` needs a closed wall round the base: Hourglass (both ways) and Walls (Nod like GDI). It cannot work where the map file does not hold its own ground: Under, Walls_Flying, City_Flying. Then nothing is written and the answer says why.
 
-**Not possible yet:** taking out or moving a whole base building, a silo or a repair pad, and moving a gun (take it out, then add a new one). In the original maps the shadow of a tree is painted on the ground, so a faint shadow stays where it stood.
+**Not possible yet:** taking out a whole base building, a silo or a repair pad. In the original maps the shadow of a tree is painted on the ground, so a faint shadow stays where it stood.
+
+## Move buildings, pads and guns, or let two buildings change places
+
+    node map.mjs edit <map, or file.mix> do="swap the refinery and the power plant" name=<new name>
+    ... do="swap the refinery and the barracks in the Nod base"
+    ... do="move the power plant next to the barracks"            or "10 m north", or "to 20,-160"
+    ... do="move the repair pad next to the war factory"          also silo
+    ... do="move the turrets 8 m north"                           or "next to the refinery", or "move the turret at 31,111 to 20,120"
+
+Without a team it is done in both bases, so the map stays fair. "10 m north" in one base is then 10 m south in the other, if the bases lie north and south of each other.
+
+**How it works** (`move-building.mjs`, on paper for whoever does it by hand):
+
+1. Everything that belongs to the building goes along by the same turn and step: its walls and rooms, doors, terminals, lifts, spawn points, the wire round the Barracks, and the zones the game uses. One piece left behind and a door opens into rock.
+2. In the game's own maps there is a hole in the ground under each building. A strip of ground one metre wide goes along with the building, and the old hole is closed with the ground that lay beside it.
+3. The building stands where it fits: flat ground, no wall, ramp or roof over it, no other building, no gun, no spawn point, no road. It is tried straight first, then turned by a quarter.
+4. Loose things in the way (a tree, a rock) are taken out, and the answer names them.
+5. The Refinery gets a new harvester road from its dock to the old road, joined where the whole way is shortest.
+6. The painted shadow on the ground goes along (`ground-shade.mjs`): one new picture for the ground round the buildings. If a building is turned, its shadow is turned with it.
+7. Every corner that touches an edge becomes a corner of that edge, at one height. Otherwise light shines through hairlines.
+
+8. The level keeps a tree of boxes: what is drawn, walked into or shot at in a place is looked up there first. Every box grows until it holds what was moved (`box-tree.mjs`). Without this the building is in the file and not in the game.
+9. The original maps carry a drive net: boxes, roads, and doors between them. The doors of the harvester's road go along, and the new dock gets a box of its own that only the road leads into (`drive-net.mjs`). The rooms of both buildings go along too: the harvester unloads inside one of them. Without this the harvester cuts across the base on its way home and can get stuck.
+
+**What it says no to:** ground that is not flat, no room, the Nod Airstrip (planes fly to it on fixed ways), and a Refinery whose harvester has no road of its own. A silo that moves loses the tubes to its refinery.
+
+**Measured on the original maps (31 December 2026):**
+
+| Swap | Works | Says no |
+|---|---|---|
+| Refinery and Power Plant | Hourglass, Walls, Mesa and Volcano for both teams, City for GDI | City for Nod |
+| Refinery and Barracks or Hand of Nod | Mesa for both teams, Hourglass, Islands and City for GDI | Hourglass, Islands and City for Nod; Complex, Canyon, Under and Field |
+
+**After moving a turret, look from where it stands.** The program sees to flat, free ground, not to what the gun can see: a hill in front makes it useless.
 
 ## Helicopters for any map
 

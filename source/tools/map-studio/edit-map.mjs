@@ -13,13 +13,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { fitBoxes } from '../renegade-builder/box-tree.mjs';
 import { changedName, stepsIn, tagsIn } from './change-words.mjs';
 import { itemsIn, newName, placeIn, placeWords, THINGS_SAID } from './add-words.mjs';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), BUILDER = path.join(HERE, '../renegade-builder'), MIXES = path.join(HERE, '../game-data/mixes');
 export const EDITS = { hourglass: { says: 'Hourglass with both bases wider and a working repair pad in each: GDI behind the Advanced Guard Tower, Nod behind the Obelisk. Every building keeps its distance to its wall', towers: 'A guard tower was added on each side of the Advanced Guard Tower', needs: ['C&C_Hourglass__Data', 'C&C_Glacier_Flying__Data'] } };
 // what can be changed on any finished map
 export const CHANGES = { added: { short: 'put ' + THINGS_SAID + ' into both bases', says: 'the same new thing in both bases, on free and flat ground, as far from the buildings of one team as from those of the other. Everything else is as it was', words: /(?!)/ },
-  changed: { short: 'take out or move trees, plants, rocks, crates, lamps and other loose objects, take out turrets and guard towers, and make a base wider (as wide as the other one, or by some metres)', says: 'only what was asked is gone, moved or wider. Everything else is as it was', words: /(?!)/ },
+  changed: { short: 'take out or move trees, plants, rocks, crates, lamps and other loose objects, take out or move turrets and guard towers, move a base building, a repair pad or a silo, let two base buildings change places, and make a base wider (as wide as the other one, or by some metres)', says: 'only what was asked is gone, moved or wider. Everything else is as it was', words: /(?!)/ },
   flying: { short: 'add helicopters, with ramps to the roofs of the bases', says: 'helicopters: both teams can buy them, every base building gets the ramp to its roof as in the flying maps of the game, and an unseen lid keeps them over the map', words: /\b(?:fly(?:ing|able|s)?|helicopters?|helis?|choppers?|orcas?|apaches?|vtols?|aircraft|air ?(?:units?|version|variants?)|ramps? (?:to|on|for|up) (?:the |all |every )?(?:base )?(?:roofs?|buildings?))\b/i },
   calm: { short: 'switch off the weather and the map effects', says: 'no falling snow, rain or ash, no ion storm, rockets or strikes. Everything else is as it was', words: /\b(?:(?:switch|turn|shut|take)(?:es|ing|ed)? (?:off|out)|disable|remove|stop|kill|get rid of|no more|without)\s+(?:[a-z]+ ){0,4}?(?:weather|effects?|snow(?:ing|fall|storm)?|rain(?:ing|fall)?|ash|blizzard|fog|ion storm|bombardment|meteors?|(?:air |nuclear )?strikes?)\b|\b(?:weather|effects|snow(?:ing|fall)?|rain)\s+(?:switched |turned )?off\b/i },
   mended: { short: 'repair a map that stops while loading ("Object ID collision found")', says: 'parts that had the number of another object got a number of their own. Everything else is as it was', words: /\b(?:crash(?:es|ing)\b|crashed (?:when|while|on|at)\b|object id|id collisions?|(?:does ?n[o']?t|won'?t|will not|can ?not|can'?t|fails? to|stops? while|stuck (?:on|while)) load(?:ing)?\b)/i },
@@ -42,7 +43,7 @@ export async function change(what, { name, out, folders = [], say = () => {}, ki
   say('Checking the new map'); const failed = await flyChecks(before, made.files, made.log); if (failed.length) return { ok: false, why: 'a check failed: nothing was written', failed };
   // helicopters see more than soldiers: what is hidden from where is worked out anew, up into the air
   const F = await import('../renegade-builder/faster-map.mjs'); if (kinds.includes('faster') || F.ours(before)) { say('Working out what can be seen from the air'); made.files = (await F.fasterMap(made.files, { flies: true })).entries; }
-  const play = path.join(dir, 'with-base-spawns'); fs.mkdirSync(play, { recursive: true }); const mix = path.join(play, file + '.mix'); writeMix(mix, made.files);
+  const play = path.join(dir, 'with-base-spawns'); fs.mkdirSync(play, { recursive: true }); const mix = path.join(play, file + '.mix'); writeMix(mix, fitBoxes(made.files).files);
   return { ok: true, name: id, map: file, from: path.basename(from), play: mix, changed: CHANGES.flying.says, ramps: made.log.ramps, noRamp: made.log.noRamp, lid: made.log.lid + ' m', checks: '9 passed', next: 'node map.mjs album ' + id + ' shows it. Nobody has played it yet' };
 }
 // 30 Dec, a player: "adding a Tiberium Silo between the GDI Power Plant & Refinery". The owner: "bases get the same rep pad / silo"
@@ -72,16 +73,25 @@ async function added(from, { id, file, dir, out, say, items = [], picture, trial
     made = A.addBase(before, file, items);
   } catch (e) { return { ok: false, why: e.message }; }
   say('Checking the new map'); const failed = A.addChecks(before, made.files, made.log, made.places); if (failed.length) return { ok: false, why: 'a check failed: nothing was written', failed };
-  const play = path.join(dir, 'with-base-spawns'); fs.mkdirSync(play, { recursive: true }); const mix = path.join(play, file + '.mix'); writeMix(mix, made.files);
+  const play = path.join(dir, 'with-base-spawns'); fs.mkdirSync(play, { recursive: true }); const mix = path.join(play, file + '.mix'); writeMix(mix, fitBoxes(made.files).files);
   return { ok: true, name: id, map: file, from: path.basename(from), play: mix, kind: 'added', changed: CHANGES.added.says, added: addedSaid(made.places, SAID), ...(how && { picture: how }), places: made.log.places, next: 'node map.mjs album ' + id + ' shows it. Nobody has played it yet' };
 }
 // 31 Dec, a player: "it cant even not remove a tree". The steps one after the other, each measured on the finished files
 const many = (n, w) => n + ' ' + (n === 1 ? w : w === 'cactus' ? 'cacti' : /(?:s|x|sh|ch)$/.test(w) ? w + 'es' : /barbed wire|grass|rubble/.test(w) ? w : w + 's'), counted = (o) => list2(Object.entries(o).map(([k, n]) => many(n, k)));
 const placeSaid = (w = {}) => (w.at ? ' at ' + w.at.join(',') : w.near ? ' near the ' + (w.team ? w.team + ' ' : '') + w.near : w.base === 'middle' ? ' in the middle of the map' : w.base ? ' in the ' + w.base + ' base' : '');
+// "10 m north" for both bases: the other base gets it the other way round, if the bases lie opposite each other that way
+function mirrored(map, by) { const mid = (t) => { const l = Object.values(map.bases[t].buildings).map((b) => b.mid); return [0, 1].map((k) => l.reduce((s, p) => s + p[k], 0) / l.length); }, a = mid('GDI'), b = mid('Nod'), k = Math.abs(a[0] - b[0]) > Math.abs(a[1] - b[1]) ? 0 : 1; return by.map((v, i) => (i === k ? -v : v)); }
 async function stepped(from, { id, file, dir, say, steps }) {
-  const C = await import('../renegade-builder/change-objects.mjs'), { writeMix, readMix } = await import('../renegade-builder/mix-lib.mjs'), F = await import('../renegade-builder/faster-map.mjs'), W = await import('../renegade-builder/push-wall.mjs');
+  const C = await import('../renegade-builder/change-objects.mjs'), { writeMix, readMix } = await import('../renegade-builder/mix-lib.mjs'), F = await import('../renegade-builder/faster-map.mjs'), W = await import('../renegade-builder/push-wall.mjs'), B = await import('../renegade-builder/move-building.mjs'), { readBase, spots, SAID } = await import('../renegade-builder/base-spots.mjs');
   say('Reading ' + path.basename(from)); const before = await ownNumbered(readMix(from).entries), done = [], notDone = []; let now = before, big = false; if (!before.some((e) => /\.lsd$/i.test(e.name))) return { ok: false, why: path.basename(from) + ' has no level in it' };
-  for (const s of steps) try {
+  // without a team it is for both bases, so the map stays fair. A place on the map is in one base only
+  const teamAt = (p) => { const m = readBase(now), far = (t) => Math.min(1e9, ...Object.values(m.bases[t].buildings).map((b) => Math.hypot(b.mid[0] - p[0], b.mid[1] - p[1]))); return far('GDI') < far('Nod') ? 'GDI' : 'Nod'; }, todo = steps.flatMap((s) => (!['swap', 'place'].includes(s.do) || s.team ? [s] : s.to ? [{ ...s, team: teamAt(s.to) }] : [{ ...s, team: 'GDI' }, { ...s, team: 'Nod', ...(s.by && { by: s.by, mirror: true }) }]));
+  for (const s of todo) try {
+    if (s.do === 'swap' || s.do === 'place') {
+      const called = (r) => (B.EXTRA[r] ? 'the ' + s.team + ' ' + B.EXTRA[r][1] : SAID[s.team][r]); say(s.do === 'swap' ? 'Swapping ' + called(s.a) + ' and ' + called(s.b) : 'Moving ' + called(s.what));
+      const by = s.by && (s.mirror ? mirrored(readBase(now), s.by) : s.by), r = s.do === 'swap' ? B.swapBuildings(now, file, s) : B.moveBuilding(now, file, { team: s.team, a: s.what, to: s.to, by, near: s.near }), bad = B.moveChecks(r.base, r.files, r); if (bad.length) throw Error(called(s.a ?? s.what) + ' cannot be moved cleanly on this map (' + bad.join('; ') + ')'); now = r.files; big = true;
+      const m = r.moves[0], went = Math.hypot(m.T.to[0] - m.b.mid[0], m.T.to[1] - m.b.mid[1]); if (went < (s.near ? 6 : 1) && s.do === 'place') throw Error(called(s.what) + (s.near ? ' stands beside it already, and there is no free place that is closer' : ' stands there already')); done.push((s.do === 'swap' ? called(s.a) + ' and ' + called(s.b) + ' changed places' : called(s.what) + ' went ' + Math.round(went) + ' m, to ' + m.T.to.slice(0, 2).map((v) => Math.round(v)).join(',')).replace(/^t/, 'T') + (r.log.points ? '. The harvester has a new road' : '') + (r.log.away ? '. In the way, so taken out: ' + counted(r.log.away) : '') + (r.log.tubes ? '. The tubes from the silo to the refinery are gone' : '')); continue;
+    }
     if (s.do === 'wall') {
       say('Pushing the wall of the ' + s.team + ' base out'); const r = W.pushWall(now, file, s), c = W.wallChecks(now, r.files, r); if (c.bad.length) throw Error('the wall of the ' + s.team + ' base cannot be moved cleanly on this map (' + c.bad.join('; ') + ')'); now = r.files;
       const n = c.rows.filter((q) => q.after > q.before + 1), most = Math.round(Math.max(...c.rows.map((q) => q.after - q.before))); done.push('The ' + s.team + ' base is ' + (s.like ? 'up to ' + most + ' m wider' : 'wider: its walls went out by ' + s.by + ' m on each side') + (r.log.pushed.back > 1 ? ' and ' + Math.round(r.log.pushed.back) + ' m deeper' : '') + (s.like ? ', now ' + Math.min(...n.map((q) => q.after)).toFixed(0) + ' to ' + Math.max(...n.map((q) => q.after)).toFixed(0) + ' m across there (the ' + s.like + ' base: ' + Math.min(...n.map((q) => q.other)).toFixed(0) + ' to ' + Math.max(...n.map((q) => q.other)).toFixed(0) + ' m). Where it was as wide already, it stayed' : '') + '. No building moved'); continue;
@@ -93,6 +103,11 @@ async function stepped(from, { id, file, dir, say, steps }) {
       say('Taking out ' + counted(C.tally(list))); const r = C.removeThings(now, file, list), bad = C.changeChecks(now, r.files, r); if (bad.length) throw Error('a check failed: ' + bad.join('; ')); if (!r.gone.length) throw Error('nothing could be taken out: the ground has a hole under ' + many(r.log.kept.length, 'rock')); now = r.files; big ||= r.log.big;
       done.push('Taken out' + placeSaid(s.where) + ': ' + counted(r.log.removed) + (r.log.kept.length ? '. Left: ' + counted(C.tally(r.log.kept)) + ', because the ground has a hole under ' + (r.log.kept.length > 1 ? 'them' : 'it') : ''));
     } else {
+      if (s.near) {
+        // guns beside a building: each goes to a free, flat spot there, in its own base
+        const sent = [], left = []; for (const team of ['GDI', 'Nod']) { const own = list.filter((t) => t.base === team); if (!own.length) continue; const map = readBase(now); if (!map.bases[team].buildings[s.near]) { left.push('there is no ' + s.near + ' in the ' + team + ' base'); continue; } const free = spots(map, team, 'tower', { near: s.near }, { most: own.length, apart: 9 }).spots; for (const [i, t] of own.entries()) { if (!free[i]) { left.push('there is no more room beside ' + SAID[team][s.near]); continue; } const r = C.moveThings(now, file, [t], [0, 1].map((k) => free[i].at[k] - t.at[k])), bad = C.changeChecks(now, r.files, r); if (bad.length) throw Error('a check failed: ' + bad.join('; ')); now = r.files; sent.push(t.tag + ' to ' + free[i].at.map((v) => Math.round(v)).join(',') + ' beside ' + SAID[team][s.near]); } }
+        if (!sent.length) throw Error(left.join('; ') || 'there is no room there'); done.push('Moved: ' + sent.join('; ') + (left.length ? '. Some stayed: ' + [...new Set(left)].join('; ') : '')); continue;
+      }
       if (s.to) list = list.slice(0, 1); say('Moving ' + counted(C.tally(list))); const by = s.to ? s.to.map((v, k) => v - list[0].at[k]) : s.by, r = C.moveThings(now, file, list, by), bad = C.changeChecks(now, r.files, r); if (bad.length) throw Error('a check failed: ' + bad.join('; ')); now = r.files; big ||= list.some((t) => Math.max(...t.size) > 4 && !['tree', 'bush', 'cactus', 'grass'].includes(t.tag));
       done.push('Moved: ' + counted(r.log.moved) + (r.log.places.length < 4 ? ' (' + r.log.places.map((p) => p.from.join(',') + ' to ' + p.to.join(',')).join('; ') + ')' : '') + (r.log.left.length ? '. Some stayed: ' + r.log.left.slice(0, 3).join('; ') : ''));
     }
@@ -100,7 +115,7 @@ async function stepped(from, { id, file, dir, say, steps }) {
   if (!done.length) return { ok: false, why: notDone.join('. ') };
   // what is hidden behind what has changed: our own maps get a new table, others lose the old one
   if (F.ours(before)) { say('Working out anew what can be seen from where'); const { flies } = await import('../renegade-builder/fly-map.mjs'), r = await F.fasterMap(now, { flies: flies(now.find((e) => /\.ldd$/i.test(e.name)).data) }); if (!r.report.done) return { ok: false, why: r.report.why }; now = r.entries; } else if (big) now = now.map((e) => (/\.lsd$/i.test(e.name) ? { ...e, data: W.noTable(Buffer.from(e.data)) } : e));
-  const play = path.join(dir, 'with-base-spawns'); fs.mkdirSync(play, { recursive: true }); const mix = path.join(play, file + '.mix'); writeMix(mix, now);
+  const play = path.join(dir, 'with-base-spawns'); fs.mkdirSync(play, { recursive: true }); const mix = path.join(play, file + '.mix'); writeMix(mix, fitBoxes(now).files);
   return { ok: true, name: id, map: file, from: path.basename(from), play: mix, kind: 'changed', changed: CHANGES.changed.says, did: done.join('. ') + '.', ...(notDone.length && { notDone: notDone.join('. ') + '.' }), next: 'node map.mjs album ' + id + ' shows it. Nobody has played it yet' };
 }
 // what is in a finished map: how many of each, and where
@@ -168,7 +183,7 @@ export async function edit(what, { name, towers = 'yes', flying, faster: quick, 
   const before = unpacked(path.join(MIXES, EDITS[key].needs[0])), made = widen(before, path.join(MIXES, EDITS[key].needs[1]), file, { towers: towers === 'yes' });
   let checks = 'not run', failed = []; if (tests) { let t; try { t = execFileSync(process.execPath, ['--test', '--test-reporter=tap', path.join(BUILDER, 'widen-base.test.mjs')], { encoding: 'utf8', env: { ...process.env, NODE_TEST_CONTEXT: undefined } }); } catch (e) { t = String(e.stdout); } failed = [...t.matchAll(/^not ok \d+ - (.*)$/gm)].map((m) => m[1]); const n = +(t.match(/^# pass (\d+)/m)?.[1] ?? 0); checks = n + ' passed'; if (!n) failed.push('the checks did not run'); }
   if (failed.length) return { ok: false, why: 'a check failed: nothing was written', failed };
-  const play = path.join(dir, 'with-base-spawns'); fs.mkdirSync(play, { recursive: true }); const mix = path.join(play, file + '.mix'); writeMix(mix, made.files);   // where the window looks for a finished map
+  const play = path.join(dir, 'with-base-spawns'); fs.mkdirSync(play, { recursive: true }); const mix = path.join(play, file + '.mix'); writeMix(mix, fitBoxes(made.files).files);   // where the window looks for a finished map
   const V = ['0,-262,58/0,-150,-3', '0,-150,170/0,-151,0', '0,262,58/0,150,-3', '0,160,175/0,161,0'], a = look(before, path.join(dir, 'before.png'), V), b = look(readMix(mix).entries, path.join(dir, 'after.png'), V);
   if (b.missing.length > a.missing.length || a.trees !== b.trees) return { ok: false, why: 'the new map does not look like the old one', missing: b.missing, trees: [a.trees, b.trees] };
   if (JSON.stringify(b.turrets) !== JSON.stringify(a.turrets)) return { ok: false, why: 'the turrets are not where the old map had them', turrets: [a.turrets, b.turrets] };

@@ -7,7 +7,7 @@ import { readFileSync, existsSync } from 'node:fs'; import { fileURLToPath } fro
 import { kids, chain, micros, splice, chunk, u32s, nameInside } from './widen-base.mjs';
 import { objectsOf } from './faster-map.mjs'; import { meshes } from './house-view.mjs';
 import { readBase, toHull, SAID } from './base-spots.mjs'; import { valueAt } from './lsd-gen.mjs'; import { readStatics } from './lsd-statics-survey.mjs';
-import { contents, presetNames } from '../map-studio/editor-files.mjs'; import { doubles } from './own-numbers-check.mjs';
+import { contents, presetNames } from '../map-studio/editor-files.mjs'; import { doubles } from './own-numbers-check.mjs'; import { place } from './place-objects.mjs';
 
 export const TAGS = JSON.parse(readFileSync(new URL('../../../presets/object-tags.json', import.meta.url), 'utf8'));
 const star = (w) => new RegExp('^' + w.toLowerCase().replace(/[.+^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/#/g, '\\d*') + '$'), any = (l) => { const r = (l ?? []).map(star); return (n) => r.some((q) => q.test(n)); };
@@ -73,23 +73,22 @@ export function removeThings(source, name, list, { map = readBase(source) } = {}
   const guns = gone.filter((t) => t.gun).map((t) => t.gun); if (guns.length) { const r = dropObjects(ldd, guns); ldd = r.data; log.guns = r.log.objects; log.bodies = r.log.bodies; } log.statics = drop.size; log.removed = tally(gone); log.big = gone.some(big); return { files: finish(source, name, lsd, ldd), log, gone };
 }
 export function moveThings(source, name, list, by, { map = readBase(source) } = {}) {
-  const { list: all } = objectsOf(source), log = { moved: {}, places: [], unseen: 0 }, shift = new Map(), why = [];
-  if (list.some((t) => t.gun)) throw Error('a gun cannot be moved: remove it, then add a new one where you want it');
+  const { list: all } = objectsOf(source), log = { moved: {}, places: [], unseen: 0 }, shift = new Map(), guns = new Map(), why = [];
   const floor = (x, y, z, own) => map.solid.column(x, y, (q) => !own?.has(low(q.owner.name))).filter((q) => q.t.owner.up && Math.abs(q.z - z) < 12).map((q) => q.z).sort((a, b) => Math.abs(a - z) - Math.abs(b - z))[0];
   for (const t of list) {
     const own = new Set(t.idx.map((i) => low(all[i].name))), x = t.at[0] + by[0], y = t.at[1] + by[1], z0 = floor(t.at[0], t.at[1], t.at[2] + 0.3, own) ?? t.at[2], z1 = floor(x, y, z0, own), r = Math.max(t.size[0], t.size[1]) / 2, to = [x, y].map((v) => Math.round(v)).join(',');
     if (z1 === undefined) { why.push('there is no ground at ' + to); continue; } const b = ['GDI', 'Nod'].flatMap((q) => Object.values(map.bases[q].buildings).map((h) => [toHull([x, y], h.hull), SAID[q][h.role]])).sort((p, q) => p[0] - q[0])[0]; if (b?.[0] < 1) { why.push(to + ' is inside ' + b[1]); continue; }
     if (map.ways.some((w) => w.some((p) => Math.hypot(p[0] - x, p[1] - y) < Math.min(r, 3) + 2.5))) { why.push(to + ' is on the way of a harvester'); continue; } if (map.people.some((p) => Math.hypot(p[0] - x, p[1] - y) < 1.5 && Math.abs(p[2] - z1) < 4)) { why.push('players appear at ' + to); continue; }
-    const d = [by[0], by[1], z1 - z0]; for (const i of t.idx) shift.set(i, d); for (const u of unseen(all, [t])) if (!shift.has(u.i)) { shift.set(u.i, d); log.unseen++; } log.moved[t.tag] = (log.moved[t.tag] ?? 0) + 1; log.places.push({ what: t.tag, from: t.at.slice(0, 2), to: [+x.toFixed(1), +y.toFixed(1)] });
+    const d = [by[0], by[1], z1 - z0]; if (t.gun) guns.set(t.gun, d); for (const i of t.idx) shift.set(i, d); for (const u of unseen(all, [t])) if (!shift.has(u.i)) { shift.set(u.i, d); log.unseen++; } log.moved[t.tag] = (log.moved[t.tag] ?? 0) + 1; log.places.push({ what: t.tag, from: t.at.slice(0, 2), to: [+x.toFixed(1), +y.toFixed(1)] });
   }
   if (!log.places.length) throw Error(why.length ? [...new Set(why)].join('; ') : 'there is nothing to move'); log.left = [...new Set(why)];
   const lsd = rebuilt(Buffer.from(get(source, LEVEL).data), (i, data) => { const d = shift.get(i); if (!d) return undefined; const s = all[i].s; for (let k = 0; k < 3; k++) data.writeFloatLE(s.t[k * 4 + 3] + d[k], s.tRel + k * 16 + 12); for (const [n, v] of [[0, 0], [1, 0xffffffff]]) { const p = valueAt(data, 0xdc2f95, n); if (p >= 0) data.writeUInt32LE(v, p); } return { data }; });
-  return { files: finish(source, name, lsd, Buffer.from(get(source, THINGS).data)), log, shift };
+  const ldd = Buffer.from(get(source, THINGS).data); return { files: finish(source, name, lsd, guns.size ? place(ldd, (k, id) => (k === 'object' && guns.has(id) ? { yaw: 0, from: [0, 0, 0], to: guns.get(id) } : null)).data : ldd), log, shift, guns };
 }
 // ---- measured on the finished files: only what was asked is gone or moved
-export function changeChecks(before, after, { gone, shift, log }) {
+export function changeChecks(before, after, { gone, shift, guns, log }) {
   const bad = [], ok = (v, why) => { if (!v) bad.push(why); }, A = readStatics(Buffer.from(get(before, LEVEL).data)), B = readStatics(Buffer.from(get(after, LEVEL).data)), a = contents({ entries: before }), b = contents({ entries: after });
   if (gone) { const left = A.map((s) => s.raw.toString('latin1')), have = new Map(); for (const r of left) have.set(r, (have.get(r) ?? 0) + 1); ok(B.every((s) => { const r = s.raw.toString('latin1'), n = have.get(r) ?? 0; have.set(r, n - 1); return n > 0; }), 'something that was to stay is different'); ok(B.length === A.length - log.statics, 'not the right number of objects is gone'); ok(b.objects.length === a.objects.length - log.guns && log.guns === gone.filter((t) => t.gun).length, 'the number of guns is not right'); ok((log.bodies ?? 0) === log.guns, 'a gun left its body behind'); }
-  else { ok(A.length === B.length && A.every((s, i) => s.name === B[i].name && s.t.every((v, k) => Math.abs(B[i].t[k] - v - (k % 4 === 3 ? shift.get(i)?.[k >> 2] ?? 0 : 0)) < 0.002)), 'something moved that was to stay'); ok(b.objects.length === a.objects.length, 'the number of guns is not right'); }
+  else { ok(A.length === B.length && A.every((s, i) => s.name === B[i].name && s.t.every((v, k) => Math.abs(B[i].t[k] - v - (k % 4 === 3 ? shift.get(i)?.[k >> 2] ?? 0 : 0)) < 0.002)), 'something moved that was to stay'); ok(b.objects.length === a.objects.length && a.objects.every((o, i) => o.id === b.objects[i].id && [12, 28, 44].every((q, k) => Math.abs(b.objects[i].tm.readFloatLE(q) - o.tm.readFloatLE(q) - (guns?.get(o.id)?.[k] ?? 0)) < 0.002)), 'a gun is not where it should be'); }
   for (const k of ['buildings', 'zones', 'spawners', 'paths']) ok(a[k].length === b[k].length, 'the number of ' + k + ' is not the same'); ok(before.filter((e) => /\.(w3d|dds|tga|wav|mp3)$/i.test(e.name)).every((e) => { const f = after.find((q) => q.name === e.name); return f && Buffer.from(f.data).equals(Buffer.from(e.data)); }), 'a file of the old map changed or is gone'); ok(!doubles(after).length || doubles(before).length, 'two objects share a number'); return bad;
 }

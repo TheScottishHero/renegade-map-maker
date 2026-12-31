@@ -388,3 +388,11 @@ The owner: "ensure that the fps on maps is high else it's unplayable", and "no l
 **When faces are made smaller, always split the longest edge.** Splitting the edge that bends most left long thin slivers that never ended, and the program ran out of memory.
 
 **A new program file goes into `presets/package-files.json` the moment it is made.** Three new files were missing there. Here everything worked; the download would not even have started. `node map.mjs test` finds it, so never publish before it has passed.
+
+**Moving a building: the ground is the hard part, not the building.** Three faults showed only in pictures taken from close by: hairlines of light where a cut corner touched a neighbour's edge, a bright rim at the foot of the wall, and the old shadow left lying on the ground. Look from 10 metres away, not only from above.
+
+**"Power plant" is not a plant.** The words "remove the power plant" would have taken out every bush. A word inside the name of something else must be taken away before the words are read.
+
+**A building that was in the file, and not in the game.** The first Refinery we moved passed every check and looked right in our own pictures. In the game only its ramp and floor were there: it still hung in the box of its old place, and the game looks into those boxes first. Now every change of a finished map ends with `fitBoxes`, and `strays` finds what hangs wrong. Our pictures read the file, not the game: what moves must be seen in the game once before it is published.
+
+**The harvester that went out and never came home.** After the swap it drove to the field on its new road. On its way back it left the road, cut across the base and stopped for good behind a guard tower. We had moved the points of the road and not its doors in the drive net, so the road no longer led to the dock. `wayHome` in `drive-net.mjs` checks this. The first repair crashed the game while it loaded: doors are found by counting from 64000 in the order of the file, so after taking one out all are numbered again (`doorsInOrder`). One look at a harvester that drives off proves nothing: watch it until it has unloaded and has driven out again. Ours delivered once and then stood in its dock for good: the rooms of the Power Plant were still in the net under the new dock, and none of them has a way out for a vehicle.

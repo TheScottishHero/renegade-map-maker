@@ -1,5 +1,18 @@
 # Changes
 
+## 1.16.0 (31 December 2026)
+
+- **Let two base buildings change places.** "Swap the refinery and the power plant", for one base or both. Doors, terminals, spawn points, ground and shadow go along, and the harvester gets a new road there and back. Played in the game on Hourglass, both sides.
+- **Move one building.** "Move the power plant next to the barracks", "10 m north", or "to 20,-160".
+- **Move repair pads and silos.** "Move the repair pad next to the war factory".
+- **Move turrets and guard towers.** "Move the turrets 8 m north", or "next to the refinery".
+- New buttons in the window: "Move buildings and guns, take things out, widen a base".
+- If something does not fit, you are told why and no map is made.
+- **Fixed:** after a base was made wider or something big was moved, a few objects could vanish when seen from some places. If you made such a map with 1.15.0, make it again from the original.
+- **Fixed:** the AI could make a different change to Hourglass than the one asked for, and say it had done it. It now does what was asked, or says that it cannot.
+- **Fixed:** "remove the power plant" was read as "remove the plants".
+- **Fixed:** `node map.mjs pack` stopped in a fresh copy that had no `output` folder.
+
 ## 1.15.0 (31 December 2026)
 
 - **Take things out of any finished map.** "Delete all trees in the map", "remove the rocks in the Nod base", "remove the turrets". Trees, plants, rocks, crates, barrels, lamps, tank traps, turrets and guard towers.

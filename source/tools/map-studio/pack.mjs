@@ -26,7 +26,7 @@ export function pack(root) {
   for (const f of JSON.parse(fs.readFileSync(path.join(root, 'presets/package-files.json'), 'utf8')).files) if (!has.has(f) && fs.existsSync(path.join(root, f))) lacking.push(f);
   if (lacking.length) return { ok: false, why: 'files the program needs were held back', files: [...new Set(lacking)] };
   if (stop.length) return { ok: false, why: 'private details in a file the package needs', files: stop };
-  const out = path.join(root, 'output/renegade-map-maker.zip'), list = path.join(root, 'output/renegade-map-maker.txt'); fs.rmSync(out, { force: true }); fs.writeFileSync(list, send.join('\n'));
+  const out = path.join(root, 'output/renegade-map-maker.zip'), list = path.join(root, 'output/renegade-map-maker.txt'); fs.mkdirSync(path.dirname(out), { recursive: true }); fs.rmSync(out, { force: true }); fs.writeFileSync(list, send.join('\n'));
   execFileSync('zip', ['-q', '-X', out, '-@'], { cwd: root, input: send.join('\n') });
   return { ok: true, file: 'output/renegade-map-maker.zip', files: send.length, megabytes: +(fs.statSync(out).size / 1e6).toFixed(1), leftOut: left.length, withheld: withheld.slice(0, 40) };
 }

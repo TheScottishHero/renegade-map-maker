@@ -15,6 +15,7 @@
 | See one building inside and out | `node map.mjs building "sushi bar"` |
 | **Put a Tiberium silo, a repair pad, guard towers or a base yard into any finished map**, the same for both teams, where you say, click, or mark it on a picture | "Add to both bases" in the window, "add a silo between the power plant and the refinery", or `node map.mjs edit <map or .mix> add="silo" where="between power plant and refinery" name=<new name>` |
 | **Take things out of any finished map, or move them**: trees, plants, rocks, crates, lamps, turrets, guard towers. All of them, one base, or one place | "Take things out" in the window, "delete all trees in the map", or `node map.mjs edit <map or .mix> remove="trees" where="Nod base" name=<new name>` (`list=yes` shows what is there) |
+| **Move base buildings, or let two change places**: Refinery, Power Plant, Barracks, Hand of Nod, War Factory, Obelisk, Advanced Guard Tower. Repair pads, silos, turrets and guard towers move too | the window, "swap the refinery and the power plant", "move the repair pad next to the barracks", or `node map.mjs edit <map or .mix> do="<the same sentence>" name=<new name>` |
 | **Make a base wider**: as wide as the other one, or by some metres. No building moves | the window, "make the Nod base wall the same as GDI", or `node map.mjs edit <map or .mix> wall=Nod like=GDI name=<new name>` |
 | Turn any finished map into a flying map: helicopters, roof ramps, an unseen lid | `node map.mjs edit <map or file.mix> flying=yes name=<new name>` |
 | **Runs smoother, looks the same**: the game skips what stands behind walls and hills | by itself in every new map; for a finished one `node map.mjs edit <map or file.mix> faster=yes name=<new name>` |
@@ -55,4 +56,4 @@ Holes and gaps, floating objects, objects in the rock, places a player gets stuc
 - It cannot play the map. **A map is done only after a person has played it.**
 - It does not hold the game. You need your own copy of C&C Renegade. The game's code was made public by EA; its art, sounds and maps were not.
 - It makes base maps for the Command & Conquer mode, not missions with a story.
-- It cannot take a whole base building out of a finished map, or move one. The outer wall of a base can be moved on most of the game's maps, not on all: `guides/EDIT-A-MAP.md` has the list.
+- It cannot take a whole base building out of a finished map. It can move one or swap two, where the ground is flat and there is room; otherwise it says why and makes nothing. The Nod Airstrip cannot move, and a Refinery only where its harvester has a road of its own. The outer wall of a base can be moved on most of the game's maps, not on all: `guides/EDIT-A-MAP.md` has the list.
