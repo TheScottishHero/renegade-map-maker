@@ -117,3 +117,18 @@ What each of these looks like: `node map.mjs pieces`. If you leave them out, one
 - **"It lags", "make it run smoother", "more fps"**: `node map.mjs edit <map, or file.mix> faster=yes name=<new name>`. New maps have this already, by themselves: never add a step for it. If a new map still fails "the fullest view can be drawn smoothly", ask for fewer big places. Never make textures smaller and never take objects out by hand to win speed.
 - **"Use the original map and change ..."** ("Hourglass with a repair pad"): `node map.mjs edit hourglass name=<new name>`. Do not use `make`: that draws a new map. The command keeps everything else as it was: the same ground, the same textures, the same shadows, the same trees. Read `ok`; `sameAsBefore.picturesMissing` must be 0. Open `before` and `after` side by side: the floor must look the same in both. Say that only the GDI base changed and that nobody has played it. Another change, or another map: say it has no ready command yet, do not try it by hand. How it works: `guides/EDIT-A-MAP.md`.
 - **Which texture a model wears**: `node source/tools/texture-lookup.mjs <name>`.
+
+## What the program now does by itself (1.18.0)
+
+Do not work round these, and do not undo them when you move or add something. `player-finds-check.mjs` looks at every finished map; when it fails, `rules/fixes.json` says what to do.
+
+1. **Ground blends.** One mesh has one bottom picture and one fade. Every further fade is a mesh of its own (`ground-layers.mjs`).
+2. **Green ground hurts.** Ground that glows green is of the kind Tiberium.
+3. **Walls do not flicker.** Two pictures never lie in the same plane (`flush-faces.mjs`).
+4. **No smoke from nowhere.** Nothing that smokes or steams goes under the ground.
+5. **No lone statue** or other single odd thing, unless the wish names it.
+6. **Cannons stand apart**, each on a hill of its own beside a road.
+7. **Consoles stand in houses**, never on open ground. A trigger spot stays outdoors.
+8. **Houses hold power-ups**, the same ones for both teams.
+
+Why each of them went wrong before: the last part of `guides/LESSONS.md`.
