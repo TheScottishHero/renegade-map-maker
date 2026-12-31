@@ -14,6 +14,8 @@
 | **Take a finished map apart** and read what was built, the game's own maps too | `node map.mjs read <map.mix or name>` |
 | See one building inside and out | `node map.mjs building "sushi bar"` |
 | **Put a Tiberium silo, a repair pad, guard towers or a base yard into any finished map**, the same for both teams, where you say, click, or mark it on a picture | "Add to both bases" in the window, "add a silo between the power plant and the refinery", or `node map.mjs edit <map or .mix> add="silo" where="between power plant and refinery" name=<new name>` |
+| **Take things out of any finished map, or move them**: trees, plants, rocks, crates, lamps, turrets, guard towers. All of them, one base, or one place | "Take things out" in the window, "delete all trees in the map", or `node map.mjs edit <map or .mix> remove="trees" where="Nod base" name=<new name>` (`list=yes` shows what is there) |
+| **Make a base wider**: as wide as the other one, or by some metres. No building moves | the window, "make the Nod base wall the same as GDI", or `node map.mjs edit <map or .mix> wall=Nod like=GDI name=<new name>` |
 | Turn any finished map into a flying map: helicopters, roof ramps, an unseen lid | `node map.mjs edit <map or file.mix> flying=yes name=<new name>` |
 | **Runs smoother, looks the same**: the game skips what stands behind walls and hills | by itself in every new map; for a finished one `node map.mjs edit <map or file.mix> faster=yes name=<new name>` |
 | **Infantry only maps**: Power Plant, Refinery, Barracks or Hand of Nod. No vehicles to buy; the harvesters still drive | "infantry only" in the wish, or press it on the main screen |
@@ -53,4 +55,4 @@ Holes and gaps, floating objects, objects in the rock, places a player gets stuc
 - It cannot play the map. **A map is done only after a person has played it.**
 - It does not hold the game. You need your own copy of C&C Renegade. The game's code was made public by EA; its art, sounds and maps were not.
 - It makes base maps for the Command & Conquer mode, not missions with a story.
-- Of a finished map it can change two things: any map can become a flying map, and Hourglass can get repair pads. Another change has to be written first: `guides/EDIT-A-MAP.md`.
+- It cannot take a whole base building out of a finished map, or move one. The outer wall of a base can be moved on most of the game's maps, not on all: `guides/EDIT-A-MAP.md` has the list.

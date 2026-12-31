@@ -4,6 +4,24 @@
 
 This makes the game's own Hourglass with both bases wider, a working repair pad in each, and two guard towers for GDI (Nod has its two turrets from the start). All else stays the same. The original is only read.
 
+## Take things out, move them, make a base wider
+
+    node map.mjs edit <map, or file.mix> list=yes                                       what is in it, and where
+    node map.mjs edit <map, or file.mix> remove="trees" name=<new name>                 also where="Nod base", where=middle, where="near the refinery", where=12,-190
+    node map.mjs edit <map, or file.mix> move="tree" where=32,121 to=40,125             or by="5 m north"
+    node map.mjs edit <map, or file.mix> wall=Nod like=GDI                              or wall=Nod by=8, wall=both by=8
+    node map.mjs edit <map, or file.mix> do="delete all trees and make the Nod base wall the same as GDI"
+
+`ask` understands the same sentences, slips of the pen too. The program reads the words (`change-words.mjs`). Only when it cannot, the AI says them again in plain words and the program reads those, once.
+
+**Tags** say what a thing is: `presets/object-tags.json`. Names in the game's files cannot be trusted: `YYTREE` in Volcano is a piece of ground. So a thing gets its tag from its own name in that one map (`maps`), then from its model, then from the pictures it wears. Something has the wrong tag or none? Look at it with `list=yes`, then add its name under `maps`, or a model or picture under `tags`. No code is needed.
+
+**What stays, whatever is asked:** ground, base buildings, harvester ways, spawn points. A rock that covers a hole in the ground stays too, and the answer says so. Nothing is moved into a building, onto the way of a harvester or to a place without ground.
+
+**The wall** (`push-wall.mjs`): the buildings stay. The ground between them and the wall gets wider, and the wall and the rock behind it move out as they are, with everything that stands on them. With `like=` it goes out metre by metre until it is as wide as the other base; where it is wider already it stays. With `by=` it goes out that far on each side. Measured afterwards: no hole, ground at its old height, no building moved, ground under every harvester way, as wide as planned. Works on Hourglass, Walls, Field, Canyon, Complex, City and Glacier_Flying with `by=5`, on Mesa for Nod and on Volcano for GDI. `like=` needs a closed wall round the base: Hourglass (both ways) and Walls (Nod like GDI). It cannot work where the map file does not hold its own ground: Under, Walls_Flying, City_Flying. Then nothing is written and the answer says why.
+
+**Not possible yet:** taking out or moving a whole base building, a silo or a repair pad, and moving a gun (take it out, then add a new one). In the original maps the shadow of a tree is painted on the ground, so a faint shadow stays where it stood.
+
 ## Helicopters for any map
 
     node map.mjs edit <map, or file.mix> flying=yes name=<new name>

@@ -1,5 +1,15 @@
 # Changes
 
+## 1.15.0 (31 December 2026)
+
+- **Take things out of any finished map.** "Delete all trees in the map", "remove the rocks in the Nod base", "remove the turrets". Trees, plants, rocks, crates, barrels, lamps, tank traps, turrets and guard towers.
+- **Move things.** "Move the tree at 32,121 to 40,125", "move the trees in the Nod base 5 m west".
+- **Make a base wider, on most of the original maps.** "Make the Nod base wall the same as GDI", or "make both bases 8 m wider". The wall moves out, the buildings stay.
+- **Every object has a tag** (tree, bush, rock, lamp...) in `presets/object-tags.json`. Add your own there.
+- **It understands more ways of saying it.** When the program cannot read the words, the AI puts them in plain words first.
+- New buttons in the window: "Take things out, or make a base wider".
+- **Fixed:** all of these were answered with "I cannot make that change to a finished map yet".
+
 ## 1.14.0 (30 December 2026)
 
 - **Map effects come in waves.** Strikes land at random places all over the map, a few nearly at once and staggered, then a pause. Choose 3, 5 or 10 under "How many at once", or write "in waves of 10".

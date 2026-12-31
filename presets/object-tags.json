@@ -1,0 +1,30 @@
+{
+ "about": "What each object in a finished map IS, so that 'remove all trees' works on any map. Add your own: a new word people say goes into 'called', a new picture into 'pictures', a new model into 'models' (all are matched whole, * stands for anything), and one single object of one map into 'maps'. 'maps' wins over everything else. Look at a map with: node map.mjs edit <map> list=yes",
+ "tags": {
+  "tree": { "called": ["tree", "palm", "palm tree", "pine", "pine tree", "fir", "oak", "dead tree", "trunk"], "pictures": ["08palm*", "bark_*", "leaf_grn", "leaf_oak*", "pine_*", "deadtree*", "l05_pine*", "dsp_tibtree*"], "models": ["palm_*", "oak_*", "pine_*", "jtree", "dsp_tibtree*", "*deadtre*", "dtree*"] },
+  "bush": { "called": ["bush", "shrub", "hedge", "scrub"], "pictures": ["bush*", "dsp_bush*", "dsp_dead_bush", "dsp_deadbush", "leaf_bush"], "models": ["dsp_*bush", "bush*"] },
+  "cactus": { "called": ["cactus", "cacti", "cactuses"], "pictures": ["cactus*"], "models": ["cactus*"] },
+  "grass": { "called": ["grass tuft", "tuft", "tall grass", "fern", "reed", "flower", "weed", "loose grass"], "pictures": ["desergrass*", "fern", "fern_*", "dsp_plant*"], "models": ["fern_*", "pw_tuft*", "desergrass*", "dsp_potplant*"] },
+  "rock": { "called": ["rock", "boulder", "stone"], "pictures": [], "models": ["dsp_rock*", "lrg_rock*", "med_rock*", "sml_rock*", "rl-rock*"] },
+  "crate": { "called": ["crate", "box", "wooden crate"], "pictures": [], "models": ["dsp_*crate", "dsp_*crate#", "dsp_woodpallet"] },
+  "barrel": { "called": ["barrel", "drum", "oil drum"], "pictures": ["ref_barrel", "barrels*"], "models": ["barr_*", "dsp_metdrum*", "dsp_plst_drum*", "dsp_drumstack*"] },
+  "sandbag": { "called": ["sandbag", "sand bag"], "pictures": ["emp_bags"], "models": ["dsp_sandbags*", "sandy*"] },
+  "lamp": { "called": ["lamp", "lamp post", "street light", "light pole", "floodlight"], "pictures": [], "models": ["lamp_*", "rl-lamp*", "rs-lamp*", "rd-lamp*", "rl-flood*", "rd-flood*"] },
+  "tank trap": { "called": ["tank trap", "hedgehog", "anti tank", "anti-tank"], "pictures": [], "models": ["hog*", "hedghog*", "rl-hedgehog", "abatis", "abatis_*"] },
+  "barbed wire": { "called": ["barbed wire", "razor wire", "wire"], "pictures": ["razorw*"], "models": ["b_wire*"] },
+  "Tiberium crystal": { "called": ["tiberium crystal", "crystal"], "pictures": ["l03_tibcrys*"], "models": ["crystal*"] },
+  "rubble": { "called": ["rubble", "debris"], "pictures": [], "models": ["dsp_rubble*", "dsp_x6rubble*"] },
+  "concrete block": { "called": ["concrete block", "concrete barrier"], "pictures": [], "models": ["dsp_concretwal*", "rs-block", "rd-block"] },
+  "low base wall": { "called": ["low wall", "low base wall", "foot block", "wall block"], "pictures": [], "models": ["footblck*", "frntblck*"] }
+ },
+ "groups": { "plants": { "called": ["plant", "vegetation", "foliage", "greenery"], "tags": ["tree", "bush", "cactus", "grass"] } },
+ "guns": {
+  "turret": { "called": ["turret", "nod turret"], "presets": ["Nod_Turret*"] },
+  "guard tower": { "called": ["guard tower", "gdi tower"], "presets": ["GDI_Guard_Tower*"] }
+ },
+ "never": { "pictures": ["l03_bushes", "l07_dedgrs", "l03_lvtree"], "why": "these pictures sound like plants, but the game lays them on the ground and on rocks" },
+ "maps": {
+  "C&C_Canyon": { "NOD_ADD_DEADTRE": "tree", "DEADTREE1A": "tree", "DTREETRNK": "tree", "DTREEBRNCH": "tree", "ROCK15": "rock" },
+  "C&C_Volcano": { "YYTREE": "ground" }
+ }
+}

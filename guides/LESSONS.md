@@ -382,3 +382,9 @@ The owner: "ensure that the fps on maps is high else it's unplayable", and "no l
 **Plan the strip in the base as well.** The harvester comes from the dock and from the factory, and both ways have to end straight in front of the ring. The spot that suits both teams is the wide main way into the base (about 160, -60). `wayIn` drives four widths of curve on paper for every spot and takes the best. A wall that stands there goes, a tower moves beside it.
 
 **Passages under the field are dug later.** One came up in the middle of the ground that was kept for the harvester. Whatever is kept has to be told to every later step: `join-up.mjs` now keeps its slopes and its way up off that ground.
+
+**"The AI is too dumb" was a missing tool.** A player could not get one tree removed, and the answer was always the same sentence: the package had no way to remove anything. Before blaming the model, look whether the thing can be done at all. The basics (take out, move, wider) come before anything clever.
+
+**When faces are made smaller, always split the longest edge.** Splitting the edge that bends most left long thin slivers that never ended, and the program ran out of memory.
+
+**A new program file goes into `presets/package-files.json` the moment it is made.** Three new files were missing there. Here everything worked; the download would not even have started. `node map.mjs test` finds it, so never publish before it has passed.

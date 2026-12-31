@@ -16,7 +16,7 @@ export function itemsIn(request, { asked = false } = {}) {
   // the name of the map is not a wish: C&C_HourglassPad3, C&C_Silos
   const maps = all(/\bc and c_\w+/, t), free = (m) => !maps.some((q) => m.at >= q.at && m.at < q.end) && !named.some((q) => q.role === 'defence' && m.at < q.end && m.end > q.at) && !found.some((f) => m.at < f.end && m.end > f.at);
   for (const [yard, re] of YARD) for (const m of all(re, t)) if (free(m)) found.push({ ...m, kind: 'yard', yard }); for (const [kind, re] of ITEM) for (const m of all(re, t)) if (free(m)) found.push({ ...m, kind });
-  found.sort((a, b) => a.at - b.at); if (!found.length) return { items: [] }; const gone = found.find((f) => OUT.test(t.slice(0, f.at))); if (gone) return { items: [], why: 'I can put such things into both bases, but not take them out or move them. The Level Editor can: press "Put it in the Level Editor"' };
+  found.sort((a, b) => a.at - b.at); if (!found.length) return { items: [] }; const gone = found.find((f) => OUT.test(t.slice(0, f.at))); if (gone) return { items: [], why: 'I can put such things into both bases, but not take that out or move it. I can take out turrets, guard towers, trees, rocks and other loose objects: say "remove the turrets in the Nod base"' };
   if (!asked && !ADD.test(t)) return { items: [] };
   const items = []; found.forEach((f, i) => {
     const before = t.slice(i ? found[i - 1].end : 0, f.at), after = t.slice(f.end, found[i + 1]?.at ?? t.length), n = /\b(\d+|a|an|one|two|three|four|pair|couple|both)\s+(?:of\s+)?(?:[a-z-]+\s+){0,2}?$/.exec(before)?.[1], count = f.kind === 'tower' ? Math.min(4, Math.max(1, NUMBER[n] ?? (+n || (/s\b/.test(f.text) && !n ? 2 : 1)))) : 1;

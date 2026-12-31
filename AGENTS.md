@@ -22,6 +22,7 @@ Use the one command and read the JSON it prints. Do not open the big folders: de
     node map.mjs gaps [<map> | <object>]        can anybody see through an object we built? One map, one object, or all
     node map.mjs building "<name>"              photographs one building inside and out, and tries to walk into it
     node map.mjs edit <map or .mix> faster=yes name=<new>   the same map, less for the game to draw. New maps have it already
+    node map.mjs edit <map or .mix> remove="trees" where="Nod base" name=<new>   takes out trees, plants, rocks, crates, lamps or guns; move="tree" where=x,y to=x,y; wall=Nod like=GDI (or by=8) makes a base wider; list=yes shows what is there; do="<a sentence>"
     node map.mjs edit <map or .mix> flying=yes name=<new>   any finished map with helicopters, roof ramps and an unseen lid, all else the same
     node map.mjs edit <map or .mix> add="silo" where="between power plant and refinery"   a silo, repair pad, "2 guard towers" or a base yard for both bases of any finished map. Also where=refinery, where=12,-190 or picture=<marked picture>; try=yes only tells the places
     node map.mjs edit hourglass name=<new>      the game's own Hourglass with a repair pad in each base and guard towers, all else the same (guides/EDIT-A-MAP.md)
