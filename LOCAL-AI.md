@@ -118,6 +118,10 @@ What each of these looks like: `node map.mjs pieces`. If you leave them out, one
 - **"Use the original map and change ..."** ("Hourglass with a repair pad"): `node map.mjs edit hourglass name=<new name>`. Do not use `make`: that draws a new map. The command keeps everything else as it was: the same ground, the same textures, the same shadows, the same trees. Read `ok`; `sameAsBefore.picturesMissing` must be 0. Open `before` and `after` side by side: the floor must look the same in both. Say that only the GDI base changed and that nobody has played it. Another change, or another map: say it has no ready command yet, do not try it by hand. How it works: `guides/EDIT-A-MAP.md`.
 - **Which texture a model wears**: `node source/tools/texture-lookup.mjs <name>`.
 
+## Every fix from every version
+
+Something is wrong with a map, or a map does not pass? Look first whether we met it before. With tools: `known_fixes`, with a few words such as `harvester stuck`. With a command line: `node source/tools/map-studio/known-fixes.mjs harvester stuck`. It searches all versions since 1.0.0 (`CHANGELOG.md`) and all lessons (`guides/LESSONS.md`).
+
 ## What the program now does by itself (1.18.0)
 
 Do not work round these, and do not undo them when you move or add something. `player-finds-check.mjs` looks at every finished map; when it fails, `rules/fixes.json` says what to do.

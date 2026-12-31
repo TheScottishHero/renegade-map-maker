@@ -10,6 +10,7 @@ What's new:
 
 - **Power-ups in the houses.** Health, armour, a weapon and a repair gun lie inside the houses people can walk into, the same ones for both teams.
 - **Cannons on hills.** Each cannon and rocket post has a hill of its own beside a road, looks down on the way to the middle, and has one way up on foot. They no longer stand in a heap.
+- **The local AI knows every fix.** It can search what was put right in every version since 1.0.0, and what each fault taught us, with the tool `known_fixes`.
 - **Consoles stand in houses.** The console that calls an air strike is inside a building now. If a map has no house near the middle, both halves get one.
 
 What's fixed:

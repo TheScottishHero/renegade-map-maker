@@ -1,6 +1,7 @@
 // ask-agent.mjs (26 Dec 2026): node map.mjs ask "<what you want>"  -> a model on THIS computer does the job from start to finish.
 // It gets six tools and nothing else: it cannot edit a file, overwrite a map, loosen a check or write into the game. The report at the end is made
 // from what the program measured, not from what the model says, so a small model cannot claim a pass that did not happen.
+import { knownFixes } from './known-fixes.mjs';
 import { waveIn, waveless } from './waves.mjs';
 import { itemsIn, newName } from './add-words.mjs'; import { changedName, stepsIn } from './change-words.mjs';
 import { strikesAsked } from './sky-words.mjs'; import { strikesIn, wantsStorm } from './storm-words.mjs';
@@ -148,6 +149,7 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
     T('make_map', 'Design, build and check one map. Takes 3 to 7 minutes. If no layout works it tries other layouts by itself. ok true means done: do not make or check that map again.', { wish: str('One sentence: look, time of day, and at least two things to find (lab, mine, bridge, bunkers, tunnel, cave, farm, waterfall, streets, sniper cliffs, crashed spaceship, rocket launch pad, lost temple, giant radio dish, foundry with molten metal, medieval castle, Tiberium reactor, train station). Use the person\'s own words for what they named.'), name: str('One new lowercase word.'), theme: str('Only if the person asked for this look, or with the idea it belongs to.', Object.keys(themes)), shape: str('Only if the person asked for a shape, or with the idea it belongs to. For an outline unlike other maps: deep-bowl, high-arch, great-cross, anchor.', Object.keys(shapes)), time: str('Only if the person asked for a time.', ['day', 'dusk', 'night']), entrance: str('What the tunnels into the bases look like. Leave out to let the place decide.', Object.keys(REAL.entrances)), gate: str('What stands at the base gates. Leave out to let the place decide.', Object.keys(REAL.gates)), base: str('The kind of base. Leave out to let the place decide.', Object.keys(REAL.bases)) }, ['wish', 'name']),
     T('explain_failure', 'Why a map failed and what to do.', { name: str('The name from the answer of make_map.') }, ['name']),
     T('check_map', 'Run every check on a finished map again. Not needed after make_map: it has done so.', { name: str('The map.') }, ['name']),
+    T('known_fixes', 'What was put right in every version of this program, and what each fault taught us. Use it when the person says something is wrong with a map, or a map does not pass.', { about: str('What is wrong, in a few words: harvester stuck.') }, ['about']),
     T('finish', 'Call this once, when the request is done or cannot be done.', { summary: str('Two or three short sentences for the person: the names of the maps, what was left out (leftOut and notInThisMap), and that nobody has played them yet. Never say ready to play.') }, ['summary']),
   ];
   // a map of the game the person named: changed, not drawn new. Offered only then, so other requests see the same tools as before
@@ -194,6 +196,7 @@ export function toolkit({ make, check, explain, ideas, themes, shapes, exists, e
       const out = { ok: r.ok, name: r.name ?? name, changed: a.map, whatChanged: r.ok ? edits[a.map].says + (a.towers === 'no' ? '. No guard towers were added' : edits[a.map].towers ? '. ' + edits[a.map].towers : '') : undefined, notChanged: r.ok ? 'all the rest: ground, textures, trees, the middle of the map' : undefined, checks: r.checks, why: r.why, failed: r.failed, play: r.play, next: r.ok ? 'call finish: say what changed, what did not, and that nobody has played it yet' : undefined }; done.push(out); return out;
     } }),
     explain_failure: async (a) => noSeed(await explain(String(a.name))), check_map: async (a) => { const r = await check(String(a.name)); return { ok: r.ok, passed: r.passed, checks: r.checks, failed: r.failed, why: r.why }; },
+    known_fixes: ({ about } = {}) => knownFixes(about),
     finish: (a) => { if (!boasted && done.length && /\bready (to|for) (be )?play/i.test(a.summary ?? '') && !/\bnot (yet )?ready/i.test(a.summary)) { boasted = true; return { ok: false, why: 'nobody has played these maps, so do not say ready to play. Call finish again: the names, what was left out, and that nobody has played them yet' }; } finished = String(a.summary ?? ''); return { ok: true }; },
   };
   // 29 Dec: Qwen 3.5 read the same list of ideas fourteen times and made no map. A list is given once; after that the answer is the next step

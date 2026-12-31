@@ -606,6 +606,8 @@
   "source/tools/renegade-builder/indoors.mjs",
   "source/tools/map-studio/gun-hills.mjs",
   "source/tools/map-studio/house-goods.mjs",
+  "source/tools/map-studio/known-fixes.mjs",
+  "source/tools/map-studio/known-fixes.test.mjs",
   "source/tools/map-studio/player-finds.test.mjs",
   "source/tools/renegade-tools/ground-layers.mjs",
   "source/tools/renegade-tools/ground-layers.test.mjs",
